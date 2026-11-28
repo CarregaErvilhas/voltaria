@@ -32,7 +32,7 @@ As licenças cobrem o conteúdo e o código, não a marca. Não estão licenciad
 
 Podes, e deves, usar o nome para dizer de onde vem o conteúdo, como pede a linha de crédito acima. Um fork ou uma obra derivada precisa de nome e de imagem próprios.
 
-A fonte Nunito, servida pelo site, tem a sua licença: [SIL OFL 1.1](https://github.com/CarregaErvilhas/Brand/blob/v1.0.0/fonts/OFL-Nunito.txt).
+A fonte Nunito, servida pelo site, tem a sua licença: [SIL OFL 1.1](https://github.com/CarregaErvilhas/Brand/blob/v1.0.1/fonts/OFL-Nunito.txt).
 
 ## Contribuir
 
