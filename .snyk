@@ -1,0 +1,10 @@
+# Snyk (https://snyk.io): paths Snyk Code skips.
+# brand/ is a submodule, scanned in its own repository. scripts/ and evals/
+# build the site and plugin and run evals on this repo's own files; their
+# input is the command line.
+version: v1.25.0
+exclude:
+  global:
+    - brand/**
+    - scripts/**
+    - evals/**
