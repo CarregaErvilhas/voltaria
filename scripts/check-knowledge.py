@@ -15,12 +15,27 @@ Usage: scripts/check-knowledge.py [--max-age DAYS] [--today YYYY-MM-DD]
 """
 import argparse
 import datetime as dt
+import importlib.util
 import json
 import sys
+import urllib.parse
+from pathlib import Path
 
 KINDS = {"apoio", "fiscal", "municipal", "mercado"}
 BENEFITS = {"isenção", "desconto"}
 STATUSES = {"anunciado"}
+
+
+def _load_check_skills():
+    spec = importlib.util.spec_from_file_location("check_skills", Path(__file__).resolve().parent / "check-skills.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def is_https(url):
+    u = urllib.parse.urlsplit(str(url or ""))
+    return u.scheme == "https" and bool(u.netloc) and not any(c.isspace() for c in str(url or ""))
 
 
 def date(value):
@@ -36,11 +51,16 @@ def main():
     today = date(args.today)
 
     data = json.load(open(args.file, encoding="utf-8"))
+    if data.get("schema") != 2:
+        print(f"{args.file}: 'schema' must be 2")
+        return 1
     entries = data.get("entries")
     if not isinstance(entries, list) or not entries:
         print(f"{args.file}: 'entries' must be a non-empty list")
         return 1
 
+    cs = _load_check_skills()
+    terms = cs.glossary_terms()
     errors, warnings, seen = [], [], set()
     for i, e in enumerate(entries):
         eid = e.get("id") or f"#{i}"
@@ -56,8 +76,13 @@ def main():
         text = e.get("text") or {}
         if not (isinstance(text, dict) and text.get("pt") and text.get("en")):
             err("text needs pt and en")
+        else:
+            clean = cs.STRIP_RE.sub(" ", text["pt"])
+            for use, avoid, rx in terms:
+                if rx.search(clean):
+                    err(f"'{avoid}' in text.pt (glossary: use '{use}')")
         src = e.get("source") or {}
-        if not str(src.get("url", "")).startswith("https://"):
+        if not is_https(src.get("url")):
             err("source.url missing or not https")
         if not src.get("name"):
             err("source.name missing")
@@ -82,18 +107,16 @@ def main():
                 err("municipal entry needs municipality")
             if e.get("benefit") not in BENEFITS:
                 err(f"benefit must be one of {sorted(BENEFITS)}")
-            if not str((e.get("official") or {}).get("url", "")).startswith("https://"):
+            if not is_https((e.get("official") or {}).get("url")):
                 err("municipal entry needs an https official.url")
         status = e.get("status")
         if status is not None and status not in STATUSES:
             err(f"status '{status}' not in {sorted(STATUSES)}")
-        if status == "anunciado":
-            if vfrom and vfrom <= today:
-                err(f"announced entry with validFrom {vfrom} not in the future: open it or fix the date")
-            continue
-        in_force = not vto or vto >= today
+        if status == "anunciado" and vfrom and vfrom <= today:
+            err(f"announced entry with validFrom {vfrom} not in the future: open it or fix the date")
+        in_force = status == "anunciado" or not vto or vto >= today
         if in_force and (today - checked).days > args.max_age:
-            warnings.append(f"{eid}: in force, checkedAt {checked} older than {args.max_age} days")
+            warnings.append(f"{eid}: {'announced' if status == 'anunciado' else 'in force'}, checkedAt {checked} older than {args.max_age} days")
 
     for w in warnings:
         print(f"warning: {w}")

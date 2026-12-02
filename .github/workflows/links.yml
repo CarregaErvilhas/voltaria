@@ -1,0 +1,17 @@
+# Weekly check of external source links in every skills/*/SKILL.md (best effort; warns or fails on broken links).
+name: Source links
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13 4 * * 1"
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: scripts/check-sources.sh --check-links

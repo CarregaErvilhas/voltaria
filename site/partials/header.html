@@ -1,7 +1,7 @@
 <a class="skip" href="#conteudo" data-i="skip"></a>
 <header class="top">
   <div class="wrap bar">
-    <a class="logo" href="{{page.home}}#top"><svg aria-hidden="true"><use href="#livro-logo"/></svg><span>Voltaria</span></a>
+    <a class="logo" href="{{page.home}}#top" aria-label="Voltaria"><svg aria-hidden="true"><use href="#livro-logo"/></svg><span>Voltaria</span></a>
     <nav class="links" aria-label="{{a11y.nav}}">
       <a href="{{page.home}}#o-que-e" data-i="nav.what"></a>
       <a href="{{page.home}}#como-funciona" data-i="nav.how"></a>
@@ -32,6 +32,14 @@
           </div>
         </div>
       </div>
+      <details class="nav-menu" id="navMenu">
+        <summary aria-label="{{a11y.menu}}" title="{{a11y.menu}}"><svg aria-hidden="true"><use href="#i-menu"/></svg></summary>
+        <nav class="nav-panel" aria-label="{{a11y.nav}}">
+          <a href="{{page.home}}#o-que-e" data-i="nav.what"></a>
+          <a href="{{page.home}}#como-funciona" data-i="nav.how"></a>
+          <a href="{{page.home}}#usar" data-i="nav.use"></a>
+        </nav>
+      </details>
     </div>
   </div>
 </header>

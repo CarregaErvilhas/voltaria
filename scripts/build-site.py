@@ -11,9 +11,9 @@ crawlers read. pages.yml publishes the result on GitHub Pages.
 - The Portuguese text follows glossario.md: a term from its "Evitar" column fails the build, as it
   does in the skills (scripts/check-skills.py).
 - site/static/ is copied as is: icons, the images for link previews, 404.html.
-- brand/ (a git submodule of CarregaErvilhas/Brand) has what the group's sites share. Its mascots,
-  fonts and install.js are copied into the build, and the group page takes its sites, their order
-  and their text from brand/group.json.
+- brand/ (a git submodule of CarregaErvilhas/Brand) has what the group's sites share. Its mascots
+  and fonts are copied into the build, and the group page takes its sites, their order and their text
+  from brand/group.json.
 
 Usage: scripts/build-site.py [--out DIR]   (default _site/; run from the repo root; stdlib only)
        scripts/build-site.py --check       (build into a temporary folder and report; checks.yml)
@@ -58,7 +58,12 @@ MATES_MARK = "<!--mates-->"
 BRAND = Path("brand")
 HERE = "voltaria"  # this site, in brand/group.json
 TAGS_RE = re.compile(r"<code>.*?</code>|<[^>]+>", re.S)
-LOCAL_RE = re.compile(r'(?:href|src)="(\.\.?/[^"#?]*)"')
+LOCAL_RE = re.compile(r'(?:href|src)="((?:\.\.?/|/(?!/))[^"#?]*)"')
+LASTMOD_PATHS = {
+    "index": ("site/index.html", "site/strings.json", "site/partials", "skills", "knowledge", "glossario.md", "scripts/build-site.py"),
+    "privacy": ("site/privacy.html", "site/strings.json", "site/partials", "scripts/build-site.py"),
+    "group": ("site/grupo.html", "site/strings.json", "site/partials", "brand", "scripts/build-site.py"),
+}
 
 
 def load_check_skills():
@@ -122,26 +127,53 @@ def mates_html(group):
     return "\n".join(items)
 
 
-def json_ld(lang, strings):
-    """schema.org data for search engines: what the site is, in which language, and its translation."""
+def json_ld(lang, strings, page="index", group=None):
+    """schema.org data for search engines: WebSite on home, CollectionPage on grupo, WebPage on privacy."""
     conf = LANGS[lang]
-    data = {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": f"{SITE_URL}/{conf['path']}#website",
-        "name": "Voltaria",
-        "url": f"{SITE_URL}/{conf['path']}",
-        "inLanguage": conf["lang"],
-        "description": strings[lang]["meta.desc"],
-        "image": og_image(lang),
-        "isAccessibleForFree": True,
-        "sameAs": [REPO_URL],
-        "license": "https://creativecommons.org/licenses/by/4.0/",
-        "publisher": {"@type": "Organization", "name": "O Carro Elétrico", "url": "https://ocarroeletrico.com"},
-        "isPartOf": {"@type": "WebSite", "name": "O Carro Elétrico", "url": "https://ocarroeletrico.com"},
-    }
-    other = next(l for l in LANGS if l != lang)
-    data["workTranslation" if lang == "pt" else "translationOfWork"] = {"@id": f"{SITE_URL}/{LANGS[other]['path']}#website"}
+    pub = {"@type": "Organization", "name": "O Carro Elétrico", "url": "https://ocarroeletrico.com"}
+    site_id = f"{SITE_URL}/{conf['path']}#website"
+    if page == "group":
+        data = {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": strings[lang]["grupo.meta.title"],
+            "description": strings[lang]["grupo.meta.desc"],
+            "url": f"{SITE_URL}/{PAGES['group']['path'][lang]}",
+            "inLanguage": conf["lang"],
+            "publisher": pub,
+            "isPartOf": {"@id": site_id},
+            "hasPart": [{"@type": "WebSite", "name": s["name"][lang], "url": s["url"]}
+                        for s in (group or {}).get("sites", []) if s.get("url")],
+        }
+    elif page == "privacy":
+        data = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": strings[lang]["priv.meta.title"],
+            "description": strings[lang]["priv.meta.desc"],
+            "url": f"{SITE_URL}/{PAGES['privacy']['path'][lang]}",
+            "inLanguage": conf["lang"],
+            "publisher": pub,
+            "isPartOf": {"@id": site_id},
+        }
+    else:
+        data = {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": site_id,
+            "name": "Voltaria",
+            "url": f"{SITE_URL}/{conf['path']}",
+            "inLanguage": conf["lang"],
+            "description": strings[lang]["meta.desc"],
+            "image": og_image(lang),
+            "isAccessibleForFree": True,
+            "sameAs": [REPO_URL],
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "publisher": pub,
+            "isPartOf": {"@type": "WebSite", "name": "O Carro Elétrico", "url": "https://ocarroeletrico.com"},
+        }
+        other = next(l for l in LANGS if l != lang)
+        data["workTranslation" if lang == "pt" else "translationOfWork"] = {"@id": f"{SITE_URL}/{LANGS[other]['path']}#website"}
     # The payload sits inside <script>: escape "<" so no string can close it.
     return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
 
@@ -159,13 +191,13 @@ def depth_root(path):
     return "../" * path.count("/") or "./"
 
 
-def page_values(lang, strings, page):
+def page_values(lang, strings, page, group=None):
     """The page.* keys, which differ per language and page, and are written as is (no escaping)."""
     conf = LANGS[lang]
     paths = PAGES[page]["path"]
     root = depth_root(paths[lang])
     return {
-        "page.jsonld": json_ld(lang, strings),
+        "page.jsonld": json_ld(lang, strings, page, group),
         "page.lang": conf["lang"],
         "page.root": root,
         "page.home": "" if page == "index" else root + LANGS[lang]["path"],
@@ -194,8 +226,8 @@ def csp(page_html):
         hashes[m.group(1)].append(f"'sha256-{digest}'")
     policy = "; ".join([
         "default-src 'none'",
-        "script-src " + " ".join(hashes["script"] or ["'none'"]),
-        "style-src " + " ".join(hashes["style"] or ["'none'"]),
+        "script-src 'self'" + "".join(f" {h}" for h in hashes["script"]),
+        "style-src 'self'" + "".join(f" {h}" for h in hashes["style"]),
         "img-src 'self' data:", "font-src 'self'", "manifest-src 'self'",
         "base-uri 'none'", "form-action 'none'",
     ])
@@ -204,9 +236,9 @@ def csp(page_html):
     return page_html.replace("<head>\n", "<head>\n" + tags, 1)
 
 
-def render(template, strings, lang, topics_html, mates, page="index"):
+def render(template, strings, lang, topics_html, mates, page="index", group=None):
     T = strings[lang]
-    P = page_values(lang, strings, page)
+    P = page_values(lang, strings, page, group)
     used, missing = set(), set()
 
     def element(m):
@@ -272,20 +304,23 @@ def llms_txt(skill_list, facts):
     return "\n".join(lines) + "\n"
 
 
-def last_change():
-    """The date of the last commit, for the sitemap's lastmod (pages.yml deploys only on changes)."""
+def last_change(paths=()):
+    """The date of the last commit touching paths, for each page's sitemap lastmod."""
     try:
-        return subprocess.run(["git", "log", "-1", "--format=%cs"], capture_output=True, text=True, check=True).stdout.strip()
+        cmd = ["git", "log", "-1", "--format=%cs"]
+        if paths:
+            cmd += ["--", *paths]
+        return subprocess.run(cmd, capture_output=True, text=True, check=True).stdout.strip()
     except (OSError, subprocess.CalledProcessError):
         return ""
 
 
 def sitemap():
-    lastmod = last_change()
-    lastmod = f"\n    <lastmod>{lastmod}</lastmod>" if lastmod else ""
     urls = ""
-    for page in PAGES.values():
+    for name, page in PAGES.items():
         paths = page["path"]
+        mod = last_change(LASTMOD_PATHS.get(name, ()))
+        lastmod = f"\n    <lastmod>{mod}</lastmod>" if mod else ""
         alternates = "".join(
             f'\n    <xhtml:link rel="alternate" hreflang="{LANGS[l]["lang"]}" href="{SITE_URL}/{paths[l]}"/>'
             for l in LANGS) + f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL}/{paths["pt"]}"/>'
@@ -347,7 +382,7 @@ def build(out):
     for name, page in PAGES.items():
         template = Path("site", page["template"]).read_text(encoding="utf-8")
         for lang in LANGS:
-            html_out, used, missing, leftover = render(template, strings, lang, topics_html, mates, name)
+            html_out, used, missing, leftover = render(template, strings, lang, topics_html, mates, name, group)
             used_all |= used
             problems += [f'{name}: template uses "{k}", missing in "{lang}"' for k in sorted(missing)]
             problems += [f"{name}: template still has {x}: its element must be empty, and its string must exist" for x in leftover]
@@ -362,7 +397,6 @@ def build(out):
     # The group's shared files, at the paths this site serves them from.
     for part in ("grupo", "fonts"):
         shutil.copytree(BRAND / part, out / part, dirs_exist_ok=True)
-    shutil.copy(BRAND / "install.js", out)
     not_found = out / "404.html"
     not_found.write_text(csp(not_found.read_text(encoding="utf-8")), encoding="utf-8")
     (out / "CNAME").write_text(SITE_URL.split("//", 1)[1] + "\n", encoding="utf-8")
@@ -371,27 +405,28 @@ def build(out):
     (out / "llms.txt").write_text(llms_txt(skill_list, facts), encoding="utf-8")
 
     # Every local link, file and #anchor the pages point to must be in the build.
-    for page in PAGES.values():
-        for lang in LANGS:
-            page_dir = out / page["path"][lang]
-            text = (page_dir / "index.html").read_text(encoding="utf-8")
-            where = f"/{page['path'][lang]}index.html"
-            for ref in LOCAL_RE.findall(text):
-                target = (page_dir / ref).resolve()
-                if not (target / "index.html" if ref.endswith("/") else target).is_file():
-                    problems.append(f"{where} points to {ref}, which isn't in the build")
-            ids = set(re.findall(r'\sid="([^"]+)"', text))
-            for ref in re.findall(r'href="([^"]*#[^"]+)"', text):
-                path, _, frag = ref.partition("#")
-                if "//" in path:
-                    continue  # another site: the link check below is about this build
-                if not path:
-                    ok = frag in ids
-                else:
-                    other = (page_dir / path / "index.html" if path.endswith("/") else page_dir / path)
-                    ok = other.is_file() and f'id="{frag}"' in other.read_text(encoding="utf-8")
-                if not ok:
-                    problems.append(f"{where} links to #{frag}, which doesn't exist" + (f" in {path}" if path else ""))
+    checks = [(f"/{page['path'][lang]}index.html", out / page["path"][lang] / "index.html", out / page["path"][lang])
+              for page in PAGES.values() for lang in LANGS]
+    checks.append(("/404.html", out / "404.html", out))
+    for where, html_file, page_dir in checks:
+        text = html_file.read_text(encoding="utf-8")
+        for ref in LOCAL_RE.findall(text):
+            target = (out / ref.lstrip("/")).resolve() if ref.startswith("/") else (page_dir / ref).resolve()
+            if not (target / "index.html" if ref.endswith("/") else target).is_file():
+                problems.append(f"{where} points to {ref}, which isn't in the build")
+        ids = set(re.findall(r'\sid="([^"]+)"', text))
+        for ref in re.findall(r'href="([^"]*#[^"]+)"', text):
+            path, _, frag = ref.partition("#")
+            if "//" in path:
+                continue  # another site: the link check below is about this build
+            if not path:
+                ok = frag in ids
+            else:
+                base = out / path.lstrip("/") if path.startswith("/") else page_dir / path
+                other = (base / "index.html" if path.endswith("/") else base)
+                ok = other.is_file() and f'id="{frag}"' in other.read_text(encoding="utf-8")
+            if not ok:
+                problems.append(f"{where} links to #{frag}, which doesn't exist" + (f" in {path}" if path else ""))
     manifest = json.loads((out / "site.webmanifest").read_text(encoding="utf-8"))
     for i in manifest.get("icons", []):
         if not (out / i["src"].lstrip("/")).is_file():

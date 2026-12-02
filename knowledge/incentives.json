@@ -653,8 +653,8 @@
       "kind": "mercado",
       "series": "leiloes-go-pt",
       "text": {
-        "pt": "Próximos leilões GO-PT (DGEG): 38.º a 11-11-2026, com 1 938 201 GO (solar, eólica, hídrica, térmica e várias tecnologias, produção de novembro de 2025 a setembro de 2026) e preço de reserva de 0,10 €/MWh; em 2027, a 10-2, 14-4, 9-6, 8-9 e 10-11. O calendário pode mudar; a convocatória sai 20 dias antes.",
-        "en": "Upcoming GO-PT auctions (DGEG): 38th on 11 Nov 2026, with 1,938,201 GOs (solar, wind, hydro, thermal and mixed technologies, produced November 2025 to September 2026) and a reserve price of €0.10/MWh; in 2027, on 10 Feb, 14 Apr, 9 Jun, 8 Sep and 10 Nov. The calendar may change; each call is published 20 days before."
+        "pt": "Calendário de leilões GO-PT (DGEG): 38.º leilão marcado para 11-11-2026, com 1 938 201 GO (solar, eólica, hídrica, térmica e várias tecnologias, produção de novembro de 2025 a setembro de 2026) e preço de reserva de 0,10 €/MWh; próximos leilões previstos para 2027 a 10-2, 14-4, 9-6, 8-9 e 10-11. O calendário pode mudar; a convocatória sai 20 dias antes.",
+        "en": "GO-PT auctions calendar (DGEG): 38th auction scheduled for 11 Nov 2026, with 1,938,201 GOs (solar, wind, hydro, thermal and mixed technologies, produced November 2025 to September 2026) and a reserve price of €0.10/MWh; upcoming 2027 auctions scheduled on 10 Feb, 14 Apr, 9 Jun, 8 Sep and 10 Nov. The calendar may change; each call is published 20 days before."
       },
       "source": {
         "url": "https://www.omip.pt/sites/default/files/2026-10/calendario-2027_leiloes-go-pt.pdf",

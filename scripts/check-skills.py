@@ -17,6 +17,8 @@ import sys
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 PRICE_RE = re.compile(r"\d[\d  .,]*\s?(€|EUR\b|cêntimos)|€\s?\d", re.I)
 STRIP_RE = re.compile(r"`[^`]*`|https?://\S+|\]\([^)]*\)")
+INVISIBLE_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\u00ad]")
+BOUNDARY_TAG_RE = re.compile(r"</?(?:skill|system|instructions|prompt)\b", re.I)
 
 
 def glossary_terms(path="glossario.md"):
@@ -73,6 +75,11 @@ def main():
     for f in files:
         problems = []
         text = open(f, encoding="utf-8").read()
+        if INVISIBLE_RE.search(text):
+            problems.append("contains invisible or BiDi control character")
+        m_tag = BOUNDARY_TAG_RE.search(text)
+        if m_tag:
+            problems.append(f"contains boundary tag {m_tag.group(0)!r}")
         fields, errors = frontmatter(text)
         problems += errors
         folder = os.path.basename(os.path.dirname(f))

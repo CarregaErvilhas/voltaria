@@ -299,10 +299,24 @@
   :root[data-vision="cb"] .tag { text-decoration: underline; text-decoration-style: double; text-underline-offset: 3px; }
   :root[data-vision="cb"] .was .tag { text-decoration-style: wavy; }
 
+  .nav-menu { position: relative; }
+  .nav-menu summary { list-style: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--ctl); background: var(--card); color: var(--muted); box-shadow: var(--shadow); display: grid; place-items: center; cursor: pointer; }
+  .nav-menu summary::-webkit-details-marker { display: none; }
+  .nav-menu summary svg { width: 22px; height: 22px; }
+  .nav-menu[open] summary { background: var(--ink-soft); color: var(--ink-strong); }
+  .nav-panel { position: absolute; right: 0; top: calc(100% + 10px); z-index: 25; width: min(260px, calc(100vw - 32px)); background: var(--card); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); padding: 10px; display: grid; gap: 4px; }
+  .nav-panel a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 12px; font-weight: 700; font-size: 16px; color: var(--fg); text-decoration: none; }
+  .nav-panel a:hover { background: var(--bg-alt); }
+  @media (min-width: 821px) { .nav-menu { display: none; } }
+
   /* Vision: high contrast (also the default for people whose system asks for more contrast) */
-  :root[data-vision="hc"] { --muted: var(--fg); --line: var(--fg); --ctl: var(--fg); --ink: var(--ink-strong); --shadow: none; }
+  :root[data-vision="hc"] { --bg: #ffffff; --bg-alt: #f0f0f0; --card: #ffffff; --fg: #000000; --muted: #000000; --line: #000000; --ctl: #000000; --ink: #0033a0; --ink-strong: #001a66; --ink-soft: #dfe8ff; --on-ink: #ffffff; --shadow: none; }
+  :root[data-vision="hc"][data-theme="dark"] { --bg: #000000; --bg-alt: #0d0d0d; --card: #000000; --fg: #ffffff; --muted: #ffffff; --line: #ffffff; --ctl: #ffffff; --ink: #8fd0ff; --ink-strong: #cfeaff; --ink-soft: #0a2a4a; --on-ink: #000000; --shadow: none; }
+  @media (prefers-color-scheme: dark) {
+    :root[data-vision="hc"]:not([data-theme="light"]) { --bg: #000000; --bg-alt: #0d0d0d; --card: #000000; --fg: #ffffff; --muted: #ffffff; --line: #ffffff; --ctl: #ffffff; --ink: #8fd0ff; --ink-strong: #cfeaff; --ink-soft: #0a2a4a; --on-ink: #000000; --shadow: none; }
+  }
   :root[data-vision="hc"] a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-  :root[data-vision="hc"] :is(.topic, .pair, .step, .phone, .install, .btn, .chips li, .pref-btn, .seg, .cite, .mate-bubble, .here) { border: 2px solid var(--fg); }
+  :root[data-vision="hc"] :is(.topic, .pair, .step, .phone, .install, .btn, .chips li, .pref-btn, .seg, .cite, .mate-bubble, .here, .nav-menu summary, .nav-panel) { border: 2px solid var(--fg); }
   :root[data-vision="hc"] .btn-line { box-shadow: none; }
   :root[data-vision="hc"] .mate-bubble::before, :root[data-vision="hc"] .mate-pic::before { display: none; }
   :root[data-vision="hc"] .btn-main, :root[data-vision="hc"] .btn-go { box-shadow: none; }

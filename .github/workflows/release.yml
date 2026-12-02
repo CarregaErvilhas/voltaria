@@ -7,30 +7,72 @@ name: Release
 on:
   push:
     tags: ['v[0-9]+.[0-9]+.[0-9]+']
-permissions:
-  contents: write
+permissions: {}
+concurrency:
+  group: release-plugin
+  cancel-in-progress: false
 jobs:
-  release:
+  check:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
+      - name: Validate tag format
+        shell: bash
+        run: |
+          if ! [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::invalid release tag: $GITHUB_REF_NAME"
+            exit 1
+          fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: true
+          persist-credentials: false
+      - name: Reject symlinks in skills
+        shell: bash
+        run: |
+          if [ -n "$(find skills -type l)" ]; then
+            echo "::error::symlinks found in skills/"
+            exit 1
+          fi
       - run: scripts/check-skills.py
       - run: scripts/check-knowledge.py
       - run: scripts/check-sources.sh
+      - run: scripts/build-site.py --check
       - name: Zip each skill
+        shell: bash
         run: |
-          mkdir -p dist
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/dist" "$RUNNER_TEMP/stage"
           for dir in skills/*/; do
             name=$(basename "$dir")
-            cp LICENSE "$dir/LICENSE"
-            (cd skills && zip -qr "../dist/$name.zip" "$name")
-            rm "$dir/LICENSE"
+            cp -R "skills/$name" "$RUNNER_TEMP/stage/$name"
+            cp LICENSE "$RUNNER_TEMP/stage/$name/LICENSE"
+            (cd "$RUNNER_TEMP/stage" && zip -qr "$RUNNER_TEMP/dist/$name.zip" "$name")
           done
-          ls -l dist
+          ls -l "$RUNNER_TEMP/dist"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: skill-zips
+          path: ${{ runner.temp }}/dist
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: skill-zips
+          path: ${{ runner.temp }}/dist
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+        run: gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP"/dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
       - name: Update the plugin branch
         run: |
           scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/build"
