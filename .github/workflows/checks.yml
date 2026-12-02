@@ -20,5 +20,5 @@ jobs:
       # The shared files in the built site are the ones in the pinned brand/ submodule.
       - run: |
           scripts/build-site.py --out "$RUNNER_TEMP/site"
-          python3 brand/check.py --against "$RUNNER_TEMP/site" grupo install fonts
+          python3 brand/check.py --against "$RUNNER_TEMP/site" grupo fonts
       - run: scripts/build-plugin.py 0.0.0 "$RUNNER_TEMP/plugin"

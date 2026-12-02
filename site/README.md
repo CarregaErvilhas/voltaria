@@ -17,7 +17,7 @@ O site para pessoas, em https://voltaria.ocarroeletrico.com: explica o que é o 
 
 `brand/` é um submódulo do [Brand](https://github.com/CarregaErvilhas/Brand), o que os sites do grupo partilham, fixado numa release; o Dependabot propõe a seguinte. Depois de clonar, corre `git submodule update --init`.
 
-- O build copia para o site as mascotes (`grupo/`; o `pano.svg` é o logótipo do Panoramax, marca desse projeto), a fonte Nunito com a licença ao lado (`fonts/`) e o `install.js`, que nenhuma página deste site carrega.
+- O build copia para o site as mascotes (`grupo/`; o `pano.svg` é o logótipo do Panoramax, marca desse projeto) e a fonte Nunito com a licença ao lado (`fonts/`).
 - A lista da página do grupo (os sites, a ordem e os textos) vem do `brand/group.json`. Aqui ficam o título, a introdução e o balão (`strings.json`), o HTML, o CSS e a cor de cada site (`.m-<id>` em `partials/style.html`): um site novo no Brand precisa de cor aqui.
 - Estes ficheiros mudam-se no Brand, por PR, nunca em `brand/`. O CI compara o site gerado com o submódulo (`brand/check.py`).
 
@@ -40,14 +40,14 @@ scripts/build-site.py           # gera _site/; abre _site/index.html no browser 
 ```
 
 - **Um texto:** muda-o em `strings.json`, nas duas línguas.
-- **Um texto novo:** uma chave nova em `pt` e em `en`, e o `data-i` no `index.html`. Uma chave que ninguém usa faz falhar o check.
+- **Um texto novo:** uma chave nova em `pt` e em `en`, e o `data-i` em `index.html`, `privacy.html` ou `grupo.html`. Uma chave que ninguém usa faz falhar o check.
 - **A mascote, o ícone ou a frase principal:** atualiza também `og-card.html` ou `static/icon.svg` e volta a gerar as imagens com `node scripts/render-site-images.mjs` (precisa do Playwright).
 
-Sem JavaScript, a página lê-se na mesma e o tema segue o do sistema. O script só serve para os botões do tema e para lembrar a língua escolhida.
+Sem JavaScript, a página lê-se na mesma e o tema segue o do sistema. O script só serve para os botões de tema e visão e para o menu móvel.
 
 ## Aparência e acessibilidade
 
-O botão do olho no cabeçalho abre o menu com o tema (claro, automático, escuro) e a visão (normal, daltonismo, alto contraste). A visão põe `data-vision` no `<html>`; o CSS troca só variáveis (`:root[data-vision="cb"]` troca o par verde/vermelho por laranja/violeta, e o significado vai também em texto e riscado). Quem tem `prefers-contrast: more` no sistema recebe o alto contraste sem escolher. O que se guarda no browser (`voltaria.theme`, `voltaria.vision`, `voltaria.lang`) só é lido de volta se for um dos valores fixos, e está descrito na página de privacidade: se mudares as chaves, muda-a também.
+O botão do olho no cabeçalho abre o menu com o tema (claro, automático, escuro) e a visão (normal, daltonismo, alto contraste). A visão põe `data-vision` no `<html>`; o CSS troca só variáveis (`:root[data-vision="cb"]` troca o par verde/vermelho por laranja/violeta, e o significado vai também em texto e riscado). Quem tem `prefers-contrast: more` no sistema recebe o alto contraste sem escolher. O que se guarda no browser (`voltaria.theme`, `voltaria.vision`) só é lido de volta se for um dos valores fixos, e está descrito na página de privacidade: se mudares as chaves, muda-a também.
 
 ## Cabeçalhos de segurança
 

@@ -4,7 +4,7 @@ A UVE – Associação de Utilizadores de Veículos Elétricos (https://www.uve.
 
 ## Autorização
 
-- Recebida por: Fernando Pereira.
+- Recebida por: equipa do Voltaria.
 - Registada no repo a: 2026-11-04.
 
 ## Como a usamos
@@ -82,8 +82,7 @@ Verificado a 2026-11-04.
 - **Legislação**: a lista da UVE é um índice (ver o plano); cada facto aponta para o texto oficial.
 - **Incentivos 2017 e 2018**: a UVE tem cópias dos despachos, mas a regra dos incentivos pede a ligação oficial. Continua no TODO do plano.
 
-## Por confirmar antes de entrar
+## Resolvido
 
-- **ISV**: a UVE diz que os 100 % elétricos não pagam ISV. Falta confirmar no Código do ISV, no Portal das Finanças, para entrar em `incentives.json` como `fiscal`.
-
-Resolvido a 2026-11-04: a frase da UVE sobre **construções novas desde julho de 2010** não entrou como está. O DL 39/2010 (arts. 28.º e 52.º) pedia uma infraestrutura elétrica preparada para um posto ou uma tomada em cada lugar, não uma ligação entre o lugar e a fração. Hoje vale o DL 93/2025, art. 22.º, que já não tem a regra de cada lugar. `carregar-em-casa` cita o art. 22.º e remete para `regime-2010`.
+- **ISV**: confirmado no Código do ISV (art. 2.º, n.º 2, a) e adicionado em `knowledge/incentives.json` como `fiscal`.
+- **Construções novas desde julho de 2010** (registado a 2026-11-04): a frase da UVE não entrou como está. O DL 39/2010 (arts. 28.º e 52.º) pedia uma infraestrutura elétrica preparada para um posto ou uma tomada em cada lugar, não uma ligação entre o lugar e a fração. Hoje vale o DL 93/2025, art. 22.º, que já não tem a regra de cada lugar. `carregar-em-casa` cita o art. 22.º e remete para `regime-2010`.

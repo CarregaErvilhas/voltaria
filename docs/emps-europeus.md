@@ -18,7 +18,7 @@ Não existe um registo único europeu de eMSP. As listas são mantidas por cada 
 | Fastned | Países Baixos, Alemanha | Rede própria |
 | Iberdrola / Ibil | Espanha | Redes próprias |
 | Tesla | Europa (Superchargers) | Rede própria, parcialmente aberta |
-| Monta | Europa (plataforma) | Plataforma de gestão + roamming |
+| Monta | Europa (plataforma) | Plataforma de gestão + roaming |
 | GreenFlux | Europa (plataforma) | Plataforma B2B |
 | Spirii | Europa (plataforma) | Plataforma B2B |
 

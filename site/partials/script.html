@@ -1,5 +1,5 @@
 <script>
-  // The appearance menu (theme and vision) and the language memory. The text itself is already in the page.
+  // The appearance menu (theme and vision) and mobile nav drawer. The text itself is already in the page.
   (function () {
     var root = document.documentElement;
     function put(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -31,9 +31,16 @@
       btn.setAttribute('aria-expanded', String(open));
     }
     btn.addEventListener('click', function () { toggle(panel.hidden); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { toggle(false); btn.focus(); } });
-    document.addEventListener('click', function (e) { if (!panel.hidden && !box.contains(e.target)) toggle(false); });
-    var langs = document.querySelectorAll('[data-lang]');
-    for (var j = 0; j < langs.length; j++) langs[j].addEventListener('click', function () { put('voltaria.lang', this.getAttribute('data-lang')); });
+    var nav = document.getElementById('navMenu');
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        if (!panel.hidden) { toggle(false); btn.focus(); }
+        if (nav && nav.open) { nav.open = false; nav.querySelector('summary').focus(); }
+      }
+    });
+    document.addEventListener('click', function (e) {
+      if (!panel.hidden && !box.contains(e.target)) toggle(false);
+      if (nav && nav.open && (!nav.contains(e.target) || e.target.tagName === 'A')) nav.open = false;
+    });
   })();
 </script>
