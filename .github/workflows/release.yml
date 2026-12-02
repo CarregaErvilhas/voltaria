@@ -11,6 +11,7 @@ permissions: {}
 concurrency:
   group: release-plugin
   cancel-in-progress: false
+  queue: max
 jobs:
   check:
     runs-on: ubuntu-latest

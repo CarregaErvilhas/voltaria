@@ -34,8 +34,12 @@ def _load_check_skills():
 
 
 def is_https(url):
-    u = urllib.parse.urlsplit(str(url or ""))
-    return u.scheme == "https" and bool(u.netloc) and not any(c.isspace() for c in str(url or ""))
+    raw = str(url or "")
+    try:
+        u = urllib.parse.urlsplit(raw)
+    except ValueError:
+        return False
+    return u.scheme == "https" and bool(u.netloc) and not any(c.isspace() for c in raw)
 
 
 def date(value):
