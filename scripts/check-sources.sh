@@ -62,13 +62,18 @@ if [ "$check_links" = 1 ]; then
         *diariodarepublica.pt/dr/error*) echo "$f: DR error page $url"; bad=1; continue ;;
       esac
       if [ "$code" = 000 ]; then
-        # Slow or heavy endpoints (the MOBI.E NAP dumps) get one longer retry.
-        code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 90 "$url" || true)
+        # Heavy endpoints (the MOBI.E NAP dumps) take minutes to send in full,
+        # and the NAP answers 500 to a range request: ask for the headers only.
+        code=$(curl -s -o /dev/null -w '%{http_code}' -L -I --max-time 90 -A 'Mozilla/5.0' "$url" || true)
         [ -n "$code" ] || code=000
       fi
       case "$code" in
         # 202/403/405: EUR-Lex, ISO and UNECE reject curl's user agent; the page exists.
         2*|3*|403|405) ;;
+        # No answer at all: some Portuguese public sites (ENSE) drop
+        # connections from cloud runners. A moved or deleted page answers
+        # 404/410, so this is reported but does not fail the check.
+        000) echo "::warning::$f: no answer from $url" ;;
         *) echo "$f: $code $url"; bad=1 ;;
       esac
     done < "$tmp"
