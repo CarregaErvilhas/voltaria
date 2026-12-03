@@ -70,10 +70,11 @@ if [ "$check_links" = 1 ]; then
       case "$code" in
         # 202/403/405: EUR-Lex, ISO and UNECE reject curl's user agent; the page exists.
         2*|3*|403|405) ;;
-        # No answer at all: some Portuguese public sites (ENSE) drop
-        # connections from cloud runners. A moved or deleted page answers
-        # 404/410, so this is reported but does not fail the check.
-        000) echo "::warning::$f: no answer from $url" ;;
+        # No answer, or a server error: some Portuguese public sites (ENSE)
+        # drop connections from cloud runners, and the MOBI.E NAP API answers
+        # 500 to runners now and then. A moved or deleted page answers
+        # 404/410, so these are reported but do not fail the check.
+        000|5*) echo "::warning::$f: $code from $url" ;;
         *) echo "$f: $code $url"; bad=1 ;;
       esac
     done < "$tmp"
