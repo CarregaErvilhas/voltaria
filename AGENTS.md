@@ -36,7 +36,8 @@ Evals (`evals/README.md` has the detail; anything except `check` costs money):
 
 ```sh
 python3 evals/run.py check                           # validate questions.json against skills/, free
-python3 evals/run.py run --smoke --dry-run           # cost estimate only
+python3 evals/run.py run --smoke --profile fast      # quick dev smoke (small/low answer, mid/medium judge)
+python3 evals/run.py run --smoke --dry-run           # cost estimate only (default decision profile)
 python3 evals/run.py run --skill sub-cpe             # one skill's questions, without vs with skill
 python3 evals/run.py run --ids sub-01,sub-04         # specific questions
 python3 evals/run.py ablate --skill sub-cpe --cited-only

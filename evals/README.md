@@ -12,13 +12,14 @@ Da raiz do repo:
 
 ```bash
 python3 evals/run.py check                          # valida o banco contra skills/ (sem custo)
-python3 evals/run.py run --smoke                    # 10 perguntas, sem e com skill
+python3 evals/run.py run --smoke --profile fast     # 10 perguntas rápidas (dev)
+python3 evals/run.py run --smoke                    # 10 perguntas no perfil de decisão
 python3 evals/run.py run --budget 12                # o banco inteiro
 python3 evals/run.py ablate --skill sub-cpe --cited-only
 python3 evals/run.py sections --skill sub-cpe       # as secções e quantas perguntas citam cada uma
 ```
 
-Cada comando escreve `evals/runs/<data>-<tipo>/report.md` e `results.json`. `report <dir>` volta a gerar o relatório. `--dry-run` mostra a estimativa e para. Filtros: `--ids`, `--skill`, `--category ad`, `--limit`. `--reps 3` repete cada resposta (necessário para medir ruído antes de cortar).
+Cada comando escreve `evals/runs/<data>-<tipo>/report.md` e `results.json`. `report <dir>` volta a gerar o relatório. `--dry-run` mostra a estimativa e para. Filtros: `--ids`, `--skill`, `--category ad`, `--limit`. `--reps 3` repete cada resposta (necessário para medir ruído antes de cortar). Para trocar modelos ou effort sem editar `config.json`: `--profile fast|decision`, `--answer-model`, `--answer-effort`, `--judge-model`, `--judge-effort`.
 
 **Autenticação.** O backend por omissão é `cli`: `claude -p` sem ferramentas, sem MCP, sem settings, sem `CLAUDE.md`, numa pasta vazia. Precisa de `claude auth login` feito no terminal. A alternativa é `--backend api`, com `pip install anthropic` e `ANTHROPIC_API_KEY` no ambiente. `--backend mock` não chama modelos: serve para testar o pipeline.
 
@@ -34,9 +35,22 @@ Cada comando escreve `evals/runs/<data>-<tipo>/report.md` e `results.json`. `rep
 
 Respostas e notas ficam em cache (`evals/.cache/`), indexadas pelo modelo, pelo prompt e pela pergunta. Repetir um comando não custa nada. Mudar uma skill só paga as perguntas dessa skill. A ablação reaproveita as respostas com a skill inteira de um `run` anterior.
 
-## Custo
+## Modelos, perfis e custo
 
-Modelos fixados em `config.json`: respostas com `claude-sonnet-5-5`, juiz `claude-opus-5-5`, ambos com effort `medium`. Estimativas do `--dry-run`, por repetição, sem contar com o prompt caching (o custo real deve ficar abaixo):
+`config.json` define dois perfis:
+
+| Perfil | Uso | Avaliado | Juiz |
+|---|---|---|---|
+| `fast` (`--profile fast`) | Iteração local / `--smoke` | Small (`low`): `claude-haiku-5-5` (ou equivalente, ex. Gemini Hydrogen `low`) | Mid (`medium`): `claude-sonnet-5-5` (ou equivalente, ex. Gemini Neon `low`) |
+| `decision` (por omissão) | Run completo / ablação (`--reps 3`) | Mid (`medium`): `claude-sonnet-5-5` (ou equivalente) | Frontier (`medium`): `claude-opus-5-5` (ou equivalente, ex. Gemini Neon `medium`) |
+
+Regras de seleção:
+- **Nunca usar um modelo pequeno em `low` como juiz.** As rubricas têm negações (`must_not` com correções) e paráfrases em pt-PT onde modelos pequenos introduzem ruído.
+- **Para ablação, usar o perfil `decision`** (não `fast`): um modelo pequeno em `low` distorce o `Δ` e não representa como um modelo de produção usa a skill.
+- **Nunca misturar modelos ou providers entre execuções comparadas.** Cada `report.md` regista o par `(avaliado, juiz)` e respetivo `effort`.
+- **Orquestração:** manter a execução em `run.py` (determinística, sem custo de orquestrador). Reservar um modelo frontier em `high` (Opus `high` / Gemini Neon `high`) apenas para analisar `report.md` e propor edições às skills ou rubricas.
+
+Estimativas do `--dry-run` no perfil `decision`, por repetição, sem contar com o prompt caching (o custo real deve ficar abaixo):
 
 | Execução | Chamadas | Estimativa |
 |---|---|---|
