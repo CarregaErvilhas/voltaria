@@ -381,7 +381,12 @@ class Harness:
     def estimate(self, tasks):
         """USD for the tasks not in cache. Uses measured averages once the cache has some."""
         e, p = self.cfg["estimate"], self.cfg["prices_usd_per_mtok"]
-        pa, pj = p[self.cfg["answer_model"]], p[self.cfg["judge_model"]]
+        missing = sorted({m for m in (self.cfg["answer_model"], self.cfg["judge_model"]) if m not in p})
+        if missing and self.bname != "mock":
+            sys.exit(f"model(s) missing from config.json prices_usd_per_mtok: {', '.join(missing)}. "
+                     "Add pricing before running a paid backend.")
+        zero = {"input": 0.0, "output": 0.0, "cache_read": 0.0, "cache_write": 0.0}
+        pa, pj = p.get(self.cfg["answer_model"], zero), p.get(self.cfg["judge_model"], zero)
         avg_j = self.store.avg_cost("grades")
         total, n_ans, n_grade = 0.0, 0, 0
         for t in tasks:
@@ -562,8 +567,23 @@ def _children(secs, sec):
     return sec
 
 
+def apply_model_overrides(cfg, a):
+    cfg = dict(cfg)
+    if a.profile:
+        profiles = cfg.get("profiles", {})
+        if a.profile not in profiles:
+            sys.exit(f"unknown profile {a.profile!r}; available: {', '.join(sorted(profiles))}")
+        cfg.update(profiles[a.profile])
+        cfg["profile"] = a.profile
+    for key in ("answer_model", "answer_effort", "judge_model", "judge_effort"):
+        val = getattr(a, key, None)
+        if val:
+            cfg[key] = val
+    return cfg
+
+
 def cmd_run(a):
-    cfg = load_config()
+    cfg = apply_model_overrides(load_config(), a)
     qs = select(load_questions(), cfg, a)
     if not qs:
         sys.exit("no questions selected")
@@ -585,7 +605,7 @@ def cmd_run(a):
 
 
 def cmd_ablate(a):
-    cfg = load_config()
+    cfg = apply_model_overrides(load_config(), a)
     qs = [q for q in select(load_questions(), cfg, a) if a.skill in q["skills"]]
     if not qs:
         sys.exit(f"no questions for skill {a.skill}")
@@ -664,8 +684,10 @@ def render_run(meta, results, questions):
         b = mean([r["score"] for r in per[qid]["base"]])
         s = mean([r["score"] for r in per[qid]["skill"]])
         rows.append({"q": qmap[qid], "base": b, "skill": s, "delta": s - b, "runs": per[qid]})
+    prof = f"perfil `{cfg['profile']}`; " if cfg.get("profile") else ""
     L = [f"# Voltaria evals: com e sem skill", "",
-         f"- Respostas: `{cfg['answer_model']}` (effort {cfg['answer_effort']}); juiz: `{cfg['judge_model']}`; "
+         f"- {prof}Respostas: `{cfg['answer_model']}` (effort {cfg['answer_effort']}); "
+         f"juiz: `{cfg['judge_model']}` (effort {cfg['judge_effort']}); "
          f"backend `{meta['backend']}`; {meta['reps']} repetição(ões).",
          f"- {len(rows)} perguntas; custo desta execução: {meta['spent_usd']:.2f} USD (respostas e notas em cache não contam).",
          f"- Nota por pergunta: fração de itens cumpridos (`must` cumpridos + `must_not` evitados). Δ = com − sem."]
@@ -723,8 +745,11 @@ def render_ablate(meta, rows, questions):
             full.setdefault(r["qid"], []).append(r["score"])
     fullm = {q: mean(v) for q, v in full.items()}
     noise = [statistics.pstdev(v) for v in full.values() if len(v) > 1]
+    cfg = meta["cfg"]
+    prof = f"perfil `{cfg['profile']}`; " if cfg.get("profile") else ""
     L = [f"# Ablação: {skill}", "",
-         f"- Respostas: `{meta['cfg']['answer_model']}`; juiz: `{meta['cfg']['judge_model']}`; {meta['reps']} repetição(ões); "
+         f"- {prof}Respostas: `{cfg['answer_model']}` (effort {cfg['answer_effort']}); "
+         f"juiz: `{cfg['judge_model']}` (effort {cfg['judge_effort']}); {meta['reps']} repetição(ões); "
          f"profundidade {'## e ###' if meta['depth'] == 3 else '##'}"
          + ("; só as perguntas que citam cada secção (Δ todas = Δ citam)." if meta.get("cited_only") else "."),
          f"- {len(meta['questions'])} perguntas da skill; custo desta execução: {meta['spent_usd']:.2f} USD.",
@@ -782,6 +807,11 @@ def main():
         p.add_argument("--category", help="one or more of abcde")
         p.add_argument("--limit", type=int)
         p.add_argument("--reps", type=int, default=1)
+        p.add_argument("--profile", help="named model profile from config.json (e.g. fast, decision)")
+        p.add_argument("--answer-model", help="override config.json answer_model")
+        p.add_argument("--answer-effort", help="override config.json answer_effort")
+        p.add_argument("--judge-model", help="override config.json judge_model")
+        p.add_argument("--judge-effort", help="override config.json judge_effort")
         p.add_argument("--backend", choices=["cli", "api", "mock"])
         p.add_argument("--budget", type=float, help="USD; default config.json budget_usd")
         p.add_argument("--workers", type=int)
