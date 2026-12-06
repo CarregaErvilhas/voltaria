@@ -266,7 +266,7 @@ class ApiBackend:
             raise RuntimeError("refusal")
         text = "".join(b.text for b in r.content if b.type == "text")
         u = r.usage
-        p = self.cfg["prices_usd_per_mtok"].get(model, {"input": 0.0, "output": 0.0, "cache_read": 0.0, "cache_write": 0.0})
+        p = self.cfg["prices_usd_per_mtok"][model]
         cr, cw = u.cache_read_input_tokens or 0, u.cache_creation_input_tokens or 0
         cost = (u.input_tokens * p["input"] + cr * p["cache_read"] + cw * p["cache_write"]
                 + u.output_tokens * p["output"]) / 1e6
@@ -381,6 +381,10 @@ class Harness:
     def estimate(self, tasks):
         """USD for the tasks not in cache. Uses measured averages once the cache has some."""
         e, p = self.cfg["estimate"], self.cfg["prices_usd_per_mtok"]
+        missing = sorted({m for m in (self.cfg["answer_model"], self.cfg["judge_model"]) if m not in p})
+        if missing and self.bname != "mock":
+            sys.exit(f"model(s) missing from config.json prices_usd_per_mtok: {', '.join(missing)}. "
+                     "Add pricing before running a paid backend.")
         zero = {"input": 0.0, "output": 0.0, "cache_read": 0.0, "cache_write": 0.0}
         pa, pj = p.get(self.cfg["answer_model"], zero), p.get(self.cfg["judge_model"], zero)
         avg_j = self.store.avg_cost("grades")
