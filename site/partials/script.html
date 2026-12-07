@@ -182,7 +182,10 @@
           var targetId = this.getAttribute('data-target');
           var statusEl = targetId ? document.getElementById(targetId) : this.parentNode.querySelector('.status-msg');
           if (!statusEl) return;
+          var session = statusEl.copySession;
           function show(message, keep) {
+            // The skill dialog was reopened while the write was pending.
+            if (statusEl.copySession !== session) return;
             clearTimeout(statusEl.copyTimer);
             statusEl.textContent = message;
             if (!keep) statusEl.copyTimer = setTimeout(function () { statusEl.textContent = ''; }, 2400);
@@ -317,7 +320,9 @@
           if (!btn) return;
           var item = skillsMap[btn.getAttribute('data-skill')];
           if (!item) return;
-          document.getElementById('dlgStatus').textContent = '';
+          var status = document.getElementById('dlgStatus');
+          status.copySession = (status.copySession || 0) + 1;
+          status.textContent = '';
           document.getElementById('dlgSlug').textContent = item.name;
           document.getElementById('dlgTitle').textContent = item.title;
           document.getElementById('dlgDesc').textContent = item.description;

@@ -283,6 +283,8 @@ def catalog_chips_html(catalog, lang_strings, used):
     for s in catalog:
         counts[s["category"]] = counts.get(s["category"], 0) + 1
     used.add("cat.all")
+    # An empty category gets no chip, but its label must not count as unused and fail the build.
+    used.update(f"cat.{c}" for c in CATEGORY_ORDER if f"cat.{c}" in lang_strings)
     chips = [
         f'          <button type="button" class="cat-chip" data-cat="all" aria-pressed="true">{html.escape(lang_strings["cat.all"])} ({len(catalog)})</button>'
     ]
