@@ -1,10 +1,13 @@
 <script>
-  // Before the first paint: the look someone picked (theme and vision). Only fixed values are read back
-  // from storage; someone whose system asks for more contrast gets it.
+  // Before the first paint: apply saved theme and vision without flashing.
   (function () {
     try {
       var r = document.documentElement, t = localStorage.getItem('voltaria.theme'), v = localStorage.getItem('voltaria.vision');
-      if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+      var m = document.querySelector('meta[name="color-scheme"]');
+      if (t === 'light' || t === 'dark') {
+        r.setAttribute('data-theme', t);
+        if (m) m.content = t;
+      }
       if (v === 'normal' || v === 'cb' || v === 'hc') { if (v !== 'normal') r.setAttribute('data-vision', v); }
       else if (matchMedia('(prefers-contrast: more)').matches) r.setAttribute('data-vision', 'hc');
     } catch (e) {}

@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- The glossary page: generated from glossario.md by scripts/build-site.py. -->
+<html lang="{{page.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
+<title>{{gloss.meta.title}}</title>
+<meta name="description" content="{{gloss.meta.desc}}">
+<link rel="canonical" href="{{page.url}}">
+<link rel="alternate" hreflang="pt-PT" href="{{page.url.pt}}">
+<link rel="alternate" hreflang="en" href="{{page.url.en}}">
+<link rel="alternate" hreflang="x-default" href="{{page.url.pt}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voltaria">
+<meta property="og:title" content="{{gloss.meta.title}}">
+<meta property="og:description" content="{{gloss.meta.desc}}">
+<meta property="og:url" content="{{page.url}}">
+<meta property="og:locale" content="{{page.og.locale}}">
+<meta property="og:image" content="{{page.og.image}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="{{meta.ogalt}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{gloss.meta.title}}">
+<meta name="twitter:description" content="{{gloss.meta.desc}}">
+<meta name="twitter:image" content="{{page.og.image}}">
+<meta name="twitter:image:alt" content="{{meta.ogalt}}">
+<meta name="theme-color" content="#fbfaf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1322" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="{{page.root}}favicon.ico" sizes="48x48">
+<link rel="icon" href="{{page.root}}icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{page.root}}apple-touch-icon.png">
+<link rel="manifest" href="{{page.root}}site.webmanifest">
+<script type="application/ld+json">{{page.jsonld}}</script>
+<link rel="preload" href="{{page.root}}fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!--include:init-->
+<!--include:style-->
+</head>
+<body>
+<!--include:defs-->
+<!--include:header-->
+<main id="top">
+  <div class="wrap gloss-wrap">
+    <div class="head">
+      <span class="eyebrow" data-i="gloss.eyebrow"></span>
+      <h1 id="conteudo" tabindex="-1" data-i="gloss.title"></h1>
+      <p class="lead" data-i="gloss.lead"></p>
+      <p><a href="https://github.com/CarregaErvilhas/voltaria/blob/main/glossario.md" target="_blank" rel="noopener" data-i="gloss.source"></a></p>
+    </div>
+
+    <div class="catalog-tools" id="glossTools" hidden>
+      <search>
+        <form id="glossSearchForm">
+          <div class="search-row">
+            <div class="search-wrap">
+              <label class="sr-only" for="glossQuery" data-i="gloss.search.label"></label>
+              <svg aria-hidden="true"><use href="#i-search"/></svg>
+              <input id="glossQuery" class="search-input" type="search" placeholder="{{gloss.search.ph}}">
+            </div>
+            <button type="button" id="glossReset" class="btn-chip" data-i="cat.reset" hidden></button>
+          </div>
+        </form>
+      </search>
+      <div class="catalog-meta">
+        <span id="glossCount" aria-live="polite" data-tpl="{{gloss.count.tpl}}"></span>
+      </div>
+    </div>
+
+    <div class="gloss-table-box">
+      <table class="gloss-table" id="glossTable">
+        <caption><span data-i="gloss.caption"></span> ({{page.glossary.count}})</caption>
+        <thead>
+          <tr>
+            <th scope="col" data-i="gloss.col.term"></th>
+            <th scope="col" data-i="gloss.col.avoid"></th>
+            <th scope="col" data-i="gloss.col.def"></th>
+          </tr>
+        </thead>
+        <tbody>
+<!--glossary-rows-->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<!--include:footer-->
+<!--include:script-->
+</body>
+</html>
