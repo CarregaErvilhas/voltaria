@@ -320,23 +320,15 @@
             secsEl.appendChild(li);
           }
           var srcsEl = document.getElementById('dlgSources');
+          var tpl = document.getElementById('src-' + item.name);
           srcsEl.textContent = '';
-          for (var i2 = 0; i2 < item.sources.length; i2++) {
-            var li2 = document.createElement('li');
-            var a = document.createElement('a');
-            a.href = item.sources[i2].url;
-            a.target = '_blank';
-            a.rel = 'noopener';
-            a.textContent = item.sources[i2].label;
-            li2.appendChild(a);
-            srcsEl.appendChild(li2);
-          }
+          if (tpl) srcsEl.appendChild(tpl.content.cloneNode(true));
           var dlgCopy = document.getElementById('dlgCopy');
           if (dlgCopy) dlgCopy.setAttribute('data-copy', 'ev_rules_portugal {"topic":"' + item.name + '"}');
           var dlgGh = document.getElementById('dlgGithub');
-          if (dlgGh) dlgGh.href = item.githubUrl;
+          if (dlgGh) dlgGh.href = 'https://github.com/CarregaErvilhas/voltaria/blob/main/skills/' + encodeURIComponent(item.name) + '/SKILL.md';
           var dlgZip = document.getElementById('dlgZip');
-          if (dlgZip) dlgZip.href = item.releaseZipUrl;
+          if (dlgZip) dlgZip.href = 'https://github.com/CarregaErvilhas/voltaria/releases/latest/download/' + encodeURIComponent(item.name) + '.zip';
           dlg.showModal();
         });
       }

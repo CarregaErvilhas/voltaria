@@ -339,14 +339,21 @@ def skills_json_html(catalog):
             "title": s["title"],
             "description": s["description"],
             "sections": s["sections"],
-            "sources": s["sources"][:10],
-            "githubUrl": s["githubUrl"],
-            "releaseZipUrl": s["releaseZipUrl"],
         }
         for s in catalog
     ]
     raw = json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c")
-    return f'<script type="application/json" id="skillsData">{raw}</script>'
+    # Source links are markup, not JSON, so the page script never turns text into an href.
+    templates = "".join(
+        f'<template id="src-{html.escape(s["name"])}">'
+        + "".join(
+            f'<li><a href="{html.escape(src["url"])}" target="_blank" rel="noopener">{html.escape(src["label"])}</a></li>'
+            for src in s["sources"][:10]
+        )
+        + "</template>"
+        for s in catalog
+    )
+    return f'<script type="application/json" id="skillsData">{raw}</script>{templates}'
 
 
 def glossary_rows_html(rows, lang_strings, used):
