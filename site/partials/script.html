@@ -70,8 +70,7 @@
     for (var j = 0; j < visions.buttons.length; j++) {
       visions.buttons[j].addEventListener('click', function () {
         var mode = this.getAttribute('data-vision');
-        if (mode === 'normal') del('voltaria.vision');
-        else put('voltaria.vision', mode);
+        put('voltaria.vision', mode);
         applyVision(mode);
       });
     }
@@ -181,13 +180,22 @@
         btns[k].addEventListener('click', function () {
           var text = this.getAttribute('data-copy') || '';
           var targetId = this.getAttribute('data-target');
-          var statusEl = targetId ? document.getElementById(targetId) : document.getElementById('dlgStatus');
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).catch(function () {});
+          var statusEl = targetId ? document.getElementById(targetId) : this.parentNode.querySelector('.status-msg');
+          if (!statusEl) return;
+          function show(message, keep) {
+            clearTimeout(statusEl.copyTimer);
+            statusEl.textContent = message;
+            if (!keep) statusEl.copyTimer = setTimeout(function () { statusEl.textContent = ''; }, 2400);
           }
-          if (statusEl) {
-            statusEl.textContent = text;
-            setTimeout(function () { statusEl.textContent = ''; }, 2400);
+          // On failure the command stays on screen so it can be selected by hand.
+          function fail() {
+            var dialog = document.getElementById('skillDialog');
+            show(((dialog && dialog.getAttribute('data-copy-fail')) || '') + ' ' + text, true);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () { show(text); }, fail);
+          } else {
+            fail();
           }
         });
       }
@@ -309,6 +317,7 @@
           if (!btn) return;
           var item = skillsMap[btn.getAttribute('data-skill')];
           if (!item) return;
+          document.getElementById('dlgStatus').textContent = '';
           document.getElementById('dlgSlug').textContent = item.name;
           document.getElementById('dlgTitle').textContent = item.title;
           document.getElementById('dlgDesc').textContent = item.description;

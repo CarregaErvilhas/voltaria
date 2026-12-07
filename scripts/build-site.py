@@ -92,10 +92,10 @@ CATEGORY_ORDER = ("condutor", "frotas", "rede", "lei", "outros")
 BADGE_PATTERNS = (
     (re.compile(r"Regulamento\s*\(UE\)\s*2023/1804|\bAFIR\b", re.I), "AFIR 2023/1804"),
     (re.compile(r"Regulamento\s*\(UE\)\s*(\d+/\d+)"), r"Reg. UE \1"),
-    (re.compile(r"Decreto-Lei\s*n\.º\s*(\d+/\d+)|\bDL\s*(\d+/\d+)"), r"DL \1\2"),
+    (re.compile(r"Decreto-Lei\s*n\.º\s*(\d+(?:-[A-Z])?/\d+)|\bDL\s*(\d+(?:-[A-Z])?/\d+)"), r"DL \1\2"),
     (re.compile(r"Portaria\s*n\.º\s*949-A/2006|\bRTIEBT\b", re.I), "RTIEBT 722"),
     (re.compile(r"Portaria\s*n\.º\s*(\d+/\d+(?:/\d+)?)"), r"Portaria \1"),
-    (re.compile(r"Lei\s*n\.º\s*(\d+(?:-[A-Z])?/\d+)"), r"Lei \1"),
+    (re.compile(r"(?<![-\w])Lei\s*n\.º\s*(\d+(?:-[A-Z])?/\d+)"), r"Lei \1"),
     (re.compile(r"Regulamento\s*n\.º\s*(\d+/\d+)"), r"Reg. ERSE \1"),
     (re.compile(r"\b(ISO\s+\d+(?:-\d+)?)\b"), r"\1"),
     (re.compile(r"\b(IEC\s+\d+(?:-\d+(?:-\d+)?)?)\b"), r"\1"),
@@ -229,7 +229,7 @@ def facts_summary():
 def glossary_rows():
     rows = []
     for line in Path("glossario.md").read_text(encoding="utf-8").splitlines():
-        if not line.startswith("|") or line.startswith("|---") or line.startswith("| Termo"):
+        if not line.startswith("|") or set(line) <= set("|-: ") or line.startswith("| Termo"):
             continue
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if len(cells) >= 3:
@@ -312,7 +312,7 @@ def catalog_cards_html(catalog, lang, lang_strings, used):
     pt_attr = ' lang="pt-PT"' if lang == "en" else ""
     cards = []
     for s in catalog:
-        search_hay = " ".join([s["name"], s["title"], s["description"], *s["badges"], *s["sections"]]).lower()
+        search_hay = " ".join([s["name"], s["title"], s["description"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
         badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
         mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
         cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['category']}" data-search="{html.escape(search_hay, quote=True)}">
@@ -326,6 +326,7 @@ def catalog_cards_html(catalog, lang, lang_strings, used):
           <div class="skill-actions">
             <button type="button" class="btn-chip btn-chip-primary js-skill-open" data-skill="{html.escape(s['name'])}" hidden>{open_label}</button>
             <button type="button" class="btn-chip js-copy" data-copy="ev_rules_portugal {mcp_cmd}" hidden><svg aria-hidden="true"><use href="#i-copy"/></svg><span>{mcp_label}</span></button>
+            <span class="status-msg" role="status" aria-live="polite"></span>
             <a class="btn-chip" href="{html.escape(s['githubUrl'])}" target="_blank" rel="noopener"><span>{skill_label}</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
           </div>
         </li>""")
@@ -539,16 +540,17 @@ def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, pag
     out = out.replace(MATES_MARK, mates)
     if CATALOG_CHIPS_MARK in out:
         out = out.replace(CATALOG_CHIPS_MARK, catalog_chips_html(catalog, T, used))
+    out = ELEMENT_RE.sub(element, out)
+    out = BRACES_RE.sub(braces, out)
+    out = out.replace(TOPICS_MARK, topics_html)
+    leftover = re.findall(r'data-i="[^"]*"', out)
+    # Skill and glossary text goes in last, so its literal {{...}} is never read as a template key.
     if CATALOG_CARDS_MARK in out:
         out = out.replace(CATALOG_CARDS_MARK, catalog_cards_html(catalog, lang, T, used))
     if SKILLS_JSON_MARK in out:
         out = out.replace(SKILLS_JSON_MARK, skills_json_html(catalog))
     if GLOSSARY_ROWS_MARK in out:
         out = out.replace(GLOSSARY_ROWS_MARK, glossary_rows_html(gloss_rows, T, used))
-    out = ELEMENT_RE.sub(element, out)
-    out = BRACES_RE.sub(braces, out)
-    out = out.replace(TOPICS_MARK, topics_html)
-    leftover = re.findall(r'data-i="[^"]*"', out)
     return out, used, missing, leftover
 
 
