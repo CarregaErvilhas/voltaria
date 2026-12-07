@@ -1,10 +1,11 @@
 <footer>
   <div class="wrap foot">
-    <a class="logo" href="{{page.home}}#top"><svg aria-hidden="true"><use href="#livro-logo"/></svg>Voltaria</a>
+    <a class="logo" href="{{page.home}}#top"><svg aria-hidden="true"><use href="#livro-logo"/></svg><span>Voltaria</span></a>
     <p data-i="foot.credit"></p>
-    <nav aria-label="{{a11y.links}}">
-      <a href="{{page.href.privacy}}" data-i="foot.privacy"></a>
-      <a href="{{page.href.group}}" data-i="foot.group"></a>
+    <nav aria-label="{{a11y.footer}}">
+      <a href="{{page.href.glossary}}" {{page.current.glossary}} data-i="nav.glossary"></a>
+      <a href="{{page.href.privacy}}" {{page.current.privacy}} data-i="foot.privacy"></a>
+      <a href="{{page.href.group}}" {{page.current.group}} data-i="foot.group"></a>
       <a href="https://ohmigo.ocarroeletrico.com" target="_blank" rel="noopener">ohmigo</a>
       <a href="https://ocarroeletrico.com" target="_blank" rel="noopener">O Carro Elétrico</a>
       <a href="https://github.com/CarregaErvilhas/voltaria" target="_blank" rel="noopener">GitHub</a>

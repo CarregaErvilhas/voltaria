@@ -1,12 +1,13 @@
 <!doctype html>
 <!-- The template of the Voltaria website. scripts/build-site.py turns it into one page per language:
      an element with a data-i attribute gets that string from site/strings.json as its content, a key in double
-     braces gets it escaped (the page.* ones come from the build), and the topics marker becomes the list
-     of skills. -->
+     braces gets it escaped (the page.* ones come from the build), and markers become the generated catalog/topics. -->
 <html lang="{{page.lang}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
 <title>{{meta.title}}</title>
 <meta name="description" content="{{meta.desc}}">
 <link rel="canonical" href="{{page.url}}">
@@ -49,12 +50,18 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <span class="eyebrow" data-i="hero.eyebrow"></span>
+        <div class="hero-top">
+          <span class="eyebrow" data-i="hero.eyebrow"></span>
+          <div class="hero-mini-mascot" aria-hidden="true">
+            <span data-i="hero.hi.short"></span>
+            <svg viewBox="0 0 260 300"><use href="#livro"/></svg>
+          </div>
+        </div>
         <h1 id="conteudo" tabindex="-1" data-i="hero.title"></h1>
         <p class="lead" data-i="hero.lead"></p>
         <div class="ctas">
           <a class="btn btn-main" href="#usar"><span data-i="hero.cta"></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="#como-funciona" data-i="hero.cta2"></a>
+          <a class="btn btn-ghost" href="#o-que-e" data-i="hero.cta2"></a>
         </div>
         <ul class="chips">
           <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i="hero.chip1"></span></li>
@@ -79,17 +86,88 @@
         <span class="eyebrow" data-i="what.eyebrow"></span>
         <h2 data-i="what.title"></h2>
         <p class="lead" data-i="what.lead"></p>
+        <p><a href="{{page.href.glossary}}" data-i="what.glossary"></a></p>
       </div>
-      <ul class="topics">
-        <li class="topic"><span class="ico tint-ink"><svg aria-hidden="true"><use href="#i-home"/></svg></span><h3 data-i="t.home"></h3><p data-i="t.home.d"></p></li>
-        <li class="topic"><span class="ico tint-sun"><svg aria-hidden="true"><use href="#i-condo"/></svg></span><h3 data-i="t.condo"></h3><p data-i="t.condo.d"></p></li>
-        <li class="topic"><span class="ico tint-go"><svg aria-hidden="true"><use href="#i-street"/></svg></span><h3 data-i="t.street"></h3><p data-i="t.street.d"></p></li>
-        <li class="topic"><span class="ico tint-sun"><svg aria-hidden="true"><use href="#i-money"/></svg></span><h3 data-i="t.money"></h3><p data-i="t.money.d"></p></li>
-        <li class="topic"><span class="ico tint-go"><svg aria-hidden="true"><use href="#i-battery"/></svg></span><h3 data-i="t.battery"></h3><p data-i="t.battery.d"></p></li>
-        <li class="topic"><span class="ico tint-ink"><svg aria-hidden="true"><use href="#i-law"/></svg></span><h3 data-i="t.law"></h3><p data-i="t.law.d"></p></li>
+
+      <div class="catalog-tools" id="catalogTools" hidden>
+        <search>
+          <form id="skillSearchForm">
+            <div class="search-row">
+              <div class="search-wrap">
+                <label class="sr-only" for="skillQuery" data-i="cat.search.label"></label>
+                <svg aria-hidden="true"><use href="#i-search"/></svg>
+                <input id="skillQuery" class="search-input" type="search" placeholder="{{cat.search.ph}}">
+              </div>
+              <button type="button" id="catalogReset" class="btn-chip" data-i="cat.reset" hidden></button>
+            </div>
+          </form>
+        </search>
+        <div class="cat-row" id="catalogChips" role="group" aria-label="{{cat.filter.label}}">
+<!--catalog-chips-->
+        </div>
+        <div class="catalog-meta">
+          <span id="catalogCount" aria-live="polite" data-tpl="{{cat.count.tpl}}"></span>
+          <span data-i="cat.hint"></span>
+        </div>
+      </div>
+
+      <ul class="skill-grid" id="skillsGrid">
+<!--catalog-cards-->
       </ul>
-      <p class="more" data-i="what.more"></p>
+
+      <div class="catalog-more" id="catalogMoreWrap" hidden>
+        <button type="button" id="catalogMoreBtn" class="btn btn-ghost" data-tpl="{{cat.more.tpl}}"></button>
+      </div>
+
+      <div class="catalog-empty" id="catalogEmpty" hidden>
+        <p><strong data-i="cat.empty.t"></strong></p>
+        <p class="note" data-i="cat.empty.d"></p>
+      </div>
+
+      <aside class="facts-strip" aria-labelledby="factsHeading">
+        <div class="facts-head">
+          <div>
+            <span class="eyebrow" data-i="facts.eyebrow"></span>
+            <h3 id="factsHeading" data-i="facts.title"></h3>
+          </div>
+          <span class="src-date"><span data-i="facts.checked"></span> {{page.facts.checked}}</span>
+        </div>
+        <div class="facts-grid">
+          <div class="fact-stat"><strong>{{page.facts.apoio}}</strong><span data-i="facts.k.apoio"></span></div>
+          <div class="fact-stat"><strong>{{page.facts.fiscal}}</strong><span data-i="facts.k.fiscal"></span></div>
+          <div class="fact-stat"><strong>{{page.facts.municipal}}</strong><span data-i="facts.k.municipal"></span></div>
+          <div class="fact-stat"><strong>{{page.facts.mercado}}</strong><span data-i="facts.k.mercado"></span></div>
+        </div>
+      </aside>
     </div>
+
+    <dialog id="skillDialog" class="skill-dlg" closedby="any" aria-labelledby="dlgTitle">
+      <div class="dlg-body">
+        <div class="dlg-head">
+          <div>
+            <code id="dlgSlug"></code>
+            <h2 id="dlgTitle"></h2>
+          </div>
+          <button type="button" id="dlgClose" class="dlg-close" aria-label="{{dlg.close}}" title="{{dlg.close}}"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+        </div>
+        <p id="dlgDesc"></p>
+        <div>
+          <h3 data-i="dlg.sections"></h3>
+          <ul id="dlgSections" class="dlg-secs"></ul>
+        </div>
+        <div>
+          <h3 data-i="dlg.sources"></h3>
+          <ul id="dlgSources" class="dlg-srcs"></ul>
+        </div>
+        <div class="dlg-foot">
+          <button type="button" id="dlgCopy" class="btn-chip js-copy" data-copy=""><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="dlg.copy"></span></button>
+          <a id="dlgGithub" class="btn-chip btn-chip-primary" href="https://github.com/CarregaErvilhas/voltaria" target="_blank" rel="noopener"><span data-i="cat.skillmd"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+          <a id="dlgZip" class="btn-chip" href="https://github.com/CarregaErvilhas/voltaria/releases" target="_blank" rel="noopener"><span data-i="dlg.zip"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+          <span class="status-msg" id="dlgStatus" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </dialog>
+<!--skills-json-->
   </section>
 
   <section id="porque">
@@ -103,12 +181,18 @@
         <div class="pair">
           <p class="was"><span class="tag" data-i="why.before"></span><s data-i="why.ex1.old"></s></p>
           <p class="now"><span class="tag" data-i="why.now"></span><span data-i="why.ex1.new"></span></p>
-          <p class="src" data-i="why.ex1.src"></p>
+          <div class="src-row">
+            <a class="src-link" href="https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html" target="_blank" rel="noopener"><span data-i="why.ex1.src"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+            <span class="src-date"><span data-i="why.verified"></span> {{page.facts.checked}}</span>
+          </div>
         </div>
         <div class="pair">
           <p class="was"><span class="tag" data-i="why.before"></span><s data-i="why.ex2.old"></s></p>
           <p class="now"><span class="tag" data-i="why.now"></span><span data-i="why.ex2.new"></span></p>
-          <p class="src" data-i="why.ex2.src"></p>
+          <div class="src-row">
+            <a class="src-link" href="https://data.dre.pt/eli/lei/19/2024/02/05/p/dre/pt/html" target="_blank" rel="noopener"><span data-i="why.ex2.src"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+            <span class="src-date"><span data-i="why.verified"></span> {{page.facts.checked}}</span>
+          </div>
         </div>
       </div>
     </div>
@@ -141,29 +225,124 @@
 
   <section id="usar">
     <div class="wrap">
-      <div class="install">
-        <div class="duo" aria-hidden="true">
-          <svg class="d-ohmi" viewBox="0 0 260 300"><use href="#ohmi"/></svg>
-          <svg class="d-book" viewBox="0 0 260 300"><use href="#livro"/></svg>
+      <div class="install-box">
+        <div class="install-head">
+          <div>
+            <span class="eyebrow" data-i="use.eyebrow"></span>
+            <h2 data-i="use.title"></h2>
+            <p class="lead" data-i="use.lead"></p>
+          </div>
+          <div class="tablist" id="useTabs" role="tablist" aria-label="{{use.tabs.label}}" hidden>
+            <button type="button" class="tab-btn" id="tabBtnOhmigo" role="tab" aria-selected="true" aria-controls="usePanelOhmigo" data-use-tab="ohmigo" data-i="use.tab.ohmigo"></button>
+            <button type="button" class="tab-btn" id="tabBtnSkill" role="tab" aria-selected="false" aria-controls="usePanelSkill" data-use-tab="skill" data-i="use.tab.skill"></button>
+          </div>
         </div>
-        <div class="install-text">
-          <span class="eyebrow" data-i="use.eyebrow"></span>
-          <h2 data-i="use.title"></h2>
-          <p class="lead" data-i="use.lead"></p>
-          <ol class="mini-steps">
-            <li data-i="use.s1"></li>
-            <li data-i="use.s2"></li>
-            <li data-i="use.s3"></li>
-          </ol>
-          <a class="btn btn-go" href="{{use.href}}" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 260 300"><use href="#ohmi"/></svg><span data-i="use.cta"></span></a>
-          <p class="note" data-i="use.note"></p>
+
+        <div id="usePanelOhmigo" role="tabpanel" aria-labelledby="tabBtnOhmigo">
+          <div class="install">
+            <div class="duo" aria-hidden="true">
+              <svg class="d-ohmi" viewBox="0 0 260 300"><use href="#ohmi"/></svg>
+              <svg class="d-book" viewBox="0 0 260 300"><use href="#livro"/></svg>
+            </div>
+            <div class="install-text">
+              <h3 data-i="use.ohmigo.h"></h3>
+              <p class="note" data-i="use.ohmigo.d"></p>
+              <ol class="mini-steps">
+                <li data-i="use.s1"></li>
+                <li data-i="use.s2"></li>
+                <li data-i="use.s3"></li>
+              </ol>
+              <div>
+                <a class="btn btn-go" href="{{use.href}}" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 260 300"><use href="#ohmi"/></svg><span data-i="use.cta"></span></a>
+              </div>
+              <p class="note" data-i="use.note"></p>
+              <div class="prompts-box">
+                <span class="prompts-label" data-i="use.prompts.h"></span>
+                <div class="prompts-row">
+                  <button type="button" class="btn-chip js-copy" data-copy="{{use.p1}}" data-target="copyStatusOhmigo"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="use.p1.short"></span></button>
+                  <button type="button" class="btn-chip js-copy" data-copy="{{use.p2}}" data-target="copyStatusOhmigo"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="use.p2.short"></span></button>
+                  <button type="button" class="btn-chip js-copy" data-copy="https://ohmigo.ocarroeletrico.com/mcp" data-target="copyStatusOhmigo"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="use.mcp.copy"></span></button>
+                </div>
+                <span class="status-msg" id="copyStatusOhmigo" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="usePanelSkill" class="agent-panel" role="tabpanel" aria-labelledby="tabBtnSkill">
+          <div>
+            <h3 data-i="use.skill.h"></h3>
+            <p class="note" data-i="use.skill.d"></p>
+          </div>
+
+          <div class="tablist" id="agentTabs" role="tablist" aria-label="{{use.agents.label}}" hidden>
+            <button type="button" class="tab-btn" id="agTabCC" role="tab" aria-selected="true" aria-controls="agPanelCC" data-agent-tab="cc">Claude Code</button>
+            <button type="button" class="tab-btn" id="agTabClaudeAI" role="tab" aria-selected="false" aria-controls="agPanelClaudeAI" data-agent-tab="claudeai">Claude.ai</button>
+            <button type="button" class="tab-btn" id="agTabChatGPT" role="tab" aria-selected="false" aria-controls="agPanelChatGPT" data-agent-tab="chatgpt">ChatGPT</button>
+            <button type="button" class="tab-btn" id="agTabCLI" role="tab" aria-selected="false" aria-controls="agPanelCLI" data-agent-tab="cli" data-i="use.ag.cli.tab"></button>
+          </div>
+
+          <div id="agPanelCC" class="agent-card" role="tabpanel" aria-labelledby="agTabCC">
+            <h4 data-i="use.ag.cc.h"></h4>
+            <ol>
+              <li data-i="use.ag.cc.s1"></li>
+              <li data-i="use.ag.cc.s2"></li>
+              <li data-i="use.ag.cc.s3"></li>
+            </ol>
+            <div class="codebox"><pre role="region" aria-label="Claude Code" tabindex="0"><code>npx skills add CarregaErvilhas/voltaria</code></pre></div>
+            <div>
+              <button type="button" class="btn-chip js-copy" data-copy="npx skills add CarregaErvilhas/voltaria" data-target="copyStatusSkill"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="use.copy.cmd"></span></button>
+            </div>
+          </div>
+
+          <div id="agPanelClaudeAI" class="agent-card" role="tabpanel" aria-labelledby="agTabClaudeAI">
+            <h4 data-i="use.ag.claudeai.h"></h4>
+            <ol>
+              <li data-i="use.ag.claudeai.s1"></li>
+              <li data-i="use.ag.claudeai.s2"></li>
+              <li data-i="use.ag.claudeai.s3"></li>
+            </ol>
+            <div>
+              <a class="btn-chip btn-chip-primary" href="https://github.com/CarregaErvilhas/voltaria/releases" target="_blank" rel="noopener"><span data-i="use.ag.releases"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+            </div>
+          </div>
+
+          <div id="agPanelChatGPT" class="agent-card" role="tabpanel" aria-labelledby="agTabChatGPT">
+            <h4 data-i="use.ag.chatgpt.h"></h4>
+            <ol>
+              <li data-i="use.ag.chatgpt.s1"></li>
+              <li data-i="use.ag.chatgpt.s2"></li>
+              <li data-i="use.ag.chatgpt.s3"></li>
+            </ol>
+            <div>
+              <a class="btn-chip btn-chip-primary" href="https://github.com/CarregaErvilhas/voltaria/releases" target="_blank" rel="noopener"><span data-i="use.ag.releases"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+            </div>
+          </div>
+
+          <div id="agPanelCLI" class="agent-card" role="tabpanel" aria-labelledby="agTabCLI">
+            <h4 data-i="use.ag.cli.h"></h4>
+            <ol>
+              <li data-i="use.ag.cli.s1"></li>
+              <li data-i="use.ag.cli.s2"></li>
+              <li data-i="use.ag.cli.s3"></li>
+            </ol>
+            <div class="codebox"><pre role="region" aria-label="Agent Skills CLI" tabindex="0"><code>npx skills add CarregaErvilhas/voltaria
+# ou copia skills/&lt;tema&gt;/ para ~/.agents/skills/</code></pre></div>
+            <div>
+              <button type="button" class="btn-chip js-copy" data-copy="npx skills add CarregaErvilhas/voltaria" data-target="copyStatusSkill"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="use.copy.cmd"></span></button>
+            </div>
+          </div>
+
+          <p class="note" data-i="use.skill.credit"></p>
+          <span class="status-msg" id="copyStatusSkill" role="status" aria-live="polite"></span>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="nerd-sec">
+  <section class="nerd-sec" aria-labelledby="nerdSecHeading">
     <div class="wrap">
+      <h2 class="nerd-h2" id="nerdSecHeading" data-i="nerd.sec.h"></h2>
       <details class="nerd" id="por-dentro">
         <summary>
           <span class="braces" aria-hidden="true">{ }</span>
@@ -182,13 +361,13 @@
             <div><h3 data-i="nerd.review.t"></h3><p data-i="nerd.review"></p></div>
             <div><h3 data-i="nerd.lic.t"></h3><p data-i="nerd.lic"></p></div>
           </div>
-          <div class="codebox"><pre><span class="dim">→</span> <span class="k">ev_rules_portugal</span> { "topic": <span class="s">"carregar-em-casa"</span> }
+          <div class="codebox"><pre role="region" aria-label="{{nerd.code.label}}" tabindex="0"><code><span class="dim">→</span> <span class="k">ev_rules_portugal</span> { "topic": <span class="s">"carregar-em-casa"</span> }
 <span class="dim">←</span> { "topic": <span class="s">"carregar-em-casa"</span>,
     "content": <span class="s">"---\nname: carregar-em-casa\ndescription: …"</span> }
 
 <span class="dim">→</span> <span class="k">ev_rules_portugal</span> { "topic": <span class="s">"incentives"</span>, "query": <span class="s">"wallbox"</span> }
 <span class="dim">←</span> { "facts": [{ "id": <span class="s">"…"</span>, "text": <span class="s">"…"</span>, "source": { "url": <span class="s">"…"</span> },
-               "checkedAt": <span class="s">"…"</span>, "validTo": <span class="s">"…"</span>, "ended": false }] }</pre></div>
+               "checkedAt": <span class="s">"…"</span>, "validTo": <span class="s">"…"</span>, "ended": false }] }</code></pre></div>
           <p data-i="nerd.topics"></p>
           <ul class="ids">
 <!--topics-->

@@ -1,25 +1,29 @@
 <a class="skip" href="#conteudo" data-i="skip"></a>
-<header class="top">
-  <div class="wrap bar">
-    <a class="logo" href="{{page.home}}#top" aria-label="Voltaria"><svg aria-hidden="true"><use href="#livro-logo"/></svg><span>Voltaria</span></a>
-    <nav class="links" aria-label="{{a11y.nav}}">
-      <a href="{{page.home}}#o-que-e" data-i="nav.what"></a>
-      <a href="{{page.home}}#como-funciona" data-i="nav.how"></a>
-      <a href="{{page.home}}#usar" data-i="nav.use"></a>
+<header class="top" id="siteHeader">
+  <div class="wrap bar" id="headerBar">
+    <a class="logo" href="{{page.home}}#top"><svg aria-hidden="true"><use href="#livro-logo"/></svg><span>Voltaria</span></a>
+    <nav class="site-nav" aria-label="{{a11y.nav}}">
+      <button type="button" class="menu-btn" id="navBtn" popovertarget="siteMenu" popovertargetaction="toggle" aria-controls="siteMenu" aria-expanded="false" aria-label="{{a11y.menu}}" title="{{a11y.menu}}"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+      <ul id="siteMenu" class="site-menu" popover="auto">
+        <li><a href="{{page.home}}#o-que-e" data-i="nav.topics"></a></li>
+        <li><a href="{{page.home}}#usar" data-i="nav.use"></a></li>
+        <li><a href="{{page.href.glossary}}" {{page.current.glossary}} data-i="nav.glossary"></a></li>
+        <li><a href="{{page.href.group}}" {{page.current.group}} data-i="nav.group"></a></li>
+      </ul>
     </nav>
     <div class="controls">
-      <nav class="seg" aria-label="{{a11y.lang}}">
+      <div class="seg" role="group" aria-label="{{a11y.lang}}">
         <a href="{{page.href.pt}}" hreflang="pt-PT" lang="pt-PT" title="Português" data-lang="pt" {{page.current.pt}}>PT</a>
         <a href="{{page.href.en}}" hreflang="en" lang="en" title="English" data-lang="en" {{page.current.en}}>EN</a>
-      </nav>
-      <!-- Shown by the script: without it the theme follows the system, and these buttons would do nothing. -->
+      </div>
+      <!-- Shown by script: without JS, theme follows the system and this button has no effect. -->
       <div class="pref" id="pref" hidden>
-        <button type="button" class="pref-btn" id="prefBtn" aria-expanded="false" aria-controls="prefPanel" aria-label="{{pref.open}}" title="{{pref.open}}"><svg aria-hidden="true"><use href="#i-eye"/></svg></button>
-        <div class="pref-panel" id="prefPanel" role="group" aria-label="{{pref.open}}" hidden>
+        <button type="button" class="pref-btn" id="prefBtn" popovertarget="prefPanel" popovertargetaction="toggle" aria-expanded="false" aria-controls="prefPanel" aria-label="{{pref.open}}" title="{{pref.open}}"><svg aria-hidden="true"><use href="#i-eye"/></svg></button>
+        <div class="pref-panel" id="prefPanel" popover="auto" role="group" aria-label="{{pref.open}}">
           <div class="pref-grp" id="prefTheme" role="group" aria-labelledby="prefThemeH">
             <p class="pref-h" id="prefThemeH" data-i="pref.theme"></p>
             <button type="button" data-theme="light" aria-pressed="false"><svg aria-hidden="true"><use href="#i-sun"/></svg><span data-i="theme.light"></span></button>
-            <button type="button" data-theme="auto" aria-pressed="true"><svg aria-hidden="true"><use href="#i-auto"/></svg><span data-i="theme.auto"></span></button>
+            <button type="button" data-theme="auto" aria-pressed="true"><svg aria-hidden="true"><use href="#i-auto"/></svg><span id="autoThemeState" data-light="{{theme.auto.light}}" data-dark="{{theme.auto.dark}}" data-i="theme.auto"></span></button>
             <button type="button" data-theme="dark" aria-pressed="false"><svg aria-hidden="true"><use href="#i-moon"/></svg><span data-i="theme.dark"></span></button>
           </div>
           <div class="pref-grp" id="prefVision" role="group" aria-labelledby="prefVisionH">
@@ -32,14 +36,6 @@
           </div>
         </div>
       </div>
-      <details class="nav-menu" id="navMenu">
-        <summary aria-label="{{a11y.menu}}" title="{{a11y.menu}}"><svg aria-hidden="true"><use href="#i-menu"/></svg></summary>
-        <nav class="nav-panel" aria-label="{{a11y.nav}}">
-          <a href="{{page.home}}#o-que-e" data-i="nav.what"></a>
-          <a href="{{page.home}}#como-funciona" data-i="nav.how"></a>
-          <a href="{{page.home}}#usar" data-i="nav.use"></a>
-        </nav>
-      </details>
     </div>
   </div>
 </header>

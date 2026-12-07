@@ -7,7 +7,8 @@ crawlers read. pages.yml publishes the result on GitHub Pages.
   double braces gets it escaped, for attributes and <head>. Keys starting with "page." come from
   this script. A missing key, a key only one language has or a key no page uses fails the build.
 - Portuguese goes to /, English to /en/, with the text already in the HTML.
-- The list of topics and llms.txt come from skills/ and knowledge/, so they can't go stale.
+- The skills catalog, glossary table and llms.txt come from skills/, glossario.md and knowledge/,
+  so they stay in sync with the content.
 - The Portuguese text follows glossario.md: a term from its "Evitar" column fails the build, as it
   does in the skills (scripts/check-skills.py).
 - site/static/ is copied as is: icons, the images for link previews, 404.html.
@@ -41,10 +42,10 @@ LANGS = {
     "pt": {"path": "", "root": "./", "lang": "pt-PT", "locale": "pt_PT"},
     "en": {"path": "en/", "root": "../", "lang": "en", "locale": "en_GB"},
 }
-# The pages: template (in site/) -> where each language puts it. "privacy" and "group" are linked from
-# every footer.
+# The pages: template (in site/) -> where each language puts it.
 PAGES = {
     "index": {"template": "index.html", "path": {"pt": "", "en": "en/"}},
+    "glossary": {"template": "glossario.html", "path": {"pt": "glossario/", "en": "en/glossary/"}},
     "privacy": {"template": "privacy.html", "path": {"pt": "privacidade/", "en": "en/privacy/"}},
     "group": {"template": "grupo.html", "path": {"pt": "grupo/", "en": "en/group/"}},
 }
@@ -55,15 +56,52 @@ ELEMENT_RE = re.compile(r'<(\w+)([^>]*?)\sdata-i="([^"]+)"([^>]*)>\s*</\1>')
 BRACES_RE = re.compile(r"\{\{([\w.-]+)\}\}")
 TOPICS_MARK = "<!--topics-->"
 MATES_MARK = "<!--mates-->"
+CATALOG_CHIPS_MARK = "<!--catalog-chips-->"
+CATALOG_CARDS_MARK = "<!--catalog-cards-->"
+SKILLS_JSON_MARK = "<!--skills-json-->"
+GLOSSARY_ROWS_MARK = "<!--glossary-rows-->"
 BRAND = Path("brand")
 HERE = "voltaria"  # this site, in brand/group.json
 TAGS_RE = re.compile(r"<code>.*?</code>|<[^>]+>", re.S)
 LOCAL_RE = re.compile(r'(?:href|src)="((?:\.\.?/|/(?!/))[^"#?]*)"')
 LASTMOD_PATHS = {
     "index": ("site/index.html", "site/strings.json", "site/partials", "skills", "knowledge", "glossario.md", "scripts/build-site.py"),
+    "glossary": ("site/glossario.html", "site/strings.json", "site/partials", "glossario.md", "scripts/build-site.py"),
     "privacy": ("site/privacy.html", "site/strings.json", "site/partials", "scripts/build-site.py"),
     "group": ("site/grupo.html", "site/strings.json", "site/partials", "brand", "scripts/build-site.py"),
 }
+
+CATEGORY_OVERRIDES = {
+    "carregar-em-casa": "condutor",
+    "carregamento-publico": "condutor",
+    "baterias": "condutor",
+    "autonomia": "condutor",
+    "instalacao-eletrica": "condutor",
+    "incentivos": "frotas",
+    "empresas-e-frotas": "frotas",
+    "sub-cpe": "rede",
+    "tarifas-de-acesso": "rede",
+    "tecnologia-de-carregamento": "rede",
+    "garantias-de-origem": "rede",
+    "afir": "lei",
+    "afir-nap": "lei",
+    "regime-2010": "lei",
+}
+CATEGORY_ORDER = ("condutor", "frotas", "rede", "lei", "outros")
+
+BADGE_PATTERNS = (
+    (re.compile(r"Regulamento\s*\(UE\)\s*2023/1804|\bAFIR\b", re.I), "AFIR 2023/1804"),
+    (re.compile(r"Regulamento\s*\(UE\)\s*(\d+/\d+)"), r"Reg. UE \1"),
+    (re.compile(r"Decreto-Lei\s*n\.º\s*(\d+/\d+)|\bDL\s*(\d+/\d+)"), r"DL \1\2"),
+    (re.compile(r"Portaria\s*n\.º\s*949-A/2006|\bRTIEBT\b", re.I), "RTIEBT 722"),
+    (re.compile(r"Portaria\s*n\.º\s*(\d+/\d+(?:/\d+)?)"), r"Portaria \1"),
+    (re.compile(r"Lei\s*n\.º\s*(\d+(?:-[A-Z])?/\d+)"), r"Lei \1"),
+    (re.compile(r"Regulamento\s*n\.º\s*(\d+/\d+)"), r"Reg. ERSE \1"),
+    (re.compile(r"\b(ISO\s+\d+(?:-\d+)?)\b"), r"\1"),
+    (re.compile(r"\b(IEC\s+\d+(?:-\d+(?:-\d+)?)?)\b"), r"\1"),
+    (re.compile(r"\b(OCPP|OCPI|DATEX II)\b"), r"\1"),
+    (re.compile(r"\b(UNECE\s+(?:GTR\s+n\.º\s*\d+|Regulamento\s+n\.º\s*\d+|R\d+))\b"), r"\1"),
+)
 
 
 def load_check_skills():
@@ -74,16 +112,129 @@ def load_check_skills():
     return module
 
 
-def skills(check):
-    """(name, description) of every skill, sorted by name."""
+def classify_skill(name, desc, explicit_cat=""):
+    if explicit_cat in CATEGORY_ORDER:
+        return explicit_cat
+    if name in CATEGORY_OVERRIDES:
+        return CATEGORY_OVERRIDES[name]
+    text = f"{name} {desc}".lower()
+    if any(k in text for k in ("incentiv", "apoio", "empresa", "frota", "fiscal", "iva", "irc", "iuc")):
+        return "frotas"
+    if any(k in text for k in ("afir", "nap", "regime", "lei", "portaria", "decreto")):
+        return "lei"
+    if any(k in text for k in ("tarifa", "sub-cpe", "rede", "garantia", "ocpp", "ocpi", "roaming")):
+        return "rede"
+    if any(k in text for k in ("casa", "condomínio", "bateria", "autonomia", "público", "instalação", "tomada", "wallbox")):
+        return "condutor"
+    return "outros"
+
+
+def extract_badges(sources, desc):
+    badges = []
+    haystack = [s["label"] for s in sources] + [desc]
+    for item in haystack:
+        for rx, repl in BADGE_PATTERNS:
+            for m in rx.finditer(item):
+                tag = m.expand(repl).strip()
+                if tag and tag not in badges:
+                    badges.append(tag)
+                if len(badges) >= 3:
+                    return badges
+    return badges
+
+
+def parse_sources(text):
+    if "\n## Fontes" not in text:
+        return []
+    fontes = text.split("\n## Fontes", 1)[1]
+    kind = "other"
+    out = []
+    seen_urls = set()
+    for raw in fontes.splitlines():
+        line = raw.strip()
+        if line.startswith("### "):
+            heading = line[4:].lower()
+            if "legisla" in heading:
+                kind = "leg"
+            elif "norma" in heading or "standard" in heading:
+                kind = "std"
+            else:
+                kind = "other"
+            continue
+        if not line.startswith("- ") or "https://" not in line:
+            continue
+        urls = re.findall(r"https://[^\s)>]+", line)
+        if not urls:
+            continue
+        url = urls[0].rstrip(".,;`")
+        if url in seen_urls:
+            continue
+        seen_urls.add(url)
+        label = line[2:].split("https://", 1)[0].strip().rstrip(":—–- ")
+        if not label:
+            label = url
+        out.append({"label": label, "url": url, "kind": kind})
+    return out
+
+
+def skill_catalog(check):
+    """Rich metadata for every skill in skills/*/SKILL.md, sorted by folder name."""
     out = []
     for f in sorted(Path("skills").glob("*/SKILL.md")):
         name = f.parent.name
         if not NAME_RE.match(name):
             continue
-        fields, _ = check.frontmatter(f.read_text(encoding="utf-8"))
-        out.append((name, (fields or {}).get("description", "")))
+        text = f.read_text(encoding="utf-8")
+        fields, _ = check.frontmatter(text)
+        fields = fields or {}
+        desc = fields.get("description", "")
+        m_h1 = re.search(r"^#\s+(.+)$", text, re.M)
+        title = m_h1.group(1).strip() if m_h1 else name
+        sections = [h.strip() for h in re.findall(r"^##\s+(.+)$", text, re.M) if h.strip() not in ("Regras", "Fontes")]
+        sources = parse_sources(text)
+        badges = extract_badges(sources, desc)
+        category = classify_skill(name, desc, fields.get("category", ""))
+        out.append({
+            "name": name,
+            "title": title,
+            "description": desc,
+            "sections": sections,
+            "sources": sources,
+            "badges": badges,
+            "category": category,
+            "githubUrl": f"{REPO_URL}/blob/main/skills/{name}/SKILL.md",
+            "releaseZipUrl": f"{REPO_URL}/releases/latest/download/{name}.zip",
+        })
     return out
+
+
+def facts_summary():
+    data = json.loads(Path("knowledge/incentives.json").read_text(encoding="utf-8"))
+    entries = data.get("entries", [])
+    counts = {"apoio": 0, "fiscal": 0, "municipal": 0, "mercado": 0}
+    checked_dates = []
+    for e in entries:
+        k = e.get("kind", "")
+        if k in counts:
+            counts[k] += 1
+        if e.get("checkedAt"):
+            checked_dates.append(e["checkedAt"])
+    return {
+        "total": len(entries),
+        "counts": counts,
+        "checked": max(checked_dates) if checked_dates else "",
+    }
+
+
+def glossary_rows():
+    rows = []
+    for line in Path("glossario.md").read_text(encoding="utf-8").splitlines():
+        if not line.startswith("|") or line.startswith("|---") or line.startswith("| Termo"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) >= 3:
+            rows.append({"term": cells[0], "avoid": cells[1], "definition": cells[2]})
+    return rows
 
 
 def group_strings(group, lang):
@@ -116,7 +267,7 @@ def mates_html(group):
             links = go + code.format(icon="i-code", label="grupo.code")
         note = f'\n            <p class="mate-note" data-i="{k}.note"></p>' if "note" in s else ""
         items.append(f"""        <li class="mate m-{i}">
-          <div class="mate-pic"><img src="{{{{page.root}}}}{m['file']}" alt="{{{{{k}.mascot}}}}" width="{m['width']}" height="{m['height']}" loading="lazy"></div>
+          <div class="mate-pic"><img src="{{{{page.root}}}}{m['file']}" alt="{{{{{k}.mascot}}}}" width="{m['width']}" height="{m['height']}" loading="lazy" decoding="async"></div>
           <div class="mate-bubble">
             <p class="mate-host" data-i="{k}.host"></p>
             <h2 data-i="{k}.name"></h2>
@@ -127,8 +278,98 @@ def mates_html(group):
     return "\n".join(items)
 
 
+def catalog_chips_html(catalog, lang_strings, used):
+    counts = {}
+    for s in catalog:
+        counts[s["category"]] = counts.get(s["category"], 0) + 1
+    used.add("cat.all")
+    chips = [
+        f'          <button type="button" class="cat-chip" data-cat="all" aria-pressed="true">{html.escape(lang_strings["cat.all"])} ({len(catalog)})</button>'
+    ]
+    for cat in CATEGORY_ORDER:
+        n = counts.get(cat, 0)
+        if not n:
+            continue
+        key = f"cat.{cat}"
+        if key in lang_strings:
+            used.add(key)
+            label = lang_strings[key]
+        else:
+            label = cat.capitalize()
+        chips.append(
+            f'          <button type="button" class="cat-chip" data-cat="{cat}" aria-pressed="false">{html.escape(label)} ({n})</button>'
+        )
+    return "\n".join(chips)
+
+
+def catalog_cards_html(catalog, lang, lang_strings, used):
+    for k in ("cat.sections", "cat.open", "cat.mcp", "cat.skillmd"):
+        used.add(k)
+    sec_label = html.escape(lang_strings["cat.sections"])
+    open_label = html.escape(lang_strings["cat.open"])
+    mcp_label = html.escape(lang_strings["cat.mcp"])
+    skill_label = html.escape(lang_strings["cat.skillmd"])
+    pt_attr = ' lang="pt-PT"' if lang == "en" else ""
+    cards = []
+    for s in catalog:
+        search_hay = " ".join([s["name"], s["title"], s["description"], *s["badges"], *s["sections"]]).lower()
+        badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
+        mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
+        cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['category']}" data-search="{html.escape(search_hay, quote=True)}">
+          <div class="skill-top">
+            <code>{html.escape(s['name'])}</code>
+            <span class="skill-meta">{len(s['sections'])} {sec_label}</span>
+          </div>
+          <h3{pt_attr}>{html.escape(s['title'])}</h3>
+          <p class="skill-desc"{pt_attr}>{html.escape(s['description'])}</p>
+          <div class="skill-badges">{badges_html}</div>
+          <div class="skill-actions">
+            <button type="button" class="btn-chip btn-chip-primary js-skill-open" data-skill="{html.escape(s['name'])}" hidden>{open_label}</button>
+            <button type="button" class="btn-chip js-copy" data-copy="ev_rules_portugal {mcp_cmd}" hidden><svg aria-hidden="true"><use href="#i-copy"/></svg><span>{mcp_label}</span></button>
+            <a class="btn-chip" href="{html.escape(s['githubUrl'])}" target="_blank" rel="noopener"><span>{skill_label}</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+          </div>
+        </li>""")
+    return "\n".join(cards)
+
+
+def skills_json_html(catalog):
+    payload = [
+        {
+            "name": s["name"],
+            "title": s["title"],
+            "description": s["description"],
+            "sections": s["sections"],
+            "sources": s["sources"][:10],
+            "githubUrl": s["githubUrl"],
+            "releaseZipUrl": s["releaseZipUrl"],
+        }
+        for s in catalog
+    ]
+    raw = json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/json" id="skillsData">{raw}</script>'
+
+
+def glossary_rows_html(rows, lang_strings, used):
+    for k in ("gloss.col.term", "gloss.col.avoid", "gloss.col.def"):
+        used.add(k)
+    l_term = html.escape(lang_strings["gloss.col.term"], quote=True)
+    l_avoid = html.escape(lang_strings["gloss.col.avoid"], quote=True)
+    l_def = html.escape(lang_strings["gloss.col.def"], quote=True)
+    out = []
+    for r in rows:
+        hay = f"{r['term']} {r['avoid']} {r['definition']}".lower()
+        out.append(
+            f'          <tr data-search="{html.escape(hay, quote=True)}">'
+            f'<td class="g-term" data-label="{l_term}"><strong>{html.escape(r["term"])}</strong></td>'
+            f'<td class="g-avoid" data-label="{l_avoid}"><span>{html.escape(r["avoid"])}</span></td>'
+            f'<td class="g-def" data-label="{l_def}">{html.escape(r["definition"])}</td>'
+            f'</tr>'
+        )
+    return "\n".join(out)
+
+
 def json_ld(lang, strings, page="index", group=None):
-    """schema.org data for search engines: WebSite on home, CollectionPage on grupo, WebPage on privacy."""
+    """schema.org data for search engines."""
     conf = LANGS[lang]
     pub = {"@type": "Organization", "name": "O Carro Elétrico", "url": "https://ocarroeletrico.com"}
     site_id = f"{SITE_URL}/{conf['path']}#website"
@@ -144,6 +385,17 @@ def json_ld(lang, strings, page="index", group=None):
             "isPartOf": {"@id": site_id},
             "hasPart": [{"@type": "WebSite", "name": s["name"][lang], "url": s["url"]}
                         for s in (group or {}).get("sites", []) if s.get("url")],
+        }
+    elif page == "glossary":
+        data = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": strings[lang]["gloss.meta.title"],
+            "description": strings[lang]["gloss.meta.desc"],
+            "url": f"{SITE_URL}/{PAGES['glossary']['path'][lang]}",
+            "inLanguage": conf["lang"],
+            "publisher": pub,
+            "isPartOf": {"@id": site_id},
         }
     elif page == "privacy":
         data = {
@@ -191,11 +443,14 @@ def depth_root(path):
     return "../" * path.count("/") or "./"
 
 
-def page_values(lang, strings, page, group=None):
+def page_values(lang, strings, page, group=None, stats=None):
     """The page.* keys, which differ per language and page, and are written as is (no escaping)."""
     conf = LANGS[lang]
     paths = PAGES[page]["path"]
     root = depth_root(paths[lang])
+    stats = stats or {}
+    facts = stats.get("facts", {})
+    counts = facts.get("counts", {})
     return {
         "page.jsonld": json_ld(lang, strings, page, group),
         "page.lang": conf["lang"],
@@ -206,12 +461,25 @@ def page_values(lang, strings, page, group=None):
         "page.url.en": f"{SITE_URL}/{paths['en']}",
         "page.href.pt": root + paths["pt"],
         "page.href.en": root + paths["en"],
+        "page.href.glossary": root + PAGES["glossary"]["path"][lang],
         "page.href.privacy": root + PAGES["privacy"]["path"][lang],
         "page.href.group": root + PAGES["group"]["path"][lang],
         "page.og.locale": conf["locale"],
         "page.og.image": og_image(lang),
         "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
         "page.current.en": 'aria-current="page"' if lang == "en" else "",
+        "page.current.index": 'aria-current="page"' if page == "index" else "",
+        "page.current.glossary": 'aria-current="page"' if page == "glossary" else "",
+        "page.current.group": 'aria-current="page"' if page == "group" else "",
+        "page.current.privacy": 'aria-current="page"' if page == "privacy" else "",
+        "page.skills.count": str(stats.get("skills", 0)),
+        "page.glossary.count": str(stats.get("glossary", 0)),
+        "page.facts.total": str(facts.get("total", 0)),
+        "page.facts.apoio": str(counts.get("apoio", 0)),
+        "page.facts.fiscal": str(counts.get("fiscal", 0)),
+        "page.facts.municipal": str(counts.get("municipal", 0)),
+        "page.facts.mercado": str(counts.get("mercado", 0)),
+        "page.facts.checked": str(facts.get("checked", "")),
     }
 
 
@@ -220,7 +488,8 @@ def csp(page_html):
     styles by hash. GitHub Pages can't send headers, and a <meta> can't carry frame-ancestors."""
     hashes = {"script": [], "style": []}
     for m in INLINE_RE.finditer(page_html):
-        if "ld+json" in m.group(0)[:m.start(2) - m.start(0)]:
+        header = m.group(0)[:m.start(2) - m.start(0)]
+        if "application/ld+json" in header or "application/json" in header:
             continue  # data, not executed
         digest = base64.b64encode(hashlib.sha256(m.group(2).encode("utf-8")).digest()).decode()
         hashes[m.group(1)].append(f"'sha256-{digest}'")
@@ -236,9 +505,9 @@ def csp(page_html):
     return page_html.replace("<head>\n", "<head>\n" + tags, 1)
 
 
-def render(template, strings, lang, topics_html, mates, page="index", group=None):
+def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, page="index", group=None, stats=None):
     T = strings[lang]
-    P = page_values(lang, strings, page, group)
+    P = page_values(lang, strings, page, group, stats)
     used, missing = set(), set()
 
     def element(m):
@@ -261,6 +530,14 @@ def render(template, strings, lang, topics_html, mates, page="index", group=None
 
     out = INCLUDE_RE.sub(lambda m: Path("site/partials", m.group(1) + ".html").read_text(encoding="utf-8"), template)
     out = out.replace(MATES_MARK, mates)
+    if CATALOG_CHIPS_MARK in out:
+        out = out.replace(CATALOG_CHIPS_MARK, catalog_chips_html(catalog, T, used))
+    if CATALOG_CARDS_MARK in out:
+        out = out.replace(CATALOG_CARDS_MARK, catalog_cards_html(catalog, lang, T, used))
+    if SKILLS_JSON_MARK in out:
+        out = out.replace(SKILLS_JSON_MARK, skills_json_html(catalog))
+    if GLOSSARY_ROWS_MARK in out:
+        out = out.replace(GLOSSARY_ROWS_MARK, glossary_rows_html(gloss_rows, T, used))
     out = ELEMENT_RE.sub(element, out)
     out = BRACES_RE.sub(braces, out)
     out = out.replace(TOPICS_MARK, topics_html)
@@ -268,7 +545,7 @@ def render(template, strings, lang, topics_html, mates, page="index", group=None
     return out, used, missing, leftover
 
 
-def llms_txt(skill_list, facts):
+def llms_txt(catalog, facts):
     lines = [
         "# Voltaria",
         "",
@@ -288,13 +565,14 @@ def llms_txt(skill_list, facts):
         "## Skills",
         "",
     ]
-    for name, desc in skill_list:
-        lines.append(f"- [{name}]({RAW_URL}/skills/{name}/SKILL.md): {desc}")
+    for s in catalog:
+        lines.append(f"- [{s['name']}]({RAW_URL}/skills/{s['name']}/SKILL.md): {s['description']}")
     lines += ["", "## Facts", ""]
     for name in facts:
         lines.append(f"- [{name}]({RAW_URL}/knowledge/{name}.json): `topic` \"{name}\" + `query`")
     # The website's own pages (PAGES), in English like the rest of this file.
-    about = {"index": ("Home", "what Voltaria is and how to use it from an assistant"),
+    about = {"index": ("Home", "what Voltaria is, the searchable topics index, and how to use it via ohmigo MCP or standalone Agent Skills"),
+             "glossary": ("Glossary", "the European Portuguese EV terminology enforced across all skills, terms to avoid, and short definitions"),
              "privacy": ("Privacy", "what the site does not collect"),
              "group": ("The group", "the other sites of the O Carro Elétrico group, what each one does and where its code is")}
     lines += ["", "## Site", ""]
@@ -370,11 +648,16 @@ def build(out):
             if rx.search(TAGS_RE.sub(" ", v)):
                 problems.append(f'brand/group.json: "{k}" uses "{term}" (glossario.md: avoid)')
 
-    skill_list = skills(check)
-    if not skill_list:
+    catalog = skill_catalog(check)
+    if not catalog:
         problems.append("no skills/*/SKILL.md found (run from the repo root)")
-    topics_html = "\n".join(f"            <li><code>{html.escape(n)}</code></li>" for n, _ in skill_list)
+    topics_html = "\n".join(
+        f'            <li><a href="{html.escape(s["githubUrl"])}" target="_blank" rel="noopener"><code>{html.escape(s["name"])}</code></a></li>'
+        for s in catalog
+    )
     facts = sorted(p.stem for p in Path("knowledge").glob("*.json") if NAME_RE.match(p.stem))
+    gloss_rows = glossary_rows()
+    stats = {"skills": len(catalog), "glossary": len(gloss_rows), "facts": facts_summary()}
     mates = mates_html(group)
 
     out.mkdir(parents=True, exist_ok=True)
@@ -382,7 +665,9 @@ def build(out):
     for name, page in PAGES.items():
         template = Path("site", page["template"]).read_text(encoding="utf-8")
         for lang in LANGS:
-            html_out, used, missing, leftover = render(template, strings, lang, topics_html, mates, name, group)
+            html_out, used, missing, leftover = render(
+                template, strings, lang, topics_html, mates, catalog, gloss_rows, name, group, stats
+            )
             used_all |= used
             problems += [f'{name}: template uses "{k}", missing in "{lang}"' for k in sorted(missing)]
             problems += [f"{name}: template still has {x}: its element must be empty, and its string must exist" for x in leftover]
@@ -402,7 +687,7 @@ def build(out):
     (out / "CNAME").write_text(SITE_URL.split("//", 1)[1] + "\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (out / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
-    (out / "llms.txt").write_text(llms_txt(skill_list, facts), encoding="utf-8")
+    (out / "llms.txt").write_text(llms_txt(catalog, facts), encoding="utf-8")
 
     # Every local link, file and #anchor the pages point to must be in the build.
     checks = [(f"/{page['path'][lang]}index.html", out / page["path"][lang] / "index.html", out / page["path"][lang])
@@ -431,7 +716,7 @@ def build(out):
     for i in manifest.get("icons", []):
         if not (out / i["src"].lstrip("/")).is_file():
             problems.append(f"site.webmanifest points to {i['src']}, which isn't in the build")
-    return problems, len(skill_list)
+    return problems, len(catalog)
 
 
 def main():
