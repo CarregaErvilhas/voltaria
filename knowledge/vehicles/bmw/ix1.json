@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "brand": "BMW",
+  "model": "iX1",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "edrive20-2026",
+      "name": "iX1 eDrive20",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.bmw.pt/pt/all-models/bmw-i/ix1/dados-tecnicos.html",
+          "name": "BMW Portugal, dados técnicos do iX1",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 65.2},
+      "charging": {"source": "site", "acKw": 11, "dcKw": 130, "dcMinutes10to80": 29},
+      "drive": {"source": "site", "powerKw": 150, "torqueNm": 250, "layout": "dianteira", "topSpeedKmh": 170, "accel0to100S": 8.6},
+      "range": {"source": "site", "wltpKm": 460, "wltpWhKm": 160},
+      "body": {"source": "site", "lengthMm": 4500, "widthMm": 1845, "widthMirrorsMm": 2104, "heightMm": 1616, "wheelbaseMm": 2692, "bootL": 490, "bootMaxL": 1495},
+      "mass": {"source": "site", "kerbKg": 1940, "grossKg": 2435, "towBrakedKg": 750, "roofKg": 75}
+    },
+    {
+      "id": "xdrive30-2026",
+      "name": "iX1 xDrive30",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.bmw.pt/pt/all-models/bmw-i/ix1/dados-tecnicos.html",
+          "name": "BMW Portugal, dados técnicos do iX1",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 65},
+      "charging": {"source": "site", "acKw": 11, "dcKw": 130, "dcMinutes10to80": 29},
+      "drive": {"source": "site", "powerKw": 230, "torqueNm": 494, "layout": "integral", "topSpeedKmh": 180, "accel0to100S": 5.6},
+      "range": {"source": "site", "wltpKm": 430, "wltpWhKm": 172},
+      "body": {"source": "site", "lengthMm": 4500, "widthMm": 1845, "widthMirrorsMm": 2104, "heightMm": 1616, "wheelbaseMm": 2692, "bootL": 490, "bootMaxL": 1495},
+      "mass": {"source": "site", "kerbKg": 2085, "grossKg": 2580, "towBrakedKg": 1200, "roofKg": 75}
+    }
+  ]
+}

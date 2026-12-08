@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "brand": "XPENG",
+  "model": "G6",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "rwd-standard-range-2026",
+      "name": "RWD Standard Range",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "concessionario": {
+          "kind": "terceiro",
+          "market": "PT",
+          "url": "https://caetano.pt/xpeng/carros-novos/g6/",
+          "name": "Caetano, concessionário XPENG em Portugal, ficha técnica do G6",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "concessionario", "statedKwh": 68.5, "warrantyYears": 8, "warrantyKm": 160000},
+      "charging": {"source": "concessionario", "dcKw": 382},
+      "drive": {"source": "concessionario", "layout": "traseira", "powerKw": 185, "torqueNm": 440, "accel0to100S": 6.94},
+      "range": {"source": "concessionario", "wltpKm": 480, "wltpCityKm": 634, "wltpWhKm": 169},
+      "body": {"source": "concessionario", "lengthMm": 4758, "heightMm": 1650, "wheelbaseMm": 2890, "seats": 5, "bootL": 571, "bootMaxL": 1374},
+      "equipment": {"source": "concessionario", "heatedSeats": "serie"}
+    },
+    {
+      "id": "rwd-long-range-2026",
+      "name": "RWD Long Range",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "concessionario": {
+          "kind": "terceiro",
+          "market": "PT",
+          "url": "https://caetano.pt/xpeng/carros-novos/g6/",
+          "name": "Caetano, concessionário XPENG em Portugal, ficha técnica do G6",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "concessionario", "statedKwh": 80.8, "warrantyYears": 8, "warrantyKm": 160000},
+      "charging": {"source": "concessionario", "dcKw": 451, "dcMinutes10to80": 12},
+      "drive": {"source": "concessionario", "layout": "traseira", "powerKw": 218, "torqueNm": 440, "accel0to100S": 6.7},
+      "range": {"source": "concessionario", "wltpKm": 535, "wltpCityKm": 698, "wltpWhKm": 179},
+      "body": {"source": "concessionario", "lengthMm": 4758, "heightMm": 1650, "wheelbaseMm": 2890, "seats": 5, "bootL": 571, "bootMaxL": 1374},
+      "equipment": {"source": "concessionario", "heatedSeats": "serie"}
+    },
+    {
+      "id": "awd-performance-2026",
+      "name": "AWD Performance",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "concessionario": {
+          "kind": "terceiro",
+          "market": "PT",
+          "url": "https://caetano.pt/xpeng/carros-novos/g6/",
+          "name": "Caetano, concessionário XPENG em Portugal, ficha técnica do G6",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "concessionario", "statedKwh": 80.8, "warrantyYears": 8, "warrantyKm": 160000},
+      "charging": {"source": "concessionario", "dcKw": 451, "dcMinutes10to80": 12},
+      "drive": {"source": "concessionario", "layout": "integral", "torqueNm": 660, "motors": 2, "topSpeedKmh": 202, "accel0to100S": 4.13},
+      "range": {"source": "concessionario", "wltpKm": 510, "wltpCityKm": 669},
+      "body": {"source": "concessionario", "lengthMm": 4758, "heightMm": 1650, "wheelbaseMm": 2890, "seats": 5, "bootL": 571, "bootMaxL": 1374},
+      "equipment": {"source": "concessionario", "heatedSeats": "serie"}
+    }
+  ]
+}

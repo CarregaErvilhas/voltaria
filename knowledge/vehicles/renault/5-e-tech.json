@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "brand": "Renault",
+  "model": "5 E-Tech elétrico",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "95cv-autonomia-urbana-2026",
+      "name": "95 cv autonomia urbana",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.renault.pt/veiculos-eletricos/r5-e-tech-eletrico/caracteristicas.html",
+          "name": "Renault Portugal, características do Renault 5 E-Tech elétrico",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 40},
+      "charging": {"source": "site", "acKw": 11},
+      "drive": {"source": "site", "powerKw": 70, "torqueNm": 215, "topSpeedKmh": 130, "accel0to100S": 12},
+      "range": {"source": "site", "wltpKm": 310},
+      "body": {"source": "site", "lengthMm": 3922, "widthMm": 1808, "widthMirrorsMm": 2020, "heightMm": 1498, "wheelbaseMm": 2540, "doors": 5, "seats": 5, "bootL": 277, "bootMaxL": 959},
+      "mass": {"source": "site", "grossKg": 1810}
+    },
+    {
+      "id": "120cv-autonomia-urbana-2026",
+      "name": "120 cv autonomia urbana",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.renault.pt/veiculos-eletricos/r5-e-tech-eletrico/caracteristicas.html",
+          "name": "Renault Portugal, características do Renault 5 E-Tech elétrico",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 40},
+      "charging": {"source": "site", "acKw": 11, "dcKw": 80},
+      "drive": {"source": "site", "powerKw": 90, "torqueNm": 225, "topSpeedKmh": 150, "accel0to100S": 9},
+      "range": {"source": "site", "wltpKm": 306},
+      "body": {"source": "site", "lengthMm": 3922, "widthMm": 1808, "widthMirrorsMm": 2020, "heightMm": 1498, "wheelbaseMm": 2540, "doors": 5, "seats": 5, "bootL": 277, "bootMaxL": 959},
+      "mass": {"source": "site", "grossKg": 1865},
+      "equipment": {"source": "site", "heatPump": "serie"}
+    },
+    {
+      "id": "150cv-autonomia-conforto-2026",
+      "name": "150 cv autonomia conforto",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.renault.pt/veiculos-eletricos/r5-e-tech-eletrico/caracteristicas.html",
+          "name": "Renault Portugal, características do Renault 5 E-Tech elétrico",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 52},
+      "charging": {"source": "site", "acKw": 11, "dcKw": 100},
+      "drive": {"source": "site", "powerKw": 110, "torqueNm": 245, "topSpeedKmh": 150, "accel0to100S": 8},
+      "range": {"source": "site", "wltpKm": 408},
+      "body": {"source": "site", "lengthMm": 3922, "widthMm": 1808, "widthMirrorsMm": 2020, "heightMm": 1498, "wheelbaseMm": 2540, "doors": 5, "seats": 5, "bootL": 277, "bootMaxL": 959},
+      "mass": {"source": "site", "grossKg": 1920},
+      "equipment": {"source": "site", "heatPump": "serie"}
+    }
+  ]
+}

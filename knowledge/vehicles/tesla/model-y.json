@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "brand": "Tesla",
+  "model": "Model Y",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "rwd-2026",
+      "name": "Model Y Tração traseira",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/modely",
+          "name": "Tesla Portugal, Model Y",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 160000},
+      "charging": {"source": "site", "dcKw": 175},
+      "drive": {"source": "site", "accel0to100S": 7.2, "layout": "traseira"},
+      "range": {"source": "site", "wltpKm": 525, "wltpWhKm": 140},
+      "body": {"source": "site", "lengthMm": 4790, "widthMirrorsMm": 2129, "heightMm": 1621, "clearanceMm": 164, "seats": 5},
+      "mass": {"source": "site", "tareKg": 1906},
+      "equipment": {"source": "site", "heatedSeats": "serie"}
+    },
+    {
+      "id": "premium-rwd-2026",
+      "name": "Model Y Premium Tração traseira",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/modely",
+          "name": "Tesla Portugal, Model Y",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 192000},
+      "charging": {"source": "site", "dcKw": 250},
+      "drive": {"source": "site", "accel0to100S": 5.6, "layout": "traseira"},
+      "range": {"source": "site", "wltpKm": 603, "wltpWhKm": 140},
+      "body": {"source": "site", "lengthMm": 4790, "widthMirrorsMm": 2129, "heightMm": 1624, "clearanceMm": 164, "seats": 5},
+      "mass": {"source": "site", "tareKg": 1891}
+    },
+    {
+      "id": "premium-awd-2026",
+      "name": "Model Y Premium Tração integral",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/modely",
+          "name": "Tesla Portugal, Model Y",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 192000},
+      "charging": {"source": "site", "dcKw": 250},
+      "drive": {"source": "site", "accel0to100S": 4.6, "layout": "integral", "motors": 2},
+      "range": {"source": "site", "wltpKm": 622, "wltpWhKm": 156},
+      "body": {"source": "site", "lengthMm": 4790, "widthMirrorsMm": 2129, "heightMm": 1624, "clearanceMm": 164},
+      "mass": {"source": "site", "tareKg": 1997}
+    },
+    {
+      "id": "performance-2026",
+      "name": "Model Y Performance",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/modely",
+          "name": "Tesla Portugal, Model Y",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 192000},
+      "charging": {"source": "site", "dcKw": 250},
+      "drive": {"source": "site", "layout": "integral", "motors": 2},
+      "range": {"source": "site", "wltpKm": 580, "wltpWhKm": 162},
+      "body": {"source": "site", "lengthMm": 4796, "widthMirrorsMm": 2129, "heightMm": 1611, "clearanceMm": 147, "seats": 5},
+      "mass": {"source": "site", "tareKg": 2033},
+      "equipment": {"source": "site", "heatedSeats": "serie"}
+    }
+  ]
+}

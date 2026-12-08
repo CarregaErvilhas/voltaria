@@ -9,7 +9,7 @@ Só o trabalho em aberto: o que fica feito sai daqui. As decisões estão em [de
   - armazenamento: em casa, na indústria, em postos (hoje em `tecnologia-de-carregamento`), à escala da rede;
   - energia: comunidades de energia e autoconsumo coletivo; tarifas e contrato de casa;
   - edifícios: segurança contra incêndio em garagens; bombas de calor e eficiência.
-- **Especificações de veículos:** os primeiros modelos; pedir autorização ao evkx; confirmar os dados da Agência Europeia do Ambiente; servi-las no ohmigo.
+- **Especificações de veículos:** mais modelos, e os valores em falta nos primeiros (fichas, bomba de calor, capacidade útil); pedir autorização ao evkx; confirmar os dados da Agência Europeia do Ambiente; servi-las no ohmigo.
 - **Nome da ferramenta do ohmigo:** `ev_rules_portugal` só fala de carros. Antes da primeira skill de outra área, testar com evals se os assistentes a escolhem para perguntas de solar ou baterias.
 - **Perguntas de avaliação em falta:** `garantias-de-origem` e `tarifas-de-acesso` não têm nenhuma.
 - **Crédito em cada guia (ohmigo):** cada guia servido por `ev_rules_portugal` leva a linha de crédito do Voltaria, como pede a licença ([decisoes.md](decisoes.md), "Licença").

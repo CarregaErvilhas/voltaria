@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "brand": "Citroën",
+  "model": "ë-C3",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "autonomia-urbana-2026",
+      "name": "Autonomia Urbana",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "configurador": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://store.citroen.pt/selector/configurable/c3-5p-berlina/you/eletrico-113cv-autonomia-urbana-automatico-eletrico/azul-monte-carlo/tecido-preto-e-cinza-chine",
+          "name": "Citroën Portugal, configurador, ë-C3 Autonomia Urbana YOU",
+          "checkedAt": "2026-12-08"
+        },
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.citroen.pt/modelos/e-c3.html",
+          "name": "Citroën Portugal, ë-C3",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 30, "chemistry": "LFP", "warrantyYears": 8, "warrantyKm": 160000, "warrantySohPct": 70},
+      "charging": {"source": "site", "acKw": 7, "acPhases": 1, "dcKw": 30, "dcMinutes20to80": 36, "fieldSources": {"acKw": "configurador", "acPhases": "configurador"}},
+      "drive": {"source": "site", "powerKw": 83, "topSpeedKmh": 125, "fieldSources": {"topSpeedKmh": "configurador"}},
+      "range": {"source": "configurador", "wltpKm": 205, "wltpWhKm": 172},
+      "body": {"source": "configurador", "lengthMm": 4015, "heightMm": 1590, "wheelbaseMm": 2540, "clearanceMm": 163, "seats": 5, "bootL": 310, "bootMaxL": 1200, "fieldSources": {"clearanceMm": "site", "seats": "site", "bootL": "site", "bootMaxL": "site"}},
+      "mass": {"source": "configurador", "tareKg": 1413, "grossKg": 1810}
+    },
+    {
+      "id": "autonomia-conforto-2026",
+      "name": "Autonomia Conforto",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "configurador": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://store.citroen.pt/selector/configurable/c3-5p-berlina/you/eletrico-113cv-autonomia-conforto-automatico-eletrico/azul-monte-carlo/tecido-preto-e-cinza-chine",
+          "name": "Citroën Portugal, configurador, ë-C3 Autonomia Conforto YOU",
+          "checkedAt": "2026-12-08"
+        },
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.citroen.pt/modelos/e-c3.html",
+          "name": "Citroën Portugal, ë-C3",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 44, "chemistry": "LFP", "warrantyYears": 8, "warrantyKm": 160000, "warrantySohPct": 70},
+      "charging": {"source": "site", "acKw": 7, "acPhases": 1, "dcKw": 100, "dcMinutes20to80": 26, "fieldSources": {"acKw": "configurador", "acPhases": "configurador"}},
+      "drive": {"source": "site", "powerKw": 83, "topSpeedKmh": 132, "fieldSources": {"topSpeedKmh": "configurador"}},
+      "range": {"source": "configurador", "wltpKm": 307, "wltpWhKm": 175},
+      "body": {"source": "configurador", "lengthMm": 4015, "heightMm": 1590, "wheelbaseMm": 2540, "clearanceMm": 163, "seats": 5, "bootL": 310, "bootMaxL": 1200, "fieldSources": {"clearanceMm": "site", "seats": "site", "bootL": "site", "bootMaxL": "site"}},
+      "mass": {"source": "configurador", "tareKg": 1491, "grossKg": 1910, "towBrakedKg": 550, "towUnbrakedKg": 550}
+    }
+  ]
+}

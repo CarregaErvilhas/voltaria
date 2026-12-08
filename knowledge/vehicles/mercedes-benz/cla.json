@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "brand": "Mercedes-Benz",
+  "model": "CLA elétrico",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "cla-200-2026",
+      "name": "CLA 200 elétrico",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.mercedes-benz.pt/passengercars/models/saloon/cla-electric/overview.html",
+          "name": "Mercedes-Benz Portugal, dados técnicos do CLA elétrico",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "usableKwh": 58},
+      "charging": {"source": "site", "acKw": 11, "dcKw": 200, "dcMinutes10to80": 20},
+      "drive": {"source": "site", "powerKw": 165, "torqueNm": 335, "layout": "traseira", "topSpeedKmh": 210, "accel0to100S": 7.5},
+      "range": {"source": "site", "wltpKm": 534, "wltpCityKm": 617, "wltpWhKm": 125},
+      "body": {"source": "site", "lengthMm": 4723, "widthMm": 1855, "widthMirrorsMm": 2021, "heightMm": 1468, "doors": 4, "seats": 5, "bootL": 405},
+      "mass": {"source": "site", "kerbKg": 2045, "grossKg": 2500}
+    },
+    {
+      "id": "cla-250-plus-2026",
+      "name": "CLA 250+ elétrico",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.mercedes-benz.pt/passengercars/models/saloon/cla-electric/overview.html",
+          "name": "Mercedes-Benz Portugal, dados técnicos do CLA elétrico",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "usableKwh": 85},
+      "charging": {"source": "site", "acKw": 11, "dcKw": 320, "dcMinutes10to80": 22},
+      "drive": {"source": "site", "powerKw": 200, "torqueNm": 335, "layout": "traseira", "topSpeedKmh": 210, "accel0to100S": 6.7},
+      "range": {"source": "site", "wltpKm": 779, "wltpCityKm": 897, "wltpWhKm": 125},
+      "body": {"source": "site", "lengthMm": 4723, "widthMm": 1855, "widthMirrorsMm": 2021, "heightMm": 1468, "doors": 4, "seats": 5, "bootL": 405},
+      "mass": {"source": "site", "kerbKg": 2055, "grossKg": 2510}
+    },
+    {
+      "id": "cla-350-4matic-2026",
+      "name": "CLA 350 4MATIC elétrico",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.mercedes-benz.pt/passengercars/models/saloon/cla-electric/overview.html",
+          "name": "Mercedes-Benz Portugal, dados técnicos do CLA elétrico",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "usableKwh": 85},
+      "charging": {"source": "site", "acKw": 11, "dcKw": 320, "dcMinutes10to80": 22},
+      "drive": {"source": "site", "powerKw": 260, "torqueNm": 515, "layout": "integral", "topSpeedKmh": 210, "accel0to100S": 4.9},
+      "range": {"source": "site", "wltpKm": 757, "wltpCityKm": 863, "wltpWhKm": 129},
+      "body": {"source": "site", "lengthMm": 4723, "widthMm": 1855, "widthMirrorsMm": 2021, "heightMm": 1468, "doors": 4, "seats": 5, "bootL": 405},
+      "mass": {"source": "site", "kerbKg": 2135, "grossKg": 2575}
+    }
+  ]
+}

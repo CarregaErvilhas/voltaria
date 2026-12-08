@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "brand": "Peugeot",
+  "model": "E-2008",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "eletrico-156-2026",
+      "name": "Elétrico 156 (51 kWh)",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "ficha": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.peugeot.pt/content/dam/peugeot/portugal/b2c/our-range/pdf/catalogs/GIP_2008_Cliente.pdf",
+          "name": "Peugeot Portugal, 2008, equipamentos e características técnicas, novembro de 2026",
+          "checkedAt": "2026-12-08"
+        },
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.peugeot.pt/showroom/novo-peugeot-2008/eletrico.html",
+          "name": "Peugeot Portugal, E-2008",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "ficha", "grossKwh": 54, "usableKwh": 51},
+      "charging": {"source": "ficha", "acKw": 7.4, "acPhases": 1, "dcKw": 100, "dcMinutes20to80": 27},
+      "drive": {"source": "ficha", "powerKw": 115, "torqueNm": 260, "topSpeedKmh": 150, "accel0to100S": 9.1},
+      "range": {"source": "ficha", "wltpKm": 400, "wltpCityKm": 556, "wltpWhKm": 155},
+      "body": {"source": "ficha", "lengthMm": 4304, "widthMm": 1815, "heightMm": 1550, "wheelbaseMm": 2605, "bootL": 405, "fieldSources": {"widthMm": "site"}},
+      "mass": {"source": "ficha", "tareKg": 1550, "kerbKg": 1625, "grossKg": 2030},
+      "equipment": {"source": "ficha", "rearCamera": "serie", "appleCarPlay": "serie", "androidAuto": "serie", "fieldSources": {"appleCarPlay": "site", "androidAuto": "site"}}
+    }
+  ]
+}
