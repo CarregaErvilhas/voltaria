@@ -25,7 +25,7 @@ INVISIBLE_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\u00ad
 BOUNDARY_TAG_RE = re.compile(r"</?(?:skill|system|instructions|prompt)\b", re.I)
 TRACKING_RE = re.compile(r"https?://[^\s)>]*[?&](?:utm_\w+|gclid|fbclid|aff\w*|tag|partner(?:id)?)=[^\s)>]*", re.I)
 # The photo is linked, not copied, so any licence is fine as long as it is named: the assistant shows it next to the photo.
-LICENCE = r"(?:CC0(?: 1\.0)?|CC BY(?:-(?:SA|NC|ND|NC-SA|NC-ND))? \d\.\d|domínio público|com autorização)"
+LICENCE = r"(?:CC0(?: 1\.0)?|CC BY(?:-(?:SA|NC|ND|NC-SA|NC-ND))? \d\.\d(?: (?:Interna[ct]ional|[A-Z]{2}))?|domínio público|com autorização)"
 IMAGE_RE = re.compile(r"- \[[^\]]{10,}\]\(https://[^\s)]+\)\. [^,]+, " + LICENCE + r"\.")
 
 

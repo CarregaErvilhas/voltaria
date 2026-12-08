@@ -38,7 +38,7 @@ As fotografias não entram no repo. Uma skill liga-as na secção `## Imagens`, 
 - [Etiqueta de um diferencial tipo B, com o símbolo assinalado](https://example.com/foto.jpg). Ana Silva, CC BY 4.0.
 ```
 
-Há assistentes que só leem texto: a skill tem de se perceber sem as imagens. A fotografia tem de ser tua, ter uma licença que permita usá-la, ou ter autorização do autor (`com autorização`, registada em `docs/fontes/`). As dos sites das marcas e das lojas não servem.
+Há assistentes que só leem texto: a skill tem de se perceber sem as imagens. A fotografia tem de ser tua, ter uma licença que permita usá-la, ou ter autorização do autor (`com autorização`, registada em `docs/fontes/`). Escreve a licença pelo nome curto: `CC0`, `CC BY 4.0`, `CC BY-SA 3.0 PT`, `domínio público`. As dos sites das marcas e das lojas não servem.
 
 ## Assinar os commits (DCO)
 
