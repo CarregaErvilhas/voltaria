@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "brand": "Tesla",
+  "model": "Model 3",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "rwd-2026",
+      "name": "Model 3 Tração traseira",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/model3",
+          "name": "Tesla Portugal, Model 3",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 160000},
+      "charging": {"source": "site", "dcKw": 175},
+      "drive": {"source": "site", "accel0to100S": 6.2, "layout": "traseira"},
+      "range": {"source": "site", "wltpKm": 572, "wltpWhKm": 122},
+      "body": {"source": "site", "lengthMm": 4720, "widthMirrorsMm": 2089, "heightMm": 1440, "clearanceMm": 138, "seats": 5},
+      "mass": {"source": "site", "tareKg": 1772},
+      "equipment": {"source": "site", "heatedSeats": "serie", "heatedWheel": "serie"}
+    },
+    {
+      "id": "premium-rwd-2026",
+      "name": "Model 3 Premium Tração traseira",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/model3",
+          "name": "Tesla Portugal, Model 3",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 192000},
+      "charging": {"source": "site", "dcKw": 250},
+      "drive": {"source": "site", "accel0to100S": 5.2, "layout": "traseira"},
+      "range": {"source": "site", "wltpKm": 691},
+      "body": {"source": "site", "lengthMm": 4720, "widthMirrorsMm": 2089, "heightMm": 1440, "clearanceMm": 137, "seats": 5},
+      "mass": {"source": "site", "tareKg": 1747}
+    },
+    {
+      "id": "premium-awd-2026",
+      "name": "Model 3 Premium Tração integral",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/model3",
+          "name": "Tesla Portugal, Model 3",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 192000},
+      "charging": {"source": "site", "dcKw": 250},
+      "drive": {"source": "site", "accel0to100S": 4.0, "layout": "integral", "motors": 2},
+      "range": {"source": "site", "wltpKm": 660, "wltpWhKm": 143},
+      "body": {"source": "site", "lengthMm": 4720, "widthMirrorsMm": 2089, "heightMm": 1440, "clearanceMm": 137, "seats": 5},
+      "mass": {"source": "site", "tareKg": 1824}
+    },
+    {
+      "id": "performance-2026",
+      "name": "Model 3 Performance",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.tesla.com/pt_pt/model3",
+          "name": "Tesla Portugal, Model 3",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "warrantyYears": 8, "warrantyKm": 192000},
+      "charging": {"source": "site", "dcKw": 250},
+      "drive": {"source": "site", "layout": "integral", "motors": 2},
+      "range": {"source": "site", "wltpKm": 600, "wltpWhKm": 158},
+      "body": {"source": "site", "lengthMm": 4720, "widthMirrorsMm": 2089, "heightMm": 1431, "clearanceMm": 128, "seats": 5},
+      "mass": {"source": "site", "tareKg": 1851},
+      "equipment": {"source": "site", "heatedSeats": "serie"}
+    }
+  ]
+}

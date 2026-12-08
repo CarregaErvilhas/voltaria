@@ -6,6 +6,7 @@
       "fields": {
         "grossKwh": {"type": "number", "unit": "kWh", "min": 0.2, "max": 1000, "pt": "Capacidade total", "en": "Gross capacity"},
         "usableKwh": {"type": "number", "unit": "kWh", "min": 0.2, "max": 1000, "pt": "Capacidade útil", "en": "Usable capacity"},
+        "statedKwh": {"type": "number", "unit": "kWh", "min": 0.2, "max": 1000, "pt": "Capacidade indicada, sem dizer se é total ou útil", "en": "Stated capacity, gross or usable not specified"},
         "chemistry": {"type": "enum", "values": ["LFP", "LMFP", "NMC", "NCA", "NMCA", "LMO", "Na-ion"], "pt": "Química", "en": "Chemistry"},
         "nominalV": {"type": "number", "unit": "V", "min": 24, "max": 1500, "pt": "Tensão nominal", "en": "Nominal voltage"},
         "cellMaker": {"type": "text", "pt": "Fabricante das células", "en": "Cell maker"},
@@ -24,6 +25,7 @@
         "acPhases": {"type": "enum", "values": [1, 2, 3], "pt": "Fases em AC", "en": "AC phases"},
         "dcKw": {"type": "number", "unit": "kW", "min": 5, "max": 4000, "pt": "Potência máxima em DC", "en": "Max DC power"},
         "dcMinutes10to80": {"type": "number", "unit": "min", "min": 3, "max": 300, "pt": "10 a 80 % em DC", "en": "10 to 80% on DC"},
+        "dcMinutes20to80": {"type": "number", "unit": "min", "min": 3, "max": 300, "pt": "20 a 80 % em DC", "en": "20 to 80% on DC"},
         "dcCurve": {"type": "curve", "pt": "Curva de carga em DC", "en": "DC charging curve"},
         "preconditioning": {"type": "bool", "pt": "Preparação da bateria antes de carregar", "en": "Battery preconditioning"},
         "plugAndCharge": {"type": "bool", "pt": "Plug & Charge (ISO 15118)", "en": "Plug & Charge (ISO 15118)"},
@@ -70,6 +72,7 @@
     "mass": {
       "pt": "Massas e reboque", "en": "Mass and towing",
       "fields": {
+        "tareKg": {"type": "number", "unit": "kg", "min": 5, "max": 40000, "pt": "Tara", "en": "Tare"},
         "kerbKg": {"type": "number", "unit": "kg", "min": 5, "max": 40000, "pt": "Massa em ordem de marcha", "en": "Mass in running order"},
         "grossKg": {"type": "number", "unit": "kg", "min": 50, "max": 60000, "pt": "Massa máxima", "en": "Gross mass"},
         "towBrakedKg": {"type": "number", "unit": "kg", "min": 0, "max": 50000, "pt": "Reboque com travão", "en": "Braked towing"},

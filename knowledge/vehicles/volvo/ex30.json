@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "brand": "Volvo",
+  "model": "EX30",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "p5-2026",
+      "name": "P5 Elétrico",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.volvocars.com/pt/cars/ex30-electric/specifications/",
+          "name": "Volvo Cars Portugal, especificações do EX30",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 51},
+      "charging": {"source": "site", "acPhases": 3, "dcMinutes10to80": 26},
+      "drive": {"source": "site", "powerKw": 200, "torqueNm": 343, "layout": "traseira", "topSpeedKmh": 180, "accel0to100S": 5.7},
+      "range": {"source": "site", "wltpKm": 337, "wltpCityKm": 441, "wltpWhKm": 172},
+      "body": {"source": "site", "lengthMm": 4233, "widthMm": 1838, "widthMirrorsMm": 2032, "heightMm": 1550, "wheelbaseMm": 2650, "seats": 5, "frunkL": 7},
+      "mass": {"source": "site", "tareKg": 1840, "grossKg": 2210, "towBrakedKg": 1400, "roofKg": 75}
+    },
+    {
+      "id": "p5-long-range-2026",
+      "name": "P5 Long Range Elétrico",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.volvocars.com/pt/cars/ex30-electric/specifications/",
+          "name": "Volvo Cars Portugal, especificações do EX30",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 69},
+      "charging": {"source": "site", "acPhases": 3, "dcMinutes10to80": 27},
+      "drive": {"source": "site", "powerKw": 200, "torqueNm": 343, "layout": "traseira", "topSpeedKmh": 180, "accel0to100S": 5.3},
+      "range": {"source": "site", "wltpKm": 475, "wltpCityKm": 635, "wltpWhKm": 170},
+      "body": {"source": "site", "lengthMm": 4233, "widthMm": 1838, "widthMirrorsMm": 2032, "heightMm": 1550, "wheelbaseMm": 2650, "seats": 5, "frunkL": 7},
+      "mass": {"source": "site", "tareKg": 1850, "grossKg": 2240, "towBrakedKg": 1600, "roofKg": 75}
+    },
+    {
+      "id": "p8-awd-2026",
+      "name": "P8 AWD Elétrico",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "site": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.volvocars.com/pt/cars/ex30-electric/specifications/",
+          "name": "Volvo Cars Portugal, especificações do EX30",
+          "checkedAt": "2026-12-08"
+        }
+      },
+      "battery": {"source": "site", "statedKwh": 69},
+      "charging": {"source": "site", "acPhases": 3, "dcMinutes10to80": 27},
+      "drive": {"source": "site", "powerKw": 315, "torqueNm": 543, "layout": "integral", "topSpeedKmh": 180, "accel0to100S": 3.6},
+      "range": {"source": "site", "wltpKm": 450, "wltpCityKm": 590, "wltpWhKm": 175},
+      "body": {"source": "site", "lengthMm": 4233, "widthMm": 1838, "widthMirrorsMm": 2032, "heightMm": 1550, "wheelbaseMm": 2650, "seats": 5, "frunkL": 7},
+      "mass": {"source": "site", "tareKg": 1960, "grossKg": 2335, "towBrakedKg": 1600, "roofKg": 75}
+    }
+  ]
+}

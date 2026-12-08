@@ -157,6 +157,8 @@ def version_problems(v, groups, today):
         if is_number(g.get(a)) and is_number(g.get(b)) and g[a] > g[b]:
             out.append(f"{group}: {a} is greater than {b}")
     less("battery", "usableKwh", "grossKwh")
+    less("mass", "tareKg", "kerbKg")
+    less("mass", "tareKg", "grossKg")
     less("mass", "kerbKg", "grossKg")
     less("body", "bootL", "bootMaxL")
     return out
