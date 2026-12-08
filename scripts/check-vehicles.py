@@ -17,6 +17,7 @@ Usage: scripts/check-vehicles.py [FILE...]   (run from the repo root; stdlib onl
 """
 import datetime as dt
 import json
+import math
 import re
 import sys
 import urllib.parse
@@ -36,7 +37,7 @@ VERSION_KEYS = {"id", "name", "years", "market", "sources"}
 
 
 def is_number(v):
-    return isinstance(v, (int, float)) and not isinstance(v, bool)
+    return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v)
 
 
 def value_problem(spec, v):

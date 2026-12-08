@@ -4,7 +4,7 @@
 
 ## Confirma
 
-- [ ] Escrevi por palavras minhas. Não copiei texto, tabelas nem dados de uma fonte que não permita reutilização (ev-database, evkx, sites de marcas, normas pagas).
+- [ ] Escrevi por palavras minhas. Não copiei texto, fotografias nem tabelas inteiras de sites de marcas ou de normas pagas (um valor isolado do site da marca pode entrar, com a fonte), nem dados do ev-database ou do evkx.
 - [ ] Cada regra ou valor novo tem a fonte, e li-a agora.
 - [ ] O que é experiência prática está marcado `[prática, ...]`.
 - [ ] Não há marcas recomendadas, preços nem ligações de afiliado.

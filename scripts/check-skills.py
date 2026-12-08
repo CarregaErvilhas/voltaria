@@ -49,6 +49,8 @@ def layout_problems():
         if area.name not in known:
             problems.append(f"{area}: not an area in areas.json (a skill lives in skills/<area>/<name>/)")
     for a in sorted(known):
+        if not NAME_RE.fullmatch(a):
+            problems.append(f"areas.json: id {a!r} must be lowercase letters, digits and hyphens")
         if not Path("skills", a, "README.md").is_file():
             problems.append(f"skills/{a}/README.md: missing (what the area covers)")
     for f in sorted(Path("skills").rglob("SKILL.md")):
@@ -71,8 +73,8 @@ def image_problems(text):
     problems = []
     if re.search(r"!\[[^\]]*\]\(", text):
         problems.append("embedded image: link it in '## Imagens' instead")
-    m = re.search(r"^## Imagens\n(.*?)(?=^## |\Z)", text, re.M | re.S)
-    for line in m.group(1).splitlines() if m else []:
+    sections = re.findall(r"^##[ \t]+Imagens[ \t]*\n(.*?)(?=^##[ \t]|\Z)", text, re.M | re.S)
+    for line in "\n".join(sections).splitlines():
         if line.strip() and not IMAGE_RE.fullmatch(line.strip()):
             problems.append(f"'## Imagens' line must be '- [description](https://...). Author, licence.': {line[:100]}")
     return problems
