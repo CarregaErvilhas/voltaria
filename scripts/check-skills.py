@@ -73,7 +73,7 @@ def image_problems(text):
         problems.append("embedded image: link it in '## Imagens' instead")
     m = re.search(r"^## Imagens\n(.*?)(?=^## |\Z)", text, re.M | re.S)
     for line in m.group(1).splitlines() if m else []:
-        if line.startswith("- ") and not IMAGE_RE.fullmatch(line.strip()):
+        if line.strip() and not IMAGE_RE.fullmatch(line.strip()):
             problems.append(f"'## Imagens' line must be '- [description](https://...). Author, licence.': {line[:100]}")
     return problems
 

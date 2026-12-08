@@ -74,7 +74,7 @@ def source_problems(s, today):
     out = []
     try:
         u = urllib.parse.urlsplit(str(s.get("url") or ""))
-        host = (u.hostname or "").lower()
+        host = (u.hostname or "").lower().rstrip(".")
     except ValueError:
         u, host = None, ""
     if not u or u.scheme != "https" or not host:
@@ -199,7 +199,7 @@ def main():
     if len(sys.argv) > 1:
         files = [Path(a) for a in sys.argv[1:]]
     else:
-        files = sorted(p for p in ROOT.rglob("*") if p.is_file() and p.parent != ROOT)
+        files = sorted(p for p in ROOT.rglob("*") if p.is_file() and p not in (ROOT / "fields.json", ROOT / "README.md"))
         for p in files:
             parts = p.relative_to(ROOT).with_suffix("").parts
             if p.suffix != ".json" or len(parts) != 2 or not all(NAME_RE.match(x) for x in parts):
