@@ -1,1 +1,6 @@
 * @FernandoMiguel
+
+# One line per area once it has its own reviewer. The last match wins, so keep @FernandoMiguel in it.
+# The reviewer needs write access to the repo, or GitHub ignores the line.
+# /skills/solar/ @FernandoMiguel @someone
+# /knowledge/vehicles/ @FernandoMiguel @someone

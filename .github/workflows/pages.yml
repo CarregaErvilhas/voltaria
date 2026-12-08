@@ -13,6 +13,7 @@ on:
       - "brand"
       - ".gitmodules"
       - "skills/**"
+      - "areas.json"
       - "knowledge/**"
       - "glossario.md"
       - "scripts/build-site.py"

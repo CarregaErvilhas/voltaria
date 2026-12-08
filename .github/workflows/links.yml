@@ -1,4 +1,4 @@
-# Weekly check of external source links in every skills/*/SKILL.md (best effort; warns or fails on broken links).
+# Weekly check of external source links in every skills/<area>/<name>/SKILL.md (best effort; warns or fails on broken links).
 name: Source links
 on:
   workflow_dispatch:

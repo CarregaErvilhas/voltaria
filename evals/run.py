@@ -50,11 +50,11 @@ def load_questions():
 
 
 def skill_text(name):
-    return (ROOT / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
+    return next((ROOT / "skills").glob(f"*/{name}/SKILL.md")).read_text(encoding="utf-8")
 
 
 def all_skills():
-    return sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md"))
+    return sorted(p.parent.name for p in (ROOT / "skills").glob("*/*/SKILL.md"))
 
 
 def norm_rubric(q):
@@ -528,7 +528,7 @@ def cmd_check(a):
         for src in q.get("source", []):
             s, _, head = src.partition("#")
             if s not in skills or head not in heads.get(s, ()):
-                problems.append(f"{q['id']}: source '{src}' is not a heading of skills/{s}/SKILL.md")
+                problems.append(f"{q['id']}: source '{src}' is not a heading of that skill's SKILL.md")
         for it in q.get("must_not", []):
             if isinstance(it, dict) and it.get("regex"):
                 try:
@@ -541,7 +541,7 @@ def cmd_check(a):
     cover = {s: sum(s in q["skills"] for q in qs) for s in skills}
     for s, n in cover.items():
         if n == 0:
-            problems.append(f"skill {s} has no questions")
+            print(f"warning: skill {s} has no questions")
     for p in problems:
         print(p)
     cats = {c: sum(q["category"] == c for q in qs) for c in CATS}

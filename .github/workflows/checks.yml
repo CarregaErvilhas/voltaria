@@ -15,7 +15,10 @@ jobs:
           submodules: true
       - run: scripts/check-skills.py
       - run: scripts/check-knowledge.py
+      # The template people copy must stay valid too.
+      - run: scripts/check-vehicles.py && scripts/check-vehicles.py docs/modelos/veiculo.json
       - run: scripts/check-sources.sh
+      - run: python3 evals/run.py check
       - run: scripts/build-site.py --check
       # The shared files in the built site are the ones in the pinned brand/ submodule.
       - run: |

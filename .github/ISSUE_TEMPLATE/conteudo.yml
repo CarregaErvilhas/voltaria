@@ -1,0 +1,47 @@
+name: Conteúdo novo ou correção
+description: Sabes algo que falta no Voltaria, ou encontraste um erro. Não precisas de usar git.
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Carregamento
+        - Veículos
+        - Solar
+        - Armazenamento
+        - Energia
+        - Edifícios
+        - Apoios e empresas
+        - Não sei
+    validations:
+      required: true
+  - type: textarea
+    id: conteudo
+    attributes:
+      label: O que falta ou está errado
+      description: Escreve como explicarias a alguém. Se for um erro, diz o que está lá e o que devia estar.
+    validations:
+      required: true
+  - type: textarea
+    id: fontes
+    attributes:
+      label: De onde vem
+      description: Ligações para a lei, a norma ou o documento oficial. Se é da tua experiência, diz isso e em que trabalho.
+    validations:
+      required: true
+  - type: input
+    id: interesse
+    attributes:
+      label: Interesse comercial no tema
+      description: Vendes, instalas ou representas uma marca? Podes contribuir na mesma, só queremos saber.
+      placeholder: Nenhum
+    validations:
+      required: true
+  - type: checkboxes
+    id: licenca
+    attributes:
+      label: Licença
+      options:
+        - label: O texto é meu, ou posso partilhá-lo, e aceito que seja publicado sob CC-BY-4.0.
+          required: true
