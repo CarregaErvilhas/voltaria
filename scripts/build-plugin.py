@@ -7,7 +7,8 @@ a reviewer. So the plugin is only what Claude reads:
 
 - .claude-plugin/plugin.json: plugin/plugin.json with `version` set;
 - .claude-plugin/icon.png: the Voltaria icon (the directory takes it only on the first submission);
-- skills/, knowledge/, glossario.md (the skills point to it), LICENSE;
+- skills/<name>/, without the area folders of the repo: Claude finds a plugin's skills one level down;
+- knowledge/*.json, glossario.md (the skills point to it), LICENSE;
 - README.md: plugin/README.md, which says what the plugin sends where (the security scan reads it).
 
 Fails if the result holds anything the directory would hold for review: a file type other than
@@ -16,6 +17,7 @@ text, PNG, JSON or Markdown, or a non-image file over 256 KiB.
 Usage: scripts/build-plugin.py VERSION OUT_DIR   (run from the repo root; stdlib only)
        VERSION is MAJOR.MINOR.PATCH, the release tag without the "v".
 """
+import importlib.util
 import json
 import os
 import re
@@ -24,6 +26,14 @@ import sys
 
 MAX_TEXT = 256 * 1024
 TEXT = (".md", ".json")
+
+
+def skill_files():
+    """skill_files() from check-skills.py (one source for where the skills are)."""
+    spec = importlib.util.spec_from_file_location("check_skills", os.path.join("scripts", "check-skills.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.skill_files()
 
 
 def main():
@@ -41,8 +51,13 @@ def main():
         f.write(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     shutil.copyfile("site/static/icon-512.png", os.path.join(out, ".claude-plugin", "icon.png"))
 
-    for d in ("skills", "knowledge"):
-        shutil.copytree(d, os.path.join(out, d))
+    for name, path in skill_files().items():
+        shutil.copytree(path.parent, os.path.join(out, "skills", name))
+    # Only the facts the skills point to. knowledge/vehicles/ stays out until a skill reads it.
+    os.makedirs(os.path.join(out, "knowledge"))
+    for name in sorted(os.listdir("knowledge")):
+        if name.endswith(".json"):
+            shutil.copyfile(os.path.join("knowledge", name), os.path.join(out, "knowledge", name))
     for src, dst in (("glossario.md", "glossario.md"), ("LICENSE", "LICENSE"), ("plugin/README.md", "README.md")):
         shutil.copyfile(src, os.path.join(out, dst))
 

@@ -4,19 +4,21 @@ O que está decidido e porquê. O trabalho em aberto está em [plano.md](plano.m
 
 ## Contexto
 
-O Voltaria é um conjunto de **Agent Skills** com conhecimento **atual e fiável** sobre mobilidade elétrica em Portugal. É a fonte única de conteúdo para dois consumidores, ambos agentes:
+O Voltaria é um conjunto de **Agent Skills** com conhecimento **atual e fiável** sobre mobilidade elétrica e energia em Portugal: carregamento, veículos, solar, armazenamento, energia, edifícios e apoios. É a fonte única de conteúdo para dois consumidores, ambos agentes:
 
 - o **MCP do ohmigo**, que serve as skills e os factos aos assistentes (ChatGPT, Claude, ...);
 - um **agente construtor** do ocarroeletrico.com, que reconstrói o site a cada release do Voltaria.
 
-As skills são sempre escritas para agentes, nunca como páginas para humanos. Cada consumidor decide como apresentar e em que idioma.
+As skills são sempre escritas para agentes, nunca como páginas para humanos. Cada consumidor decide o que usa, como o apresenta e em que idioma.
 
 ## Decisões
 
 ### Repo
 
 - Repo próprio, **`CarregaErvilhas/voltaria`**, com licença, pipelines, contributors e releases próprios. O Voltaria não sabe quem o consome.
-- **Semver**: atualizar factos é patch, uma skill nova é minor, e mudar o nome de uma skill ou o formato dos factos é major (os nomes das skills são os `topic` de `ev_rules_portugal` no ohmigo).
+- **Semver**: atualizar factos ou especificações é patch, uma skill ou área nova é minor, e mudar o nome de uma skill, o formato dos factos ou a estrutura das pastas é major (os nomes das skills são os `topic` de `ev_rules_portugal` no ohmigo).
+- **Pastas por área** (`skills/<área>/<nome>/`), para cada perito ter a sua, com revisor e fronteiras próprios. O que se publica não tem áreas: o zip, o plugin e o `topic` do ohmigo usam só o nome, que é único. Assim qualquer assistente recebe o mesmo formato, e mudar uma skill de área não parte ninguém.
+- **Quem escolhe o que publica é cada site**, com uma lista no seu repo. O Voltaria não marca skills por site nem por público: uma skill nova nunca parte um site, e um site novo não obriga a mexer aqui.
 - Uma GitHub Action gera em cada release um **zip por skill**, para carregamento manual no Claude.ai / ChatGPT.
 
 ### Licença
@@ -25,16 +27,19 @@ As skills são sempre escritas para agentes, nunca como páginas para humanos. C
 - **Código** (scripts, testes, Actions): **MIT**.
 - **Contributos: DCO, sem CLA** (`git commit -s`). Os contributos entram sob a mesma licença com que o conteúdo sai, e as duas licenças são irrevogáveis: o projeto nunca depende dos direitos de quem contribui. A única coisa que se perde é poder tirar a exigência de crédito (passar a CC0), e isso não se quer.
 - Atribuição sugerida: "Conteúdo do Voltaria (https://github.com/CarregaErvilhas/voltaria), CC-BY-4.0". O ohmigo e o site têm de a mostrar junto do conteúdo servido.
+- **Especificações de veículos:** a mesma CC-BY-4.0. Uma licença que obrigasse a partilhar nos mesmos termos (ODbL, CC BY-SA) fecharia a porta ao site e ao ohmigo. Por isso também não entram dados com essas licenças.
 - **Nome e imagem:** ficam fora das licenças, como no ohmigo. O nome Voltaria, a mascote, o ícone e as imagens feitas com eles não estão licenciados; um fork precisa de nome e imagem próprios. Usar o nome no crédito é o que a atribuição pede.
 
 ### Conteúdo
 
-- **Uma skill por tema**, `skills/<nome>/SKILL.md` (formato Agent Skills; `name` igual ao nome da pasta; minúsculas, números e hífens).
+- **Uma skill por tema**, `skills/<área>/<nome>/SKILL.md` (formato Agent Skills; `name` igual ao nome da pasta; minúsculas, números e hífens).
 - **`incentivos`** cita sempre a fonte e a data e encaminha para a página oficial.
 - **`regime-2010`**: o regime revogado (DL 39/2010, na redação do DL 90/2014), como funcionava o modelo CEME/OPC/EGME, o período transitório até 31-12-2027 e o que mudou com o DL 93/2025. Serve para referências ao modelo anterior e a factos anteriores a 19-08-2025.
 - **Tudo em pt-PT**, incluindo o SKILL.md, com os termos que o público usa, mesmo quando são em inglês (eMSP, kilowatt em vez de quilowatt). Os agentes traduzem para o idioma do utilizador.
 - **`glossario.md`** na raiz: o termo a usar, os sinónimos a evitar e uma definição curta. Um teste falha quando uma skill usa um sinónimo proibido.
 - Os SKILL.md contêm só como fazer, sem preços nem contagens.
+- **Fotografias: só ligações**, com descrição, autor e licença. Há assistentes que só leem texto, e o diretório de plugins do Claude retém para revisão o que não é texto.
+- **Sem reviews nem opiniões sobre modelos.** O que é experiência de quem trabalha no setor entra com a marca `[prática, ...]`.
 
 ### Factos
 
@@ -44,7 +49,7 @@ As skills são sempre escritas para agentes, nunca como páginas para humanos. C
 - **Apoios anunciados:** um apoio anunciado pelo Governo e ainda sem aviso entra com `status: "anunciado"`, só com o que está no anúncio oficial, sem `validFrom` no passado. Não conta como em vigor. Quando sair o aviso, a entrada é substituída por uma normal. Valores ditos em declarações e publicados na imprensa ficam fora dos factos; a skill pode dizer que existem, marcados [imprensa], mas nunca como regra.
 - **Benefícios municipais:** entradas `kind: "municipal"` em `incentives.json`, com `municipality`, `benefit` (`isenção` ou `desconto`) e `official{url,name}`, a ligação da câmara. A fonte (`source`) é a lista de estacionamento da UVE, a única exceção à regra das fontes oficiais: nenhuma fonte oficial junta os municípios.
 - Índices de terceiros (por exemplo a lista de legislação da UVE) servem para encontrar diplomas, nunca como fonte: cada facto aponta para o texto oficial. A lista da UVE vai até 2020 e boa parte foi revogada pelo DL 93/2025.
-- **Factos de carros (`car`) ficam fora da v1**: não há fonte com licença aberta e o modelo já pesquisa bem na web.
+- **Especificações de veículos:** em `knowledge/vehicles/`, construídas a partir das fichas dos fabricantes e de contributos, com fonte, data e mercado em cada valor. As bases de terceiros mais completas não permitem reutilização ([fontes/bases-de-veiculos.md](fontes/bases-de-veiculos.md)), e nenhuma diz o que se vende em Portugal. Ficam neste repo enquanto forem poucas; a pasta não depende do resto, para poder sair para um repo próprio.
 
 ### Fontes de terceiros (FAQ da UVE, da MOBI.E, outros guias)
 

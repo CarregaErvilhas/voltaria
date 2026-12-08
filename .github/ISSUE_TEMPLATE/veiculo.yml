@@ -1,0 +1,37 @@
+name: Especificações de um veículo
+description: Um modelo que falta, ou um valor errado.
+body:
+  - type: input
+    id: modelo
+    attributes:
+      label: Marca, modelo, versão e ano
+    validations:
+      required: true
+  - type: input
+    id: mercado
+    attributes:
+      label: País onde esta versão é vendida
+      placeholder: Portugal
+    validations:
+      required: true
+  - type: textarea
+    id: valores
+    attributes:
+      label: Valores
+      description: Só o que leste numa fonte. Por exemplo, potência, bateria útil, dimensões, equipamento de série.
+    validations:
+      required: true
+  - type: textarea
+    id: fontes
+    attributes:
+      label: Fontes
+      description: A ficha técnica ou o site da marca, de preferência o português. O ev-database e o evkx não servem, porque não permitem reutilização.
+    validations:
+      required: true
+  - type: checkboxes
+    id: licenca
+    attributes:
+      label: Licença
+      options:
+        - label: Li os valores nas fontes indicadas e aceito que sejam publicados sob CC-BY-4.0.
+          required: true

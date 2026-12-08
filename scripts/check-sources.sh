@@ -1,26 +1,28 @@
 #!/bin/sh
-# Fails if a skill has no sources, or has sources but no legislation and no standard.
+# Fails if a skill has no sources, no legislation, or no standard where its area needs one.
 # Usage:
 #   scripts/check-sources.sh              structural check (fast, offline)
 #   scripts/check-sources.sh --check-links  also requests every https link (best effort)
 #
-# Every skills/*/SKILL.md must have a "## Fontes" section with:
+# Every skills/<area>/<name>/SKILL.md must have a "## Fontes" section with:
 #   - at least one https link,
 #   - at least one link to Portuguese or EU legislation,
-#   - at least one link to a standards body (ISO, IEC, UNECE, OCA, EVRoaming, DATEX II).
+#   - at least one link to a standards body (ISO, IEC, CEN-CENELEC, IPQ, UNECE, OCA, EVRoaming, DATEX II),
+#     in the areas with "standards": true in areas.json.
 set -eu
 
 check_links=0
 [ "${1:-}" = "--check-links" ] && check_links=1
 
 legislation='data\.dre\.pt|diariodarepublica\.pt|eur-lex\.europa\.eu'
-standards='iso\.org|webstore\.iec\.ch|unece\.org|openchargealliance\.org|evroaming\.org|datex2\.eu|genorma\.com'
+standards='iso\.org|webstore\.iec\.ch|unece\.org|openchargealliance\.org|evroaming\.org|datex2\.eu|genorma\.com|cencenelec\.eu|ipq\.pt'
+needs_standard=$(python3 -c 'import json; print(" ".join(a["id"] for a in json.load(open("areas.json", encoding="utf-8"))["areas"] if a["standards"]))')
 
 bad=0
 tmp=$(mktemp)
 trap 'rm -f "$tmp"' EXIT
 
-for f in skills/*/SKILL.md; do
+for f in skills/*/*/SKILL.md; do
   # Only the text after the last "## Fontes" heading counts.
   if ! grep -q '^## Fontes' "$f"; then
     echo "$f: missing '## Fontes' section"
@@ -37,10 +39,14 @@ for f in skills/*/SKILL.md; do
     echo "$f: '## Fontes' has no link to legislation (DRE, Diário da República or EUR-Lex)"
     bad=1
   fi
-  if ! grep -Eq "$standards" "$tmp"; then
-    echo "$f: '## Fontes' has no link to a standard (ISO, IEC, UNECE, OCA, EVRoaming, DATEX II)"
-    bad=1
-  fi
+  area=$(basename "$(dirname "$(dirname "$f")")")
+  case " $needs_standard " in
+    *" $area "*)
+      if ! grep -Eq "$standards" "$tmp"; then
+        echo "$f: '## Fontes' has no link to a standard (ISO, IEC, CEN-CENELEC, IPQ, UNECE, OCA, EVRoaming, DATEX II)"
+        bad=1
+      fi ;;
+  esac
   # ELI type codes on data.dre.pt are short (dec-lei, port, lei); the long names
   # redirect to diariodarepublica.pt/dr/error with a 200, so a link check misses them.
   if grep -Eq 'data\.dre\.pt/eli/(decreto-lei|portaria|regulamento|despacho)/' "$f"; then
@@ -51,7 +57,7 @@ for f in skills/*/SKILL.md; do
 done
 
 if [ "$check_links" = 1 ]; then
-  for f in skills/*/SKILL.md; do
+  for f in skills/*/*/SKILL.md; do
     sed -n '/^## Fontes/,$p' "$f" | grep -Eo 'https://[^ )>,"]+' | sed 's/[.;,`]$//' | sort -u > "$tmp"
     while read -r url; do
       res=$(curl -s -o /dev/null -w '%{http_code} %{url_effective}' -L --max-time 30 -A 'Mozilla/5.0' "$url" || true)
@@ -81,7 +87,7 @@ if [ "$check_links" = 1 ]; then
 fi
 
 if [ "$bad" = 0 ]; then
-  echo "Fontes: every skill has sources, legislation and standards links"
+  echo "Fontes: every skill has sources, legislation and, where its area needs them, standards links"
 else
   exit 1
 fi

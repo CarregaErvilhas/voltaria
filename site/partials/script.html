@@ -340,7 +340,8 @@
           var dlgCopy = document.getElementById('dlgCopy');
           if (dlgCopy) dlgCopy.setAttribute('data-copy', 'ev_rules_portugal {"topic":"' + item.name + '"}');
           var dlgGh = document.getElementById('dlgGithub');
-          if (dlgGh) dlgGh.href = 'https://github.com/CarregaErvilhas/voltaria/blob/main/skills/' + encodeURIComponent(item.name) + '/SKILL.md';
+          // The path includes the area, so take the link from the card instead of building it from the name.
+          if (dlgGh) dlgGh.href = btn.closest('.skill-actions').querySelector('a').href;
           var dlgZip = document.getElementById('dlgZip');
           if (dlgZip) dlgZip.href = 'https://github.com/CarregaErvilhas/voltaria/releases/latest/download/' + encodeURIComponent(item.name) + '.zip';
           dlg.showModal();

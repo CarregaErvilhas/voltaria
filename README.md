@@ -1,15 +1,16 @@
 # Voltaria
 
-Agent Skills com conhecimento atual e fiável sobre mobilidade elétrica em Portugal, escritas para agentes (assistentes de IA), em pt-PT.
+Agent Skills com conhecimento atual e fiável sobre mobilidade elétrica e energia em Portugal, escritas para agentes (assistentes de IA), em pt-PT.
 
-- `skills/<nome>/SKILL.md`: uma skill por tema.
+- `skills/<área>/<nome>/SKILL.md`: uma skill por tema, arrumada por área. As áreas estão em `areas.json`.
 - `knowledge/`: factos com fonte e data de verificação.
+- `knowledge/vehicles/`: as especificações de cada modelo de veículo elétrico.
 - `glossario.md`: os termos a usar.
 - `site/`: o site para pessoas, [voltaria.ocarroeletrico.com](https://voltaria.ocarroeletrico.com), que explica o que é o Voltaria e como o usar através do [ohmigo](https://ohmigo.ocarroeletrico.com).
 
 ## Plugin para o Claude
 
-O Voltaria é também um plugin do Claude (chat, Cowork e Claude Code): as skills, os factos e o [ohmigo](https://ohmigo.ocarroeletrico.com), o servidor MCP com os preços de carregamento em Portugal. O plugin vive no branch `plugin`, que o `release.yml` gera em cada tag `vX.Y.Z` com `scripts/build-plugin.py`, só com o que o Claude lê. O manifesto e o README do plugin estão em `plugin/`. Não se edita o branch à mão.
+O Voltaria é também um plugin do Claude (chat, Cowork e Claude Code): as skills, os factos e o [ohmigo](https://ohmigo.ocarroeletrico.com), o servidor MCP com os preços de carregamento em Portugal. O plugin vive no branch `plugin`, que o `release.yml` gera em cada tag `vX.Y.Z` com `scripts/build-plugin.py`, só com o que o Claude lê e sem as pastas das áreas. O manifesto e o README do plugin estão em `plugin/`. Não se edita o branch à mão.
 
 ## Licença
 

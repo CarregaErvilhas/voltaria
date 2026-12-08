@@ -65,29 +65,11 @@ HERE = "voltaria"  # this site, in brand/group.json
 TAGS_RE = re.compile(r"<code>.*?</code>|<[^>]+>", re.S)
 LOCAL_RE = re.compile(r'(?:href|src)="((?:\.\.?/|/(?!/))[^"#?]*)"')
 LASTMOD_PATHS = {
-    "index": ("site/index.html", "site/strings.json", "site/partials", "skills", "knowledge", "glossario.md", "scripts/build-site.py"),
+    "index": ("site/index.html", "site/strings.json", "site/partials", "skills", "areas.json", "knowledge", "glossario.md", "scripts/build-site.py"),
     "glossary": ("site/glossario.html", "site/strings.json", "site/partials", "glossario.md", "scripts/build-site.py"),
     "privacy": ("site/privacy.html", "site/strings.json", "site/partials", "scripts/build-site.py"),
     "group": ("site/grupo.html", "site/strings.json", "site/partials", "brand", "scripts/build-site.py"),
 }
-
-CATEGORY_OVERRIDES = {
-    "carregar-em-casa": "condutor",
-    "carregamento-publico": "condutor",
-    "baterias": "condutor",
-    "autonomia": "condutor",
-    "instalacao-eletrica": "condutor",
-    "incentivos": "frotas",
-    "empresas-e-frotas": "frotas",
-    "sub-cpe": "rede",
-    "tarifas-de-acesso": "rede",
-    "tecnologia-de-carregamento": "rede",
-    "garantias-de-origem": "rede",
-    "afir": "lei",
-    "afir-nap": "lei",
-    "regime-2010": "lei",
-}
-CATEGORY_ORDER = ("condutor", "frotas", "rede", "lei", "outros")
 
 BADGE_PATTERNS = (
     (re.compile(r"Regulamento\s*\(UE\)\s*2023/1804|\bAFIR\b", re.I), "AFIR 2023/1804"),
@@ -110,23 +92,6 @@ def load_check_skills():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
-
-
-def classify_skill(name, desc, explicit_cat=""):
-    if explicit_cat in CATEGORY_ORDER:
-        return explicit_cat
-    if name in CATEGORY_OVERRIDES:
-        return CATEGORY_OVERRIDES[name]
-    text = f"{name} {desc}".lower()
-    if any(k in text for k in ("incentiv", "apoio", "empresa", "frota", "fiscal", "iva", "irc", "iuc")):
-        return "frotas"
-    if any(k in text for k in ("afir", "nap", "regime", "lei", "portaria", "decreto")):
-        return "lei"
-    if any(k in text for k in ("tarifa", "sub-cpe", "rede", "garantia", "ocpp", "ocpi", "roaming")):
-        return "rede"
-    if any(k in text for k in ("casa", "condomínio", "bateria", "autonomia", "público", "instalação", "tomada", "wallbox")):
-        return "condutor"
-    return "outros"
 
 
 def extract_badges(sources, desc):
@@ -178,10 +143,9 @@ def parse_sources(text):
 
 
 def skill_catalog(check):
-    """Rich metadata for every skill in skills/*/SKILL.md, sorted by folder name."""
+    """Rich metadata for every skill in skills/<area>/<name>/SKILL.md, sorted by name."""
     out = []
-    for f in sorted(Path("skills").glob("*/SKILL.md")):
-        name = f.parent.name
+    for name, f in check.skill_files().items():
         if not NAME_RE.match(name):
             continue
         text = f.read_text(encoding="utf-8")
@@ -190,10 +154,9 @@ def skill_catalog(check):
         desc = fields.get("description", "")
         m_h1 = re.search(r"^#\s+(.+)$", text, re.M)
         title = m_h1.group(1).strip() if m_h1 else name
-        sections = [h.strip() for h in re.findall(r"^##\s+(.+)$", text, re.M) if h.strip() not in ("Regras", "Fontes")]
+        sections = [h.strip() for h in re.findall(r"^##\s+(.+)$", text, re.M) if h.strip() not in ("Regras", "Imagens", "Fontes")]
         sources = parse_sources(text)
         badges = extract_badges(sources, desc)
-        category = classify_skill(name, desc, fields.get("category", ""))
         out.append({
             "name": name,
             "title": title,
@@ -201,8 +164,9 @@ def skill_catalog(check):
             "sections": sections,
             "sources": sources,
             "badges": badges,
-            "category": category,
-            "githubUrl": f"{REPO_URL}/blob/main/skills/{name}/SKILL.md",
+            "area": f.parent.parent.name,
+            "path": f.as_posix(),
+            "githubUrl": f"{REPO_URL}/blob/main/{f.as_posix()}",
             "releaseZipUrl": f"{REPO_URL}/releases/latest/download/{name}.zip",
         })
     return out
@@ -278,29 +242,20 @@ def mates_html(group):
     return "\n".join(items)
 
 
-def catalog_chips_html(catalog, lang_strings, used):
+def catalog_chips_html(catalog, areas, lang, lang_strings, used):
+    """One filter per area that already has skills, in the order and with the names of areas.json."""
     counts = {}
     for s in catalog:
-        counts[s["category"]] = counts.get(s["category"], 0) + 1
+        counts[s["area"]] = counts.get(s["area"], 0) + 1
     used.add("cat.all")
-    # An empty category gets no chip, but its label must not count as unused and fail the build.
-    used.update(f"cat.{c}" for c in CATEGORY_ORDER if f"cat.{c}" in lang_strings)
     chips = [
         f'          <button type="button" class="cat-chip" data-cat="all" aria-pressed="true">{html.escape(lang_strings["cat.all"])} ({len(catalog)})</button>'
     ]
-    for cat in CATEGORY_ORDER:
-        n = counts.get(cat, 0)
-        if not n:
-            continue
-        key = f"cat.{cat}"
-        if key in lang_strings:
-            used.add(key)
-            label = lang_strings[key]
-        else:
-            label = cat.capitalize()
-        chips.append(
-            f'          <button type="button" class="cat-chip" data-cat="{cat}" aria-pressed="false">{html.escape(label)} ({n})</button>'
-        )
+    for a in areas:
+        if counts.get(a["id"]):
+            chips.append(
+                f'          <button type="button" class="cat-chip" data-cat="{a["id"]}" aria-pressed="false">{html.escape(a[lang])} ({counts[a["id"]]})</button>'
+            )
     return "\n".join(chips)
 
 
@@ -317,7 +272,7 @@ def catalog_cards_html(catalog, lang, lang_strings, used):
         search_hay = " ".join([s["name"], s["title"], s["description"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
         badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
         mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
-        cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['category']}" data-search="{html.escape(search_hay, quote=True)}">
+        cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-search="{html.escape(search_hay, quote=True)}">
           <div class="skill-top">
             <code>{html.escape(s['name'])}</code>
             <span class="skill-meta">{len(s['sections'])} {sec_label}</span>
@@ -515,7 +470,7 @@ def csp(page_html):
     return page_html.replace("<head>\n", "<head>\n" + tags, 1)
 
 
-def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, page="index", group=None, stats=None):
+def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, page="index", group=None, stats=None, areas=()):
     T = strings[lang]
     P = page_values(lang, strings, page, group, stats)
     used, missing = set(), set()
@@ -541,7 +496,7 @@ def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, pag
     out = INCLUDE_RE.sub(lambda m: Path("site/partials", m.group(1) + ".html").read_text(encoding="utf-8"), template)
     out = out.replace(MATES_MARK, mates)
     if CATALOG_CHIPS_MARK in out:
-        out = out.replace(CATALOG_CHIPS_MARK, catalog_chips_html(catalog, T, used))
+        out = out.replace(CATALOG_CHIPS_MARK, catalog_chips_html(catalog, areas, lang, T, used))
     out = ELEMENT_RE.sub(element, out)
     out = BRACES_RE.sub(braces, out)
     out = out.replace(TOPICS_MARK, topics_html)
@@ -556,7 +511,7 @@ def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, pag
     return out, used, missing, leftover
 
 
-def llms_txt(catalog, facts):
+def llms_txt(catalog, facts, areas):
     lines = [
         "# Voltaria",
         "",
@@ -572,12 +527,13 @@ def llms_txt(catalog, facts):
         "",
         "Content is CC-BY-4.0. Credit it with:",
         f'"Conteúdo do Voltaria ({REPO_URL}), CC-BY-4.0".',
-        "",
-        "## Skills",
-        "",
     ]
-    for s in catalog:
-        lines.append(f"- [{s['name']}]({RAW_URL}/skills/{s['name']}/SKILL.md): {s['description']}")
+    for a in areas:
+        mine = [s for s in catalog if s["area"] == a["id"]]
+        if mine:
+            lines += ["", f"## Skills: {a['en']}", ""]
+        for s in mine:
+            lines.append(f"- [{s['name']}]({RAW_URL}/{s['path']}): {s['description']}")
     lines += ["", "## Facts", ""]
     for name in facts:
         lines.append(f"- [{name}]({RAW_URL}/knowledge/{name}.json): `topic` \"{name}\" + `query`")
@@ -661,7 +617,7 @@ def build(out):
 
     catalog = skill_catalog(check)
     if not catalog:
-        problems.append("no skills/*/SKILL.md found (run from the repo root)")
+        problems.append("no skills/<area>/<name>/SKILL.md found (run from the repo root)")
     topics_html = "\n".join(
         f'            <li><a href="{html.escape(s["githubUrl"])}" target="_blank" rel="noopener"><code>{html.escape(s["name"])}</code></a></li>'
         for s in catalog
@@ -677,7 +633,7 @@ def build(out):
         template = Path("site", page["template"]).read_text(encoding="utf-8")
         for lang in LANGS:
             html_out, used, missing, leftover = render(
-                template, strings, lang, topics_html, mates, catalog, gloss_rows, name, group, stats
+                template, strings, lang, topics_html, mates, catalog, gloss_rows, name, group, stats, check.areas()
             )
             used_all |= used
             problems += [f'{name}: template uses "{k}", missing in "{lang}"' for k in sorted(missing)]
@@ -698,7 +654,7 @@ def build(out):
     (out / "CNAME").write_text(SITE_URL.split("//", 1)[1] + "\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (out / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
-    (out / "llms.txt").write_text(llms_txt(catalog, facts), encoding="utf-8")
+    (out / "llms.txt").write_text(llms_txt(catalog, facts, check.areas()), encoding="utf-8")
 
     # Every local link, file and #anchor the pages point to must be in the build.
     checks = [(f"/{page['path'][lang]}index.html", out / page["path"][lang] / "index.html", out / page["path"][lang])

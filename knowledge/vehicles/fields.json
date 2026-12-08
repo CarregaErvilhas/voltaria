@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "groups": {
+    "battery": {
+      "pt": "Bateria", "en": "Battery",
+      "fields": {
+        "grossKwh": {"type": "number", "unit": "kWh", "min": 0.2, "max": 1000, "pt": "Capacidade total", "en": "Gross capacity"},
+        "usableKwh": {"type": "number", "unit": "kWh", "min": 0.2, "max": 1000, "pt": "Capacidade útil", "en": "Usable capacity"},
+        "chemistry": {"type": "enum", "values": ["LFP", "LMFP", "NMC", "NCA", "NMCA", "LMO", "Na-ion"], "pt": "Química", "en": "Chemistry"},
+        "nominalV": {"type": "number", "unit": "V", "min": 24, "max": 1500, "pt": "Tensão nominal", "en": "Nominal voltage"},
+        "cellMaker": {"type": "text", "pt": "Fabricante das células", "en": "Cell maker"},
+        "cellFormat": {"type": "enum", "values": ["prismatica", "cilindrica", "bolsa"], "pt": "Formato das células", "en": "Cell format"},
+        "cooling": {"type": "enum", "values": ["liquido", "refrigerante", "ar", "passivo"], "pt": "Arrefecimento", "en": "Cooling"},
+        "warrantyYears": {"type": "number", "unit": "anos", "min": 1, "max": 20, "pt": "Garantia da bateria", "en": "Battery warranty"},
+        "warrantyKm": {"type": "number", "unit": "km", "min": 10000, "max": 2000000, "pt": "Garantia da bateria", "en": "Battery warranty"},
+        "warrantySohPct": {"type": "number", "unit": "%", "min": 50, "max": 100, "pt": "Capacidade garantida", "en": "Guaranteed capacity"}
+      }
+    },
+    "charging": {
+      "pt": "Carregamento", "en": "Charging",
+      "fields": {
+        "connectors": {"type": "list", "values": ["T2", "CCS", "CHADEMO", "T1", "CCS1", "NACS", "MCS", "SCHUKO", "CEE"], "pt": "Fichas", "en": "Plugs"},
+        "acKw": {"type": "number", "unit": "kW", "min": 0.1, "max": 50, "pt": "Potência máxima em AC", "en": "Max AC power"},
+        "acPhases": {"type": "enum", "values": [1, 2, 3], "pt": "Fases em AC", "en": "AC phases"},
+        "dcKw": {"type": "number", "unit": "kW", "min": 5, "max": 4000, "pt": "Potência máxima em DC", "en": "Max DC power"},
+        "dcMinutes10to80": {"type": "number", "unit": "min", "min": 3, "max": 300, "pt": "10 a 80 % em DC", "en": "10 to 80% on DC"},
+        "dcCurve": {"type": "curve", "pt": "Curva de carga em DC", "en": "DC charging curve"},
+        "preconditioning": {"type": "bool", "pt": "Preparação da bateria antes de carregar", "en": "Battery preconditioning"},
+        "plugAndCharge": {"type": "bool", "pt": "Plug & Charge (ISO 15118)", "en": "Plug & Charge (ISO 15118)"},
+        "v2lKw": {"type": "number", "unit": "kW", "min": 0.1, "max": 50, "pt": "Potência V2L", "en": "V2L power"},
+        "v2h": {"type": "bool", "pt": "V2H", "en": "V2H"},
+        "v2g": {"type": "bool", "pt": "V2G", "en": "V2G"}
+      }
+    },
+    "drive": {
+      "pt": "Motor", "en": "Drive",
+      "fields": {
+        "powerKw": {"type": "number", "unit": "kW", "min": 0.1, "max": 2000, "pt": "Potência", "en": "Power"},
+        "torqueNm": {"type": "number", "unit": "Nm", "min": 1, "max": 5000, "pt": "Binário", "en": "Torque"},
+        "motors": {"type": "number", "unit": "", "min": 1, "max": 6, "pt": "Número de motores", "en": "Number of motors"},
+        "layout": {"type": "enum", "values": ["dianteira", "traseira", "integral"], "pt": "Tração", "en": "Drive"},
+        "topSpeedKmh": {"type": "number", "unit": "km/h", "min": 5, "max": 500, "pt": "Velocidade máxima", "en": "Top speed"},
+        "accel0to100S": {"type": "number", "unit": "s", "min": 1, "max": 60, "pt": "0 a 100 km/h", "en": "0 to 100 km/h"}
+      }
+    },
+    "range": {
+      "pt": "Autonomia", "en": "Range",
+      "fields": {
+        "wltpKm": {"type": "number", "unit": "km", "min": 10, "max": 2000, "pt": "Autonomia WLTP combinada", "en": "WLTP range, combined"},
+        "wltpCityKm": {"type": "number", "unit": "km", "min": 10, "max": 2500, "pt": "Autonomia WLTP em cidade", "en": "WLTP range, city"},
+        "wltpWhKm": {"type": "number", "unit": "Wh/km", "min": 5, "max": 2500, "pt": "Consumo WLTP combinado", "en": "WLTP consumption, combined"}
+      }
+    },
+    "body": {
+      "pt": "Dimensões e espaço", "en": "Dimensions and space",
+      "fields": {
+        "lengthMm": {"type": "number", "unit": "mm", "min": 1000, "max": 20000, "pt": "Comprimento", "en": "Length"},
+        "widthMm": {"type": "number", "unit": "mm", "min": 400, "max": 2600, "pt": "Largura sem espelhos", "en": "Width without mirrors"},
+        "widthMirrorsMm": {"type": "number", "unit": "mm", "min": 400, "max": 3200, "pt": "Largura com espelhos", "en": "Width with mirrors"},
+        "heightMm": {"type": "number", "unit": "mm", "min": 500, "max": 4500, "pt": "Altura", "en": "Height"},
+        "wheelbaseMm": {"type": "number", "unit": "mm", "min": 600, "max": 10000, "pt": "Distância entre eixos", "en": "Wheelbase"},
+        "clearanceMm": {"type": "number", "unit": "mm", "min": 50, "max": 500, "pt": "Altura ao solo", "en": "Ground clearance"},
+        "doors": {"type": "number", "unit": "", "min": 0, "max": 7, "pt": "Portas", "en": "Doors"},
+        "seats": {"type": "number", "unit": "", "min": 1, "max": 100, "pt": "Lugares", "en": "Seats"},
+        "bootL": {"type": "number", "unit": "l", "min": 0, "max": 20000, "pt": "Bagageira", "en": "Boot"},
+        "bootMaxL": {"type": "number", "unit": "l", "min": 0, "max": 20000, "pt": "Bagageira com bancos rebatidos", "en": "Boot with seats folded"},
+        "frunkL": {"type": "number", "unit": "l", "min": 0, "max": 1000, "pt": "Bagageira dianteira", "en": "Front boot"}
+      }
+    },
+    "mass": {
+      "pt": "Massas e reboque", "en": "Mass and towing",
+      "fields": {
+        "kerbKg": {"type": "number", "unit": "kg", "min": 5, "max": 40000, "pt": "Massa em ordem de marcha", "en": "Mass in running order"},
+        "grossKg": {"type": "number", "unit": "kg", "min": 50, "max": 60000, "pt": "Massa máxima", "en": "Gross mass"},
+        "towBrakedKg": {"type": "number", "unit": "kg", "min": 0, "max": 50000, "pt": "Reboque com travão", "en": "Braked towing"},
+        "towUnbrakedKg": {"type": "number", "unit": "kg", "min": 0, "max": 3500, "pt": "Reboque sem travão", "en": "Unbraked towing"},
+        "roofKg": {"type": "number", "unit": "kg", "min": 0, "max": 500, "pt": "Carga no tejadilho", "en": "Roof load"}
+      }
+    },
+    "equipment": {
+      "pt": "Equipamento", "en": "Equipment",
+      "fields": {
+        "heatPump": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Bomba de calor", "en": "Heat pump"},
+        "heatedSeats": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Bancos dianteiros aquecidos", "en": "Heated front seats"},
+        "heatedWheel": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Volante aquecido", "en": "Heated steering wheel"},
+        "adaptiveCruise": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Cruise control adaptativo", "en": "Adaptive cruise control"},
+        "laneCentering": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Centragem na faixa", "en": "Lane centring"},
+        "rearCamera": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Câmara traseira", "en": "Rear camera"},
+        "camera360": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Câmara 360°", "en": "360° camera"},
+        "appleCarPlay": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Apple CarPlay", "en": "Apple CarPlay"},
+        "androidAuto": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Android Auto", "en": "Android Auto"},
+        "headUpDisplay": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Head-up display", "en": "Head-up display"},
+        "towbar": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Engate de reboque", "en": "Towbar"},
+        "ac22Kw": {"type": "enum", "values": ["serie", "opcional", "nao"], "pt": "Carregador de bordo de 22 kW", "en": "22 kW on-board charger"}
+      }
+    }
+  }
+}

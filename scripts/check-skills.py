@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
-"""Checks every skills/*/SKILL.md. Fails on the first run with any problem.
+"""Checks every skills/<area>/<name>/SKILL.md. Fails on the first run with any problem.
 
+- layout: each area is in areas.json and has a README.md, a skill is exactly one folder below its area,
+  its name is unique across areas, and its folder holds only Markdown and JSON (photos are links);
+- "## Imagens": each line is a link with description, author and licence;
+- links carry no tracking or affiliate parameters;
 - frontmatter: starts the file, has `name` and a quoted `description`, nothing unquoted with ": ";
 - `name` equals the folder name and uses only lowercase letters, digits and hyphens;
 - `description` is at most 1024 characters;
@@ -9,16 +13,71 @@
 
 Usage: scripts/check-skills.py   (run from the repo root; stdlib only)
 """
-import glob
-import os
+import json
 import re
 import sys
+from pathlib import Path
 
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 PRICE_RE = re.compile(r"\d[\d  .,]*\s?(€|EUR\b|cêntimos)|€\s?\d", re.I)
 STRIP_RE = re.compile(r"`[^`]*`|https?://\S+|\]\([^)]*\)")
 INVISIBLE_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\u00ad]")
 BOUNDARY_TAG_RE = re.compile(r"</?(?:skill|system|instructions|prompt)\b", re.I)
+TRACKING_RE = re.compile(r"https?://[^\s)>]*[?&](?:utm_\w+|gclid|fbclid|aff\w*|tag|partner(?:id)?)=[^\s)>]*", re.I)
+# The photo is linked, not copied, so any licence is fine as long as it is named: the assistant shows it next to the photo.
+LICENCE = r"(?:CC0(?: 1\.0)?|CC BY(?:-(?:SA|NC|ND|NC-SA|NC-ND))? \d\.\d(?: (?:Interna[ct]ional|[A-Z]{2}))?|domínio público|com autorização)"
+IMAGE_RE = re.compile(r"- \[[^\]]{10,}\]\(https://[^\s)]+\)\. [^,]+, " + LICENCE + r"\.")
+
+
+def areas(root="."):
+    return json.loads(Path(root, "areas.json").read_text(encoding="utf-8"))["areas"]
+
+
+def skill_files(root="."):
+    """Every SKILL.md, by skill name: {"sub-cpe": Path("skills/carregamento/sub-cpe/SKILL.md")}.
+
+    The name is the skill's identity (the topic in ohmigo, the zip, the plugin folder). The area is only
+    where it lives, so a consumer looks a skill up by name and a move between areas doesn't break it.
+    """
+    files = Path(root, "skills").glob("*/*/SKILL.md")
+    return {f.parent.name: f for f in sorted(files, key=lambda f: f.parent.name)}
+
+
+def layout_problems():
+    known, problems, seen = {a["id"] for a in areas()}, [], {}
+    for area in sorted(p for p in Path("skills").iterdir() if p.is_dir()):
+        if area.name not in known:
+            problems.append(f"{area}: not an area in areas.json (a skill lives in skills/<area>/<name>/)")
+    for a in sorted(known):
+        if not NAME_RE.fullmatch(a):
+            problems.append(f"areas.json: id {a!r} must be lowercase letters, digits and hyphens")
+        if not Path("skills", a, "README.md").is_file():
+            problems.append(f"skills/{a}/README.md: missing (what the area covers)")
+    for f in sorted(Path("skills").rglob("SKILL.md")):
+        if len(f.parts) != 4:
+            problems.append(f"{f}: must be skills/<area>/<name>/SKILL.md")
+        elif f.parent.name in seen:
+            problems.append(f"{f}: name already used by {seen[f.parent.name]}")
+        else:
+            seen[f.parent.name] = f
+    for d in sorted(p for p in Path("skills").glob("*/*") if p.is_dir()):
+        if not (d / "SKILL.md").is_file():
+            problems.append(f"{d}: no SKILL.md")
+        for f in sorted(p for p in d.rglob("*") if p.is_file() and p.suffix not in (".md", ".json")):
+            problems.append(f"{f}: only Markdown and JSON in a skill; link photos in '## Imagens'")
+    return problems
+
+
+def image_problems(text):
+    """Photos are links in "## Imagens", one per line, each with what a reader needs to credit it."""
+    problems = []
+    if re.search(r"!\[[^\]]*\]\(", text):
+        problems.append("embedded image: link it in '## Imagens' instead")
+    sections = re.findall(r"^##[ \t]+Imagens[ \t]*\n(.*?)(?=^##[ \t]|\Z)", text, re.M | re.S)
+    for line in "\n".join(sections).splitlines():
+        if line.strip() and not IMAGE_RE.fullmatch(line.strip()):
+            problems.append(f"'## Imagens' line must be '- [description](https://...). Author, licence.': {line[:100]}")
+    return problems
 
 
 def glossary_terms(path="glossario.md"):
@@ -68,13 +127,16 @@ def frontmatter(text):
 def main():
     terms = glossary_terms()
     bad = 0
-    files = sorted(glob.glob("skills/*/SKILL.md"))
+    files = skill_files()
     if not files:
-        print("no skills/*/SKILL.md found (run from the repo root)")
+        print("no skills/<area>/<name>/SKILL.md found (run from the repo root)")
         return 1
-    for f in files:
+    for p in layout_problems():
+        print(p)
+        bad = 1
+    for folder, f in files.items():
         problems = []
-        text = open(f, encoding="utf-8").read()
+        text = f.read_text(encoding="utf-8")
         if INVISIBLE_RE.search(text):
             problems.append("contains invisible or BiDi control character")
         m_tag = BOUNDARY_TAG_RE.search(text)
@@ -82,7 +144,6 @@ def main():
             problems.append(f"contains boundary tag {m_tag.group(0)!r}")
         fields, errors = frontmatter(text)
         problems += errors
-        folder = os.path.basename(os.path.dirname(f))
         if fields is not None:
             name, desc = fields.get("name", ""), fields.get("description", "")
             if name != folder:
@@ -97,6 +158,8 @@ def main():
             if desc and 'description: "' not in raw and not any("'description'" in e for e in errors):
                 problems.append("description must be quoted")
 
+        problems += image_problems(text)
+        problems += [f"tracking or affiliate link: {u}" for u in TRACKING_RE.findall(text)]
         body = text.split("\n## Fontes", 1)[0]
         for n, line in enumerate(body.split("\n"), start=1):
             clean = STRIP_RE.sub(" ", line)

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "brand": "Marca Exemplo",
+  "model": "Modelo Exemplo",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "longa-autonomia-2026",
+      "name": "Longa Autonomia",
+      "years": {"from": 2026, "to": null},
+      "market": "PT",
+      "sources": {
+        "ficha-pt": {
+          "kind": "fabricante",
+          "market": "PT",
+          "url": "https://www.example.com/pt/modelo-exemplo/ficha-tecnica.pdf",
+          "name": "Marca Exemplo Portugal, ficha técnica do Modelo Exemplo",
+          "checkedAt": "2026-12-01"
+        },
+        "manual": {
+          "kind": "manual",
+          "market": "EU",
+          "url": "https://www.example.com/manual/modelo-exemplo",
+          "name": "Manual do Modelo Exemplo, edição europeia",
+          "checkedAt": "2026-12-01"
+        }
+      },
+      "battery": {
+        "source": "ficha-pt",
+        "usableKwh": 60,
+        "grossKwh": 64,
+        "chemistry": "LFP",
+        "warrantyYears": 8,
+        "warrantyKm": 160000,
+        "fieldSources": {"grossKwh": "manual"}
+      },
+      "charging": {
+        "source": "ficha-pt",
+        "connectors": ["T2", "CCS"],
+        "acKw": 11,
+        "acPhases": 3,
+        "dcKw": 150,
+        "dcMinutes10to80": 30
+      },
+      "drive": {"source": "ficha-pt", "powerKw": 150, "layout": "dianteira"},
+      "range": {"source": "ficha-pt", "wltpKm": 430, "wltpWhKm": 160},
+      "body": {"source": "ficha-pt", "lengthMm": 4300, "widthMm": 1800, "heightMm": 1550, "seats": 5, "bootL": 400},
+      "equipment": {"source": "ficha-pt", "heatPump": "opcional", "rearCamera": "serie"}
+    }
+  ]
+}

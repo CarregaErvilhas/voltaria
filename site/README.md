@@ -22,7 +22,7 @@ O site para pessoas, em https://voltaria.ocarroeletrico.com: explica o que é o 
 
 `scripts/build-site.py` junta tudo em `_site/`:
 
-- os cartões do catálogo, o índice de secções e as fontes oficiais, extraídos de `skills/*/SKILL.md`;
+- os cartões do catálogo, o índice de secções e as fontes oficiais, extraídos de `skills/<área>/<nome>/SKILL.md`, com os filtros por área de `areas.json`;
 - o resumo de factos datados, extraído de `knowledge/incentives.json`;
 - a tabela do glossário, extraída de `glossario.md`;
 - `robots.txt`, `sitemap.xml` (com `lastmod` e `hreflang`) e `llms.txt`.

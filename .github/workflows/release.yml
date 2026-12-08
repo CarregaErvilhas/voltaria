@@ -38,6 +38,7 @@ jobs:
           fi
       - run: scripts/check-skills.py
       - run: scripts/check-knowledge.py
+      - run: scripts/check-vehicles.py
       - run: scripts/check-sources.sh
       - run: scripts/build-site.py --check
       - name: Zip each skill
@@ -45,9 +46,10 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/dist" "$RUNNER_TEMP/stage"
-          for dir in skills/*/; do
+          # skills/<area>/<name>/ in the repo, <name>.zip in the release: the site links to it by name.
+          for dir in skills/*/*/; do
             name=$(basename "$dir")
-            cp -R "skills/$name" "$RUNNER_TEMP/stage/$name"
+            cp -R "${dir%/}" "$RUNNER_TEMP/stage/$name"
             cp LICENSE "$RUNNER_TEMP/stage/$name/LICENSE"
             (cd "$RUNNER_TEMP/stage" && zip -qr "$RUNNER_TEMP/dist/$name.zip" "$name")
           done
