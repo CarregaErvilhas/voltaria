@@ -205,6 +205,10 @@
     }
     wireCopyButtons(document);
 
+    // Search ignores case and accents, on the query and on the indexed text alike.
+    function fold(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+    function foldAll(els) { return els.map(function (el) { return fold(el.getAttribute('data-search') || ''); }); }
+
     // 4. Skills catalog & modal dialog
     var tools = document.getElementById('catalogTools');
     var grid = document.getElementById('skillsGrid');
@@ -223,18 +227,19 @@
       var activeCat = 'all';
       var expandedAll = false;
       var cards = Array.prototype.slice.call(grid.querySelectorAll('.skill-card'));
+      var hays = foldAll(cards);
       var openBtns = grid.querySelectorAll('.js-skill-open');
       for (var b = 0; b < openBtns.length; b++) openBtns[b].hidden = false;
       tools.hidden = false;
 
       function applyCatalogFilter() {
-        var q = (queryInput ? queryInput.value : '').trim().toLowerCase();
+        var q = fold((queryInput ? queryInput.value : '').trim());
         var isFiltered = Boolean(q) || activeCat !== 'all';
         var matches = [];
         for (var idx = 0; idx < cards.length; idx++) {
           var c = cards[idx];
           var catOk = activeCat === 'all' || c.getAttribute('data-cat') === activeCat;
-          var qOk = !q || (c.getAttribute('data-search') || '').indexOf(q) !== -1;
+          var qOk = !q || hays[idx].indexOf(q) !== -1;
           var show = catOk && qOk;
           if (show) matches.push(c);
           c.hidden = !show;
@@ -398,12 +403,13 @@
     var glossCount = document.getElementById('glossCount');
     if (glossTools && glossTable) {
       var gRows = Array.prototype.slice.call(glossTable.querySelectorAll('tbody tr'));
+      var gHays = foldAll(gRows);
       glossTools.hidden = false;
       function filterGlossary() {
-        var q = (glossInput ? glossInput.value : '').trim().toLowerCase();
+        var q = fold((glossInput ? glossInput.value : '').trim());
         var shown = 0;
         for (var r = 0; r < gRows.length; r++) {
-          var ok = !q || (gRows[r].getAttribute('data-search') || '').indexOf(q) !== -1;
+          var ok = !q || gHays[r].indexOf(q) !== -1;
           gRows[r].hidden = !ok;
           if (ok) shown++;
         }
