@@ -293,7 +293,7 @@ def catalog_cards_html(catalog, areas, lang, lang_strings, used):
         cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-search="{html.escape(search_hay, quote=True)}">
           <div class="skill-top">
             <code>{html.escape(s['name'])}</code>
-            <span class="skill-meta">{len(s['sections'])} {sec_label}</span>
+            <span class="skill-meta">{html.escape(area[lang])} · {len(s['sections'])} {sec_label}</span>
           </div>
           <h3{pt_attr}>{html.escape(s['title'])}</h3>
           <p class="skill-desc"{pt_attr}>{html.escape(s['description'])}</p>
