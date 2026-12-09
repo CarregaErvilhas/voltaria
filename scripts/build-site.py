@@ -190,6 +190,21 @@ def facts_summary():
     }
 
 
+MONTHS = {
+    "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(),
+    "en": "January February March April May June July August September October November December".split(),
+}
+
+
+def long_date(iso, lang):
+    """2026-11-06 as "6 de novembro de 2026" or "6 November 2026", in a <time> element."""
+    if not iso:
+        return ""
+    year, month, day = (int(x) for x in iso.split("-"))
+    sep = " de " if lang == "pt" else " "
+    return f'<time datetime="{iso}">{day}{sep}{MONTHS[lang][month - 1]}{sep}{year}</time>'
+
+
 def glossary_rows():
     rows = []
     for line in Path("glossario.md").read_text(encoding="utf-8").splitlines():
@@ -451,7 +466,7 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.facts.fiscal": str(counts.get("fiscal", 0)),
         "page.facts.municipal": str(counts.get("municipal", 0)),
         "page.facts.mercado": str(counts.get("mercado", 0)),
-        "page.facts.checked": str(facts.get("checked", "")),
+        "page.facts.checked": long_date(facts.get("checked", ""), lang),
     }
 
 
