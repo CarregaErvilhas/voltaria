@@ -404,6 +404,7 @@
     if (glossTools && glossTable) {
       var gRows = Array.prototype.slice.call(glossTable.querySelectorAll('tbody tr'));
       var gHays = foldAll(gRows);
+      var glossEmpty = document.getElementById('glossEmpty');
       glossTools.hidden = false;
       function filterGlossary() {
         var q = fold((glossInput ? glossInput.value : '').trim());
@@ -414,6 +415,8 @@
           if (ok) shown++;
         }
         if (glossReset) glossReset.hidden = !q;
+        if (glossEmpty) glossEmpty.hidden = shown > 0;
+        glossTable.parentNode.hidden = shown === 0;
         if (glossCount) {
           glossCount.textContent = (glossCount.getAttribute('data-tpl') || '')
             .replace('{n}', String(shown))
