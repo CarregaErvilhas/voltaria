@@ -442,6 +442,7 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.current.privacy": 'aria-current="page"' if page == "privacy" else "",
         "page.skills.count": str(stats.get("skills", 0)),
         "page.glossary.count": str(stats.get("glossary", 0)),
+        "page.facts.url": f"{REPO_URL}/blob/main/knowledge/incentives.json",
         "page.facts.total": str(facts.get("total", 0)),
         "page.facts.apoio": str(counts.get("apoio", 0)),
         "page.facts.fiscal": str(counts.get("fiscal", 0)),
