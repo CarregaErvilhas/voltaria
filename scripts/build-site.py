@@ -317,20 +317,21 @@ def skills_json_html(catalog):
     return f'<script type="application/json" id="skillsData">{raw}</script>{templates}'
 
 
-def glossary_rows_html(rows, lang_strings, used):
+def glossary_rows_html(rows, lang, lang_strings, used):
     for k in ("gloss.col.term", "gloss.col.avoid", "gloss.col.def"):
         used.add(k)
     l_term = html.escape(lang_strings["gloss.col.term"], quote=True)
     l_avoid = html.escape(lang_strings["gloss.col.avoid"], quote=True)
     l_def = html.escape(lang_strings["gloss.col.def"], quote=True)
+    pt_attr = ' lang="pt-PT"' if lang == "en" else ""
     out = []
     for r in rows:
         hay = f"{r['term']} {r['avoid']} {r['definition']}".lower()
         out.append(
             f'          <tr data-search="{html.escape(hay, quote=True)}">'
-            f'<td class="g-term" data-label="{l_term}"><strong>{html.escape(r["term"])}</strong></td>'
-            f'<td class="g-avoid" data-label="{l_avoid}"><span>{html.escape(r["avoid"])}</span></td>'
-            f'<td class="g-def" data-label="{l_def}">{html.escape(r["definition"])}</td>'
+            f'<td class="g-term" data-label="{l_term}"><strong{pt_attr}>{html.escape(r["term"])}</strong></td>'
+            f'<td class="g-avoid" data-label="{l_avoid}"><span{pt_attr}>{html.escape(r["avoid"])}</span></td>'
+            f'<td class="g-def" data-label="{l_def}"><span{pt_attr}>{html.escape(r["definition"])}</span></td>'
             f'</tr>'
         )
     return "\n".join(out)
@@ -433,6 +434,8 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.href.privacy": root + PAGES["privacy"]["path"][lang],
         "page.href.group": root + PAGES["group"]["path"][lang],
         "page.og.locale": conf["locale"],
+        # Marks the Portuguese text of the skills and glossary on the English pages.
+        "page.ptlang": ' lang="pt-PT"' if lang == "en" else "",
         "page.og.image": og_image(lang),
         "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
         "page.current.en": 'aria-current="page"' if lang == "en" else "",
@@ -511,7 +514,7 @@ def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, pag
     if SKILLS_JSON_MARK in out:
         out = out.replace(SKILLS_JSON_MARK, skills_json_html(catalog))
     if GLOSSARY_ROWS_MARK in out:
-        out = out.replace(GLOSSARY_ROWS_MARK, glossary_rows_html(gloss_rows, T, used))
+        out = out.replace(GLOSSARY_ROWS_MARK, glossary_rows_html(gloss_rows, lang, T, used))
     return out, used, missing, leftover
 
 

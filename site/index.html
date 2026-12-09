@@ -146,18 +146,18 @@
         <div class="dlg-head">
           <div>
             <code id="dlgSlug"></code>
-            <h2 id="dlgTitle"></h2>
+            <h2 id="dlgTitle"{{page.ptlang}}></h2>
           </div>
           <button type="button" id="dlgClose" class="dlg-close" aria-label="{{dlg.close}}" title="{{dlg.close}}"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
         </div>
-        <p id="dlgDesc"></p>
+        <p id="dlgDesc"{{page.ptlang}}></p>
         <div>
           <h3 data-i="dlg.sections"></h3>
-          <ul id="dlgSections" class="dlg-secs"></ul>
+          <ul id="dlgSections" class="dlg-secs"{{page.ptlang}}></ul>
         </div>
         <div>
           <h3 data-i="dlg.sources"></h3>
-          <ul id="dlgSources" class="dlg-srcs"></ul>
+          <ul id="dlgSources" class="dlg-srcs"{{page.ptlang}}></ul>
         </div>
         <div class="dlg-foot">
           <button type="button" id="dlgCopy" class="btn-chip js-copy" data-copy=""><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="dlg.copy"></span></button>
