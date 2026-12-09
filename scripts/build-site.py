@@ -259,7 +259,7 @@ def catalog_chips_html(catalog, areas, lang, lang_strings, used):
     return "\n".join(chips)
 
 
-def catalog_cards_html(catalog, lang, lang_strings, used):
+def catalog_cards_html(catalog, areas, lang, lang_strings, used):
     for k in ("cat.sections", "cat.open", "cat.mcp", "cat.skillmd"):
         used.add(k)
     sec_label = html.escape(lang_strings["cat.sections"])
@@ -267,9 +267,12 @@ def catalog_cards_html(catalog, lang, lang_strings, used):
     mcp_label = html.escape(lang_strings["cat.mcp"])
     skill_label = html.escape(lang_strings["cat.skillmd"])
     pt_attr = ' lang="pt-PT"' if lang == "en" else ""
+    area_names = {a["id"]: a for a in areas}
     cards = []
     for s in catalog:
-        search_hay = " ".join([s["name"], s["title"], s["description"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
+        area = area_names[s["area"]]
+        # The skills are in Portuguese; the area names let an English term find them too.
+        search_hay = " ".join([s["name"], s["title"], s["description"], area["pt"], area["en"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
         badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
         mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
         cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-search="{html.escape(search_hay, quote=True)}">
@@ -503,7 +506,7 @@ def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, pag
     leftover = re.findall(r'data-i="[^"]*"', out)
     # Skill and glossary text goes in last, so its literal {{...}} is never read as a template key.
     if CATALOG_CARDS_MARK in out:
-        out = out.replace(CATALOG_CARDS_MARK, catalog_cards_html(catalog, lang, T, used))
+        out = out.replace(CATALOG_CARDS_MARK, catalog_cards_html(catalog, areas, lang, T, used))
     if SKILLS_JSON_MARK in out:
         out = out.replace(SKILLS_JSON_MARK, skills_json_html(catalog))
     if GLOSSARY_ROWS_MARK in out:

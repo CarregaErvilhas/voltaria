@@ -240,7 +240,7 @@
     "cat.hint": "Open any topic to inspect its sections and official sources.",
     "cat.more.tpl": "Show all {total} topics (+{rest})",
     "cat.empty.t": "No topic matches that search.",
-    "cat.empty.d": "Try a shorter term such as condomínio, wallbox, AFIR or bateria.",
+    "cat.empty.d": "Topic text is in Portuguese: try an area name such as Charging, or a term such as condomínio, wallbox, AFIR or bateria.",
     "cat.all": "All",
     "cat.sections": "sections",
     "cat.open": "Outline & sources",
