@@ -672,7 +672,10 @@ def build(out):
     for part in ("grupo", "fonts"):
         shutil.copytree(BRAND / part, out / part, dirs_exist_ok=True)
     not_found = out / "404.html"
-    not_found.write_text(csp(not_found.read_text(encoding="utf-8")), encoding="utf-8")
+    # Same theme and vision bootstrap as the other pages.
+    page_404 = INCLUDE_RE.sub(lambda m: Path("site/partials", m.group(1) + ".html").read_text(encoding="utf-8"),
+                              not_found.read_text(encoding="utf-8"))
+    not_found.write_text(csp(page_404), encoding="utf-8")
     (out / "CNAME").write_text(SITE_URL.split("//", 1)[1] + "\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (out / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
