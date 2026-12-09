@@ -97,6 +97,10 @@
       btn.setAttribute('aria-expanded', String(open));
     }
 
+    // Not in the markup: without script nothing would ever update it.
+    syncExpanded(siteMenu, navBtn);
+    syncExpanded(prefPanel, prefBtn);
+
     if (hasPopover) {
       if (siteMenu) siteMenu.addEventListener('toggle', function () { syncExpanded(siteMenu, navBtn); });
       if (prefPanel) prefPanel.addEventListener('toggle', function () { syncExpanded(prefPanel, prefBtn); });
