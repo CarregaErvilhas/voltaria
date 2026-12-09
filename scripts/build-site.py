@@ -459,7 +459,6 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.current.group": 'aria-current="page"' if page == "group" else "",
         "page.current.privacy": 'aria-current="page"' if page == "privacy" else "",
         "page.skills.count": str(stats.get("skills", 0)),
-        "page.glossary.count": str(stats.get("glossary", 0)),
         "page.facts.url": f"{REPO_URL}/blob/main/knowledge/incentives.json",
         "page.facts.total": str(facts.get("total", 0)),
         "page.facts.apoio": str(counts.get("apoio", 0)),
@@ -646,7 +645,7 @@ def build(out):
     )
     facts = sorted(p.stem for p in Path("knowledge").glob("*.json") if NAME_RE.match(p.stem))
     gloss_rows = glossary_rows()
-    stats = {"skills": len(catalog), "glossary": len(gloss_rows), "facts": facts_summary()}
+    stats = {"skills": len(catalog), "facts": facts_summary()}
     mates = mates_html(group)
 
     out.mkdir(parents=True, exist_ok=True)
