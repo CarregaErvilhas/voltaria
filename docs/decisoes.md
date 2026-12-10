@@ -39,6 +39,7 @@ As skills são sempre escritas para agentes, nunca como páginas para humanos. C
 - **`glossario.md`** na raiz: o termo a usar, os sinónimos a evitar e uma definição curta. Um teste falha quando uma skill usa um sinónimo proibido.
 - Os SKILL.md contêm só como fazer, sem preços nem contagens.
 - **Fotografias: só ligações**, com descrição, autor e licença. Há assistentes que só leem texto, e o diretório de plugins do Claude retém para revisão o que não é texto.
+- **O plugin do Claude vai sem endereços.** A política do diretório recusou a versão 2.0.0 por ter endereços web, emails e domínios nas skills e nos factos (2026-12-10). As skills no repo mantêm as ligações: são a prova de cada regra, e o ohmigo, o site e os zips usam-nas. É o `build-plugin.py` que as tira ao montar o branch `plugin` (uma ligação fica só com o texto, os campos `url` dos factos saem e fica o nome da fonte) e falha se sobrar alguma. Quem quer as ligações tem-nas no ohmigo (`ev_rules_portugal`), que o plugin já liga.
 - **Sem reviews nem opiniões sobre modelos.** O que é experiência de quem trabalha no setor entra com a marca `[prática, ...]`.
 
 ### Factos

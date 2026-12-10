@@ -1,6 +1,6 @@
 # Voltaria
 
-Skills com conhecimento atual e fiável sobre mobilidade elétrica em Portugal, em pt-PT, para o Claude: carregar em casa e no condomínio, o que o condomínio pode recusar, instalação elétrica, fichas e tomadas, apoios e benefícios fiscais, carregamento público e MOBI.E, baterias e autonomia, empresas e frotas, AFIR e o Ponto de Acesso Nacional. Cada skill cita a lei e as normas de onde vem.
+Skills com conhecimento atual e fiável sobre mobilidade elétrica em Portugal, em pt-PT, para o Claude: carregar em casa e no condomínio, o que o condomínio pode recusar, instalação elétrica, fichas e tomadas, apoios e benefícios fiscais, carregamento público e MOBI.E, baterias e autonomia, empresas e frotas, AFIR e o Ponto de Acesso Nacional. Cada skill cita a lei e as normas de onde vem, pelo nome: neste plugin as fontes vão sem endereços, como pede a política do diretório de plugins. As mesmas skills, com as ligações para cada fonte, chegam pelo ohmigo (`ev_rules_portugal`).
 
 O plugin liga também o [ohmigo](https://ohmigo.ocarroeletrico.com), o servidor MCP com os preços de cada posto público em Portugal: quanto custa um carregamento e onde é mais barato, perto de um sítio ou numa rota. Quem só quer as regras usa as skills, e o Claude só chama o ohmigo quando a pergunta é um preço.
 
