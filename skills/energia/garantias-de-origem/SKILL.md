@@ -10,7 +10,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Regras
 
 - **Os preços e os resultados dos leilões vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"`), com a data e a fonte. Não dês preços de GO de memória: variaram mais de quarenta vezes entre 2022 e 2025.
-- **A lei das GO muda a 13 de dezembro de 2026.** A partir desse dia aplica-se o DL 219-A/2026, que transpõe a RED III (Diretiva (UE) 2023/2413) e revoga o DL 84/2022 (arts. 65.º, c), e 68.º). As regras das GO estão agora nos arts. 50.º a 55.º do DL 219-A/2026, e as da EEGO continuam no DL 15/2022 (arts. 174.º a 179.º e 294.º). Até 12 de dezembro de 2026 aplica-se ainda o DL 84/2022 (arts. 28.º a 33.º): se a pergunta for sobre esse período, ou se a data de hoje for anterior a 13 de dezembro de 2026, usa essa lei e diz que vai mudar.
+- **A lei das GO muda a 13 de dezembro de 2026.** A partir desse dia aplica-se o DL 219-A/2026, que transpõe a RED III (Diretiva (UE) 2023/2413) e revoga o DL 84/2022 (arts. 65.º, c), e 68.º). As regras das GO estão agora nos arts. 50.º a 55.º do DL 219-A/2026, e as da EEGO continuam no DL 15/2022 (arts. 174.º a 179.º e 294.º). Até 12 de dezembro de 2026 aplica-se ainda o DL 84/2022 (arts. 28.º a 33.º): se a pergunta for sobre esse período, ou se a data de hoje for anterior a 13 de dezembro de 2026, usa essa lei e diz que vai mudar. As GO já emitidas ao abrigo do DL 84/2022 passam a seguir o DL 219-A/2026 a partir de 13 de dezembro de 2026 (art. 66.º, n.º 3).
 - **A ENSE tem uma página de 2019 sobre garantias de origem que está desatualizada**: cita o DL 141/2010 e o DL 23/2010 como base. Não a uses como fonte das regras.
 - **Uma GO prova uma compra, não um fluxo físico.** Não digas que o carro "carregou com energia solar" por causa de uma GO. Diz que o comercializador ou o OPC cancelou GO renováveis em quantidade igual ao consumo, no período que a GO cobre.
 - **Hoje, quem carrega o carro não recebe títulos.** Os TdE do DL 219-A/2026 são emitidos a favor do OPC de postos acessíveis ao público, não do condutor, nem de quem carrega em casa ou num posto privado. Os títulos para utilizadores do art. 5.º do DL 93/2025 continuam por regulamentar. Não confundas TdE com GO.
@@ -50,7 +50,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - Os produtores de eletricidade renovável **têm de pedir à EEGO** as GO da energia que produzem (DL 219-A/2026, art. 50.º, n.º 1). Ficam isentas as instalações dos regimes de pequena produção e de autoconsumo que o n.º 11 lista (entre eles o DL 15/2022), na eletricidade que injetam na rede, quando têm 1 MW ou menos.
 - Um produtor com apoio direto ao preço, CAE ou acordo de cessação de CAE **tem de entregar as GO à DGEG**, ou o regime de apoio tem de descontar o valor de mercado das GO. Sem isso não recebe a remuneração (art. 50.º, n.º 8).
 - Os produtores com regime remuneratório bonificado não podem vender as GO à parte (n.º 5). A exceção são os que adquiriram título de capacidade de injeção, e os casos em que o regime deles constitui um ganho para os sistemas energéticos nacionais, o que é verificado periodicamente (n.os 6 e 7).
-- Ou seja: as GO da eólica, da hídrica, da solar e da térmica renovável que os consumidores já pagam através das tarifas são do Sistema Elétrico Nacional, e é a DGEG que as vende.
+- Ou seja: as GO entregues à DGEG, da eólica, da hídrica, da solar e da térmica renovável que os consumidores já pagam através das tarifas, são do Sistema Elétrico Nacional, e é a DGEG que as vende. Quando o regime de apoio desconta o valor de mercado das GO em vez da entrega, essas GO não passam pela DGEG.
 
 ### Como funcionam
 
@@ -124,7 +124,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### Legislação
 
 - Decreto-Lei n.º 219-A/2026, de 3 de dezembro (transpõe a RED III; metas de renováveis; arts. 17.º a 19.º, TdE; arts. 50.º a 55.º, garantias de origem; em vigor a 13-12-2026): https://data.dre.pt/eli/dec-lei/219-A/2026/12/03/p/dre/pt/html
-- Decreto-Lei n.º 84/2022, de 9 de dezembro (revogado a 13-12-2026 pelo DL 219-A/2026; arts. 28.º a 33.º, garantias de origem, para factos anteriores): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-204553396
+- Decreto-Lei n.º 84/2022, de 9 de dezembro (revogado a 13-12-2026 pelo DL 219-A/2026; arts. 28.º a 33.º, garantias de origem, até 12-12-2026): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-204553396
 - Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional; arts. 88.º, 136.º, 174.º a 179.º, 294.º e Anexo VII), texto consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
 - Despacho n.º 6560-B/2021, de 5 de julho (DGEG; regras dos leilões de GO do SEN): https://diariodarepublica.pt/dr/detalhe/despacho/6560-b-2021-166488536
 - Decreto-Lei n.º 93/2025, de 14 de agosto (mobilidade elétrica; arts. 5.º, 7.º, 9.º e 15.º): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
