@@ -38,7 +38,7 @@ O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que 
 - **Postos públicos instalados ou renovados desde 8-1-2026**: EN ISO 15118, partes 1 a 5 (a 15118-2 é a que os carros de hoje usam).
 - **Postos públicos instalados ou renovados a partir de 1-1-2027**: também a EN ISO 15118-20:2022. Se oferecerem autenticação automática, como o Plug & Charge, têm de cumprir as duas, a 15118-2 e a 15118-20.
 - **Postos privados (casa, condomínio, empresa) instalados ou renovados a partir de 1-1-2027**: EN ISO 15118-20:2022 para modo 3 (wallbox AC) e modo 4 (DC); para o carregamento em modo 2 basta a EN IEC 61851-1:2019, sem ISO 15118.
-- **Postos que já existem**: os públicos com comunicação básica (PWM) que já carregam os carros atuais e os privados de modo 2 ficam isentos da ISO 15118 (considerandos 21 e 22). Não têm de ser trocados.
+- **Postos que já existem**: os públicos instalados antes de 8-1-2026 com comunicação básica (PWM) que já carregam os carros atuais e os privados de modo 2 ficam isentos da ISO 15118 (considerandos 21 e 22). Não têm de ser trocados.
 
 Como explicar ao utilizador:
 - **Uma wallbox comprada em 2026 e instalada em 2027 tem de cumprir a 15118-20**, e o mesmo vale para uma que seja renovada a partir de 2027. O que conta é a instalação. Quem já tem a wallbox em casa ou na garagem e quer usar um modelo sem 15118-20 tem de a instalar até 31-12-2026 [UVE, regras de 2027].
