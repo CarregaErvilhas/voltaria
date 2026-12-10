@@ -34,8 +34,15 @@ TEXT = (".md", ".json")
 # Files the directory lets keep web addresses.
 EXEMPT = {"README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json")}
 
-TLD = r"(?:pt|com|net|org|eu|int|gov|io)"
-MD_LINK = re.compile(r"\[([^\]\n]*)\]\([^)\n]*\)")
+# A host is lower-case labels joined by dots, ending in a country code or a common generic top-level
+# domain. The first label has two characters or more, so "n.os" (números) and "art.º" stay; upper
+# case is left alone, as in E-REDES's document code "NTS.PT.GC.0009"; and so are file names
+# (SKILL.md: "md" is a country code) and dotted field names such as `support.phone`.
+FILE_EXT = r"(?:md|json|txt|csv|xml|pdf|png|jpe?g|svg|html?|ya?ml|zip|py|sh|js|mjs)"
+TLD = r"(?:(?!" + FILE_EXT + r"\b)[a-z]{2}|com|net|org|edu|gov|int|mil|info|biz|app|dev|online|site)"
+HOST = r"(?<![\w.@-])(?:www\.)?([a-z0-9][a-z0-9-]+)(?:\.[a-z0-9-]+)*\." + TLD + r"\b(?![\w-])"
+# The target may hold one level of balanced parentheses, as in .../a(b)c.
+MD_LINK = re.compile(r"\[([^\]\n]*)\]\((?:[^()\s]|\([^()\s]*\))*\)")
 CODE_URL = re.compile(r"`[^`\n]*https?://[^`\n]*`")
 AUTOLINK = re.compile(r"<https?://[^>\s]+>")
 URL = re.compile(r"https?://[^\s<>`]+")
@@ -43,11 +50,11 @@ URL = re.compile(r"https?://[^\s<>`]+")
 # "Dúvidas: x@y." as a whole sentence goes whole.
 EMAIL_SENTENCE = re.compile(r"\s*[A-ZÀ-Ý][\wÀ-ÿ-]*:\s*[\w.+-]+@[\w-]+(?:\.[\w-]+)+\.")
 EMAIL = re.compile(r"(?:,?\s+e\s+)?(?:\bo\s+)?(?:\be-?mail\s+)?[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
-DOMAIN_IN_PARENS = re.compile(r"\s*\((?:[\w-]+\.)+" + TLD + r"\)")
-DOMAIN = re.compile(r"\b((?:[\w-]+\.)*[\w-]+)\." + TLD + r"\b")
+DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
+# A bare host keeps its first name: "e-clearing.net" is e-clearing, "www.dgeg.gov.pt" is dgeg.
+DOMAIN = re.compile(HOST)
 
-# What the directory's check refuses, as far as its findings say. Lower-case domains only: document
-# codes such as E-REDES's "NTS.PT.GC.0009" are not addresses.
+# What the directory's check refuses, as far as its findings say.
 FORBIDDEN = [
     (re.compile(r"https?://|\bwww\."), "web address"),
     (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "email address"),
