@@ -552,6 +552,10 @@
         state.className = 'fact-state is-' + key;
         state.textContent = key ? factList.getAttribute('data-' + key) : '';
       });
+      // What closed since the build joins the history, so it never takes the place of an open entry.
+      var ended = function (li) { return li.querySelector('.is-ended') ? 1 : 0; };
+      facts.sort(function (a, b) { return ended(a) - ended(b); });
+      facts.forEach(function (li) { factList.appendChild(li); });
       var filterFacts = function () {
         var matches = 0, shown = 0;
         facts.forEach(function (li) {
