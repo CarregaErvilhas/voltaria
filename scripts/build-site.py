@@ -30,6 +30,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
+from datetime import date
 from pathlib import Path
 
 SITE_URL = "https://voltaria.ocarroeletrico.com"
@@ -60,6 +62,9 @@ CATALOG_CHIPS_MARK = "<!--catalog-chips-->"
 CATALOG_CARDS_MARK = "<!--catalog-cards-->"
 SKILLS_JSON_MARK = "<!--skills-json-->"
 GLOSSARY_ROWS_MARK = "<!--glossary-rows-->"
+FACT_CHIPS_MARK = "<!--fact-chips-->"
+FACT_ITEMS_MARK = "<!--fact-items-->"
+FACT_KINDS = ("apoio", "fiscal", "municipal", "mercado")
 BRAND = Path("brand")
 HERE = "voltaria"  # this site, in brand/group.json
 TAGS_RE = re.compile(r"<code>.*?</code>|<[^>]+>", re.S)
@@ -175,17 +180,9 @@ def skill_catalog(check):
 def facts_summary():
     data = json.loads(Path("knowledge/incentives.json").read_text(encoding="utf-8"))
     entries = data.get("entries", [])
-    counts = {"apoio": 0, "fiscal": 0, "municipal": 0, "mercado": 0}
-    checked_dates = []
-    for e in entries:
-        k = e.get("kind", "")
-        if k in counts:
-            counts[k] += 1
-        if e.get("checkedAt"):
-            checked_dates.append(e["checkedAt"])
+    checked_dates = [e["checkedAt"] for e in entries if e.get("checkedAt")]
     return {
-        "total": len(entries),
-        "counts": counts,
+        "entries": entries,
         "checked": max(checked_dates) if checked_dates else "",
     }
 
@@ -333,23 +330,87 @@ def skills_json_html(catalog):
 
 
 def glossary_rows_html(rows, lang, lang_strings, used):
-    for k in ("gloss.col.term", "gloss.col.avoid", "gloss.col.def"):
+    for k in ("gloss.col.term", "gloss.col.avoid", "gloss.col.def", "gloss.link.tpl", "gloss.link.copied"):
         used.add(k)
     l_term = html.escape(lang_strings["gloss.col.term"], quote=True)
     l_avoid = html.escape(lang_strings["gloss.col.avoid"], quote=True)
     l_def = html.escape(lang_strings["gloss.col.def"], quote=True)
+    done = html.escape(lang_strings["gloss.link.copied"], quote=True)
     pt_attr = ' lang="pt-PT"' if lang == "en" else ""
     out = []
     for r in rows:
         hay = f"{r['term']} {r['avoid']} {r['definition']}".lower()
+        slug = term_slug(r["term"])
+        url = f"{SITE_URL}/{PAGES['glossary']['path'][lang]}#{slug}"
+        label = html.escape(lang_strings["gloss.link.tpl"].replace("{term}", r["term"]), quote=True)
         out.append(
-            f'          <tr data-search="{html.escape(hay, quote=True)}">'
-            f'<td class="g-term" data-label="{l_term}"><strong{pt_attr}>{html.escape(r["term"])}</strong></td>'
+            f'          <tr id="{slug}" data-search="{html.escape(hay, quote=True)}">'
+            f'<td class="g-term" data-label="{l_term}"><strong{pt_attr}>{html.escape(r["term"])}</strong>'
+            f'<a class="g-link js-copy" href="#{slug}" data-copy="{url}" data-done="{done}" aria-label="{label}" title="{label}">#</a>'
+            f'<span class="status-msg" role="status" aria-live="polite"></span></td>'
             f'<td class="g-avoid" data-label="{l_avoid}"><span{pt_attr}>{html.escape(r["avoid"])}</span></td>'
             f'<td class="g-def" data-label="{l_def}"><span{pt_attr}>{html.escape(r["definition"])}</span></td>'
             f'</tr>'
         )
     return "\n".join(out)
+
+
+def fact_chips_html(entries, lang_strings, used):
+    chips = []
+    for kind in ("all", *FACT_KINDS):
+        key = f"facts.kind.{kind}"
+        used.add(key)
+        n = len(entries) if kind == "all" else sum(1 for e in entries if e.get("kind") == kind)
+        chips.append(f'            <button type="button" class="cat-chip" data-kind="{kind}" aria-pressed="{str(kind == "all").lower()}">'
+                     f"{html.escape(lang_strings[key])} ({n})</button>")
+    return "\n".join(chips)
+
+
+def fact_items_html(entries, lang, lang_strings, used):
+    """The dated facts, announced first, then open ones from the newest, then the closed history.
+    Only "ended" and "announced" are written here: an entry can close between two builds, so the page
+    script works out every state again from the reader's date."""
+    for k in ("facts.range.tpl", "facts.from.tpl", "facts.to.tpl", "facts.nodate", "facts.official",
+              "facts.checked", "facts.state.ended", "facts.state.announced",
+              *(f"facts.kind.{k}" for k in FACT_KINDS)):
+        used.add(k)
+    T = {k: html.escape(v) for k, v in lang_strings.items()}
+    pt_attr = ' lang="pt-PT"' if lang == "en" else ""
+    today = date.today().isoformat()
+
+    def group(e):
+        if e.get("status") == "anunciado":
+            return 0
+        return 2 if e.get("validTo") and e["validTo"] < today else 1
+
+    ordered = sorted(entries, key=lambda e: e.get("validFrom") or "", reverse=True)
+    out = []
+    for e in sorted(ordered, key=group):
+        start, end = e.get("validFrom") or "", e.get("validTo") or ""
+        tpl = "facts.range.tpl" if start and end else "facts.from.tpl" if start else "facts.to.tpl" if end else "facts.nodate"
+        dates = T[tpl].replace("{from}", long_date(start, lang)).replace("{to}", long_date(end, lang))
+        state = {0: "announced", 2: "ended"}.get(group(e))
+        badge = (f'<span class="fact-state is-{state}">{T[f"facts.state.{state}"]}</span>' if state
+                 else '<span class="fact-state" hidden></span>')
+        links = (f'<a href="{html.escape(e["source"]["url"])}" target="_blank" rel="noopener"{pt_attr}>'
+                 f'{html.escape(e["source"]["name"])}</a>')
+        if e.get("official"):
+            official = e["official"]
+            url = official["url"] if isinstance(official, dict) else official
+            links += f' · <a href="{html.escape(url)}" target="_blank" rel="noopener">{T["facts.official"]}</a>'
+        out.append(
+            f'          <li class="fact" tabindex="-1" data-kind="{e["kind"]}" data-from="{start}" data-to="{end}" data-status="{e.get("status", "")}">\n'
+            f'            <p class="fact-top"><span class="fact-kind">{T["facts.kind." + e["kind"]]}</span>{badge}<span>{dates}</span></p>\n'
+            f'            <p>{html.escape(e["text"][lang])}</p>\n'
+            f'            <p class="fact-src">{links} · {T["facts.checked"]} {long_date(e.get("checkedAt", ""), lang)}</p>\n'
+            f'          </li>')
+    return "\n".join(out)
+
+
+def term_slug(term):
+    """A glossary term's anchor: stable as long as the term is, the same in both languages."""
+    plain = "".join(c for c in unicodedata.normalize("NFD", term.lower()) if not unicodedata.combining(c))
+    return "termo-" + re.sub(r"[^a-z0-9]+", "-", plain).strip("-")
 
 
 def json_ld(lang, strings, page="index", group=None):
@@ -434,7 +495,6 @@ def page_values(lang, strings, page, group=None, stats=None):
     root = depth_root(paths[lang])
     stats = stats or {}
     facts = stats.get("facts", {})
-    counts = facts.get("counts", {})
     return {
         "page.jsonld": json_ld(lang, strings, page, group),
         "page.lang": conf["lang"],
@@ -460,11 +520,6 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.current.privacy": 'aria-current="page"' if page == "privacy" else "",
         "page.skills.count": str(stats.get("skills", 0)),
         "page.facts.url": f"{REPO_URL}/blob/main/knowledge/incentives.json",
-        "page.facts.total": str(facts.get("total", 0)),
-        "page.facts.apoio": str(counts.get("apoio", 0)),
-        "page.facts.fiscal": str(counts.get("fiscal", 0)),
-        "page.facts.municipal": str(counts.get("municipal", 0)),
-        "page.facts.mercado": str(counts.get("mercado", 0)),
         "page.facts.checked": long_date(facts.get("checked", ""), lang),
     }
 
@@ -522,9 +577,13 @@ def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, pag
     out = BRACES_RE.sub(braces, out)
     out = out.replace(TOPICS_MARK, topics_html)
     leftover = re.findall(r'data-i="[^"]*"', out)
-    # Skill and glossary text goes in last, so its literal {{...}} is never read as a template key.
+    # Skill, fact and glossary text goes in last, so its literal {{...}} is never read as a template key.
     if CATALOG_CARDS_MARK in out:
         out = out.replace(CATALOG_CARDS_MARK, catalog_cards_html(catalog, areas, lang, T, used))
+    if FACT_ITEMS_MARK in out:
+        entries = stats["facts"]["entries"]
+        out = out.replace(FACT_CHIPS_MARK, fact_chips_html(entries, T, used))
+        out = out.replace(FACT_ITEMS_MARK, fact_items_html(entries, lang, T, used))
     if SKILLS_JSON_MARK in out:
         out = out.replace(SKILLS_JSON_MARK, skills_json_html(catalog))
     if GLOSSARY_ROWS_MARK in out:
@@ -645,6 +704,8 @@ def build(out):
     )
     facts = sorted(p.stem for p in Path("knowledge").glob("*.json") if NAME_RE.match(p.stem))
     gloss_rows = glossary_rows()
+    slugs = [term_slug(r["term"]) for r in gloss_rows]
+    problems += [f'glossario.md: two terms get the anchor "{s}"' for s in sorted({s for s in slugs if slugs.count(s) > 1})]
     stats = {"skills": len(catalog), "facts": facts_summary()}
     mates = mates_html(group)
 
