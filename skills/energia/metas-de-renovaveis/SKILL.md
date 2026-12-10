@@ -41,7 +41,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Aquecimento e arrefecimento
 
 - A quota renovável do aquecimento e arrefecimento tem de subir, em média, pelo menos 0,8 p.p. por ano em 2021-2025 e 1,1 p.p. por ano em 2026-2030, face a 2020 (art. 7.º, n.º 1).
-- **Bombas de calor**: conta a energia térmica que produzem (art. 7.º, n.º 2, b)), mas não a parte renovável da eletricidade que as alimenta, que já conta na eletricidade (n.º 2, c)).
+- **Bombas de calor**: conta só a parte renovável do calor útil, calculada pela metodologia do art. 4.º, n.º 5, b) (art. 7.º, n.º 2, b)). No aquecimento, a Diretiva (UE) 2018/2001 (anexo VII) conta o calor útil vezes (1 − 1/SPF), em que SPF é o fator de desempenho sazonal: uma bomba com SPF 4 que dá 4 unidades de calor conta 3. A parte renovável da eletricidade que a alimenta não conta aqui, porque já conta na eletricidade (n.º 2, c)).
 - As medidas previstas incluem um Plano de Ação para as Bombas de Calor, ligação de edifícios a redes urbanas, e o biometano injetado na rede de gás em vez de usado para produzir eletricidade (art. 7.º, n.º 3). As medidas devem chegar às famílias de baixos rendimentos, através da Estratégia de Combate à Pobreza Energética (n.º 4).
 
 ## Indústria
@@ -78,8 +78,8 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 | Título | O que representa | Quem o recebe | Base |
 |---|---|---|---|
 | TdB | 1 tep de biocombustível ou biogás sustentável para transportes | Produtor ou importador | arts. 15.º, n.os 1 e 2, e 16.º |
-| TdC | 1 tep de combustível renovável de origem não biológica ou de carbono reciclado | Produtor ou importador; se for usado como produto intermédio, o produtor do combustível convencional ou do biocombustível resultante | arts. 15.º, n.os 3 e 4, e 16.º, n.os 2 e 3 |
-| TdE | 1 tep de eletricidade renovável em postos de carregamento acessíveis ao público (2 TdE por tep) | OPC | art. 17.º |
+| TdC | 1 tep de combustível renovável de origem não biológica ou de carbono reciclado, destinado aos transportes ou usado como produto intermédio na produção de combustíveis para transportes, que cumpra os critérios de redução de emissões de GEE | Produtor ou importador; se for usado como produto intermédio, o produtor do combustível convencional ou do biocombustível resultante | arts. 15.º, n.os 3 e 4, e 16.º, n.os 2 e 3 |
+| TdE | Eletricidade renovável em postos de carregamento acessíveis ao público: 2 TdE por cada tep fornecido (cada um representa 1 tep, com bonificação), com GO canceladas ou posto isolado da rede | OPC | art. 17.º, n.os 1, 4, 5 e 6 |
 
 - Os TdB e TdC valem 18 meses, os TdE 12 meses (arts. 15.º, n.º 5, e 17.º, n.º 7). Todos são emitidos pela ENSE e transacionados no Balcão Único da Energia (arts. 16.º, 17.º e 20.º).
 - Os biocombustíveis do anexo I e os combustíveis de origem não biológica recebem títulos "bonificados" (art. 16.º, n.os 4 e 5). Os títulos bonificados e os TdE formam um sistema de créditos que os fornecedores podem comprar para cumprir (art. 19.º). É assim que a eletricidade dos postos públicos ajuda as petrolíferas a cumprir as suas metas.
@@ -105,7 +105,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - Decreto-Lei n.º 219-A/2026, de 3 de dezembro (metas nacionais de renováveis, critérios de sustentabilidade, títulos e garantias de origem; transpõe parcialmente a Diretiva (UE) 2023/2413; aplica-se a partir de 13-12-2026): https://data.dre.pt/eli/dec-lei/219-A/2026/12/03/p/dre/pt/html
 - Diretiva (UE) 2023/2413 (RED III): https://eur-lex.europa.eu/eli/dir/2023/2413/oj
 - Diretiva (UE) 2018/2001 (RED II, alterada pela RED III): https://eur-lex.europa.eu/eli/dir/2018/2001/oj
-- Decreto-Lei n.º 84/2022, de 9 de dezembro (metas anteriores; revogado a 13-12-2026): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-204553396
+- Decreto-Lei n.º 84/2022, de 9 de dezembro (metas anteriores; revogado a 13-12-2026): https://data.dre.pt/eli/dec-lei/84/2022/12/09/p/dre/pt/html
 
 ### Normas e standards
 

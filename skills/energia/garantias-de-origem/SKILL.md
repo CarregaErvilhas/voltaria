@@ -90,7 +90,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### Autoconsumo: painéis em casa
 
 - O autoconsumidor pode pedir GO da eletricidade excedente que injeta na rede (DL 15/2022, art. 88.º, n.º 1, h)). Uma casa não é obrigada a pedir GO da eletricidade que injeta: essa obrigação não se aplica à eletricidade injetada por instalações do DL 15/2022 com 1 MW ou menos (DL 219-A/2026, art. 50.º, n.º 11).
-- **A energia autoconsumida é uma zona cinzenta.** O art. 50.º, n.º 1, manda os produtores pedir GO de toda a energia que produzem, e a isenção do n.º 11 só fala da injetada. A lei não diz se uma casa tem de pedir GO da energia que consome, incluindo a que vai para o carro. Não afirmes nenhuma das duas: diz que a lei não é clara e manda confirmar na EEGO ou na DGEG. Para usar essa energia em casa não é preciso GO, porque a GO só serve para provar a origem a terceiros (art. 50.º, n.º 3).
+- **A energia autoconsumida é uma zona cinzenta.** O art. 50.º, n.º 1, manda os produtores pedir GO de toda a energia que produzem, e a isenção do n.º 11 só fala da injetada. A lei não diz se uma casa tem de pedir GO da energia que consome, incluindo a que vai para o carro. Não afirmes nenhuma das duas: diz que a lei não é clara e manda confirmar na EEGO ou na DGEG. A GO só serve para provar a origem a terceiros (art. 50.º, n.º 3), por isso não é precisa para usar essa energia em casa. Isto não decide se é preciso pedi-la.
 - Instalações com potência de injeção abaixo de 50 kW e comunidades de energia renovável podem pedir à EEGO um regime simplificado (DL 219-A/2026, art. 50.º, n.º 2). A lei não diz o que muda no custo: não prometas que fica mais barato.
 - Antes de dizer a alguém que vale a pena, compara os preços dos serviços da EEGO (fixados pela ERSE) e o custo de registo com o que rendem as GO dos MWh excedentes ao preço dos factos. Para uma casa, com poucos MWh por ano, raramente compensa.
 
@@ -103,7 +103,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - O DL 219-A/2026 cria os **TdE** (art. 17.º), a partir de 13 de dezembro de 2026, só para os OPC de postos públicos.
 - Não confundas com o DL 93/2025, art. 5.º, que continua em vigor: prevê que utilizadores e operadores que usem energia renovável possam beneficiar de títulos de CO2 transacionáveis, nos termos de uma portaria. Essa portaria ainda não saiu (lista da DGEG verificada a 2026-11-06), e o DL 219-A/2026 não diz que a substitui. Até sair, o condutor não tem título nenhum.
-- **O que é**: cada TdE representa 1 tep (tonelada equivalente de petróleo) de eletricidade renovável fornecida a veículos elétricos em pontos de carregamento acessíveis ao público, na aceção do DL 93/2025, art. 7.º, n.º 1 (DL 219-A/2026, art. 17.º, n.º 1). São emitidos 2 TdE por cada tep (n.º 6), e cada TdE vale 12 meses desde a emissão (n.º 7).
+- **O que é**: o TdE é um título de eletricidade renovável fornecida a veículos elétricos em pontos de carregamento acessíveis ao público, na aceção do DL 93/2025, art. 7.º, n.º 1. A lei diz que cada TdE representa 1 tep (tonelada equivalente de petróleo) (DL 219-A/2026, art. 17.º, n.º 1), mas manda emitir 2 TdE por cada tep fornecido (n.º 6), que prevalece "sem prejuízo" do n.º 1. Na prática: **por cada tep de eletricidade renovável, o OPC recebe 2 TdE**, uma bonificação. Cada TdE vale 12 meses desde a emissão (n.º 7).
 - **Quem recebe**: o OPC, não o condutor (art. 17.º, n.º 3). Quem carrega em casa, no condomínio ou num posto privado (DPC) também não recebe TdE: os postos não acessíveis ao público estão fora.
 - **Como se prova que é renovável**: o OPC apresenta à ENSE a prova do cancelamento das GO da eletricidade fornecida nos seus postos públicos (art. 17.º, n.º 4). A exceção é um posto ligado diretamente a uma produção renovável, sem ligação à rede pública, cuja eletricidade não teve GO emitidas: conta toda como renovável (n.º 5). Ou seja, num posto ligado à rede o OPC precisa primeiro de GO canceladas, e a mesma eletricidade não pode ter GO e ser contada pela exceção.
 - **Como se pede**: o OPC tem de estar registado no Balcão Único da Energia e manter lá os dados da eletricidade renovável fornecida (art. 17.º, n.º 8). Tem também de reportar à ENSE a eletricidade fornecida nos postos públicos e a sua origem, por trimestre, até ao fim do mês seguinte ao trimestre (art. 22.º, n.º 1, g), e n.º 2). A emissão tem uma taxa por título, fixada no art. 18.º, n.º 1, e atualizada todos os anos com o índice de preços no consumidor; a ENSE publica o valor atualizado no Balcão Único da Energia até ao fim de janeiro (n.os 2 e 3). Não a dês de memória: manda ver lá.
@@ -116,7 +116,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 1. Diz o que a GO prova (a origem de 1 MWh, num período) e o que não prova (o fluxo físico, a hora, a adicionalidade).
 2. Se a pergunta for sobre preços ou leilões, usa os factos `kind: "mercado"`, com a data do leilão e a fonte (OMIP, DGEG).
 3. Se for sobre uma oferta ou um posto "verde", manda ver a rotulagem na fatura e no site da ERSE.
-4. Se for sobre créditos ou títulos por carregar, diz que só os OPC de postos públicos recebem TdE, e que hoje o condutor não recebe nada, porque a portaria do art. 5.º do DL 93/2025 ainda não saiu.
+4. Se for sobre créditos ou títulos por carregar, diz que só os OPC de postos públicos recebem TdE, e que hoje o condutor não recebe nada, porque a portaria do art. 5.º do DL 93/2025 não tinha saído quando foi verificado (2026-11-06). Para o estado atual, manda ver a lista da DGEG nas fontes.
 5. Termina com a fonte e, para os números, com a data do leilão.
 
 ## Fontes
@@ -124,7 +124,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### Legislação
 
 - Decreto-Lei n.º 219-A/2026, de 3 de dezembro (transpõe a RED III; metas de renováveis; arts. 17.º a 19.º, TdE; arts. 50.º a 55.º, garantias de origem; em vigor a 13-12-2026): https://data.dre.pt/eli/dec-lei/219-A/2026/12/03/p/dre/pt/html
-- Decreto-Lei n.º 84/2022, de 9 de dezembro (revogado a 13-12-2026 pelo DL 219-A/2026; arts. 28.º a 33.º, garantias de origem, até 12-12-2026): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-204553396
+- Decreto-Lei n.º 84/2022, de 9 de dezembro (revogado a 13-12-2026 pelo DL 219-A/2026; arts. 28.º a 33.º, garantias de origem, até 12-12-2026): https://data.dre.pt/eli/dec-lei/84/2022/12/09/p/dre/pt/html
 - Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional; arts. 88.º, 136.º, 174.º a 179.º, 294.º e Anexo VII), texto consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
 - Despacho n.º 6560-B/2021, de 5 de julho (DGEG; regras dos leilões de GO do SEN): https://diariodarepublica.pt/dr/detalhe/despacho/6560-b-2021-166488536
 - Decreto-Lei n.º 93/2025, de 14 de agosto (mobilidade elétrica; arts. 5.º, 7.º, 9.º e 15.º): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
