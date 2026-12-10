@@ -85,6 +85,11 @@ def main():
             for use, avoid, rx in terms:
                 if rx.search(clean):
                     err(f"'{avoid}' in text.pt (glossary: use '{use}')")
+        # The facts reach the same assistants as the skills (ohmigo's
+        # ev_rules_portugal, the plugin): every string in the entry passes the
+        # same text-safety rules as SKILL.md.
+        for problem in sorted(set(cs.text_problems(json.dumps(e, ensure_ascii=False)))):
+            err(problem)
         src = e.get("source") or {}
         if not is_https(src.get("url")):
             err("source.url missing or not https")

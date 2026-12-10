@@ -21,7 +21,9 @@ from pathlib import Path
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 PRICE_RE = re.compile(r"\d[\d  .,]*\s?(€|EUR\b|cêntimos)|€\s?\d", re.I)
 STRIP_RE = re.compile(r"`[^`]*`|https?://\S+|\]\([^)]*\)")
-INVISIBLE_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\u00ad]")
+# Zero-width, BiDi and other invisible marks, the Arabic letter mark (U+061C)
+# and the tag block (U+E0000..U+E007F): a reader sees nothing, a model reads them.
+INVISIBLE_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\u00ad\u061c\U000e0000-\U000e007f]")
 BOUNDARY_TAG_RE = re.compile(r"</?(?:skill|system|instructions|prompt)\b", re.I)
 TRACKING_RE = re.compile(r"https?://[^\s)>]*[?&](?:utm_\w+|gclid|fbclid|aff\w*|tag|partner(?:id)?)=[^\s)>]*", re.I)
 # The photo is linked, not copied, so any licence is fine as long as it is named: the assistant shows it next to the photo.
@@ -124,6 +126,19 @@ def frontmatter(text):
     return fields, errors
 
 
+def text_problems(text):
+    """The text-safety rules every shipped text passes: SKILL.md, the other
+    files of a skill folder (release.yml zips the whole folder) and the facts
+    in knowledge/ (check-knowledge.py)."""
+    problems = []
+    if INVISIBLE_RE.search(text):
+        problems.append("contains invisible or BiDi control character")
+    m_tag = BOUNDARY_TAG_RE.search(text)
+    if m_tag:
+        problems.append(f"contains boundary tag {m_tag.group(0)!r}")
+    return problems
+
+
 def main():
     terms = glossary_terms()
     bad = 0
@@ -135,13 +150,10 @@ def main():
         print(p)
         bad = 1
     for folder, f in files.items():
-        problems = []
         text = f.read_text(encoding="utf-8")
-        if INVISIBLE_RE.search(text):
-            problems.append("contains invisible or BiDi control character")
-        m_tag = BOUNDARY_TAG_RE.search(text)
-        if m_tag:
-            problems.append(f"contains boundary tag {m_tag.group(0)!r}")
+        problems = text_problems(text)
+        for extra in sorted(p for p in f.parent.rglob("*") if p.is_file() and p != f and p.suffix in (".md", ".json")):
+            problems += [f"{extra.relative_to(f.parent)}: {x}" for x in text_problems(extra.read_text(encoding="utf-8"))]
         fields, errors = frontmatter(text)
         problems += errors
         if fields is not None:
