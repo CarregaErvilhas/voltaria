@@ -215,26 +215,26 @@ O guia é de setembro de 2023 e cita o regime de 2010. Quando o utilizador citar
 
 ### Legislação
 
-- Portaria n.º 949-A/2006, de 11 de setembro (RTIEBT — regras técnicas das instalações elétricas de baixa tensão): https://data.dre.pt/eli/port/949-a/2006/09/11/p/dre/pt/html
-- Portaria n.º 252/2015, de 19 de agosto (adita às RTIEBT a secção 722, alimentação de veículos elétricos): https://data.dre.pt/eli/port/252/2015/08/19/p/dre/pt/html
-- RTIEBT, versão consolidada no Diário da República (inclui a secção 722; sem valor legal), consultada a 2026-11-06: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-70055500
-- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), arts. 16.º, 21.º, 23.º e 25.º: https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
+- Portaria n.º 949-A/2006, de 11 de setembro (RTIEBT — regras técnicas das instalações elétricas de baixa tensão)
+- Portaria n.º 252/2015, de 19 de agosto (adita às RTIEBT a secção 722, alimentação de veículos elétricos)
+- RTIEBT, versão consolidada no Diário da República (inclui a secção 722; sem valor legal), consultada a 2026-11-06
+- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), arts. 16.º, 21.º, 23.º e 25.º
 
 ### Normas e standards
 
-- IEC 60364-7-722 (instalações elétricas de baixa tensão — alimentação de veículos elétricos): https://webstore.iec.ch/en/publication/29958
-- IEC 61851-1 (sistema de carregamento condutivo): https://webstore.iec.ch/en/publication/33644
-- IEC 62196-2:2025 (fichas e tomadas AC — Tipo 1 e Tipo 2): https://webstore.iec.ch/en/publication/86317
-- IEC 62196-3 (fichas e conectores DC — CCS e CHAdeMO): https://webstore.iec.ch/en/publication/59923
+- IEC 60364-7-722 (instalações elétricas de baixa tensão — alimentação de veículos elétricos)
+- IEC 61851-1 (sistema de carregamento condutivo)
+- IEC 62196-2:2025 (fichas e tomadas AC — Tipo 1 e Tipo 2)
+- IEC 62196-3 (fichas e conectores DC — CCS e CHAdeMO)
 - Também citadas pelo guia: NP 1260 (tomadas domésticas), EN 60309 (tomadas industriais), EN 61008, EN 61009 e NP EN 62423 (diferenciais), IEC 62955 (detetores de corrente contínua), EN 62305 (proteção contra descargas atmosféricas).
 
 ### Outras fontes
 
 Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-06:
 
-- [DGEG, FAQ …] Perguntas frequentes, com o número da pergunta: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/perguntas-frequentes-faq-s/
+- [DGEG, FAQ …] Perguntas frequentes, com o número da pergunta
 
-- [DGEG, guia técnico] Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos, 3.ª edição (2023-09-14), da CTE 64, aprovado pela DGEG a 2023-09-18: https://www.dgeg.gov.pt/media/dzejui0r/guia-ve-ed-3-2023.pdf
-- [DGEG, esclarecimento 2024] "Esclarecimento | Instalações Elétricas para Alimentação de Veículos Elétricos" (2-12-2024): https://www.dgeg.gov.pt/pt/destaques/esclarecimento-instalacoes-eletricas-para-alimentacao-de-veiculos-eletricos/
+- [DGEG, guia técnico] Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos, 3.ª edição (2023-09-14), da CTE 64, aprovado pela DGEG a 2023-09-18
+- [DGEG, esclarecimento 2024] "Esclarecimento | Instalações Elétricas para Alimentação de Veículos Elétricos" (2-12-2024)
 
 Os pontos da DGEG estão escritos por palavras nossas (ver `docs/fontes/dgeg.md` no Voltaria).

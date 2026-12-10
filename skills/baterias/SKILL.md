@@ -83,27 +83,27 @@ Ajuda a ler a garantia da bateria, não só os anos [UVE, química das baterias]
 
 ### Legislação
 
-- Regulamento (UE) 2023/1542 (pilhas e baterias — requisitos de sustentabilidade, desempenho, segurança, recolha e reciclagem): https://eur-lex.europa.eu/eli/reg/2023/1542/oj
-- Decreto-Lei n.º 84/2021, de 18 de outubro (direitos do consumidor na compra e na garantia de bens móveis, incluindo a bateria como componente do veículo): https://data.dre.pt/eli/dec-lei/84/2021/10/18/p/dre/pt/html
+- Regulamento (UE) 2023/1542 (pilhas e baterias — requisitos de sustentabilidade, desempenho, segurança, recolha e reciclagem)
+- Decreto-Lei n.º 84/2021, de 18 de outubro (direitos do consumidor na compra e na garantia de bens móveis, incluindo a bateria como componente do veículo)
 
 ### Normas e standards
 
-- UNECE, Regulamento n.º 100 (segurança das baterias nos veículos elétricos): https://unece.org/transport/documents/2022/03/standards/regulation-no-100-rev3
-- ISO 12405-4 (sistemas de bateria de tração — ensaios de desempenho): https://www.iso.org/standard/71407.html
-- IEC 62660-1 (células de iões de lítio para tração — desempenho): https://webstore.iec.ch/en/publication/28965
-- IEC 62196-3 (fichas e conectores DC — interface do carregamento rápido): https://webstore.iec.ch/en/publication/59923
+- UNECE, Regulamento n.º 100 (segurança das baterias nos veículos elétricos)
+- ISO 12405-4 (sistemas de bateria de tração — ensaios de desempenho)
+- IEC 62660-1 (células de iões de lítio para tração — desempenho)
+- IEC 62196-3 (fichas e conectores DC — interface do carregamento rápido)
 
 ### Outras fontes
 
 Da UVE – Associação de Utilizadores de Veículos Elétricos, verificado a 2026-11-04:
 
-- [UVE, química das baterias] "A química das baterias (LFP ou NMC): qual devemos escolher num veículo elétrico?" (Blueauto n.º 105, ago. 2026): https://www.uve.pt/page/blueauto-08-2026/
-- [UVE, vida das baterias] "A Vida das Baterias de um Veículo Elétrico": https://www.uve.pt/page/vida-das-baterias-veiculo-eletrico/
-- [UVE, formas de carregamento] "Como carregar um veículo elétrico": https://www.uve.pt/page/como-carregar-um-veiculo-eletrico/
-- [UVE, manual] "Parabéns! Comprou um veículo elétrico e agora?" (manual, jul. 2024), licença CC BY 4.0: https://www.uve.pt/page/wp-content/uploads/2025/01/2024_manual_me-UVE.pdf
+- [UVE, química das baterias] "A química das baterias (LFP ou NMC): qual devemos escolher num veículo elétrico?" (Blueauto n.º 105, ago. 2026)
+- [UVE, vida das baterias] "A Vida das Baterias de um Veículo Elétrico"
+- [UVE, formas de carregamento] "Como carregar um veículo elétrico"
+- [UVE, manual] "Parabéns! Comprou um veículo elétrico e agora?" (manual, jul. 2024), licença CC BY 4.0
 
 Republicado pela UVE, de outro autor:
 
-- [VOLT, carro parado] VOLT (Exame Informática), "Veículos elétricos parados: como tratar bem da bateria?" (16-3-2020), republicado pela UVE: https://www.uve.pt/page/veiculos-eletricos-parados-como-tratar-bem-da-bateria/
+- [VOLT, carro parado] VOLT (Exame Informática), "Veículos elétricos parados: como tratar bem da bateria?" (16-3-2020), republicado pela UVE
 
 O que vem da UVE está assinalado com [UVE, …] e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). Os pontos do manual da UVE, que está sob CC BY 4.0, foram adaptados. O artigo da VOLT não é da UVE: a autorização não o cobre, e por isso só se usam dele factos gerais, por palavras nossas. Cita a fonte quando usares esses pontos.

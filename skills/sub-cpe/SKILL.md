@@ -110,26 +110,26 @@ Sobre a duplicação de custos, sê exato: **a energia do posto deixa de ser fat
 
 ### Legislação
 
-- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), art. 24.º, n.º 3: https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
-- Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027): https://data.dre.pt/eli/dec-lei/155/2026/07/31/p/dre/pt/html
-- Regulamento n.º 8/2026, de 6 de janeiro (ERSE; na numeração interna da ERSE, Regulamento n.º 4/2025, aprovado em 22-12-2025): altera o Regulamento do Autoconsumo, o Guia de Medição, Leitura e Disponibilização de Dados, o Regulamento de Qualidade de Serviço e o Regulamento de Relações Comerciais. Cria o art. 11.º-A do Guia (pontos de entrega internos) e o art. 7.º do Regulamento do Autoconsumo: https://diariodarepublica.pt/dr/detalhe/regulamento/8-2026-994000577 https://www.erse.pt/media/wgrn0h3x/reg_8_2026.pdf
-- Regulamento n.º 7/2026, de 6 de janeiro (Regulamento da Mobilidade Elétrica), arts. 4.º, 97.º a 101.º e 103.º, retificado pela Declaração de Retificação n.º 164/2026/2, de 27 de fevereiro: https://diariodarepublica.pt/dr/detalhe/regulamento/7-2026-994000576
-- Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular alimentadas pela RESP — enquadra o contador interno e o ramal): https://data.dre.pt/eli/dec-lei/96/2017/08/10/p/dre/pt/html
-- Portaria n.º 231/2013, de 22 de julho (requisitos técnicos dos contadores inteligentes; o contador interno tem de ter requisitos equivalentes aos do contador de ligação à rede, GMLDD, art. 11.º-A, n.º 5): https://data.dre.pt/eli/port/231/2013/07/22/p/dre/pt/html
-- Portaria n.º 949-A/2006, de 11 de setembro (RTIEBT — regras técnicas das instalações elétricas de baixa tensão): https://data.dre.pt/eli/port/949-a/2006/09/11/p/dre/pt/html
+- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), art. 24.º, n.º 3
+- Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027)
+- Regulamento n.º 8/2026, de 6 de janeiro (ERSE; na numeração interna da ERSE, Regulamento n.º 4/2025, aprovado em 22-12-2025): altera o Regulamento do Autoconsumo, o Guia de Medição, Leitura e Disponibilização de Dados, o Regulamento de Qualidade de Serviço e o Regulamento de Relações Comerciais. Cria o art. 11.º-A do Guia (pontos de entrega internos) e o art. 7.º do Regulamento do Autoconsumo
+- Regulamento n.º 7/2026, de 6 de janeiro (Regulamento da Mobilidade Elétrica), arts. 4.º, 97.º a 101.º e 103.º, retificado pela Declaração de Retificação n.º 164/2026/2, de 27 de fevereiro
+- Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular alimentadas pela RESP — enquadra o contador interno e o ramal)
+- Portaria n.º 231/2013, de 22 de julho (requisitos técnicos dos contadores inteligentes; o contador interno tem de ter requisitos equivalentes aos do contador de ligação à rede, GMLDD, art. 11.º-A, n.º 5)
+- Portaria n.º 949-A/2006, de 11 de setembro (RTIEBT — regras técnicas das instalações elétricas de baixa tensão)
 
 ### Normas e standards
 
-- Guia de Medição, Leitura e Disponibilização de Dados do setor elétrico, versão consolidada (arts. 7.º, n.º 3, 11.º-A, 97.º-A e 128.º-A): https://www.erse.pt/media/o3anwdre/gmld-se-consolidado.pdf
-- IEC 60364-7-722 (instalações elétricas de baixa tensão — alimentação de veículos elétricos): https://webstore.iec.ch/en/publication/29958
-- IEC 61851-1 (sistema de carregamento condutivo): https://webstore.iec.ch/en/publication/33644
-- IEC 62196-2:2025 (fichas e tomadas AC): https://webstore.iec.ch/en/publication/86317
-- OCPP (Open Charge Point Protocol — leitura e gestão remota do posto; IEC 63584): https://openchargealliance.org/protocols/ocpp-protocols/
+- Guia de Medição, Leitura e Disponibilização de Dados do setor elétrico, versão consolidada (arts. 7.º, n.º 3, 11.º-A, 97.º-A e 128.º-A)
+- IEC 60364-7-722 (instalações elétricas de baixa tensão — alimentação de veículos elétricos)
+- IEC 61851-1 (sistema de carregamento condutivo)
+- IEC 62196-2:2025 (fichas e tomadas AC)
+- OCPP (Open Charge Point Protocol — leitura e gestão remota do posto; IEC 63584)
 
 ### Outras fontes
 
-- ERSE, Relatório da Consulta Pública n.º 135 (modelo sub-CPE e modelo acordado, adesão opcional): https://www.erse.pt/media/kfinmy0t/relatorio_cp135.pdf
-- E-REDES, "Condições de ligação de submedição para a mobilidade elétrica", NTS.PT.GC.0009 (DIT-C17-551 Ed1), julho de 2026, verificado a 2026-11-04: https://www.e-redes.pt/sites/eredes/files/2026-07/NTS.PT_.GC_.0009%20%28DIT-C17-551%20Ed1%29.pdf
-- E-REDES, "Submedição para a mobilidade elétrica" (sessão de 1 de junho de 2026: pedido, PSUB, atribuição de CPE, certificação e contrato), verificado a 2026-11-04: https://www.e-redes.pt/sites/eredes/files/2026-06/Liga%C3%A7%C3%B5es%20%C3%A0%20Rede%2001_Junho_2026%20-%20Sess%C3%A3o%20Mobilidade%20El%C3%A9trica.pdf
+- ERSE, Relatório da Consulta Pública n.º 135 (modelo sub-CPE e modelo acordado, adesão opcional)
+- E-REDES, "Condições de ligação de submedição para a mobilidade elétrica", NTS.PT.GC.0009 (DIT-C17-551 Ed1), julho de 2026, verificado a 2026-11-04
+- E-REDES, "Submedição para a mobilidade elétrica" (sessão de 1 de junho de 2026: pedido, PSUB, atribuição de CPE, certificação e contrato), verificado a 2026-11-04
 
 O que vem da E-REDES está assinalado com [E-REDES, …] e foi reescrito: é prática e documentação do operador de rede, não texto legal, e pode mudar. O resto vem da lei e da regulamentação da ERSE.

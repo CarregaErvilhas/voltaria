@@ -101,21 +101,21 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 
 ### Legislação
 
-- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico; arts. 44.º, 45.º, 52.º, 54.º, 57.º e 58.º, Quadro 8): https://diariodarepublica.pt/dr/detalhe/regulamento/1218-2025-944873898
-- Regulamento n.º 7/2026, de 6 de janeiro (ERSE; Regulamento da Mobilidade Elétrica; arts. 10.º, 98.º e 99.º): https://diariodarepublica.pt/dr/detalhe/regulamento/7-2026-994000576
-- Decreto-Lei n.º 93/2025, de 14 de agosto (mobilidade elétrica; arts. 9.º e 44.º): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
-- Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
+- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico; arts. 44.º, 45.º, 52.º, 54.º, 57.º e 58.º, Quadro 8)
+- Regulamento n.º 7/2026, de 6 de janeiro (ERSE; Regulamento da Mobilidade Elétrica; arts. 10.º, 98.º e 99.º)
+- Decreto-Lei n.º 93/2025, de 14 de agosto (mobilidade elétrica; arts. 9.º e 44.º)
+- Regulamento (UE) 2023/1804 (AFIR)
 
 ### Normas e standards
 
-- IEC 61851-1 (sistema de carregamento condutivo; a gestão de potência do posto): https://webstore.iec.ch/en/publication/33644
-- OCPP 2.0.1 (carregamento inteligente e limites de potência): https://openchargealliance.org/protocols/open-charge-point-protocol/
+- IEC 61851-1 (sistema de carregamento condutivo; a gestão de potência do posto)
+- OCPP 2.0.1 (carregamento inteligente e limites de potência)
 
 ### Outras fontes
 
 Verificadas a 2026-11-06:
 
-- [ERSE, estrutura tarifária 2026] ERSE, "Estrutura tarifária do setor elétrico em 2026", secções 2.6 e 3.4: https://www.erse.pt/media/lipjxgih/estrutura-tarif%C3%A1ria-se-2026.pdf
-- ERSE, Diretiva n.º 10/2025 (tarifas e preços da energia elétrica para 2026; TAR no art. 15.º e TAR ME no art. 23.º): https://www.erse.pt/media/lamnmp31/diretiva-erse-10-2025-tep-se-2026.pdf
-- Texto consolidado do Regulamento Tarifário publicado pela ERSE (janeiro de 2026): https://www.erse.pt/media/5ewbseeb/articulado_rt-se_publicado-dr-com-dretif.pdf
-- [E-REDES, manual de ligações] E-REDES, Manual de Ligações à Rede Elétrica de Serviço Público (11.ª edição): https://www.e-redes.pt/sites/eredes/files/2026-01/Manual%20Ligaco%CC%83es%20a%CC%80%20Rede%20Revisto_11_%20Edica%CC%83o_2025_26Dez.pdf
+- [ERSE, estrutura tarifária 2026] ERSE, "Estrutura tarifária do setor elétrico em 2026", secções 2.6 e 3.4
+- ERSE, Diretiva n.º 10/2025 (tarifas e preços da energia elétrica para 2026; TAR no art. 15.º e TAR ME no art. 23.º)
+- Texto consolidado do Regulamento Tarifário publicado pela ERSE (janeiro de 2026)
+- [E-REDES, manual de ligações] E-REDES, Manual de Ligações à Rede Elétrica de Serviço Público (11.ª edição)

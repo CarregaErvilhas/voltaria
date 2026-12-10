@@ -86,28 +86,28 @@ Pergunta só o que for preciso para o apoio em causa:
 
 ### Legislação
 
-- Código do IUC — Lei n.º 22-A/2007, de 29 de junho: https://data.dre.pt/eli/lei/22-a/2007/06/29/p/dre/pt/html
-- Código do IVA — Decreto-Lei n.º 394-B/84, de 26 de dezembro: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/codigo-do-iva-indice.aspx
-- Código do IRC — Decreto-Lei n.º 442-B/88, de 30 de novembro: https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-b-1988-519003
-- Lei n.º 19/2024, de 5 de fevereiro (fim da obrigatoriedade do dístico identificativo): https://data.dre.pt/eli/lei/19/2024/02/05/p/dre/pt/html
+- Código do IUC — Lei n.º 22-A/2007, de 29 de junho
+- Código do IVA — Decreto-Lei n.º 394-B/84, de 26 de dezembro
+- Código do IRC — Decreto-Lei n.º 442-B/88, de 30 de novembro
+- Lei n.º 19/2024, de 5 de fevereiro (fim da obrigatoriedade do dístico identificativo)
 
 ### Normas e standards
 
-- Regulamento (UE) 2017/1151 (homologação WLTP — base das emissões e da autonomia usadas nos escalões fiscais): https://eur-lex.europa.eu/eli/reg/2017/1151/oj
-- UNECE, Regulamento n.º 101 (consumo de energia e autonomia dos veículos elétricos): https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-101-120
-- ISO 15118-2 (Plug & Charge — relevante para o apoio à instalação de postos): https://www.iso.org/standard/55366.html
+- Regulamento (UE) 2017/1151 (homologação WLTP — base das emissões e da autonomia usadas nos escalões fiscais)
+- UNECE, Regulamento n.º 101 (consumo de energia e autonomia dos veículos elétricos)
+- ISO 15118-2 (Plug & Charge — relevante para o apoio à instalação de postos)
 
 ### Outras fontes
 
-- Fundo Ambiental: https://www.fundoambiental.pt/
-- Governo de Portugal, "Portugal entrega a Bruxelas Plano Social para o Clima de 1,6 mil milhões de euros" (9-10-2026), verificado a 2026-11-06: https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/portugal-entrega-a-bruxelas-plano-social-para-o-clima-de-16-mil-milhoes-de-euros
-- [imprensa] Observador, "Carros usados, 15 mil euros de ajuda e três anos até vender. Como vai funcionar o novo apoio à compra de elétricos?" (3-11-2026): só para saber o que foi dito, nunca como fonte de um valor: https://observador.pt/especiais/carros-usados-15-mil-euros-de-ajuda-e-tres-anos-ate-vender-como-vai-funcionar-o-novo-apoio-a-compra-de-eletricos/
-- Portal das Finanças, códigos tributários: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/
+- Fundo Ambiental
+- Governo de Portugal, "Portugal entrega a Bruxelas Plano Social para o Clima de 1,6 mil milhões de euros" (9-10-2026), verificado a 2026-11-06
+- [imprensa] Observador, "Carros usados, 15 mil euros de ajuda e três anos até vender. Como vai funcionar o novo apoio à compra de elétricos?" (3-11-2026): só para saber o que foi dito, nunca como fonte de um valor
+- Portal das Finanças, códigos tributários
 
 Da UVE – Associação de Utilizadores de Veículos Elétricos, verificado a 2026-11-04:
 
-- Lista dos benefícios municipais (fonte dos factos `municipal`): "Municípios com isenção/desconto no estacionamento para Veículos Elétricos": https://www.uve.pt/page/municipios-com-isencao-desconto-no-pagamento-de-estacionamento-para-veiculos-eletricos/
-- [UVE, dístico IMT] "Dístico Identificativo de Veículo Elétrico do IMT": https://www.uve.pt/page/distico-identificativo-ve-imt/
-- [UVE, vantagens] "Vantagens de um Veículo Elétrico": https://www.uve.pt/page/vantagens-ve/
+- Lista dos benefícios municipais (fonte dos factos `municipal`): "Municípios com isenção/desconto no estacionamento para Veículos Elétricos"
+- [UVE, dístico IMT] "Dístico Identificativo de Veículo Elétrico do IMT"
+- [UVE, vantagens] "Vantagens de um Veículo Elétrico"
 
 O que vem da UVE está assinalado com [UVE, …] ou tem a UVE em `source`, e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). Cita a UVE quando usares esses pontos.

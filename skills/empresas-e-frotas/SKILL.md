@@ -89,23 +89,23 @@ Para a opção 2, diz também o que custa e o que limita:
 
 ### Legislação
 
-- Portaria n.º 467/2010, de 7 de julho (limites do custo de aquisição das viaturas): https://data.dre.pt/eli/port/467/2010/07/07/p/dre/pt/html
-- Lei n.º 82-D/2014, de 31 de dezembro (fiscalidade verde; art. 24.º altera a Portaria n.º 467/2010): https://data.dre.pt/eli/lei/82-d/2014/12/31/p/dre/pt/html
-- Código do IVA, art. 21.º (exclusões do direito à dedução), no Portal das Finanças: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva21.aspx
-- Código do IRC, art. 88.º (tributação autónoma), no Portal das Finanças: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc88.aspx
-- Lei n.º 22-A/2007, de 29 de junho (Código do ISV, art. 2.º, e Código do IUC): https://data.dre.pt/eli/lei/22-a/2007/06/29/p/dre/pt/html
-- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), arts. 21.º e 23.º: https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
-- Regulamento n.º 8/2026, de 6 de janeiro (ERSE; altera o Guia de Medição, Leitura e Disponibilização de Dados, onde está o art. 11.º-A sobre o ponto de entrega interno): https://diariodarepublica.pt/dr/detalhe/regulamento/8-2026-994000577
+- Portaria n.º 467/2010, de 7 de julho (limites do custo de aquisição das viaturas)
+- Lei n.º 82-D/2014, de 31 de dezembro (fiscalidade verde; art. 24.º altera a Portaria n.º 467/2010)
+- Código do IVA, art. 21.º (exclusões do direito à dedução), no Portal das Finanças
+- Código do IRC, art. 88.º (tributação autónoma), no Portal das Finanças
+- Lei n.º 22-A/2007, de 29 de junho (Código do ISV, art. 2.º, e Código do IUC)
+- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), arts. 21.º e 23.º
+- Regulamento n.º 8/2026, de 6 de janeiro (ERSE; altera o Guia de Medição, Leitura e Disponibilização de Dados, onde está o art. 11.º-A sobre o ponto de entrega interno)
 
 ### Normas e standards
 
-- IEC 61851-1 (sistema de carregamento condutivo): https://webstore.iec.ch/en/publication/33644
-- ISO 15118-2 (Plug & Charge, útil em frotas para identificar o carro sem cartão): https://www.iso.org/standard/55366.html
+- IEC 61851-1 (sistema de carregamento condutivo)
+- ISO 15118-2 (Plug & Charge, útil em frotas para identificar o carro sem cartão)
 
 ### Outras fontes
 
 Da Autoridade Tributária, informações vinculativas, verificadas a 2026-11-06:
 
-- Processo 28949 (2025-10-31), IVA na compra de uma viatura 100 % elétrica e o limite da portaria, sem IVA: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/despesa/civa/Documents/PIV_28949.pdf
-- Processo 24830 (2023-10-27), IVA dos carregadores e da eletricidade: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/despesa/civa/Documents/PIV_24830.pdf
-- Processo 25928 (2024-04-30), eletricidade gasta em casa dos colaboradores: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/despesa/civa/Documents/PIV_25928.pdf
+- Processo 28949 (2025-10-31), IVA na compra de uma viatura 100 % elétrica e o limite da portaria, sem IVA
+- Processo 24830 (2023-10-27), IVA dos carregadores e da eletricidade
+- Processo 25928 (2024-04-30), eletricidade gasta em casa dos colaboradores

@@ -28,7 +28,7 @@ Um **Ponto de Acesso Nacional (NAP)** é a plataforma central de cada Estado-mem
 
 ## CEAP — o ponto de acesso europeu
 
-O AFIR prevê um **Ponto de Acesso Comum Europeu (CEAP)**, hospedado no Observatório Europeu dos Combustíveis Alternativos (EAFO), que funciona como **porta de entrada** para descobrir os dados publicados em cada NAP nacional. O CEAP não armazena dados: liga o utilizador à informação disponível nos NAPs. A sua criação está prevista até 31 de dezembro de 2026. Ver: https://alternative-fuels-observatory.ec.europa.eu
+O AFIR prevê um **Ponto de Acesso Comum Europeu (CEAP)**, hospedado no Observatório Europeu dos Combustíveis Alternativos (EAFO), que funciona como **porta de entrada** para descobrir os dados publicados em cada NAP nacional. O CEAP não armazena dados: liga o utilizador à informação disponível nos NAPs. A sua criação está prevista até 31 de dezembro de 2026.
 
 ## O que os OPC publicam no NAP (AFIR, art. 20.º)
 
@@ -45,9 +45,9 @@ O AFIR exige que cada Estado-membro nomeie uma **Organização de Registo de Ide
 
 ## Como funciona em Portugal
 
-- **NAP português**: `https://nap-portugal.imt-ip.pt`, gerido pelo IMT-IP, com os endpoints da MOBI.E:
-- Inventário estático: `https://pgm.mobie.pt/integration/nap/evChargingInfra` (~190 MB, XML DATEX II 3.3).
-- Estado dinâmico + preços: `https://pgm.mobie.pt/integration/nap/evActualStatus` (~40 MB).
+- **NAP português**, gerido pelo IMT-IP, com os endpoints da MOBI.E
+- Inventário estático (~190 MB, XML DATEX II 3.3).
+- Estado dinâmico + preços (~40 MB).
 - **EADME**: a MOBI.E passou a exercer as funções de Entidade Agregadora de Dados para a Mobilidade Elétrica (EADME) ao abrigo do DL 93/2025, com regime transitório até 31 de dezembro de 2027.
 - **DL 93/2025**: novo modelo de mercado (contrato direto com o OPC ou com um eMSP). **DL 155/2026**: prorroga o período transitório até 31-12-2027, mantendo a coexistência com o modelo antigo (CEME + MOBI.E).
 - A MOBI.E continua a gerir a plataforma da rede até 31-12-2027, como EGME, e a cobrar a tarifa da EGME, fixada pela ERSE. Não confundas com a TAR, a tarifa de acesso às redes elétricas.
@@ -91,41 +91,41 @@ As classes de potência do AFIR (Anexo III) são as usadas para reporte: até 22
 
 ### Onde encontrar o DATEX II
 
-- Documentação e schemas (v3): https://datex2.eu
-- Portal DATEX@NAPs: https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html
+- Documentação e schemas (v3)
+- Portal DATEX@NAPs
 
 ## Fontes
 
 ### Legislação
 
-- Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj (versão PT: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32023R1804)
-- Diretiva 2010/40/UE (ITS): https://eur-lex.europa.eu/eli/dir/2010/40/oj
-- Regulamento Delegado (UE) 2022/670 (informação de tráfego em tempo real, RTTI): https://eur-lex.europa.eu/eli/reg_del/2022/670/oj
-- Decreto-Lei n.º 93/2025, de 14 de agosto (RJME): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
-- Decreto-Lei n.º 155/2026, de 31 de julho (período transitório até 31-12-2027): https://data.dre.pt/eli/dec-lei/155/2026/07/31/p/dre/pt/html
-- Portaria n.º 31/2026/1, de 23 de janeiro (dados dos OPC à EADME e transmissão ao NAP): https://diariodarepublica.pt/dr/detalhe/portaria/31-1022092628
+- Regulamento (UE) 2023/1804 (AFIR) (versão PT)
+- Diretiva 2010/40/UE (ITS)
+- Regulamento Delegado (UE) 2022/670 (informação de tráfego em tempo real, RTTI)
+- Decreto-Lei n.º 93/2025, de 14 de agosto (RJME)
+- Decreto-Lei n.º 155/2026, de 31 de julho (período transitório até 31-12-2027)
+- Portaria n.º 31/2026/1, de 23 de janeiro (dados dos OPC à EADME e transmissão ao NAP)
 
 ### Normas e standards
 
-- DATEX II — domínio de carregamento de veículos elétricos: https://datex2.eu/user-domains/ev-charging/
-- DATEX II — portal da norma (CEN/TS 16157): https://datex2.eu
-- ISO 15118-20 (comunicação veículo-rede, incluindo bidirecional): https://www.iso.org/standard/77845.html
-- OCPP (Open Charge Point Protocol, IEC 63584): https://openchargealliance.org/protocols/ocpp-protocols/
-- OCPI (Open Charge Point Interface): https://evroaming.org/ocpi-background/
+- DATEX II — domínio de carregamento de veículos elétricos
+- DATEX II — portal da norma (CEN/TS 16157)
+- ISO 15118-20 (comunicação veículo-rede, incluindo bidirecional)
+- OCPP (Open Charge Point Protocol, IEC 63584)
+- OCPI (Open Charge Point Interface)
 
 ### Outras fontes
 
-- [EADME, regra técnica 1/2026] Regra Técnica n.º 1/EADME/2026, requisitos para a comunicação de dados dos OPC à EADME (aprovada a 18-05-2026; o ficheiro mantém o nome da proposta), verificada a 2026-11-06: https://www.mobie.pt/documents/699315/699782/Proposta+Regra+T%C3%A9cnica+1_EADME_Consulta_Publica.pdf/28f8cc57-7748-ef63-099b-840de7103d5f?t=1769427353886
-- [MOBI.E, EADME 2026] MOBI.E, notícia de 10-09-2026 sobre a integração de novos OPC na EADME e o MOBI.DATA: https://www.mobie.pt/w/mais-de-250-mil-utilizadores-carregam-na-rede-conectada-%C3%A0-mobi.e-mais-89-do-que-h%C3%A1-um-ano-duplicado-0
-- NAP português: https://nap-portugal.imt-ip.pt
-- MOBI.E endpoints (XML DATEX II 3.3): https://pgm.mobie.pt/integration/nap/evChargingInfra e `https://pgm.mobie.pt/integration/nap/evActualStatus`
-- CEAP / EAFO: https://alternative-fuels-observatory.ec.europa.eu
-- NAPCORE (coordenação de NAPs): https://napcore.eu
-- Lista de NAPs europeus (AFIR, carregamento): https://evnapdata.eu/naps
-- NAPCORE — lista de NAPs (ITS): https://napcore.eu/description-naps/national-access-point/
-- GreenFlux — guia de reporte ao NAP para OPC: https://www.greenflux.com/expertise/blogs/afir-national-access-point-nap-reporting-complete-guide-charge-point-operators/
-- Spirii — AFIR art. 20.º para OPC: https://spiriipartnerhelp.zendesk.com/hc/en-gb/articles/41027320032913-AFIR-Article-20-What-CPOs-need-to-know-about-it
-- Monta — conformidade de reporte AFIR por país: https://monta.com/help/monta-hub-reporting-compliance-afir-compliance/charge-point-data-reporting-afir
+- [EADME, regra técnica 1/2026] Regra Técnica n.º 1/EADME/2026, requisitos para a comunicação de dados dos OPC à EADME (aprovada a 18-05-2026; o ficheiro mantém o nome da proposta), verificada a 2026-11-06
+- [MOBI.E, EADME 2026] MOBI.E, notícia de 10-09-2026 sobre a integração de novos OPC na EADME e o MOBI.DATA
+- NAP português
+- MOBI.E endpoints (XML DATEX II 3.3)
+- CEAP / EAFO
+- NAPCORE (coordenação de NAPs)
+- Lista de NAPs europeus (AFIR, carregamento)
+- NAPCORE — lista de NAPs (ITS)
+- GreenFlux — guia de reporte ao NAP para OPC
+- Spirii — AFIR art. 20.º para OPC
+- Monta — conformidade de reporte AFIR por país
 
 ---
 

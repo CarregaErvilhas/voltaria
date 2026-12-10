@@ -188,9 +188,9 @@ Primeiro o OPC, sempre. Se não resolver, depende do problema:
 
 | Problema | A quem | Como |
 |---|---|---|
-| Fatura, preço cobrado, serviço mal prestado, OPC que não responde | ERSE, pela reclamação | Livro de reclamações do OPC, no local ou o eletrónico (livroreclamacoes.pt). O OPC tem de responder em 15 dias úteis [ENSE, reclamações] |
-| Posto perigoso, sem inspeção, a funcionar sem licença, preço ou informação obrigatória não afixada, recusa de carregar sem razão técnica | ENSE, por denúncia | Formulário de denúncias no site da ENSE, denuncias@ense-epe.pt, ou a linha verde 800 914 146 [ENSE, denúncias] |
-| Acidente ou incidente elétrico num posto | 112 se houver risco; depois o OPC, que tem de o comunicar à DGEG e à ENSE | A ENSE tem uma linha para acidentes e incidentes no setor da energia, 91 20 20 020, e o email acidentes@ense-epe.pt [ENSE, acidentes] |
+| Fatura, preço cobrado, serviço mal prestado, OPC que não responde | ERSE, pela reclamação | Livro de reclamações do OPC, no local ou o eletrónico. O OPC tem de responder em 15 dias úteis [ENSE, reclamações] |
+| Posto perigoso, sem inspeção, a funcionar sem licença, preço ou informação obrigatória não afixada, recusa de carregar sem razão técnica | ENSE, por denúncia | Formulário de denúncias no site da ENSE, ou a linha verde 800 914 146 [ENSE, denúncias] |
+| Acidente ou incidente elétrico num posto | 112 se houver risco; depois o OPC, que tem de o comunicar à DGEG e à ENSE | A ENSE tem uma linha para acidentes e incidentes no setor da energia, 91 20 20 020 [ENSE, acidentes] |
 | Dados errados nas apps e mapas (posto que não existe, disponibilidade ou preço errados) | O OPC; a AMT fiscaliza a partilha de dados | Os dados vêm do OPC, através da EADME e do Ponto de Acesso Nacional (ver `afir-nap`) |
 
 Porque é assim (DL 93/2025):
@@ -218,57 +218,57 @@ Não dês valores de memória. A UVE publica todos os meses um comparativo do cu
 
 ### Legislação
 
-- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
-- Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027): https://data.dre.pt/eli/dec-lei/155/2026/07/31/p/dre/pt/html
-- Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
-- Regulamento n.º 7/2026, de 6 de janeiro (ERSE — Regulamento da Mobilidade Elétrica): https://diariodarepublica.pt/dr/detalhe/regulamento/7-2026-994000576
+- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica)
+- Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027)
+- Regulamento (UE) 2023/1804 (AFIR)
+- Regulamento n.º 7/2026, de 6 de janeiro (ERSE — Regulamento da Mobilidade Elétrica)
 
 ### Normas e standards
 
-- IEC 62196-1:2025 (fichas, tomadas e conectores — requisitos gerais): https://webstore.iec.ch/en/publication/86313
-- IEC 62196-2:2025 (fichas e tomadas AC — Tipo 1 e Tipo 2): https://webstore.iec.ch/en/publication/86317
-- IEC 62196-3 (fichas e conectores DC — CCS e CHAdeMO): https://webstore.iec.ch/en/publication/59923
-- IEC 61851-1 (sistema de carregamento condutivo): https://webstore.iec.ch/en/publication/33644
-- ISO 15118-2 (comunicação veículo-rede — Plug & Charge): https://www.iso.org/standard/55366.html
-- DATEX II — domínio de carregamento de veículos elétricos: https://datex2.eu/user-domains/ev-charging/
+- IEC 62196-1:2025 (fichas, tomadas e conectores — requisitos gerais)
+- IEC 62196-2:2025 (fichas e tomadas AC — Tipo 1 e Tipo 2)
+- IEC 62196-3 (fichas e conectores DC — CCS e CHAdeMO)
+- IEC 61851-1 (sistema de carregamento condutivo)
+- ISO 15118-2 (comunicação veículo-rede — Plug & Charge)
+- DATEX II — domínio de carregamento de veículos elétricos
 
 ### Outras fontes
 
 Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-04:
 
-- [DGEG, FAQ …] Perguntas frequentes, com o número da pergunta: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/perguntas-frequentes-faq-s/
-- [DGEG, acesso público] https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/instalacao-de-pontos-de-carregamento/acesso-publico/
-- [DGEG, inspeções periódicas] https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/instalacao-de-pontos-de-carregamento/inspecoes-periodicas/
-- Lista de OPC licenciados: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/operacao-e-comercializacao/lista-de-opc/
-- Lista de CEME (regime transitório): https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/operacao-e-comercializacao/regime-transitorio/ceme-registados/
+- [DGEG, FAQ …] Perguntas frequentes, com o número da pergunta
+- [DGEG, acesso público]
+- [DGEG, inspeções periódicas]
+- Lista de OPC licenciados
+- Lista de CEME (regime transitório)
 
 Os pontos da DGEG estão escritos por palavras nossas (ver `docs/fontes/dgeg.md` no Voltaria).
 
 Da ENSE – Entidade Nacional para o Setor Energético, verificado a 2026-11-06:
 
-- [ENSE, reclamações] https://www.ense-epe.pt/reclamacoes/
-- [ENSE, denúncias] https://www.ense-epe.pt/denuncias/
-- [ENSE, acidentes] https://www.ense-epe.pt/comunicacao-acidentes/
-- Livro de Reclamações Eletrónico: https://www.livroreclamacoes.pt/
+- [ENSE, reclamações]
+- [ENSE, denúncias]
+- [ENSE, acidentes]
+- Livro de Reclamações Eletrónico
 
 Da MOBI.E:
 
-- [MOBI.E, ruas elétricas] "MOBI.E desafia municípios a terem ruas elétricas nos seus territórios" (5-4-2024): https://www.mobie.pt/w/mobi.e-desafia-munic%C3%ADpios-a-terem%C2%A0-ruas-el%C3%A9tricas-nos-seus-territ%C3%B3rios
+- [MOBI.E, ruas elétricas] "MOBI.E desafia municípios a terem ruas elétricas nos seus territórios" (5-4-2024)
 
 Da UVE – Associação de Utilizadores de Veículos Elétricos, verificado a 2026-11-04:
 
-- [UVE, formas de carregamento] "Como carregar um veículo elétrico": https://www.uve.pt/page/como-carregar-um-veiculo-eletrico/
-- [UVE, novo regime] "O Novo Regime Jurídico da Mobilidade Elétrica – Saiba o que traz de novo para o Utilizador" (Blueauto n.º 97, nov./dez. 2025): https://www.uve.pt/page/blueauto-11_12-2025/
-- [UVE, análise do novo regime] "Análise UVE | Novo Regime Jurídico da Mobilidade Elétrica" (26-8-2025): https://www.uve.pt/page/analise-uve-nrjme-08-2025/
-- [UVE, carregar com respeito] "Carregar com Respeito" (Blueauto n.º 104, jul. 2026): https://www.uve.pt/page/blueauto-07-2026/
-- [UVE, química das baterias] "A química das baterias (LFP ou NMC)" (Blueauto n.º 105, ago. 2026): https://www.uve.pt/page/blueauto-08-2026/
-- [UVE, avisos de cortesia] "Avisos de Cortesia para Utilizadores de VE": https://www.uve.pt/page/avisos-de-cortesia-para-utilizadores-de-ve-nova-versao-2018/
-- [UVE, pesquisa de pontos de carga] https://www.uve.pt/page/pontos-de-carga/
-- [UVE, rede de carregamento] "Alteração do Call-Center da MOBI.E para os OPC" (1-10-2020): https://www.uve.pt/page/alteracao-do-call-center-da-mobi-e-para-os-opc/
-- [UVE, furto e vandalismo] "Análise UVE | Furto e vandalismo em Postos de Carregamento" (out. 2025): https://www.uve.pt/page/analise-uve-furto-e-vandalismo-em-pvce_outubro-2025/
-- [UVE, carregamento na Europa] https://www.uve.pt/page/carregamento-na-europa/
-- [UVE, manual] "Parabéns! Comprou um veículo elétrico e agora?" (manual, jul. 2024), licença CC BY 4.0: https://www.uve.pt/page/wp-content/uploads/2025/01/2024_manual_me-UVE.pdf A parte sobre pagamentos é anterior ao DL 93/2025: não a uses para o regime atual.
-- Comparativo 100 km, elétrico vs. combustão (mensal): https://www.uve.pt/page/quanto-custa-100-km/
-- Observatório da Mobilidade Elétrica: https://observatorio.uve.pt/
+- [UVE, formas de carregamento] "Como carregar um veículo elétrico"
+- [UVE, novo regime] "O Novo Regime Jurídico da Mobilidade Elétrica – Saiba o que traz de novo para o Utilizador" (Blueauto n.º 97, nov./dez. 2025)
+- [UVE, análise do novo regime] "Análise UVE | Novo Regime Jurídico da Mobilidade Elétrica" (26-8-2025)
+- [UVE, carregar com respeito] "Carregar com Respeito" (Blueauto n.º 104, jul. 2026)
+- [UVE, química das baterias] "A química das baterias (LFP ou NMC)" (Blueauto n.º 105, ago. 2026)
+- [UVE, avisos de cortesia] "Avisos de Cortesia para Utilizadores de VE"
+- [UVE, pesquisa de pontos de carga]
+- [UVE, rede de carregamento] "Alteração do Call-Center da MOBI.E para os OPC" (1-10-2020)
+- [UVE, furto e vandalismo] "Análise UVE | Furto e vandalismo em Postos de Carregamento" (out. 2025)
+- [UVE, carregamento na Europa]
+- [UVE, manual] "Parabéns! Comprou um veículo elétrico e agora?" (manual, jul. 2024), licença CC BY 4.0. A parte sobre pagamentos é anterior ao DL 93/2025: não a uses para o regime atual.
+- Comparativo 100 km, elétrico vs. combustão (mensal)
+- Observatório da Mobilidade Elétrica
 
 O que vem da UVE está assinalado com [UVE, …] e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). O manual da UVE está sob CC BY 4.0 e os pontos que vêm dele foram adaptados. Cita a UVE quando usares esses pontos.

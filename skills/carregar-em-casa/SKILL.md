@@ -196,43 +196,43 @@ Para apoios à compra de um posto (por exemplo em condomínio) ou do carro, usa 
 
 ### Legislação
 
-- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
-- Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027): https://data.dre.pt/eli/dec-lei/155/2026/07/31/p/dre/pt/html
-- Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
-- Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular alimentadas pela RESP): https://data.dre.pt/eli/dec-lei/96/2017/08/10/p/dre/pt/html
-- Decreto-Lei n.º 163/2006, de 8 de agosto (acessibilidade a edifícios — lugares de garagem e tomadas para carregamento): https://data.dre.pt/eli/dec-lei/163/2006/08/08/p/dre/pt/html
-- Portaria n.º 949-A/2006, de 11 de setembro (RTIEBT — regras técnicas das instalações elétricas de baixa tensão): https://data.dre.pt/eli/port/949-a/2006/09/11/p/dre/pt/html
-- Portaria n.º 128/2026/1, de 26 de março (potências mínimas e regras técnicas dos postos): https://files.diariodarepublica.pt/1s/2026/03/06000/0000300006.pdf
-- Regulamento (UE) 2016/631 (RfG — requisitos de ligação de geradores à rede) e Regulamento (UE) 2016/1388 (DCC — requisitos de ligação de instalações de consumo): https://eur-lex.europa.eu/eli/reg/2016/631/oj e https://eur-lex.europa.eu/eli/reg/2016/1388/oj
+- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica)
+- Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027)
+- Regulamento (UE) 2023/1804 (AFIR)
+- Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular alimentadas pela RESP)
+- Decreto-Lei n.º 163/2006, de 8 de agosto (acessibilidade a edifícios — lugares de garagem e tomadas para carregamento)
+- Portaria n.º 949-A/2006, de 11 de setembro (RTIEBT — regras técnicas das instalações elétricas de baixa tensão)
+- Portaria n.º 128/2026/1, de 26 de março (potências mínimas e regras técnicas dos postos)
+- Regulamento (UE) 2016/631 (RfG — requisitos de ligação de geradores à rede) e Regulamento (UE) 2016/1388 (DCC — requisitos de ligação de instalações de consumo)
 
 ### Normas e standards
 
-- IEC 60364-7-722 (instalações elétricas de baixa tensão — alimentação de veículos elétricos): https://webstore.iec.ch/en/publication/29958
-- IEC 61851-1 (sistema de carregamento condutivo): https://webstore.iec.ch/en/publication/33644
-- IEC 62196-1:2025 (fichas, tomadas e conectores — requisitos gerais): https://webstore.iec.ch/en/publication/86313
-- IEC 62196-2:2025 (fichas e tomadas AC — Tipo 1 e Tipo 2): https://webstore.iec.ch/en/publication/86317
-- ISO 15118-20 (comunicação veículo-rede — bidirecional, AC_BPT e DC_BPT): https://www.iso.org/standard/77845.html
-- ISO 15118-2 (comunicação veículo-rede — Plug & Charge): https://www.iso.org/standard/55366.html
-- OCPP (Open Charge Point Protocol, posto ↔ backoffice; IEC 63584): https://openchargealliance.org/protocols/ocpp-protocols/
-- EN 50549-1 (requisitos de ligação de instalações geradoras de baixa tensão em paralelo com a rede) — referida nos códigos de rede da UE; a norma é paga, ver catálogo: https://genorma.com/en/standards/en-50549-1-2019
+- IEC 60364-7-722 (instalações elétricas de baixa tensão — alimentação de veículos elétricos)
+- IEC 61851-1 (sistema de carregamento condutivo)
+- IEC 62196-1:2025 (fichas, tomadas e conectores — requisitos gerais)
+- IEC 62196-2:2025 (fichas e tomadas AC — Tipo 1 e Tipo 2)
+- ISO 15118-20 (comunicação veículo-rede — bidirecional, AC_BPT e DC_BPT)
+- ISO 15118-2 (comunicação veículo-rede — Plug & Charge)
+- OCPP (Open Charge Point Protocol, posto ↔ backoffice; IEC 63584)
+- EN 50549-1 (requisitos de ligação de instalações geradoras de baixa tensão em paralelo com a rede) — referida nos códigos de rede da UE; a norma é paga, ver catálogo
 
 ### Outras fontes
 
-- Lei n.º 14/2015, de 16 de fevereiro (técnicos e entidades instaladoras): https://data.dre.pt/eli/lei/14/2015/p/cons/20200922/pt/html
+- Lei n.º 14/2015, de 16 de fevereiro (técnicos e entidades instaladoras)
 
 Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-04:
 
-- [DGEG, guia técnico] Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos, 3.ª edição (2023-09-14), da CTE 64, aprovado pela DGEG: https://www.dgeg.gov.pt/media/dzejui0r/guia-ve-ed-3-2023.pdf
-- [DGEG, edifícios] https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/instalacao-de-pontos-de-carregamento/edificios/
-- [DGEG, acesso privado] https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/instalacao-de-pontos-de-carregamento/acesso-privado/
-- [DGEG, FAQ …] Perguntas frequentes, com o número da pergunta: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/perguntas-frequentes-faq-s/
+- [DGEG, guia técnico] Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos, 3.ª edição (2023-09-14), da CTE 64, aprovado pela DGEG
+- [DGEG, edifícios]
+- [DGEG, acesso privado]
+- [DGEG, FAQ …] Perguntas frequentes, com o número da pergunta
 
 Os pontos da DGEG estão escritos por palavras nossas (ver `docs/fontes/dgeg.md` no Voltaria). As FAQ da DGEG são uma leitura da lei pela entidade licenciadora: não substituem o texto da lei nem um parecer jurídico.
 
 Da UVE:
 
-- [UVE, casa ou condomínio] UVE, "Como instalar um Ponto de Carregamento para Veículo Elétrico em casa ou no Condomínio" (7-11-2025), verificado a 2026-11-04: https://www.uve.pt/page/como-instalar-pcve-casa-ou-condominio/
-- UVE, minuta da comunicação ao condomínio: https://www.uve.pt/page/wp-content/uploads/2025/11/2025_Minuta_ponto_de_carga.docx
-- [UVE, tomada ou wallbox] UVE, "Tomada vs Wallbox" (10-11-2023), verificado a 2026-11-04: https://www.uve.pt/page/tomada-vs-wallbox/
+- [UVE, casa ou condomínio] UVE, "Como instalar um Ponto de Carregamento para Veículo Elétrico em casa ou no Condomínio" (7-11-2025), verificado a 2026-11-04
+- UVE, minuta da comunicação ao condomínio
+- [UVE, tomada ou wallbox] UVE, "Tomada vs Wallbox" (10-11-2023), verificado a 2026-11-04
 
 O que vem da UVE – Associação de Utilizadores de Veículos Elétricos está assinalado com [UVE, …] e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). Cita a UVE quando usares esses pontos.

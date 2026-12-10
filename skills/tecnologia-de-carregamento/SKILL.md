@@ -22,7 +22,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - Hubs e plataformas que o utilizador pode referir:
 - **Hubject** (marca intercharge): hub europeu com o protocolo OICP; também suporta OCPI. Gere uma das raízes de confiança do Plug & Charge.
 - **Gireve**: hub francês, com o protocolo eMIP e OCPI.
-- **e-clearing.net**: hub com origem nos Países Baixos e na Alemanha, com OCHP e OCPI.
+- **e-clearing**: hub com origem nos Países Baixos e na Alemanha, com OCHP e OCPI.
 - Plataformas de roaming gerido que assentam sobre os hubs e tratam de contratos, integração e liquidação por conta de OPC e eMSP.
 - **MOBI.E**: no regime antigo, a plataforma portuguesa liga CEME e OPC e funciona como hub nacional (ver a skill `regime-2010`). Para o novo regime lançou em outubro de 2026 o **Mobi.Hub**, um hub de roaming aberto a OPC e eMSP, ligados ou não à plataforma antiga [MOBI.E, Mobi.Hub].
 - O pagamento ad hoc não depende do roaming: o AFIR obriga os postos públicos novos ou renovados a aceitá-lo.
@@ -146,22 +146,22 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ### Legislação
 
-- Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
-- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), art. 6.º: https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
+- Regulamento (UE) 2023/1804 (AFIR)
+- Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica), art. 6.º
 
 ### Normas e standards
 
-- OCPP (Open Charge Point Protocol, posto ↔ backoffice; IEC 63584), Open Charge Alliance: https://openchargealliance.org/protocols/ocpp-protocols/
-- OCPI (Open Charge Point Interface, roaming entre operadores), EVRoaming Foundation: https://evroaming.org/ocpi-background/
-- ISO 15118-2 (comunicação carro-posto, Plug & Charge): https://www.iso.org/standard/55366.html
-- ISO 15118-20 (comunicação carro-posto, bidirecional e V2G): https://www.iso.org/standard/77845.html
-- IEC 61851-23 (postos de carregamento em DC): https://webstore.iec.ch/en/publication/33644
-- IEC 62196-3 (fichas e tomadas para DC, incluindo CCS): https://webstore.iec.ch/en/publication/59922
-- OICP (Open InterCharge Protocol, Hubject): https://www.hubject.com/en/
-- eMIP (protocolo de roaming da Gireve): https://www.gireve.com/en/
+- OCPP (Open Charge Point Protocol, posto ↔ backoffice; IEC 63584), Open Charge Alliance
+- OCPI (Open Charge Point Interface, roaming entre operadores), EVRoaming Foundation
+- ISO 15118-2 (comunicação carro-posto, Plug & Charge)
+- ISO 15118-20 (comunicação carro-posto, bidirecional e V2G)
+- IEC 61851-23 (postos de carregamento em DC)
+- IEC 62196-3 (fichas e tomadas para DC, incluindo CCS)
+- OICP (Open InterCharge Protocol, Hubject)
+- eMIP (protocolo de roaming da Gireve)
 
 ### Outras fontes
 
-- CharIN: https://www.charin.global/
-- [Alexandre Moleiro, lista de carregadores] "Modelos de Carregadores usados em Portugal" (potência por carro a 400 e 800 V, sozinho e partilhado): https://docs.google.com/document/d/1SyhISXEaZiAPYuRLQ9dA2OtFrwysFm01Yei11qTLQLw
-- [MOBI.E, Mobi.Hub] "MOBI.E reforça aposta na mobilidade elétrica com novo hub" (22-10-2026): https://www.mobie.pt/w/mobi.e-reforca-aposta-na-mobilidade-eletrica-com-novo-hub
+- CharIN
+- [Alexandre Moleiro, lista de carregadores] "Modelos de Carregadores usados em Portugal" (potência por carro a 400 e 800 V, sozinho e partilhado)
+- [MOBI.E, Mobi.Hub] "MOBI.E reforça aposta na mobilidade elétrica com novo hub" (22-10-2026)
