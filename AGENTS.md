@@ -28,7 +28,7 @@ scripts/check-sources.sh --check-links   # also requests every URL (slow, networ
 scripts/check-dco.sh origin/main..HEAD   # every commit signed off by its author (DCO), local check before a push
 scripts/build-site.py --check            # the website: same keys in pt and en, none unused, glossary
 scripts/build-site.py                    # build it into _site/ (pages.yml publishes it from main)
-scripts/build-plugin.py 1.2.3 /tmp/p     # the Claude plugin folder, as the plugin branch gets it
+scripts/build-plugin.py 1.2.3 /tmp/p     # the Claude plugin folder, as the plugin branch gets it (no web addresses: docs/decisoes.md)
 ```
 
 `check-knowledge.py --today YYYY-MM-DD --max-age DAYS` changes the reference date and the staleness window (default 180 days; stale entries only warn).

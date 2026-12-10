@@ -11,8 +11,13 @@ a reviewer. So the plugin is only what Claude reads:
 - knowledge/*.json, glossario.md (the skills point to it), LICENSE;
 - README.md: plugin/README.md, which says what the plugin sends where (the security scan reads it).
 
+The directory's policy refuses web addresses, emails and bare domains in a plugin's text, outside
+README.md and the link fields of plugin.json. So the skills, glossario.md and knowledge/ go in
+without them: a Markdown link keeps its text, a bare address goes, and the `url` fields of the facts
+go, keeping the source's name. The repo keeps the links; ohmigo serves the skills with them.
+
 Fails if the result holds anything the directory would hold for review: a file type other than
-text, PNG, JSON or Markdown, or a non-image file over 256 KiB.
+text, PNG, JSON or Markdown, a non-image file over 256 KiB, or text the policy refuses (FORBIDDEN).
 
 Usage: scripts/build-plugin.py VERSION OUT_DIR   (run from the repo root; stdlib only)
        VERSION is MAJOR.MINOR.PATCH, the release tag without the "v".
@@ -26,6 +31,45 @@ import sys
 
 MAX_TEXT = 256 * 1024
 TEXT = (".md", ".json")
+# Files the directory lets keep web addresses.
+EXEMPT = {"README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json")}
+# plugin.json may hold addresses in its link fields only. author.email stays: the directory's scan
+# of 2.0.0 listed the files it refused, and plugin.json, which has it, wasn't one of them.
+MANIFEST_LINKS = {"url", "homepage", "repository", "privacyPolicyUrl", "email"}
+
+# A host is lower-case labels joined by dots, ending in a country code or a common generic top-level
+# domain. The first label has two characters or more, so "n.os" (números) and "art.º" stay; upper
+# case is left alone, as in E-REDES's document code "NTS.PT.GC.0009"; and so are file names
+# (SKILL.md: "md" is a country code) and dotted field names such as `support.phone`.
+FILE_EXT = r"(?:md|json|txt|csv|xml|pdf|png|jpe?g|svg|html?|ya?ml|zip|py|sh|js|mjs)"
+TLD = r"(?:(?!" + FILE_EXT + r"\b)[a-z]{2}|com|net|org|edu|gov|int|mil|info|biz|app|dev|online|site)"
+HOST = r"(?<![\w.@-])(?:www\.)?([a-z0-9][a-z0-9-]+)(?:\.[a-z0-9-]+)*\." + TLD + r"\b(?![\w-])"
+# The target may hold one level of balanced parentheses, as in .../a(b)c.
+# An optional "title" may follow the target.
+MD_LINK = re.compile(r"\[([^\]\n]*)\]\((?:[^()\s]|\([^()\s]*\))*(?:\s+\"[^\"\n]*\")?\)")
+CODE_URL = re.compile(r"`[^`\n]*https?://[^`\n]*`", re.I)
+AUTOLINK = re.compile(r"<https?://[^>\s]+>", re.I)
+URL = re.compile(r"https?://[^\s<>`]+", re.I)
+# "e o email x@y", "email x@y" or "x@y": the words that introduce it go with it.
+# "Dúvidas: x@y." as a whole sentence goes whole.
+EMAIL_SENTENCE = re.compile(r"\s*[A-ZÀ-Ý][\wÀ-ÿ-]*:\s*[\w.+-]+@[\w-]+(?:\.[\w-]+)+\.")
+EMAIL = re.compile(r"(?:,?\s+e\s+)?(?:\bo\s+)?(?:\be-?mail\s+)?[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
+# A bare host keeps its first name: "e-clearing.net" is e-clearing, "www.dgeg.gov.pt" is dgeg.
+DOMAIN = re.compile(HOST)
+
+# What the directory's check refuses, as far as its findings say.
+FORBIDDEN = [
+    (re.compile(r"https?://|\bwww\.", re.I), "web address"),
+    (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "email address"),
+    (DOMAIN, "bare domain"),
+    (re.compile(r"\]\("), "link"),
+    (re.compile(r"&#\d+;|&#x[0-9a-f]+;", re.I), "character code"),
+    (re.compile(r"\$\{|\$[A-Z][A-Z0-9_]{2,}"), "variable"),
+    (re.compile(r"\b(?:npm|npx|pipx?|uvx|brew|curl|wget)\b"), "command"),
+    (re.compile(r"\.mcp\.json|\bCLAUDE\.md|\bAGENTS\.md|--allowedTools|\bSessionStart\b|\bPreToolUse\b"),
+     "agent setting"),
+]
 
 
 def skill_files():
@@ -34,6 +78,93 @@ def skill_files():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module.skill_files()
+
+
+GONE = "\0"  # where an address was, until _tidy has used it
+
+
+def _drop_url(match):
+    """A bare address goes; the punctuation that ends the sentence stays."""
+    url = match.group(0)
+    tail = ""
+    while url and (url[-1] in ".,;:!?" or (url[-1] == ")" and url.count("(") < url.count(")"))):
+        tail, url = url[-1] + tail, url[:-1]
+    return GONE + tail
+
+
+def _tidy(line):
+    """Mends what removing an address leaves: "Fonte: " at the end, " e " with nothing after it."""
+    line = re.sub(r"[ \t]*:[ \t]*" + GONE + r"[ \t]*\.", ".", line)  # "Fonte: URL." ends the sentence
+    line = re.sub(r"[ \t]*:[ \t]*" + GONE + r"[ \t]+(?=[A-ZÀ-Ý])", ". ", line)  # "Fonte: URL A parte"
+    line = line.replace(GONE, "")
+    before = None
+    while before != line:
+        before = line
+        line = re.sub(r"\(\s*\)", "", line)
+        line = re.sub(r"[ \t]+(?:e|Ver|See)[ \t]*$", "", line)
+        line = re.sub(r"[ \t]*:[ \t]*$", "", line)
+        line = re.sub(r":\s*([,(])", lambda m: "," if m.group(1) == "," else " (", line)
+        line = re.sub(r",\s*,", ",", line)
+        line = re.sub(r"(?<=\S)[ \t]+([.,;)])", r"\1", line)
+        line = re.sub(r"(?<=\S)[ \t]{2,}(?=\S)", " ", line)
+        line = re.sub(r":[ \t]*\)", ")", line)
+    return line.rstrip()
+
+
+def scrub(text):
+    """The text without web addresses, emails and bare domains (see the module docstring)."""
+    out = []
+    for line in text.split("\n"):
+        new = MD_LINK.sub(r"\1", line)
+        new = CODE_URL.sub("", new)
+        new = AUTOLINK.sub("", new)
+        new = URL.sub(_drop_url, new)
+        new = EMAIL_SENTENCE.sub("", new)
+        new = EMAIL.sub("", new)
+        new = DOMAIN_IN_PARENS.sub("", new)
+        new = DOMAIN.sub(r"\1", new)
+        if new != line:
+            new = _tidy(new)
+            if re.fullmatch(r"\s*[-*]\s*", new):
+                continue  # a list item that was only an address
+        out.append(new)
+    return "\n".join(out)
+
+
+def scrub_json(value):
+    """Facts without their `url` fields (a source keeps its name) and with their text scrubbed."""
+    if isinstance(value, dict):
+        kept = {k: scrub_json(v) for k, v in value.items() if k != "url"}
+        return {k: v for k, v in kept.items() if v != {}}
+    if isinstance(value, list):
+        return [scrub_json(v) for v in value]
+    if isinstance(value, str):
+        return scrub(value)
+    return value
+
+
+def manifest_text(value, where=""):
+    """(field, text) for each string of the manifest outside its link fields."""
+    if isinstance(value, dict):
+        for key, v in value.items():
+            if key not in MANIFEST_LINKS:
+                yield from manifest_text(v, f"{where}.{key}" if where else key)
+    elif isinstance(value, list):
+        for i, v in enumerate(value):
+            yield from manifest_text(v, f"{where}[{i}]")
+    elif isinstance(value, str):
+        yield where, value
+
+
+def write_scrubbed(path):
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    if path.endswith(".json"):
+        text = json.dumps(scrub_json(json.loads(text)), ensure_ascii=False, indent=2) + "\n"
+    else:
+        text = scrub(text)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
 
 
 def main():
@@ -49,6 +180,9 @@ def main():
     manifest = {"name": manifest.pop("name"), "version": version, **manifest}
     with open(os.path.join(out, ".claude-plugin", "plugin.json"), "w", encoding="utf-8") as f:
         f.write(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    manifest_problems = [f"plugin/plugin.json: {where}: {what} outside a link field, the directory refuses it"
+                         for where, text in manifest_text(manifest)
+                         for pattern, what in FORBIDDEN if pattern.search(text)]
     shutil.copyfile("site/static/icon-512.png", os.path.join(out, ".claude-plugin", "icon.png"))
 
     for name, path in skill_files().items():
@@ -61,7 +195,7 @@ def main():
     for src, dst in (("glossario.md", "glossario.md"), ("LICENSE", "LICENSE"), ("plugin/README.md", "README.md")):
         shutil.copyfile(src, os.path.join(out, dst))
 
-    problems = []
+    problems = manifest_problems
     for root, _, files in os.walk(out):
         for name in files:
             path = os.path.join(root, name)
@@ -70,7 +204,15 @@ def main():
                 continue
             if name != "LICENSE" and not name.endswith(TEXT):
                 problems.append(f"{rel}: not text, the directory holds it for review")
-            elif os.path.getsize(path) > MAX_TEXT:
+                continue
+            if rel not in EXEMPT:
+                write_scrubbed(path)
+                with open(path, encoding="utf-8") as f:
+                    for n, line in enumerate(f, 1):
+                        for pattern, what in FORBIDDEN:
+                            if pattern.search(line):
+                                problems.append(f"{rel}:{n}: {what} left after the scrub, the directory refuses it")
+            if os.path.getsize(path) > MAX_TEXT:
                 problems.append(f"{rel}: over 256 KiB, the directory holds it for review")
     if problems:
         sys.exit("\n".join(problems))
