@@ -1,6 +1,6 @@
 ---
 name: afir
-description: "Informação sobre o AFIR (Regulamento UE 2023/1804) e a legislação portuguesa de infraestrutura para combustíveis alternativos: requisitos de cobertura, potência mínima por nó TEN-T, ad hoc e pagamento, transparência de preços, relatórios e transposição. normas obrigatórias das fichas e da comunicação carro-posto (Regulamento Delegado 2025/656: Tipo 2 e CCS desde 2026, ISO 15118-20 nos postos públicos e nas wallboxes e postos DC privados instalados ou renovados a partir de 1-1-2027). Usa quando o utilizador perguntar sobre obrigações legais, prazos, cobertura mínima, AFIR, DL 93/2025, DL 155/2026, portarias ou decretos sobre postos de carregamento."
+description: "Informação sobre o AFIR (Regulamento UE 2023/1804) e a legislação portuguesa de infraestrutura para combustíveis alternativos: requisitos de cobertura, potência mínima por nó TEN-T, ad hoc e pagamento, transparência de preços, relatórios e transposição; normas obrigatórias das fichas e da comunicação carro-posto (Regulamento Delegado 2025/656: Tipo 2 e CCS desde 2026, ISO 15118-20 nos postos públicos e nas wallboxes e postos DC privados instalados ou renovados a partir de 1-1-2027). Usa quando o utilizador perguntar sobre obrigações legais, prazos, cobertura mínima, AFIR, DL 93/2025, DL 155/2026, portarias ou decretos sobre postos de carregamento."
 ---
 
 # AFIR e legislação de infraestrutura para combustíveis alternativos
@@ -27,7 +27,7 @@ O **Regulamento (UE) 2023/1804** (AFIR — Alternative Fuels Infrastructure Regu
 
 ## Normas obrigatórias dos pontos de carregamento
 
-O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que normas têm de cumprir as fichas e a comunicação entre o carro e o posto. É aplicável desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). Conta a data em que o ponto é **instalado ou renovado** (renovar é substituir o equipamento no todo ou em grande parte), não a data de compra: os pontos que já existem continuam com as normas antigas até serem renovados.
+O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que normas têm de cumprir as fichas e a comunicação entre o carro e o posto. É aplicável desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). Conta a data em que o ponto é **instalado ou renovado** (renovar é substituir o equipamento no todo ou em grande parte), não a data de compra: os pontos que já existem continuam com as normas antigas até serem renovados, salvo os postos públicos da categoria L até 3,7 kW AC, cujo ponto 1.3.1 não tem data.
 
 **Fichas e tomadas (anexo II, pontos 1.1 a 1.3), em regra para pontos instalados ou renovados desde 8-1-2026:**
 - AC, veículos ligeiros: pelo menos Tipo 2, segundo a EN IEC 62196-2:2022. Um ponto AC até 3,7 kW feito para carregar em modo 2 pode ter só tomada doméstica conforme a IEC 60884-1:2022.
@@ -43,7 +43,7 @@ O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que 
 Como explicar ao utilizador:
 - **Uma wallbox comprada em 2026 e instalada em 2027 tem de cumprir a 15118-20**, e o mesmo vale para uma que seja renovada a partir de 2027. O que conta é a instalação. Quem já tem a wallbox em casa ou na garagem e quer usar um modelo sem 15118-20 tem de a instalar até 31-12-2026 [UVE, regras de 2027].
 - Antes de comprar ou instalar a partir de 2027, pede ao vendedor ou ao instalador a declaração UE de conformidade e vê se refere a EN ISO 15118-20:2022 [UVE, regras de 2027]. Não digas de memória que um modelo cumpre ou não.
-- A 15118-20 exige comunicação de alto nível pelo cabo (PLC). Uma wallbox que só tem PWM em regra não passa a cumprir com uma atualização de software [UVE, regras de 2027]. Confirma com o fabricante.
+- Numa wallbox, a 15118-20 usa em regra comunicação de alto nível pelo cabo (PLC). Uma wallbox que só tem PWM em regra não passa a cumprir com uma atualização de software [UVE, regras de 2027]. Confirma com o fabricante.
 - Cumprir a 15118-20 não quer dizer que o posto faça V2G, V2H ou Plug & Charge: isso depende do posto, do carro e do serviço (ver `carregar-em-casa`, V2L, V2H e V2G) [UVE, regras de 2027].
 - O regulamento não diz quem fiscaliza nem que coimas há em Portugal. Não inventes sanções.
 
