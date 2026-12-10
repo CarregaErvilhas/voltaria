@@ -33,6 +33,9 @@ MAX_TEXT = 256 * 1024
 TEXT = (".md", ".json")
 # Files the directory lets keep web addresses.
 EXEMPT = {"README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json")}
+# plugin.json may hold addresses in its link fields only. author.email stays: the directory's scan
+# of 2.0.0 listed the files it refused, and plugin.json, which has it, wasn't one of them.
+MANIFEST_LINKS = {"url", "homepage", "repository", "privacyPolicyUrl", "email"}
 
 # A host is lower-case labels joined by dots, ending in a country code or a common generic top-level
 # domain. The first label has two characters or more, so "n.os" (números) and "art.º" stay; upper
@@ -42,10 +45,11 @@ FILE_EXT = r"(?:md|json|txt|csv|xml|pdf|png|jpe?g|svg|html?|ya?ml|zip|py|sh|js|m
 TLD = r"(?:(?!" + FILE_EXT + r"\b)[a-z]{2}|com|net|org|edu|gov|int|mil|info|biz|app|dev|online|site)"
 HOST = r"(?<![\w.@-])(?:www\.)?([a-z0-9][a-z0-9-]+)(?:\.[a-z0-9-]+)*\." + TLD + r"\b(?![\w-])"
 # The target may hold one level of balanced parentheses, as in .../a(b)c.
-MD_LINK = re.compile(r"\[([^\]\n]*)\]\((?:[^()\s]|\([^()\s]*\))*\)")
-CODE_URL = re.compile(r"`[^`\n]*https?://[^`\n]*`")
-AUTOLINK = re.compile(r"<https?://[^>\s]+>")
-URL = re.compile(r"https?://[^\s<>`]+")
+# An optional "title" may follow the target.
+MD_LINK = re.compile(r"\[([^\]\n]*)\]\((?:[^()\s]|\([^()\s]*\))*(?:\s+\"[^\"\n]*\")?\)")
+CODE_URL = re.compile(r"`[^`\n]*https?://[^`\n]*`", re.I)
+AUTOLINK = re.compile(r"<https?://[^>\s]+>", re.I)
+URL = re.compile(r"https?://[^\s<>`]+", re.I)
 # "e o email x@y", "email x@y" or "x@y": the words that introduce it go with it.
 # "Dúvidas: x@y." as a whole sentence goes whole.
 EMAIL_SENTENCE = re.compile(r"\s*[A-ZÀ-Ý][\wÀ-ÿ-]*:\s*[\w.+-]+@[\w-]+(?:\.[\w-]+)+\.")
@@ -56,7 +60,7 @@ DOMAIN = re.compile(HOST)
 
 # What the directory's check refuses, as far as its findings say.
 FORBIDDEN = [
-    (re.compile(r"https?://|\bwww\."), "web address"),
+    (re.compile(r"https?://|\bwww\.", re.I), "web address"),
     (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "email address"),
     (DOMAIN, "bare domain"),
     (re.compile(r"\]\("), "link"),
@@ -139,6 +143,19 @@ def scrub_json(value):
     return value
 
 
+def manifest_text(value, where=""):
+    """(field, text) for each string of the manifest outside its link fields."""
+    if isinstance(value, dict):
+        for key, v in value.items():
+            if key not in MANIFEST_LINKS:
+                yield from manifest_text(v, f"{where}.{key}" if where else key)
+    elif isinstance(value, list):
+        for i, v in enumerate(value):
+            yield from manifest_text(v, f"{where}[{i}]")
+    elif isinstance(value, str):
+        yield where, value
+
+
 def write_scrubbed(path):
     with open(path, encoding="utf-8") as f:
         text = f.read()
@@ -163,6 +180,9 @@ def main():
     manifest = {"name": manifest.pop("name"), "version": version, **manifest}
     with open(os.path.join(out, ".claude-plugin", "plugin.json"), "w", encoding="utf-8") as f:
         f.write(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    manifest_problems = [f"plugin/plugin.json: {where}: {what} outside a link field, the directory refuses it"
+                         for where, text in manifest_text(manifest)
+                         for pattern, what in FORBIDDEN if pattern.search(text)]
     shutil.copyfile("site/static/icon-512.png", os.path.join(out, ".claude-plugin", "icon.png"))
 
     for name, path in skill_files().items():
@@ -175,7 +195,7 @@ def main():
     for src, dst in (("glossario.md", "glossario.md"), ("LICENSE", "LICENSE"), ("plugin/README.md", "README.md")):
         shutil.copyfile(src, os.path.join(out, dst))
 
-    problems = []
+    problems = manifest_problems
     for root, _, files in os.walk(out):
         for name in files:
             path = os.path.join(root, name)
