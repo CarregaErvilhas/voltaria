@@ -14,18 +14,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>
-  (function () {
-    try {
-      var t = localStorage.getItem('voltaria.theme');
-      if (t === 'light' || t === 'dark') {
-        document.documentElement.setAttribute('data-theme', t);
-        var m = document.querySelector('meta[name="color-scheme"]');
-        if (m) m.content = t;
-      }
-    } catch (e) {}
-  })();
-</script>
+<!--include:init-->
 <style>
   @font-face { font-family: "Nunito"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("/fonts/nunito-latin.woff2") format("woff2"); }
   :root { color-scheme: light dark; --bg: #fbfaf5; --fg: #14203a; --muted: #56627a; --ink: #2f5bd0; --ink-strong: #1f3f9a; --on-ink: #ffffff; --card: #ffffff; --line: #e2e6ee; --ctl: #6b7590; }
@@ -35,6 +24,11 @@
     :root:not([data-theme="light"]) { --bg: #0d1322; --fg: #e8edf8; --muted: #a2adc4; --ink: #8eaaff; --ink-strong: #c3d3ff; --on-ink: #0b1430; --card: #172138; --line: #25304a; --ctl: #7f8cab; }
   }
   :root[data-theme="dark"] { --bg: #0d1322; --fg: #e8edf8; --muted: #a2adc4; --ink: #8eaaff; --ink-strong: #c3d3ff; --on-ink: #0b1430; --card: #172138; --line: #25304a; --ctl: #7f8cab; }
+  :root[data-vision="hc"] { --bg: #ffffff; --fg: #000000; --muted: #000000; --ink: #0033a0; --ink-strong: #001a66; --on-ink: #ffffff; --card: #ffffff; --ctl: #000000; }
+  :root[data-vision="hc"][data-theme="dark"] { --bg: #000000; --fg: #ffffff; --muted: #ffffff; --ink: #8fd0ff; --ink-strong: #cfeaff; --on-ink: #000000; --card: #000000; --ctl: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root[data-vision="hc"]:not([data-theme="light"]) { --bg: #000000; --fg: #ffffff; --muted: #ffffff; --ink: #8fd0ff; --ink-strong: #cfeaff; --on-ink: #000000; --card: #000000; --ctl: #ffffff; }
+  }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
   body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; background: var(--bg); color: var(--fg); font: 1.125rem/1.6 "Nunito", ui-rounded, "Segoe UI", system-ui, sans-serif;
@@ -42,7 +36,7 @@
   .skip { position: absolute; left: 12px; top: -80px; z-index: 40; background: var(--card); color: var(--fg); font-weight: 800; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--ctl); text-decoration: none; }
   .skip:focus { top: 8px; }
   main { max-width: 640px; width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; }
-  main:focus { outline: none; }
+  main:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; border-radius: 12px; }
   img { width: 96px; height: 96px; }
   .langs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }
   section { background: var(--card); border: 1px solid var(--ctl); border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 12px; align-items: center; }
@@ -50,8 +44,13 @@
   p { margin: 0; color: var(--muted); font-size: 1rem; }
   a.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 22px; border-radius: 999px; background: var(--ink); color: var(--on-ink); font-weight: 800; text-decoration: none; box-shadow: 0 5px 0 var(--ink-strong); }
   a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+  .themes { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+  .themes button { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--ctl); background: var(--card); color: var(--fg); font: 800 .88rem "Nunito", ui-rounded, system-ui, sans-serif; cursor: pointer; }
+  .themes button[aria-pressed="true"] { border: 3px solid var(--ink); }
+  .themes button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  footer { display: flex; flex-direction: column; align-items: center; gap: 14px; }
   footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 18px; font-size: .92rem; }
-  footer a { color: var(--ink); font-weight: 700; }
+  footer a { display: inline-flex; align-items: center; min-height: 24px; color: var(--ink); font-weight: 700; }
   @media (max-width: 520px) { .langs { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -73,12 +72,50 @@
   </div>
 </main>
 <footer>
-  <nav aria-label="Ligações do rodapé / Footer links">
+  <!-- Shown by script: without JS the theme follows the system. -->
+  <div class="themes" id="themes" role="group" aria-label="Tema / Theme" hidden>
+    <button type="button" data-theme="light" aria-pressed="false">Claro / Light</button>
+    <button type="button" data-theme="auto" aria-pressed="true">Automático / Auto</button>
+    <button type="button" data-theme="dark" aria-pressed="false">Escuro / Dark</button>
+  </div>
+  <nav aria-label="Ligações do rodapé" lang="pt-PT">
     <a href="/grupo/">O grupo</a>
-    <a href="/en/group/" lang="en">The group</a>
     <a href="/glossario/">Glossário</a>
     <a href="/privacidade/">Privacidade</a>
   </nav>
+  <nav aria-label="Footer links" lang="en">
+    <a href="/en/group/">The group</a>
+    <a href="/en/glossary/">Glossary</a>
+    <a href="/en/privacy/">Privacy</a>
+  </nav>
 </footer>
+<script>
+  (function () {
+    var root = document.documentElement, box = document.getElementById('themes');
+    var meta = document.querySelector('meta[name="color-scheme"]');
+    var buttons = box.querySelectorAll('button');
+    function show(mode) {
+      if (mode === 'light' || mode === 'dark') root.setAttribute('data-theme', mode);
+      else { mode = 'auto'; root.removeAttribute('data-theme'); }
+      meta.content = mode === 'auto' ? 'light dark' : mode;
+      for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-theme') === mode));
+    }
+    show(root.getAttribute('data-theme'));
+    box.hidden = false;
+    box.addEventListener('click', function (e) {
+      var btn = e.target.closest('button');
+      if (!btn) return;
+      var mode = btn.getAttribute('data-theme');
+      try {
+        if (mode === 'auto') localStorage.removeItem('voltaria.theme');
+        else localStorage.setItem('voltaria.theme', mode);
+      } catch (err) {}
+      show(mode);
+    });
+    window.addEventListener('storage', function (e) {
+      if (e.key === 'voltaria.theme') show(e.newValue);
+    });
+  })();
+</script>
 </body>
 </html>
