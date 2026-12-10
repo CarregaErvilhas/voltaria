@@ -30,8 +30,9 @@ O **Regulamento (UE) 2023/1804** (AFIR — Alternative Fuels Infrastructure Regu
 O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que normas têm de cumprir as fichas e a comunicação entre o carro e o posto. É aplicável desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). Conta a data em que o ponto é **instalado ou renovado**, não a data de compra: os pontos que já existem continuam com as normas antigas até serem renovados.
 
 **Fichas e tomadas (anexo II, pontos 1.1 a 1.3), para pontos instalados ou renovados desde 8-1-2026:**
-- AC: pelo menos Tipo 2, segundo a EN IEC 62196-2:2022. Um ponto AC até 3,7 kW feito para carregar em modo 2 pode ter só tomada doméstica conforme a IEC 60884-1:2022.
-- DC: pelo menos CCS (Combo 2), segundo a EN IEC 62196-3:2022.
+- AC, veículos ligeiros: pelo menos Tipo 2, segundo a EN IEC 62196-2:2022. Um ponto AC até 3,7 kW feito para carregar em modo 2 pode ter só tomada doméstica conforme a IEC 60884-1:2022.
+- DC, veículos ligeiros: pelo menos CCS (Combo 2), segundo a EN IEC 62196-3:2022.
+- Categoria L (motos, ciclomotores, quadriciclos), em postos públicos reservados a eles: até 3,7 kW AC, Tipo 3A ou tomada doméstica conforme a IEC 60884-1:2022; acima de 3,7 kW AC, Tipo 2 (ponto 1.3).
 
 **Comunicação carro-posto (anexo II, ponto 2.1):**
 - **Postos públicos instalados ou renovados desde 8-1-2026**: EN ISO 15118, partes 1 a 5 (a 15118-2 é a que os carros de hoje usam).
