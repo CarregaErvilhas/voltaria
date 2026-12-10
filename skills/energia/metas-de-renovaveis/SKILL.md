@@ -12,7 +12,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Diz de que lei vem a meta e se é vinculativa ou indicativa.** As metas do DL 219-A/2026 misturam as duas, e as obrigações dos fornecedores são outra coisa: aquelas são do país, estas são de empresas concretas, com títulos e compensações.
 - **O DL 219-A/2026 aplica-se a partir de 13 de dezembro de 2026** (art. 68.º). Revoga o DL 84/2022, que tinha as metas anteriores, e o DL 91/2017, entre outros (art. 65.º). Antes dessa data, aplica-se a lei antiga.
 - **Não dês o ponto de situação de memória.** A lei fixa metas, não diz onde o país está. A quota renovável atual vem das estatísticas da DGEG ou do Eurostat, com o ano a que se refere. Se não a tiveres, diz que não a tens.
-- **Os valores em euros das compensações e das taxas estão na lei e são atualizados por despacho** (arts. 18.º e 27.º). Não os repitas de memória: manda ver o artigo e o despacho mais recente.
+- **Os valores em euros das taxas e das compensações estão na lei e são atualizados.** A taxa de emissão de títulos é atualizada todos os anos e publicada pela ENSE no Balcão Único da Energia (art. 18.º, n.os 2 e 3). As compensações são atualizadas de dois em dois anos por despacho do diretor-geral de Energia e Geologia (art. 27.º, n.os 2 e 5). Não os repitas de memória.
 - **A transposição é parcial.** Este decreto-lei trata das metas, dos combustíveis, dos títulos e das garantias de origem. O licenciamento acelerado de renováveis e as zonas de aceleração não estão aqui. Se perguntarem por eles, diz isso e não inventes o diploma.
 - As garantias de origem e os TdE dos postos de carregamento estão explicados em `garantias-de-origem`. Aqui ficam só no que contam para as metas.
 
@@ -28,7 +28,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - A quota soma três parcelas: a eletricidade renovável, incluindo a do autoconsumo e das comunidades de energia renovável; o aquecimento e arrefecimento renováveis; e os renováveis nos transportes (art. 4.º, n.º 1). A mesma energia só conta uma vez (n.º 2).
 - A eletricidade que sai de armazenamento (bombagem, baterias) não conta como produção renovável, para não contar duas vezes a mesma energia (art. 4.º, n.º 3, a)).
 - A hídrica e a eólica contam com valores normalizados, para que um ano seco ou sem vento não deforme a meta (art. 4.º, n.º 3, b), e anexo IV).
-- Uma bomba de calor conta a energia ambiente que tira do ar, da água ou do solo, se a energia que entrega exceder bastante a que consome, segundo a metodologia da UE (art. 4.º, n.º 5, b)). Os edifícios bem desenhados que poupam energia de forma passiva não contam (n.º 5, c)).
+- Uma bomba de calor conta a energia ambiente que tira do ar, da água ou do solo, se a energia final que produz exceder significativamente a energia primária usada para a fazer funcionar, segundo a metodologia da UE (art. 4.º, n.º 5, b)). Não basta dar mais calor do que a eletricidade que consome. Os edifícios bem desenhados que poupam energia de forma passiva não contam (n.º 5, c)).
 - A aviação conta, no máximo, 6,18 % do consumo final bruto (art. 4.º, n.º 9).
 
 ## Edifícios
@@ -49,7 +49,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - A quota renovável na indústria tem de subir 16 p.p. até 2030 face a 2020, com um aumento indicativo de pelo menos 1,6 p.p. por ano (art. 6.º, n.º 1).
 - **Biometano no gás**: pelo menos 1,5 % do consumo nacional de gás em 2027, 3 % em 2028, 6 % em 2029 e 9 % em 2030, sem contar centrais termoelétricas nem matéria-prima (art. 6.º, n.º 4).
 - Os comercializadores de gás que fornecem mais de 2000 GWh por ano à indústria têm de incorporar biometano no gás para a indústria: 2 % em 2028, 4 % em 2029 e 6 % a partir de 2030. Provam-no com garantias de origem canceladas, e pagam uma compensação por cada GO em falta (arts. 6.º, n.os 5 e 6, e 27.º, n.os 4 e 5).
-- **Hidrogénio**: pelo menos 42 % do hidrogénio usado na indústria até 2030, e 60 % até 2035, tem de ser renovável de origem não biológica (art. 6.º, n.º 8). Todos os projetos novos de produção de hidrogénio têm de ser de base renovável (n.º 9). O Governo pode baixar esta quota em 20 %, por portaria, se o país estiver no bom caminho e o hidrogénio fóssil não passar de 23 % em 2030 ou 20 % em 2035 (n.os 13 e 14).
+- **Hidrogénio**: o contributo dos combustíveis renováveis de origem não biológica tem de corresponder a pelo menos 42 % do hidrogénio usado na indústria até 2030, e 60 % até 2035 (art. 6.º, n.º 8). O cálculo exclui, por exemplo, o hidrogénio usado como produto intermédio para combustíveis de transporte e o que é subproduto industrial (n.º 10): não digas simplesmente que 42 % do hidrogénio tem de ser verde. Todos os projetos novos de produção de hidrogénio têm de ser de base renovável (n.º 9). O Governo pode baixar esta quota em 20 %, por portaria, se o país estiver no bom caminho e o hidrogénio fóssil não passar de 23 % em 2030 ou 20 % em 2035 (n.os 13 e 14).
 
 ## Transportes
 
@@ -62,7 +62,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - **A eletricidade renovável fornecida a veículos rodoviários conta quatro vezes o seu teor energético**, e a do comboio conta 1,5 vezes (art. 13.º, n.º 2, b)). É um multiplicador de cálculo para a meta do país: não quer dizer que o carro elétrico gaste quatro vezes menos, nem dá dinheiro a quem conduz.
 - A parte renovável da eletricidade dos carros é a quota média de eletricidade renovável no país nos dois anos anteriores. A exceção é a eletricidade tirada diretamente de uma produção renovável, ou a de um veículo com painéis solares próprios, que conta toda como renovável (art. 13.º, n.º 2, f)).
-- Os biocombustíveis avançados (anexo I) e os combustíveis renováveis de origem não biológica contam a dobrar (art. 13.º, n.º 2, a)). Os biocombustíveis de culturas alimentares não podem passar de 3,1 % (n.º 4, a)), e os de óleos usados e gorduras animais (parte B do anexo I) ficam limitados a 1,7 % a partir de 2030 (n.º 2, e)).
+- Os biocombustíveis e o biogás das matérias-primas do anexo I (partes A e B) e os combustíveis renováveis de origem não biológica contam a dobrar (art. 13.º, n.º 2, a)). Os biocombustíveis de culturas alimentares não podem passar de 3,1 % (n.º 4, a)), e os de óleos usados e gorduras animais (parte B do anexo I) ficam limitados a 1,7 % a partir de 2030 (n.º 2, e)).
 
 ### O que pagam os fornecedores de combustíveis
 
@@ -78,7 +78,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 | Título | O que representa | Quem o recebe | Base |
 |---|---|---|---|
 | TdB | 1 tep de biocombustível ou biogás sustentável para transportes | Produtor ou importador | arts. 15.º, n.os 1 e 2, e 16.º |
-| TdC | 1 tep de combustível renovável de origem não biológica ou de carbono reciclado | Produtor ou importador | arts. 15.º, n.os 3 e 4, e 16.º |
+| TdC | 1 tep de combustível renovável de origem não biológica ou de carbono reciclado | Produtor ou importador; se for usado como produto intermédio, o produtor do combustível convencional ou do biocombustível resultante | arts. 15.º, n.os 3 e 4, e 16.º, n.os 2 e 3 |
 | TdE | 1 tep de eletricidade renovável em postos de carregamento acessíveis ao público (2 TdE por tep) | OPC | art. 17.º |
 
 - Os TdB e TdC valem 18 meses, os TdE 12 meses (arts. 15.º, n.º 5, e 17.º, n.º 7). Todos são emitidos pela ENSE e transacionados no Balcão Único da Energia (arts. 16.º, 17.º e 20.º).
