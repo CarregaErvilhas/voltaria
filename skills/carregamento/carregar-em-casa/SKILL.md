@@ -43,6 +43,7 @@ Pergunta só o que não souberes, uma coisa de cada vez:
 - A potência útil é a menor de três: a da wallbox, a do carregador de bordo do carro em AC, e a que a instalação e a potência contratada deixam livre. Não recomendes uma wallbox trifásica a quem tem contrato monofásico sem dizer que é preciso mudar o contrato.
 - O carregador de bordo depende do modelo e da versão: vai de 3,7 kW, comum nos híbridos plug-in, até 22 kW [UVE, tomada ou wallbox]. Procura o da versão exata do carro antes de recomendar uma wallbox: uma wallbox mais potente do que o carregador de bordo não carrega mais depressa.
 - Aumentar a potência contratada aumenta o custo fixo da eletricidade. Diz isso, sem inventar valores. Se o ramal da casa ou do prédio tiver potência disponível, basta pedir ao comercializador de eletricidade. Se não tiver, o reforço do ramal é feito pela E-REDES, com obra e um custo que pode ser alto; num prédio, quem o paga é o condómino que o pede, salvo acordo com o condomínio [UVE, tomada ou wallbox] [UVE, casa ou condomínio].
+- **Instalada a partir de 1-1-2027, a wallbox tem de cumprir a EN ISO 15118-20:2022** (Regulamento Delegado (UE) 2025/656, anexo II, ponto 2.1.3). Conta a data de instalação, não a da compra; as que já estão instaladas não têm de ser trocadas. O pormenor está em `afir`, "Normas obrigatórias dos pontos de carregamento".
 - Uma wallbox com tomada ou cabo Tipo 2 precisa também de proteção contra correntes de defeito contínuas: um diferencial do tipo B, ou um do tipo A ou F com um detetor de corrente contínua, salvo se a própria wallbox já a tiver. Diz ao utilizador para confirmar isto com o instalador [DGEG, guia técnico, 5.1.2.1.1].
 
 ### Quem instala e que papéis pedir
@@ -198,6 +199,7 @@ Para apoios à compra de um posto (por exemplo em condomínio) ou do carro, usa 
 
 - Decreto-Lei n.º 93/2025, de 14 de agosto (regime jurídico da mobilidade elétrica): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
 - Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027): https://data.dre.pt/eli/dec-lei/155/2026/07/31/p/dre/pt/html
+- Regulamento Delegado (UE) 2025/656 (normas obrigatórias, ISO 15118-20 nos postos privados instalados a partir de 1-1-2027): https://eur-lex.europa.eu/eli/reg_del/2025/656/oj
 - Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
 - Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular alimentadas pela RESP): https://data.dre.pt/eli/dec-lei/96/2017/08/10/p/dre/pt/html
 - Decreto-Lei n.º 163/2006, de 8 de agosto (acessibilidade a edifícios — lugares de garagem e tomadas para carregamento): https://data.dre.pt/eli/dec-lei/163/2006/08/08/p/dre/pt/html
