@@ -190,6 +190,21 @@ def facts_summary():
     }
 
 
+MONTHS = {
+    "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(),
+    "en": "January February March April May June July August September October November December".split(),
+}
+
+
+def long_date(iso, lang):
+    """2026-11-06 as "6 de novembro de 2026" or "6 November 2026", in a <time> element."""
+    if not iso:
+        return ""
+    year, month, day = (int(x) for x in iso.split("-"))
+    sep = " de " if lang == "pt" else " "
+    return f'<time datetime="{iso}">{day}{sep}{MONTHS[lang][month - 1]}{sep}{year}</time>'
+
+
 def glossary_rows():
     rows = []
     for line in Path("glossario.md").read_text(encoding="utf-8").splitlines():
@@ -259,7 +274,7 @@ def catalog_chips_html(catalog, areas, lang, lang_strings, used):
     return "\n".join(chips)
 
 
-def catalog_cards_html(catalog, lang, lang_strings, used):
+def catalog_cards_html(catalog, areas, lang, lang_strings, used):
     for k in ("cat.sections", "cat.open", "cat.mcp", "cat.skillmd"):
         used.add(k)
     sec_label = html.escape(lang_strings["cat.sections"])
@@ -267,15 +282,18 @@ def catalog_cards_html(catalog, lang, lang_strings, used):
     mcp_label = html.escape(lang_strings["cat.mcp"])
     skill_label = html.escape(lang_strings["cat.skillmd"])
     pt_attr = ' lang="pt-PT"' if lang == "en" else ""
+    area_names = {a["id"]: a for a in areas}
     cards = []
     for s in catalog:
-        search_hay = " ".join([s["name"], s["title"], s["description"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
+        area = area_names[s["area"]]
+        # The skills are in Portuguese; the area names let an English term find them too.
+        search_hay = " ".join([s["name"], s["title"], s["description"], area["pt"], area["en"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
         badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
         mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
         cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-search="{html.escape(search_hay, quote=True)}">
           <div class="skill-top">
             <code>{html.escape(s['name'])}</code>
-            <span class="skill-meta">{len(s['sections'])} {sec_label}</span>
+            <span class="skill-meta">{html.escape(area[lang])} · {len(s['sections'])} {sec_label}</span>
           </div>
           <h3{pt_attr}>{html.escape(s['title'])}</h3>
           <p class="skill-desc"{pt_attr}>{html.escape(s['description'])}</p>
@@ -314,20 +332,21 @@ def skills_json_html(catalog):
     return f'<script type="application/json" id="skillsData">{raw}</script>{templates}'
 
 
-def glossary_rows_html(rows, lang_strings, used):
+def glossary_rows_html(rows, lang, lang_strings, used):
     for k in ("gloss.col.term", "gloss.col.avoid", "gloss.col.def"):
         used.add(k)
     l_term = html.escape(lang_strings["gloss.col.term"], quote=True)
     l_avoid = html.escape(lang_strings["gloss.col.avoid"], quote=True)
     l_def = html.escape(lang_strings["gloss.col.def"], quote=True)
+    pt_attr = ' lang="pt-PT"' if lang == "en" else ""
     out = []
     for r in rows:
         hay = f"{r['term']} {r['avoid']} {r['definition']}".lower()
         out.append(
             f'          <tr data-search="{html.escape(hay, quote=True)}">'
-            f'<td class="g-term" data-label="{l_term}"><strong>{html.escape(r["term"])}</strong></td>'
-            f'<td class="g-avoid" data-label="{l_avoid}"><span>{html.escape(r["avoid"])}</span></td>'
-            f'<td class="g-def" data-label="{l_def}">{html.escape(r["definition"])}</td>'
+            f'<td class="g-term" data-label="{l_term}"><strong{pt_attr}>{html.escape(r["term"])}</strong></td>'
+            f'<td class="g-avoid" data-label="{l_avoid}"><span{pt_attr}>{html.escape(r["avoid"])}</span></td>'
+            f'<td class="g-def" data-label="{l_def}"><span{pt_attr}>{html.escape(r["definition"])}</span></td>'
             f'</tr>'
         )
     return "\n".join(out)
@@ -430,6 +449,8 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.href.privacy": root + PAGES["privacy"]["path"][lang],
         "page.href.group": root + PAGES["group"]["path"][lang],
         "page.og.locale": conf["locale"],
+        # Marks the Portuguese text of the skills and glossary on the English pages.
+        "page.ptlang": ' lang="pt-PT"' if lang == "en" else "",
         "page.og.image": og_image(lang),
         "page.current.pt": 'aria-current="page"' if lang == "pt" else "",
         "page.current.en": 'aria-current="page"' if lang == "en" else "",
@@ -438,13 +459,13 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.current.group": 'aria-current="page"' if page == "group" else "",
         "page.current.privacy": 'aria-current="page"' if page == "privacy" else "",
         "page.skills.count": str(stats.get("skills", 0)),
-        "page.glossary.count": str(stats.get("glossary", 0)),
+        "page.facts.url": f"{REPO_URL}/blob/main/knowledge/incentives.json",
         "page.facts.total": str(facts.get("total", 0)),
         "page.facts.apoio": str(counts.get("apoio", 0)),
         "page.facts.fiscal": str(counts.get("fiscal", 0)),
         "page.facts.municipal": str(counts.get("municipal", 0)),
         "page.facts.mercado": str(counts.get("mercado", 0)),
-        "page.facts.checked": str(facts.get("checked", "")),
+        "page.facts.checked": long_date(facts.get("checked", ""), lang),
     }
 
 
@@ -503,11 +524,11 @@ def render(template, strings, lang, topics_html, mates, catalog, gloss_rows, pag
     leftover = re.findall(r'data-i="[^"]*"', out)
     # Skill and glossary text goes in last, so its literal {{...}} is never read as a template key.
     if CATALOG_CARDS_MARK in out:
-        out = out.replace(CATALOG_CARDS_MARK, catalog_cards_html(catalog, lang, T, used))
+        out = out.replace(CATALOG_CARDS_MARK, catalog_cards_html(catalog, areas, lang, T, used))
     if SKILLS_JSON_MARK in out:
         out = out.replace(SKILLS_JSON_MARK, skills_json_html(catalog))
     if GLOSSARY_ROWS_MARK in out:
-        out = out.replace(GLOSSARY_ROWS_MARK, glossary_rows_html(gloss_rows, T, used))
+        out = out.replace(GLOSSARY_ROWS_MARK, glossary_rows_html(gloss_rows, lang, T, used))
     return out, used, missing, leftover
 
 
@@ -624,7 +645,7 @@ def build(out):
     )
     facts = sorted(p.stem for p in Path("knowledge").glob("*.json") if NAME_RE.match(p.stem))
     gloss_rows = glossary_rows()
-    stats = {"skills": len(catalog), "glossary": len(gloss_rows), "facts": facts_summary()}
+    stats = {"skills": len(catalog), "facts": facts_summary()}
     mates = mates_html(group)
 
     out.mkdir(parents=True, exist_ok=True)
@@ -650,7 +671,10 @@ def build(out):
     for part in ("grupo", "fonts"):
         shutil.copytree(BRAND / part, out / part, dirs_exist_ok=True)
     not_found = out / "404.html"
-    not_found.write_text(csp(not_found.read_text(encoding="utf-8")), encoding="utf-8")
+    # Same theme and vision bootstrap as the other pages.
+    page_404 = INCLUDE_RE.sub(lambda m: Path("site/partials", m.group(1) + ".html").read_text(encoding="utf-8"),
+                              not_found.read_text(encoding="utf-8"))
+    not_found.write_text(csp(page_404), encoding="utf-8")
     (out / "CNAME").write_text(SITE_URL.split("//", 1)[1] + "\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (out / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
