@@ -274,7 +274,7 @@
       // The match in the card's own text, and a line saying where it is when the card doesn't show it.
       var ptAttr = root.lang === 'en' ? 'pt-PT' : '';
       var markable = cards.map(function (c) {
-        return Array.prototype.slice.call(c.querySelectorAll('.skill-top code, h3, .skill-desc, .skill-badges span'));
+        return Array.prototype.slice.call(c.querySelectorAll('.skill-top code, .skill-meta, h3, .skill-desc, .skill-badges span'));
       });
       var texts = markable.map(function (els) { return els.map(function (el) { return el.textContent; }); });
 
@@ -372,7 +372,12 @@
 
       if (queryInput) {
         queryInput.addEventListener('input', applyCatalogFilter);
-        queryInput.addEventListener('input', function () { writeUrl(false); });
+        // Browsers throttle replaceState, so typing writes once it pauses.
+        var urlTimer;
+        queryInput.addEventListener('input', function () {
+          clearTimeout(urlTimer);
+          urlTimer = setTimeout(function () { writeUrl(false); }, 300);
+        });
         var searchForm = document.getElementById('skillSearchForm');
         if (searchForm) searchForm.addEventListener('submit', function (e) { e.preventDefault(); });
       }
@@ -518,6 +523,8 @@
         grid.addEventListener('click', function (e) {
           var btn = e.target.closest('.js-skill-open');
           if (!btn) return;
+          // A query still waiting to be written belongs to the entry that Back returns to.
+          writeUrl(false);
           if (openSkill(btn.getAttribute('data-skill'))) writeUrl(true);
         });
       }
