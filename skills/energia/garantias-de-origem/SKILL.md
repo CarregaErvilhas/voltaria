@@ -10,10 +10,10 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Regras
 
 - **Os preços e os resultados dos leilões vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"`), com a data e a fonte. Não dês preços de GO de memória: variaram mais de quarenta vezes entre 2022 e 2025.
-- **A lei das GO mudou a 13 de dezembro de 2026.** Nesse dia entrou em vigor o DL 219-A/2026, que transpõe a RED III (Diretiva (UE) 2023/2413) e revoga o DL 84/2022 (arts. 65.º, c), e 68.º). As regras das GO estão agora nos arts. 50.º a 55.º do DL 219-A/2026, e as da EEGO continuam no DL 15/2022 (arts. 174.º a 179.º e 294.º). Para factos anteriores a essa data, a base era o DL 84/2022 (arts. 28.º a 33.º).
+- **A lei das GO muda a 13 de dezembro de 2026.** A partir desse dia aplica-se o DL 219-A/2026, que transpõe a RED III (Diretiva (UE) 2023/2413) e revoga o DL 84/2022 (arts. 65.º, c), e 68.º). As regras das GO estão agora nos arts. 50.º a 55.º do DL 219-A/2026, e as da EEGO continuam no DL 15/2022 (arts. 174.º a 179.º e 294.º). Até 12 de dezembro de 2026 aplica-se ainda o DL 84/2022 (arts. 28.º a 33.º): se a pergunta for sobre esse período, ou se a data de hoje for anterior a 13 de dezembro de 2026, usa essa lei e diz que vai mudar.
 - **A ENSE tem uma página de 2019 sobre garantias de origem que está desatualizada**: cita o DL 141/2010 e o DL 23/2010 como base. Não a uses como fonte das regras.
 - **Uma GO prova uma compra, não um fluxo físico.** Não digas que o carro "carregou com energia solar" por causa de uma GO. Diz que o comercializador ou o OPC cancelou GO renováveis em quantidade igual ao consumo, no período que a GO cobre.
-- **Quem carrega o carro não recebe títulos.** Os TdE do DL 219-A/2026 são emitidos a favor do OPC de postos acessíveis ao público, não do condutor, nem de quem carrega em casa ou num posto privado. Não confundas TdE com GO.
+- **Hoje, quem carrega o carro não recebe títulos.** Os TdE do DL 219-A/2026 são emitidos a favor do OPC de postos acessíveis ao público, não do condutor, nem de quem carrega em casa ou num posto privado. Os títulos para utilizadores do art. 5.º do DL 93/2025 continuam por regulamentar. Não confundas TdE com GO.
 - Não dês aconselhamento de investimento. Explicar o mercado e os números publicados é diferente de dizer a alguém para comprar ou vender GO.
 
 ## O que é uma garantia de origem
@@ -84,12 +84,13 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### O que uma GO não prova
 
 - **Que a central é nova.** Uma GO de uma barragem com décadas vale o mesmo que uma de um parque solar novo. Comprar GO não financia, por si, nova produção renovável. Se o utilizador quiser adicionalidade, a resposta é um contrato com uma central nova (PPA) ou o autoconsumo.
-- **Que a hora bate certo.** Uma GO cobre um período de produção. A lei nova permite que, na eletricidade, esse período seja o de liquidação de desvios, que é de 15 minutos (DL 219-A/2026, art. 51.º, n.º 4, c), ii)), mas não obriga, e a rotulagem não exige que a hora da GO coincida com a do consumo. Uma GO de um mês inteiro continua válida. Carregar às 3 da manhã com uma GO solar é legal, mas não quer dizer que o sol estava a produzir.
+- **Que a hora bate certo.** Uma GO cobre um período de produção. A lei nova permite que, na eletricidade, esse período seja o de liquidação de desvios do mercado (DL 219-A/2026, art. 51.º, n.º 4, c), ii), que remete para o Regulamento (UE) 2019/943, art. 2.º, ponto 15), mas não obriga, e a rotulagem não exige que a hora da GO coincida com a do consumo. Uma GO de um mês inteiro continua válida. Carregar às 3 da manhã com uma GO solar é legal, mas não quer dizer que o sol estava a produzir.
 - Diz isto sem desvalorizar: as GO são o único instrumento legal para provar a origem na fatura, e evitam que a mesma energia renovável seja vendida duas vezes como verde.
 
 ### Autoconsumo: painéis em casa
 
-- O autoconsumidor pode pedir GO da eletricidade excedente que injeta na rede (DL 15/2022, art. 88.º, n.º 1, h)). Uma casa não é obrigada: a obrigação de pedir GO não se aplica à eletricidade injetada por instalações do DL 15/2022 com 1 MW ou menos (DL 219-A/2026, art. 50.º, n.º 11). A energia que consome em casa, incluindo a que vai para o carro, não precisa de GO: já é dele.
+- O autoconsumidor pode pedir GO da eletricidade excedente que injeta na rede (DL 15/2022, art. 88.º, n.º 1, h)). Uma casa não é obrigada a pedir GO da eletricidade que injeta: essa obrigação não se aplica à eletricidade injetada por instalações do DL 15/2022 com 1 MW ou menos (DL 219-A/2026, art. 50.º, n.º 11).
+- **A energia autoconsumida é uma zona cinzenta.** O art. 50.º, n.º 1, manda os produtores pedir GO de toda a energia que produzem, e a isenção do n.º 11 só fala da injetada. A lei não diz se uma casa tem de pedir GO da energia que consome, incluindo a que vai para o carro. Não afirmes nenhuma das duas: diz que a lei não é clara e manda confirmar na EEGO ou na DGEG. Para usar essa energia em casa não é preciso GO, porque a GO só serve para provar a origem a terceiros (art. 50.º, n.º 3).
 - Instalações com potência de injeção abaixo de 50 kW e comunidades de energia renovável podem pedir à EEGO um regime simplificado (DL 219-A/2026, art. 50.º, n.º 2). A lei não diz o que muda no custo: não prometas que fica mais barato.
 - Antes de dizer a alguém que vale a pena, compara os preços dos serviços da EEGO (fixados pela ERSE) e o custo de registo com o que rendem as GO dos MWh excedentes ao preço dos factos. Para uma casa, com poucos MWh por ano, raramente compensa.
 
@@ -100,11 +101,12 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ### Títulos de eletricidade renovável (TdE)
 
-- O DL 93/2025, art. 5.º, previa que as emissões de CO2 evitadas com eletricidade renovável na mobilidade elétrica pudessem ser valorizadas com títulos transacionáveis. O DL 219-A/2026 concretizou isso para os postos públicos com os **TdE** (art. 17.º), em vigor desde 13 de dezembro de 2026.
+- O DL 219-A/2026 cria os **TdE** (art. 17.º), a partir de 13 de dezembro de 2026, só para os OPC de postos públicos.
+- Não confundas com o DL 93/2025, art. 5.º, que continua em vigor: prevê que utilizadores e operadores que usem energia renovável possam beneficiar de títulos de CO2 transacionáveis, nos termos de uma portaria. Essa portaria ainda não saiu (lista da DGEG verificada a 2026-11-06), e o DL 219-A/2026 não diz que a substitui. Até sair, o condutor não tem título nenhum.
 - **O que é**: cada TdE representa 1 tep (tonelada equivalente de petróleo) de eletricidade renovável fornecida a veículos elétricos em pontos de carregamento acessíveis ao público, na aceção do DL 93/2025, art. 7.º, n.º 1 (DL 219-A/2026, art. 17.º, n.º 1). São emitidos 2 TdE por cada tep (n.º 6), e cada TdE vale 12 meses desde a emissão (n.º 7).
-- **Quem recebe**: o OPC, nunca o condutor (art. 17.º, n.º 3). Quem carrega em casa, no condomínio ou num posto privado (DPC) também não recebe nada: os postos não acessíveis ao público estão fora.
-- **Como se prova que é renovável**: o OPC apresenta à ENSE a prova do cancelamento das GO da eletricidade fornecida nos seus postos públicos (art. 17.º, n.º 4). A exceção é um posto ligado diretamente a uma produção renovável, sem ligação à rede pública, cuja eletricidade não teve GO emitidas: conta toda como renovável (n.º 5). Ou seja, para ter TdE o OPC precisa primeiro de GO, e a mesma eletricidade não pode ter GO e ser contada pela exceção.
-- **Como se pede**: o OPC tem de estar registado no Balcão Único da Energia e manter lá os dados da eletricidade renovável fornecida (art. 17.º, n.º 8; também o art. 22.º, n.º 1, g)). A emissão tem uma taxa por título, atualizada todos os anos; não a dês de memória.
+- **Quem recebe**: o OPC, não o condutor (art. 17.º, n.º 3). Quem carrega em casa, no condomínio ou num posto privado (DPC) também não recebe TdE: os postos não acessíveis ao público estão fora.
+- **Como se prova que é renovável**: o OPC apresenta à ENSE a prova do cancelamento das GO da eletricidade fornecida nos seus postos públicos (art. 17.º, n.º 4). A exceção é um posto ligado diretamente a uma produção renovável, sem ligação à rede pública, cuja eletricidade não teve GO emitidas: conta toda como renovável (n.º 5). Ou seja, num posto ligado à rede o OPC precisa primeiro de GO canceladas, e a mesma eletricidade não pode ter GO e ser contada pela exceção.
+- **Como se pede**: o OPC tem de estar registado no Balcão Único da Energia e manter lá os dados da eletricidade renovável fornecida (art. 17.º, n.º 8). Tem também de reportar à ENSE a eletricidade fornecida nos postos públicos e a sua origem, por trimestre, até ao fim do mês seguinte ao trimestre (art. 22.º, n.º 1, g), e n.º 2). A emissão tem uma taxa por título, fixada no art. 18.º, n.º 1, e atualizada todos os anos com o índice de preços no consumidor; a ENSE publica o valor atualizado no Balcão Único da Energia até ao fim de janeiro (n.os 2 e 3). Não a dês de memória: manda ver lá.
 - **Para que serve**: os fornecedores de combustíveis rodoviários têm metas de incorporação de renováveis (art. 10.º) e podem cumpri-las em parte comprando TdE aos OPC, num sistema de créditos (art. 19.º, n.os 1, 2 e 4). É daí que pode vir receita para o OPC. A lei não fixa o preço: é negociado entre as partes.
 - **O que não sabes**: se a ENSE já está a emitir TdE e a que preço se transacionam. Não digas a um OPC que já os pode vender, nem a um condutor que o carregamento lhe dá algum crédito. Para o estado atual, manda ver a ENSE e o Balcão Único da Energia.
 - Na contagem da meta dos transportes, a eletricidade renovável fornecida a veículos rodoviários conta quatro vezes o seu teor energético (art. 13.º, n.º 2, b)). Isto é a conta do país perante a UE, não um valor que alguém receba.
@@ -114,7 +116,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 1. Diz o que a GO prova (a origem de 1 MWh, num período) e o que não prova (o fluxo físico, a hora, a adicionalidade).
 2. Se a pergunta for sobre preços ou leilões, usa os factos `kind: "mercado"`, com a data do leilão e a fonte (OMIP, DGEG).
 3. Se for sobre uma oferta ou um posto "verde", manda ver a rotulagem na fatura e no site da ERSE.
-4. Se for sobre créditos ou títulos por carregar, diz que só os OPC de postos públicos recebem TdE, e que o condutor não recebe nada.
+4. Se for sobre créditos ou títulos por carregar, diz que só os OPC de postos públicos recebem TdE, e que hoje o condutor não recebe nada, porque a portaria do art. 5.º do DL 93/2025 ainda não saiu.
 5. Termina com a fonte e, para os números, com a data do leilão.
 
 ## Fontes
@@ -141,5 +143,5 @@ Verificadas a 2026-11-06:
 - ERSE, Garantias de origem: https://www.erse.pt/eletricidade/garantias-de-origem-e-rotulagem/garantias-de-origem/
 - ERSE, Rotulagem: https://www.erse.pt/eletricidade/garantias-de-origem-e-rotulagem/rotulagem/
 - REN, Emissão de Garantias de Origem em Portugal: https://www.ren.pt/pt-pt/atividade/garantias-de-origem
-- DGEG, Mobilidade elétrica, legislação aplicável e despachos: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/legislacao-aplicavel-e-despachos-dgeg/
+- DGEG, Mobilidade elétrica, legislação aplicável e despachos (para ver se já saiu a portaria do art. 5.º do DL 93/2025): https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/legislacao-aplicavel-e-despachos-dgeg/
 - ENSE, "Garantias de Origem" (25-06-2019), desatualizada, só para contexto histórico: https://www.ense-epe.pt/news/garantias-de-origem/
