@@ -30,7 +30,7 @@ O **Regulamento (UE) 2023/1804** (AFIR — Alternative Fuels Infrastructure Regu
 O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que normas têm de cumprir as fichas e a comunicação entre o carro e o posto. É aplicável desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). Conta a data em que o ponto é **instalado ou renovado** (renovar é substituir o equipamento no todo ou em grande parte), não a data de compra: os pontos que já existem continuam com as normas antigas até serem renovados, salvo os postos públicos da categoria L até 3,7 kW AC, cujo ponto 1.3.1 não tem data.
 
 **Fichas e tomadas (anexo II, pontos 1.1 a 1.3), em regra para pontos instalados ou renovados desde 8-1-2026:**
-- AC, veículos ligeiros: pelo menos Tipo 2, segundo a EN IEC 62196-2:2022. Um ponto AC até 3,7 kW feito para carregar em modo 2 pode ter só tomada doméstica conforme a IEC 60884-1:2022.
+- AC, veículos ligeiros, potência normal: pelo menos tomada ou conector Tipo 2, segundo a EN IEC 62196-2:2022. Alta potência AC: conector Tipo 2 no cabo do posto; uma tomada sozinha não chega (ponto 1.2). Um ponto AC até 3,7 kW feito para carregar em modo 2 pode ter só tomada doméstica conforme a IEC 60884-1:2022.
 - DC, veículos ligeiros: pelo menos CCS (Combo 2), segundo a EN IEC 62196-3:2022.
 - Categoria L (motos, ciclomotores, quadriciclos), em postos públicos reservados a eles (ponto 1.3): até 3,7 kW AC, Tipo 3A ou tomada doméstica conforme a IEC 60884-1:2022, sem a data de 8-1-2026 no texto; acima de 3,7 kW AC, Tipo 2; DC, CCS (Combo 2), estes dois para pontos instalados ou renovados desde 8-1-2026.
 
@@ -38,7 +38,7 @@ O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que 
 - **Postos públicos instalados ou renovados desde 8-1-2026**: EN ISO 15118, partes 1 a 5 (a 15118-2 é a que os carros de hoje usam).
 - **Postos públicos instalados ou renovados a partir de 1-1-2027**: também a EN ISO 15118-20:2022. Se oferecerem autenticação automática, como o Plug & Charge, têm de cumprir as duas, a 15118-2 e a 15118-20.
 - **Postos privados (casa, condomínio, empresa) instalados ou renovados a partir de 1-1-2027**: EN ISO 15118-20:2022 para modo 3 (wallbox AC) e modo 4 (DC); para o carregamento em modo 2 basta a EN IEC 61851-1:2019, sem ISO 15118.
-- **Postos que já existem**: os públicos instalados antes de 8-1-2026 com comunicação básica (PWM) que já carregam os carros atuais e os privados de modo 2 ficam isentos da ISO 15118 (considerandos 21 e 22). Não têm de ser trocados.
+- **Postos que já existem**: os públicos instalados antes de 8-1-2026 com comunicação básica (PWM) que já carregam os carros atuais e os privados de modo 2 ficam isentos da ISO 15118 (considerandos 21 e 22). Não têm de ser trocados. Um posto público instalado entre 8-1-2026 e 31-12-2026 cumpre a 15118 partes 1 a 5 e só passa a precisar da 15118-20 se for renovado a partir de 1-1-2027.
 
 Como explicar ao utilizador:
 - **Uma wallbox comprada em 2026 e instalada em 2027 tem de cumprir a 15118-20**, e o mesmo vale para uma que seja renovada a partir de 2027. O que conta é a instalação. Quem já tem a wallbox em casa ou na garagem e quer usar um modelo sem 15118-20 tem de a instalar até 31-12-2026 [UVE, regras de 2027].
