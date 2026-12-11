@@ -101,7 +101,7 @@ class FactTests(unittest.TestCase):
         official_url = "https://example.org/town?lang=en&type=fact"
         for official in (None, official_url, {"url": official_url}):
             with self.subTest(official=official):
-                markup = self.items([fact("<sample> & {{literal}}", official=official)])
+                markup = self.items([fact("<sample> & {{literal}}", kind="municipal", official=official)])
                 fragment = Fragment(markup)
                 links = fragment.attrs("a")
                 self.assertEqual([link["href"] for link in links], [
@@ -112,6 +112,11 @@ class FactTests(unittest.TestCase):
                 self.assertIn("Fonte &lt;local&gt;", markup)
                 self.assertIn("EN &lt;sample&gt; &amp; {{literal}}", markup)
                 self.assertEqual(fragment.attrs("sample"), [])
+
+    def test_official_link_is_municipal_only_and_keeps_its_name(self):
+        official = {"url": "https://example.org/town", "name": "Jornal (não é fonte oficial)"}
+        self.assertEqual(len(Fragment(self.items([fact("grant", official=official)])).attrs("a")), 1)
+        self.assertIn("(não é fonte oficial)</span></a>", self.items([fact("town", kind="municipal", official=official)]))
 
     def test_kind_chips_include_empty_kinds_and_start_with_all_selected(self):
         for entries, counts in (([], [0, 0, 0, 0, 0]), ([fact("a"), fact("b"), fact("c", kind="fiscal")], [3, 2, 1, 0, 0])):

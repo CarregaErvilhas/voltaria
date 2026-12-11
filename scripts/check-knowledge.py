@@ -84,7 +84,7 @@ def main():
         if kind not in KINDS:
             err(f"kind '{kind}' not in {sorted(KINDS)}")
         text = e.get("text") or {}
-        if not (isinstance(text, dict) and text.get("pt") and text.get("en")):
+        if not (isinstance(text, dict) and all(isinstance(text.get(k), str) and text[k] for k in ("pt", "en"))):
             err("text needs pt and en")
         else:
             clean = cs.STRIP_RE.sub(" ", text["pt"])
@@ -99,8 +99,10 @@ def main():
         src = e.get("source") or {}
         if not is_https(src.get("url")):
             err("source.url missing or not https")
-        if not src.get("name"):
+        if not (isinstance(src.get("name"), str) and src["name"]):
             err("source.name missing")
+        if isinstance(e.get("official"), dict) and not isinstance(e["official"].get("name", ""), str):
+            err("official.name must be a string")
         try:
             checked = date(e.get("checkedAt"))
             vfrom, vto = date(e.get("validFrom")), date(e.get("validTo"))

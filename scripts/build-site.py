@@ -394,10 +394,11 @@ def fact_items_html(entries, lang, lang_strings, used):
                  else '<span class="fact-state" hidden></span>')
         links = (f'<a href="{html.escape(e["source"]["url"])}" target="_blank" rel="noopener"{pt_attr}>'
                  f'{html.escape(e["source"]["name"])}</a>')
-        if e.get("official"):
-            official = e["official"]
-            url = official["url"] if isinstance(official, dict) else official
-            links += f' · <a href="{html.escape(url)}" target="_blank" rel="noopener">{T["facts.official"]}</a>'
+        # The town hall's page, the municipal exception. Its name says when it is not an official one.
+        if e.get("kind") == "municipal" and e.get("official"):
+            official = e["official"] if isinstance(e["official"], dict) else {"url": e["official"]}
+            label = f'<span{pt_attr}>{html.escape(official["name"])}</span>' if official.get("name") else T["facts.official"]
+            links += f' · <a href="{html.escape(official["url"])}" target="_blank" rel="noopener">{label}</a>'
         out.append(
             f'          <li class="fact" tabindex="-1" data-kind="{e["kind"]}" data-from="{start}" data-to="{end}" data-status="{e.get("status", "")}">\n'
             f'            <p class="fact-top"><span class="fact-kind">{T["facts.kind." + e["kind"]]}</span>{badge}<span>{dates}</span></p>\n'

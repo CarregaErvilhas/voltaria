@@ -484,6 +484,8 @@
         if (!(ui.skill && openSkill(ui.skill)) && dlg && dlg.open) dlg.close();
       }
       function syncFromUrl() {
+        // A query still waiting to be written belongs to the entry just left.
+        clearTimeout(urlTimer);
         var saved = history.state && history.state.ui;
         if (STATE_RE.test(location.hash)) {
           var ui = readHash();
@@ -607,6 +609,13 @@
       });
       filterFacts();
       var refresh = function () { if (!document.hidden && dateFacts()) filterFacts(); };
+      // A tab that stays in view gets no event when the day changes.
+      var atMidnight = function () {
+        var now = new Date();
+        var next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+        setTimeout(function () { refresh(); atMidnight(); }, next - now + 1000);
+      };
+      atMidnight();
       document.addEventListener('visibilitychange', refresh);
       window.addEventListener('pageshow', refresh);
     }
