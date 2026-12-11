@@ -18,7 +18,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## O que é uma garantia de origem
 
-- Um documento eletrónico que prova ao cliente final que 1 MWh foi produzido a partir de fontes renováveis (DL 219-A/2026, art. 51.º, n.º 1). Cada MWh só pode ter uma GO (n.º 2). Também há GO de cogeração de elevada eficiência, de gases de baixo teor de carbono, de gases de origem renovável (incluindo o hidrogénio renovável) e de aquecimento e arrefecimento (n.º 4, a)).
+- Um documento eletrónico que prova ao cliente final a origem da eletricidade fornecida. Uma GO renovável prova que 1 MWh foi produzido a partir de fontes renováveis (DL 219-A/2026, art. 51.º, n.º 1). Cada MWh só pode ter uma GO (n.º 2). Também há GO de cogeração de elevada eficiência, que prova essa origem mas não que a energia seja renovável, de gases de baixo teor de carbono, de gases de origem renovável (incluindo o hidrogénio renovável) e de aquecimento e arrefecimento (n.º 4, a)).
 - Serve para o comercializador provar ao cliente a quota de renovável no seu cabaz (art. 50.º, n.º 3); **não serve para cumprir as metas nacionais de renováveis** (Diretiva (UE) 2018/2001, art. 19.º, n.º 2).
 - Pode ser vendida separada da energia que a originou (art. 50.º, n.º 4). Como cada MWh só tem uma GO e só conta uma vez, a energia cuja GO foi vendida e cancelada por outro deixa de poder ser apresentada como renovável por quem a produziu (art. 51.º, n.º 2). É isto que evita a dupla contagem.
 - **Validade**: 12 meses depois da produção do MWh, e tem de ser cancelada até 6 meses depois do fim da validade (art. 51.º, n.º 6). Depois de usada para provar a origem, é cancelada (n.º 8). As GO que caducam sem uso entram no cabaz energético residual (n.º 7).
