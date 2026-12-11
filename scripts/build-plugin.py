@@ -70,7 +70,7 @@ FORBIDDEN = [
     (re.compile(r"\bdocs/"), "repo path"),
     (re.compile(r"\w@\w"), "email-like name"),
     # Dotted names such as `window.top` read as addresses; shipped file names (glossario.md) don't.
-    (re.compile(r"`[A-Za-z_]+\.(?!md`|json`)[A-Za-z_]+`"), "dotted name"),
+    (re.compile(r"`[A-Za-z_]\w*(?:\.\w+)*\.(?!md`|json`)\w+`"), "dotted name"),
     (re.compile(r"&#\d+;|&#x[0-9a-f]+;", re.I), "character code"),
     (re.compile(r"\$\{|\$[A-Z][A-Z0-9_]{2,}"), "variable"),
     (re.compile(r"\b(?:npm|npx|pipx?|uvx|brew|curl|wget)\b"), "command"),
@@ -112,6 +112,7 @@ def _tidy(line):
         line = re.sub(r"[ \t]*:[ \t]*$", "", line)
         line = re.sub(r":\s*([,(])", lambda m: "," if m.group(1) == "," else " (", line)
         line = re.sub(r",\s*,", ",", line)
+        line = re.sub(r"[,:]\s*\)", ")", line)
         line = re.sub(r"(?<=\S)[ \t]+([.,;)])", r"\1", line)
         line = re.sub(r"(?<=\S)[ \t]{2,}(?=\S)", " ", line)
         line = re.sub(r":[ \t]*\)", ")", line)
