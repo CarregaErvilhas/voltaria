@@ -1,6 +1,6 @@
 ---
 name: afir
-description: "Informação sobre o AFIR (Regulamento UE 2023/1804) e a legislação portuguesa de infraestrutura para combustíveis alternativos: requisitos de cobertura, potência mínima por nó TEN-T, ad hoc e pagamento, transparência de preços, relatórios e transposição. Usa quando o utilizador perguntar sobre obrigações legais, prazos, cobertura mínima, AFIR, DL 93/2025, DL 155/2026, portarias ou decretos sobre postos de carregamento."
+description: "Informação sobre o AFIR (Regulamento UE 2023/1804) e a legislação portuguesa de infraestrutura para combustíveis alternativos: requisitos de cobertura, potência mínima por nó TEN-T, ad hoc e pagamento, transparência de preços, relatórios e transposição; normas obrigatórias das fichas e da comunicação carro-posto (Regulamento Delegado 2025/656: Tipo 2 e CCS desde 2026, ISO 15118-20 nos postos públicos e nas wallboxes e postos DC privados instalados ou renovados a partir de 1-1-2027). Usa quando o utilizador perguntar sobre obrigações legais, prazos, cobertura mínima, AFIR, DL 93/2025, DL 155/2026, portarias ou decretos sobre postos de carregamento."
 ---
 
 # AFIR e legislação de infraestrutura para combustíveis alternativos
@@ -24,6 +24,28 @@ O **Regulamento (UE) 2023/1804** (AFIR — Alternative Fuels Infrastructure Regu
 - **Ad hoc**: obrigação de permitir carregamento sem contrato prévio (pagamento ad hoc) em postos públicos, com preços transparentes.
 - **Transparência de preços**: preços por kWh, por minuto e/ou por sessão, apresentados de forma clara antes do início do carregamento.
 - **Relatórios**: Estados-membros reportam o progresso à Comissão.
+
+## Normas obrigatórias dos pontos de carregamento
+
+O Regulamento Delegado (UE) 2025/656 reescreveu o anexo II do AFIR, que diz que normas têm de cumprir as fichas e a comunicação entre o carro e o posto. É aplicável desde 8-1-2026 e vale diretamente em Portugal (art. 2.º). Conta a data em que o ponto é **instalado ou renovado** (renovar é substituir o equipamento no todo ou em grande parte), não a data de compra: os pontos que já existem continuam com as normas antigas até serem renovados, salvo os postos públicos da categoria L até 3,7 kW AC, cujo ponto 1.3.1 não tem data.
+
+**Fichas e tomadas (anexo II, pontos 1.1 a 1.3), em regra para pontos instalados ou renovados desde 8-1-2026:**
+- AC, veículos ligeiros, potência normal: pelo menos tomada ou conector Tipo 2, segundo a EN IEC 62196-2:2022. Alta potência AC: conector Tipo 2 no cabo do posto; uma tomada sozinha não chega (ponto 1.2). Um ponto AC até 3,7 kW feito para carregar em modo 2 pode ter só tomada doméstica conforme a IEC 60884-1:2022.
+- DC, veículos ligeiros: pelo menos CCS (Combo 2), segundo a EN IEC 62196-3:2022.
+- Categoria L (motos, ciclomotores, quadriciclos), em postos públicos reservados a eles (ponto 1.3): até 3,7 kW AC, Tipo 3A ou tomada doméstica conforme a IEC 60884-1:2022, sem a data de 8-1-2026 no texto; acima de 3,7 kW AC, Tipo 2; DC, CCS (Combo 2), estes dois para pontos instalados ou renovados desde 8-1-2026.
+
+**Comunicação carro-posto (anexo II, ponto 2.1), para postos de veículos ligeiros e pesados** (o ponto 2.1 não fala da categoria L):
+- **Postos públicos instalados ou renovados desde 8-1-2026**: EN ISO 15118, partes 1 a 5 (a 15118-2 é a que os carros de hoje usam).
+- **Postos públicos instalados ou renovados a partir de 1-1-2027**: também a EN ISO 15118-20:2022. Se oferecerem autenticação automática, como o Plug & Charge, têm de cumprir as duas, a 15118-2 e a 15118-20.
+- **Postos privados (casa, condomínio, empresa) instalados ou renovados a partir de 1-1-2027**: EN ISO 15118-20:2022 para modo 3 (wallbox AC) e modo 4 (DC); para o carregamento em modo 2 basta a EN IEC 61851-1:2019, sem ISO 15118.
+- **Postos que já existem**: os públicos instalados antes de 8-1-2026 com comunicação básica (PWM) que já carregam os carros atuais e os privados de modo 2 ficam isentos da ISO 15118 (considerandos 21 e 22). Não têm de ser trocados. Um posto público instalado entre 8-1-2026 e 31-12-2026 cumpre a 15118 partes 1 a 5 e só passa a precisar da 15118-20 se for renovado a partir de 1-1-2027.
+
+Como explicar ao utilizador:
+- **Uma wallbox comprada em 2026 e instalada em 2027 tem de cumprir a 15118-20**, e o mesmo vale para uma que seja renovada a partir de 2027. O que conta é a instalação. Quem já tem a wallbox em casa ou na garagem e quer usar um modelo sem 15118-20 tem de a instalar até 31-12-2026 [UVE, regras de 2027].
+- Antes de comprar ou instalar a partir de 2027, pede ao vendedor ou ao instalador a declaração UE de conformidade e vê se refere a EN ISO 15118-20:2022 [UVE, regras de 2027]. Não digas de memória que um modelo cumpre ou não.
+- Numa wallbox, a 15118-20 usa em regra comunicação de alto nível pelo cabo (PLC). Uma wallbox que só tem PWM em regra não passa a cumprir com uma atualização de software [UVE, regras de 2027]. Confirma com o fabricante.
+- Cumprir a 15118-20 não quer dizer que o posto faça V2G, V2H ou Plug & Charge: isso depende do posto, do carro e do serviço (ver `carregar-em-casa`, V2L, V2H e V2G) [UVE, regras de 2027].
+- O regulamento não diz quem fiscaliza nem que coimas há em Portugal. Não inventes sanções.
 
 ## Transposição em Portugal
 
@@ -58,6 +80,7 @@ O **Regulamento (UE) 2023/1804** (AFIR — Alternative Fuels Infrastructure Regu
 ### Legislação
 
 - Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
+- Regulamento Delegado (UE) 2025/656 da Comissão, de 2 de abril de 2025 (normas de fichas e de comunicação veículo-rede; altera o anexo II do AFIR; aplicável desde 8-1-2026): https://eur-lex.europa.eu/eli/reg_del/2025/656/oj
 - Diretiva 2014/94/UE (revogada pelo AFIR, útil para o histórico): https://eur-lex.europa.eu/eli/dir/2014/94/oj
 - Decreto-Lei n.º 93/2025, de 14 de agosto (RJME): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
 - Decreto-Lei n.º 155/2026, de 31 de julho (prorroga o período transitório até 31-12-2027): https://data.dre.pt/eli/dec-lei/155/2026/07/31/p/dre/pt/html
@@ -92,6 +115,7 @@ Legislação revogada (só para contexto histórico):
 
 ### Outras fontes
 
+- UVE, "Novas regras europeias para carregadores de veículos elétricos em 2027" (dezembro de 2026; data da instalação, declaração de conformidade, PLC), verificado a 2026-12-10: https://www.uve.pt/page/novas-regras-carregadores-ve-2027/
 - Despacho DGEG n.º 22/2024, de 5 de agosto (procedimentos técnicos das ECVE): https://www.mobie.pt/documents/42032/db85ec09-910b-98dc-6ede-054ee276e9af
 - DGEG, Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos, 3.ª edição (2023): https://www.dgeg.gov.pt/media/5adbxzxo/guia-ve-ed-3-2023.pdf
 - DGEG, legislação aplicável e despachos DGEG (mobilidade elétrica): https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/legislacao-aplicavel-e-despachos-dgeg/

@@ -67,6 +67,7 @@ Verificado a 2026-11-04.
 | [A Vida das Baterias](https://www.uve.pt/page/vida-das-baterias-veiculo-eletrico/) | `baterias`: 80 % e 10 %, rápidos, segunda vida |
 | [Veículos elétricos parados](https://www.uve.pt/page/veiculos-eletricos-parados-como-tratar-bem-da-bateria/) (é da VOLT) | `baterias`: carro parado, citando a VOLT |
 | [Municípios com isenção/desconto no estacionamento](https://www.uve.pt/page/municipios-com-isencao-desconto-no-pagamento-de-estacionamento-para-veiculos-eletricos/) (2-11-2026) | `knowledge/incentives.json`: 12 entradas `municipal`; `incentivos` |
+| [Novas regras europeias para carregadores em 2027](https://www.uve.pt/page/novas-regras-carregadores-ve-2027/) (dez. 2026) | `afir`: data de instalação, declaração de conformidade, PLC, 15118-20 não é V2G; as regras vêm do Regulamento Delegado (UE) 2025/656, lido no EUR-Lex |
 | [Dístico Identificativo de VE do IMT](https://www.uve.pt/page/distico-identificativo-ve-imt/) | `incentivos`: dístico (a fonte do facto é a Lei n.º 19/2024) |
 | [Vantagens de um VE](https://www.uve.pt/page/vantagens-ve/) | `incentivos`: zonas de acesso condicionado |
 | [Que tipo de Veículos Elétricos existem?](https://www.uve.pt/page/tipo-de-veiculos-eletricos/) | `glossario.md`: 100 % elétrico, híbrido plug-in, extensor de autonomia |
