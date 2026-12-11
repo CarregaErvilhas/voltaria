@@ -50,6 +50,9 @@ MD_LINK = re.compile(r"\[([^\]\n]*)\]\((?:[^()\s]|\([^()\s]*\))*(?:\s+\"[^\"\n]*
 CODE_URL = re.compile(r"`[^`\n]*https?://[^`\n]*`", re.I)
 AUTOLINK = re.compile(r"<https?://[^>\s]+>", re.I)
 URL = re.compile(r"https?://[^\s<>`]+", re.I)
+# Files of the repo that the plugin doesn't ship, such as `docs/fontes/dgeg.md`: the directory's scan
+# took "dgeg.md" for an address (.md is a country code), and Claude can't open them anyway.
+REPO_PATH = re.compile(r"\s*`docs/[^`\s]+`")
 # "e o email x@y", "email x@y" or "x@y": the words that introduce it go with it.
 # "Dúvidas: x@y." as a whole sentence goes whole.
 EMAIL_SENTENCE = re.compile(r"\s*[A-ZÀ-Ý][\wÀ-ÿ-]*:\s*[\w.+-]+@[\w-]+(?:\.[\w-]+)+\.")
@@ -64,6 +67,10 @@ FORBIDDEN = [
     (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "email address"),
     (DOMAIN, "bare domain"),
     (re.compile(r"\]\("), "link"),
+    (re.compile(r"\bdocs/"), "repo path"),
+    (re.compile(r"\w@\w"), "email-like name"),
+    # Dotted names such as `window.top` read as addresses; shipped file names (glossario.md) don't.
+    (re.compile(r"`[A-Za-z_]+\.(?!md`|json`)[A-Za-z_]+`"), "dotted name"),
     (re.compile(r"&#\d+;|&#x[0-9a-f]+;", re.I), "character code"),
     (re.compile(r"\$\{|\$[A-Z][A-Z0-9_]{2,}"), "variable"),
     (re.compile(r"\b(?:npm|npx|pipx?|uvx|brew|curl|wget)\b"), "command"),
@@ -100,7 +107,7 @@ def _tidy(line):
     before = None
     while before != line:
         before = line
-        line = re.sub(r"\(\s*\)", "", line)
+        line = re.sub(r"\s*\((?:ver)?[\s,]*(?:no Voltaria)?\)", "", line)
         line = re.sub(r"[ \t]+(?:e|Ver|See)[ \t]*$", "", line)
         line = re.sub(r"[ \t]*:[ \t]*$", "", line)
         line = re.sub(r":\s*([,(])", lambda m: "," if m.group(1) == "," else " (", line)
@@ -116,6 +123,7 @@ def scrub(text):
     out = []
     for line in text.split("\n"):
         new = MD_LINK.sub(r"\1", line)
+        new = REPO_PATH.sub("", new)
         new = CODE_URL.sub("", new)
         new = AUTOLINK.sub("", new)
         new = URL.sub(_drop_url, new)

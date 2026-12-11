@@ -92,7 +92,7 @@ As classes de potência do AFIR (Anexo III) são as usadas para reporte: até 22
 ### Onde encontrar o DATEX II
 
 - Documentação e schemas (v3): https://datex2.eu
-- Portal DATEX@NAPs: https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html
+- Portal de consulta dos NAPs em DATEX II: https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html
 
 ## Fontes
 
