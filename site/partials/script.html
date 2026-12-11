@@ -308,6 +308,7 @@
         var item = skillsMap[card.getAttribute('data-skill')];
         var tpl = document.getElementById('src-' + card.getAttribute('data-skill'));
         var places = [
+          ['data-why-area', [card.getAttribute('data-area-alt')]],
           ['data-why-sec', item ? item.sections : []],
           ['data-why-src', tpl ? Array.prototype.map.call(tpl.content.querySelectorAll('a'), function (a) { return a.textContent; }) : []]
         ];
@@ -442,7 +443,8 @@
         var srcsEl = document.getElementById('dlgSources');
         var tpl = document.getElementById('src-' + item.name);
         srcsEl.textContent = '';
-        if (tpl) srcsEl.appendChild(tpl.content.cloneNode(true));
+        // The template has every source, for the search to explain a match; the dialog shows ten.
+        if (tpl) Array.prototype.slice.call(tpl.content.children, 0, 10).forEach(function (el) { srcsEl.appendChild(el.cloneNode(true)); });
         var dlgCopy = document.getElementById('dlgCopy');
         if (dlgCopy) dlgCopy.setAttribute('data-copy', 'ev_rules_portugal {"topic":"' + item.name + '"}');
         var dlgGh = document.getElementById('dlgGithub');
@@ -546,24 +548,33 @@
       var factCount = document.getElementById('factCount');
       var factMore = document.getElementById('factMore');
       var factKind = 'all', factAll = false;
-      var now = new Date();
-      var today = [now.getFullYear(), ('0' + (now.getMonth() + 1)).slice(-2), ('0' + now.getDate()).slice(-2)].join('-');
-      facts.forEach(function (li) {
-        var state = li.querySelector('.fact-state');
-        var vfrom = li.getAttribute('data-from'), vto = li.getAttribute('data-to');
-        var key = li.getAttribute('data-status') === 'anunciado' ? 'announced'
-          : vto && vto < today ? 'ended'
-          : vfrom && vfrom > today ? 'future'
-          : vfrom || vto ? 'active' : '';
-        state.hidden = !key;
-        state.className = 'fact-state is-' + key;
-        state.textContent = key ? factList.getAttribute('data-' + key) : '';
-      });
-      // What closed since the build joins the history, so it never takes the place of an open entry.
+      var today = '';
       var ended = function (li) { return li.querySelector('.is-ended') ? 1 : 0; };
-      facts.sort(function (a, b) { return ended(a) - ended(b); });
-      facts.forEach(function (li) { factList.appendChild(li); });
+      // A page left open or restored can outlive the day its states were worked out for.
+      var dateFacts = function () {
+        var now = new Date();
+        var day = [now.getFullYear(), ('0' + (now.getMonth() + 1)).slice(-2), ('0' + now.getDate()).slice(-2)].join('-');
+        if (day === today) return false;
+        today = day;
+        facts.forEach(function (li) {
+          var state = li.querySelector('.fact-state');
+          var vfrom = li.getAttribute('data-from'), vto = li.getAttribute('data-to');
+          var key = vto && vto < today ? 'ended'
+            : li.getAttribute('data-status') === 'anunciado' ? 'announced'
+            : vfrom && vfrom > today ? 'future'
+            : vfrom || vto ? 'active' : '';
+          state.hidden = !key;
+          state.className = 'fact-state is-' + key;
+          state.textContent = key ? factList.getAttribute('data-' + key) : '';
+        });
+        // What closed since the build joins the history, so it never takes the place of an open entry.
+        facts.sort(function (a, b) { return ended(a) - ended(b); });
+        facts.forEach(function (li) { factList.appendChild(li); });
+        return true;
+      };
+      dateFacts();
       var filterFacts = function () {
+        dateFacts();
         var matches = 0, shown = 0;
         facts.forEach(function (li) {
           var ok = (factKind === 'all' || li.getAttribute('data-kind') === factKind) &&
@@ -595,6 +606,9 @@
         if (first) first.focus();
       });
       filterFacts();
+      var refresh = function () { if (!document.hidden && dateFacts()) filterFacts(); };
+      document.addEventListener('visibilitychange', refresh);
+      window.addEventListener('pageshow', refresh);
     }
 
     // 5. Dual install tabs & agent sub-tabs

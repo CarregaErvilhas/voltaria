@@ -287,7 +287,7 @@ def catalog_cards_html(catalog, areas, lang, lang_strings, used):
         search_hay = " ".join([s["name"], s["title"], s["description"], area["pt"], area["en"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
         badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
         mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
-        cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-search="{html.escape(search_hay, quote=True)}">
+        cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-area-alt="{html.escape(area['en' if lang == 'pt' else 'pt'], quote=True)}" data-search="{html.escape(search_hay, quote=True)}">
           <div class="skill-top">
             <code>{html.escape(s['name'])}</code>
             <span class="skill-meta">{html.escape(area[lang])} · {len(s['sections'])} {sec_label}</span>
@@ -321,7 +321,7 @@ def skills_json_html(catalog):
         f'<template id="src-{html.escape(s["name"])}">'
         + "".join(
             f'<li><a href="{html.escape(src["url"])}" target="_blank" rel="noopener">{html.escape(src["label"])}</a></li>'
-            for src in s["sources"][:10]
+            for src in s["sources"]
         )
         + "</template>"
         for s in catalog
@@ -379,9 +379,9 @@ def fact_items_html(entries, lang, lang_strings, used):
     today = date.today().isoformat()
 
     def group(e):
-        if e.get("status") == "anunciado":
-            return 0
-        return 2 if e.get("validTo") and e["validTo"] < today else 1
+        if e.get("validTo") and e["validTo"] < today:
+            return 2
+        return 0 if e.get("status") == "anunciado" else 1
 
     ordered = sorted(entries, key=lambda e: e.get("validFrom") or "", reverse=True)
     out = []

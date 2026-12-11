@@ -43,7 +43,13 @@ def is_https(url):
 
 
 def date(value):
-    return dt.date.fromisoformat(value) if value else None
+    if not value:
+        return None
+    parsed = dt.date.fromisoformat(value)
+    # The site formats the string itself, so "20261231" and week dates are not accepted.
+    if parsed.isoformat() != value:
+        raise ValueError(f"'{value}' is not YYYY-MM-DD")
+    return parsed
 
 
 def main():
@@ -118,6 +124,10 @@ def main():
                 err(f"benefit must be one of {sorted(BENEFITS)}")
             if not is_https((e.get("official") or {}).get("url")):
                 err("municipal entry needs an https official.url")
+        elif e.get("official"):
+            official = e["official"]
+            if not is_https(official.get("url") if isinstance(official, dict) else official):
+                err("official.url not https")
         status = e.get("status")
         if status is not None and status not in STATUSES:
             err(f"status '{status}' not in {sorted(STATUSES)}")
