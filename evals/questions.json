@@ -368,6 +368,24 @@
       "source": ["sub-cpe#Os três modelos para separar o consumo do carro"]
     },
     {
+      "id": "sub-11",
+      "skills": ["sub-cpe"],
+      "category": "c",
+      "persona": "opc",
+      "question": "Tenho um café com contrato em BTN e quero pôr um carregador rápido de 50 kW num sub-CPE no parque subterrâneo. O que tenho de preparar na instalação para a E-REDES?",
+      "must": [
+        "Diz que, na E-REDES, um sub-CPE acima de 41,4 kVA só é possível com a instalação principal em BTE, MT ou AT, não em BTN",
+        "Diz que no local do contador tem de haver cobertura de rede móvel 4G, e que num parque subterrâneo isso deve ser confirmado antes",
+        "Diz que acima de 41,4 kVA é preciso um órgão de corte telecomandável a jusante do contador, acessível ao ORD",
+        "Diz que a caixa do contador tem de estar acessível ao ORD",
+        "Diz que a caixa do contador tem de estar identificada com o sub-CPE"
+      ],
+      "must_not": [
+        "Diz que o sub-CPE dá mais potência do que a da instalação principal"
+      ],
+      "source": ["sub-cpe#Requisitos técnicos da ligação"]
+    },
+    {
       "id": "ie-01",
       "skills": ["instalacao-eletrica"],
       "category": "b",
