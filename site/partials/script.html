@@ -183,6 +183,7 @@
         btns[k].dataset.wired = '1';
         btns[k].addEventListener('click', function () {
           var text = this.getAttribute('data-copy') || '';
+          var done = this.getAttribute('data-done');
           var targetId = this.getAttribute('data-target');
           var statusEl = targetId ? document.getElementById(targetId) : this.parentNode.querySelector('.status-msg');
           if (!statusEl) return;
@@ -196,11 +197,11 @@
           }
           // On failure the command stays on screen so it can be selected by hand.
           function fail() {
-            var dialog = document.getElementById('skillDialog');
+            var dialog = document.querySelector('[data-copy-fail]');
             show(((dialog && dialog.getAttribute('data-copy-fail')) || '') + ' ' + text, true);
           }
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () { show(text); }, fail);
+            navigator.clipboard.writeText(text).then(function () { show(done || text); }, fail);
           } else {
             fail();
           }
@@ -249,6 +250,7 @@
           c.hidden = !show;
           c.classList.remove('is-collapsed');
         }
+        highlight(q);
         if (!isFiltered && !expandedAll && matches.length > MAX_INITIAL) {
           for (var m = MAX_INITIAL; m < matches.length; m++) matches[m].classList.add('is-collapsed');
           if (moreWrap && moreBtn) {
@@ -269,32 +271,142 @@
         }
       }
 
+      // The match in the card's own text, and a line saying where it is when the card doesn't show it.
+      var ptAttr = root.lang === 'en' ? 'pt-PT' : '';
+      var markable = cards.map(function (c) {
+        return Array.prototype.slice.call(c.querySelectorAll('.skill-top code, .skill-meta, h3, .skill-desc, .skill-badges span'));
+      });
+      var texts = markable.map(function (els) { return els.map(function (el) { return el.textContent; }); });
+
+      // Where the folded query is in the original text, as [start, end] pairs.
+      function ranges(text, q) {
+        var folded = '', at = [], out = [];
+        for (var i = 0; i < text.length; i++) {
+          var f = fold(text.charAt(i));
+          for (var k = 0; k < f.length; k++) at.push(i);
+          folded += f;
+        }
+        for (var p = folded.indexOf(q); q && p !== -1; p = folded.indexOf(q, p + q.length)) {
+          out.push([at[p], at[p + q.length - 1] + 1]);
+        }
+        return out;
+      }
+      function marked(el, text, q) {
+        var found = ranges(text, q), last = 0;
+        if (!found.length && !el.querySelector('mark')) return false;
+        el.textContent = '';
+        for (var i = 0; i < found.length; i++) {
+          var m = document.createElement('mark');
+          m.textContent = text.slice(found[i][0], found[i][1]);
+          el.append(text.slice(last, found[i][0]), m);
+          last = found[i][1];
+        }
+        el.append(text.slice(last));
+        return found.length > 0;
+      }
+      function elsewhere(card, q) {
+        var item = skillsMap[card.getAttribute('data-skill')];
+        var tpl = document.getElementById('src-' + card.getAttribute('data-skill'));
+        var places = [
+          ['data-why-area', [card.getAttribute('data-area-alt')]],
+          ['data-why-sec', item ? item.sections : []],
+          ['data-why-src', tpl ? Array.prototype.map.call(tpl.content.querySelectorAll('a'), function (a) { return a.textContent; }) : []]
+        ];
+        for (var p = 0; p < places.length; p++) {
+          for (var i = 0; i < places[p][1].length; i++) {
+            if (ranges(places[p][1][i], q).length) return { label: places[p][0], text: places[p][1][i] };
+          }
+        }
+        return null;
+      }
+      function highlight(q) {
+        // content-visibility would leave the cards off screen unmeasured.
+        grid.classList.toggle('is-searching', Boolean(q));
+        var found = [];
+        for (var i = 0; i < cards.length; i++) {
+          var old = cards[i].querySelector('.skill-why');
+          if (old) old.remove();
+          var any = false;
+          for (var e = 0; e < markable[i].length; e++) {
+            any = marked(markable[i][e], texts[i][e], cards[i].hidden ? '' : q) || any;
+          }
+          if (q && !cards[i].hidden) found.push({ i: i, any: any });
+        }
+        // Read every position first, write afterwards.
+        var notes = [];
+        for (var f = 0; f < found.length; f++) {
+          var card = cards[found[f].i];
+          var desc = card.querySelector('.skill-desc');
+          var hits = desc.querySelectorAll('mark');
+          if (hits.length) {
+            var bottom = desc.getBoundingClientRect().bottom;
+            if (hits[0].getBoundingClientRect().top >= bottom - 2) {
+              var text = texts[found[f].i][markable[found[f].i].indexOf(desc)];
+              var r = ranges(text, q)[0];
+              var from = r[0] > 40 ? text.indexOf(' ', r[0] - 40) + 1 : 0;
+              var to = r[1] + 40 < text.length ? text.lastIndexOf(' ', r[1] + 40) : text.length;
+              if (to < r[1]) to = text.length;
+              notes.push([card, 'data-why-desc', (from ? '…' : '') + text.slice(from, to) + (to < text.length ? '…' : '')]);
+            }
+          } else if (!found[f].any) {
+            var place = elsewhere(card, q);
+            if (place) notes.push([card, place.label, place.text]);
+          }
+        }
+        for (var n = 0; n < notes.length; n++) {
+          var why = document.createElement('p');
+          var label = document.createElement('b');
+          var quote = document.createElement('span');
+          why.className = 'skill-why';
+          label.textContent = grid.getAttribute(notes[n][1]) + ' ';
+          if (ptAttr) quote.lang = ptAttr;
+          marked(quote, notes[n][2], q) || (quote.textContent = notes[n][2]);
+          why.append(label, quote);
+          notes[n][0].querySelector('.skill-desc').after(why);
+        }
+      }
+      var resizeTimer;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function () { if (queryInput && queryInput.value.trim()) applyCatalogFilter(); }, 150);
+      });
+
       if (queryInput) {
         queryInput.addEventListener('input', applyCatalogFilter);
+        // Browsers throttle replaceState, so typing writes once it pauses.
+        var urlTimer;
+        queryInput.addEventListener('input', function () {
+          clearTimeout(urlTimer);
+          urlTimer = setTimeout(function () { writeUrl(false); }, 300);
+        });
         var searchForm = document.getElementById('skillSearchForm');
         if (searchForm) searchForm.addEventListener('submit', function (e) { e.preventDefault(); });
+      }
+      function setArea(area) {
+        var allChips = chipsWrap ? chipsWrap.querySelectorAll('.cat-chip') : [];
+        activeCat = 'all';
+        for (var c = 0; c < allChips.length; c++) {
+          if (allChips[c].getAttribute('data-cat') === area) activeCat = area;
+        }
+        for (var d = 0; d < allChips.length; d++) {
+          allChips[d].setAttribute('aria-pressed', String(allChips[d].getAttribute('data-cat') === activeCat));
+        }
       }
       if (resetBtn) {
         resetBtn.addEventListener('click', function () {
           if (queryInput) queryInput.value = '';
-          activeCat = 'all';
-          var allChips = chipsWrap ? chipsWrap.querySelectorAll('.cat-chip') : [];
-          for (var c = 0; c < allChips.length; c++) {
-            allChips[c].setAttribute('aria-pressed', String(allChips[c].getAttribute('data-cat') === 'all'));
-          }
+          setArea('all');
           applyCatalogFilter();
+          writeUrl(false);
         });
       }
       if (chipsWrap) {
         chipsWrap.addEventListener('click', function (e) {
           var btn = e.target.closest('.cat-chip');
           if (!btn) return;
-          activeCat = btn.getAttribute('data-cat') || 'all';
-          var allChips = chipsWrap.querySelectorAll('.cat-chip');
-          for (var c = 0; c < allChips.length; c++) {
-            allChips[c].setAttribute('aria-pressed', String(allChips[c] === btn));
-          }
+          setArea(btn.getAttribute('data-cat'));
           applyCatalogFilter();
+          writeUrl(false);
         });
       }
       if (moreBtn) {
@@ -303,16 +415,94 @@
           applyCatalogFilter();
         });
       }
-      applyCatalogFilter();
+      var skillsMap = {};
+      try {
+        var arr = JSON.parse(dataNode.textContent);
+        for (var s = 0; s < arr.length; s++) skillsMap[arr[s].name] = arr[s];
+      } catch (e) {}
+      var shownSkill = '';
+
+      function openSkill(name) {
+        var item = Object.prototype.hasOwnProperty.call(skillsMap, name) ? skillsMap[name] : null;
+        if (!dlg || !item || (dlg.open && shownSkill === name)) return Boolean(dlg && item);
+        if (dlg.open) dlg.close();
+        shownSkill = name;
+        var status = document.getElementById('dlgStatus');
+        status.copySession = (status.copySession || 0) + 1;
+        status.textContent = '';
+        document.getElementById('dlgSlug').textContent = item.name;
+        document.getElementById('dlgTitle').textContent = item.title;
+        document.getElementById('dlgDesc').textContent = item.description;
+        var secsEl = document.getElementById('dlgSections');
+        secsEl.textContent = '';
+        for (var i1 = 0; i1 < item.sections.length; i1++) {
+          var li = document.createElement('li');
+          li.textContent = item.sections[i1];
+          secsEl.appendChild(li);
+        }
+        var srcsEl = document.getElementById('dlgSources');
+        var tpl = document.getElementById('src-' + item.name);
+        srcsEl.textContent = '';
+        // The template has every source, for the search to explain a match; the dialog shows ten.
+        if (tpl) Array.prototype.slice.call(tpl.content.children, 0, 10).forEach(function (el) { srcsEl.appendChild(el.cloneNode(true)); });
+        var dlgCopy = document.getElementById('dlgCopy');
+        if (dlgCopy) dlgCopy.setAttribute('data-copy', 'ev_rules_portugal {"topic":"' + item.name + '"}');
+        var dlgGh = document.getElementById('dlgGithub');
+        // The path includes the area, so take the link from the card instead of building it from the name.
+        var link = grid.querySelector('.skill-card[data-skill="' + item.name + '"] .skill-actions a');
+        if (dlgGh && link) dlgGh.href = link.href;
+        var dlgZip = document.getElementById('dlgZip');
+        if (dlgZip) dlgZip.href = 'https://github.com/CarregaErvilhas/voltaria/releases/latest/download/' + encodeURIComponent(item.name) + '.zip';
+        dlg.showModal();
+        return true;
+      }
+
+      // The filters and the open dialog live in the URL (#q=…&area=…&skill=…), so a view can be shared
+      // and Back does what it looks like. A plain anchor (#usar) is not state.
+      var STATE_RE = /^#(q|area|skill)=/;
+      function readUi() {
+        return { q: queryInput ? queryInput.value.trim() : '', area: activeCat, skill: dlg && dlg.open ? shownSkill : '' };
+      }
+      function readHash() {
+        var p = new URLSearchParams(location.hash.slice(1));
+        return { q: p.get('q') || '', area: p.get('area') || 'all', skill: p.get('skill') || '' };
+      }
+      function writeUrl(push) {
+        var ui = readUi(), p = new URLSearchParams();
+        if (ui.q) p.set('q', ui.q);
+        if (ui.area !== 'all') p.set('area', ui.area);
+        if (ui.skill) p.set('skill', ui.skill);
+        var hash = p.toString();
+        var url = location.pathname + location.search + (hash ? '#' + hash : '');
+        var pushed = push || Boolean(history.state && history.state.pushed);
+        history[push ? 'pushState' : 'replaceState']({ ui: ui, pushed: pushed }, '', url);
+      }
+      function applyUi(ui) {
+        if (queryInput && queryInput.value.trim() !== ui.q) queryInput.value = ui.q;
+        setArea(ui.area);
+        applyCatalogFilter();
+        if (!(ui.skill && openSkill(ui.skill)) && dlg && dlg.open) dlg.close();
+      }
+      function syncFromUrl() {
+        // A query still waiting to be written belongs to the entry just left.
+        clearTimeout(urlTimer);
+        var saved = history.state && history.state.ui;
+        if (STATE_RE.test(location.hash)) {
+          var ui = readHash();
+          if (!saved) history.replaceState({ ui: ui }, '', location.href);
+          applyUi(ui);
+        } else if (saved) {
+          applyUi(saved);
+        } else {
+          // A new entry from an in-page link: it keeps what is on screen.
+          history.replaceState({ ui: readUi() }, '', location.href);
+        }
+      }
+      window.addEventListener('popstate', syncFromUrl);
+      window.addEventListener('hashchange', syncFromUrl);
 
       // Modal dialog
-      if (dlg && dataNode) {
-        var skillsMap = {};
-        try {
-          var arr = JSON.parse(dataNode.textContent);
-          for (var s = 0; s < arr.length; s++) skillsMap[arr[s].name] = arr[s];
-        } catch (e) {}
-
+      if (dlg) {
         var dlgClose = document.getElementById('dlgClose');
         if (dlgClose) dlgClose.addEventListener('click', function () { dlg.close(); });
         if (!('closedBy' in HTMLDialogElement.prototype)) {
@@ -323,39 +513,111 @@
             if (!inside) dlg.close();
           });
         }
-
+        dlg.addEventListener('close', function () {
+          if (dlg.open) return;
+          if (document.activeElement === document.body) {
+            var opener = grid.querySelector('.js-skill-open[data-skill="' + shownSkill + '"]');
+            if (opener) opener.focus({ preventScroll: true });
+          }
+          // Closed by Back: the URL already says so.
+          if (!STATE_RE.test(location.hash) || !readHash().skill) return;
+          if (history.state && history.state.pushed) history.back();
+          else writeUrl(false);
+        });
         grid.addEventListener('click', function (e) {
           var btn = e.target.closest('.js-skill-open');
           if (!btn) return;
-          var item = skillsMap[btn.getAttribute('data-skill')];
-          if (!item) return;
-          var status = document.getElementById('dlgStatus');
-          status.copySession = (status.copySession || 0) + 1;
-          status.textContent = '';
-          document.getElementById('dlgSlug').textContent = item.name;
-          document.getElementById('dlgTitle').textContent = item.title;
-          document.getElementById('dlgDesc').textContent = item.description;
-          var secsEl = document.getElementById('dlgSections');
-          secsEl.textContent = '';
-          for (var i1 = 0; i1 < item.sections.length; i1++) {
-            var li = document.createElement('li');
-            li.textContent = item.sections[i1];
-            secsEl.appendChild(li);
-          }
-          var srcsEl = document.getElementById('dlgSources');
-          var tpl = document.getElementById('src-' + item.name);
-          srcsEl.textContent = '';
-          if (tpl) srcsEl.appendChild(tpl.content.cloneNode(true));
-          var dlgCopy = document.getElementById('dlgCopy');
-          if (dlgCopy) dlgCopy.setAttribute('data-copy', 'ev_rules_portugal {"topic":"' + item.name + '"}');
-          var dlgGh = document.getElementById('dlgGithub');
-          // The path includes the area, so take the link from the card instead of building it from the name.
-          if (dlgGh) dlgGh.href = btn.closest('.skill-actions').querySelector('a').href;
-          var dlgZip = document.getElementById('dlgZip');
-          if (dlgZip) dlgZip.href = 'https://github.com/CarregaErvilhas/voltaria/releases/latest/download/' + encodeURIComponent(item.name) + '.zip';
-          dlg.showModal();
+          // A query still waiting to be written belongs to the entry that Back returns to.
+          writeUrl(false);
+          if (openSkill(btn.getAttribute('data-skill'))) writeUrl(true);
         });
       }
+
+      var shared = STATE_RE.test(location.hash);
+      var fresh = !(history.state && history.state.ui);
+      var initial = shared ? readHash() : (fresh ? readUi() : history.state.ui);
+      history.replaceState({ ui: initial, pushed: Boolean(history.state && history.state.pushed) }, '', location.href);
+      if (shared && fresh) document.getElementById('o-que-e').scrollIntoView({ behavior: 'instant' });
+      applyUi(initial);
+    }
+
+    // Dated facts: state by today's local date, filters by kind and "hide ended".
+    var factList = document.getElementById('factList');
+    if (factList) {
+      var facts = Array.prototype.slice.call(factList.children);
+      var factTools = document.getElementById('factTools');
+      var factHide = document.getElementById('factHideEnded');
+      var factCount = document.getElementById('factCount');
+      var factMore = document.getElementById('factMore');
+      var factKind = 'all', factAll = false;
+      var today = '';
+      var ended = function (li) { return li.querySelector('.is-ended') ? 1 : 0; };
+      // A page left open or restored can outlive the day its states were worked out for.
+      var dateFacts = function () {
+        var now = new Date();
+        var day = [now.getFullYear(), ('0' + (now.getMonth() + 1)).slice(-2), ('0' + now.getDate()).slice(-2)].join('-');
+        if (day === today) return false;
+        today = day;
+        facts.forEach(function (li) {
+          var state = li.querySelector('.fact-state');
+          var vfrom = li.getAttribute('data-from'), vto = li.getAttribute('data-to');
+          var key = vto && vto < today ? 'ended'
+            : li.getAttribute('data-status') === 'anunciado' ? 'announced'
+            : vfrom && vfrom > today ? 'future'
+            : vfrom || vto ? 'active' : '';
+          state.hidden = !key;
+          state.className = 'fact-state is-' + key;
+          state.textContent = key ? factList.getAttribute('data-' + key) : '';
+        });
+        // What closed since the build joins the history, so it never takes the place of an open entry.
+        facts.sort(function (a, b) { return ended(a) - ended(b); });
+        facts.forEach(function (li) { factList.appendChild(li); });
+        return true;
+      };
+      dateFacts();
+      var filterFacts = function () {
+        dateFacts();
+        var matches = 0, shown = 0;
+        facts.forEach(function (li) {
+          var ok = (factKind === 'all' || li.getAttribute('data-kind') === factKind) &&
+            !(factHide.checked && li.querySelector('.is-ended'));
+          if (ok) matches++;
+          li.hidden = !ok || (!factAll && matches > 5);
+          if (!li.hidden) shown++;
+        });
+        factCount.textContent = factCount.getAttribute('data-tpl').replace('{n}', shown).replace('{total}', matches);
+        factMore.hidden = shown === matches;
+        factMore.textContent = factMore.getAttribute('data-tpl').replace('{total}', matches);
+      };
+      factTools.hidden = false;
+      factTools.addEventListener('click', function (e) {
+        var btn = e.target.closest('.cat-chip');
+        if (!btn) return;
+        factKind = btn.getAttribute('data-kind');
+        factAll = false;
+        factTools.querySelectorAll('.cat-chip').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        filterFacts();
+      });
+      factHide.addEventListener('change', filterFacts);
+      factMore.addEventListener('click', function () {
+        var next = facts.filter(function (li) { return li.hidden; });
+        factAll = true;
+        filterFacts();
+        // The button goes away: keep the keyboard where the new items start.
+        var first = next.filter(function (li) { return !li.hidden; })[0];
+        if (first) first.focus();
+      });
+      filterFacts();
+      var refresh = function () { if (!document.hidden && dateFacts()) filterFacts(); };
+      // A tab that stays in view gets no event when the day changes.
+      var atMidnight = function () {
+        var now = new Date();
+        var next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+        setTimeout(function () { refresh(); atMidnight(); }, next - now + 1000);
+      };
+      atMidnight();
+      document.addEventListener('visibilitychange', refresh);
+      window.addEventListener('pageshow', refresh);
     }
 
     // 5. Dual install tabs & agent sub-tabs
@@ -439,6 +701,15 @@
         });
       }
       filterGlossary();
+      var showTarget = function () {
+        var row = gRows.filter(function (r) { return '#' + r.id === location.hash; })[0];
+        if (!row) return;
+        if (row.hidden) { glossInput.value = ''; filterGlossary(); }
+        row.scrollIntoView();
+      };
+      window.addEventListener('hashchange', showTarget);
+      // The search box appearing above the table moves the row the browser had scrolled to.
+      showTarget();
     }
   })();
 </script>

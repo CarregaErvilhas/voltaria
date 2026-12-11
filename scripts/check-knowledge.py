@@ -43,7 +43,13 @@ def is_https(url):
 
 
 def date(value):
-    return dt.date.fromisoformat(value) if value else None
+    if not value:
+        return None
+    parsed = dt.date.fromisoformat(value)
+    # The site formats the string itself, so "20261231" and week dates are not accepted.
+    if parsed.isoformat() != value:
+        raise ValueError(f"'{value}' is not YYYY-MM-DD")
+    return parsed
 
 
 def main():
@@ -78,7 +84,7 @@ def main():
         if kind not in KINDS:
             err(f"kind '{kind}' not in {sorted(KINDS)}")
         text = e.get("text") or {}
-        if not (isinstance(text, dict) and text.get("pt") and text.get("en")):
+        if not (isinstance(text, dict) and all(isinstance(text.get(k), str) and text[k] for k in ("pt", "en"))):
             err("text needs pt and en")
         else:
             clean = cs.STRIP_RE.sub(" ", text["pt"])
@@ -93,8 +99,10 @@ def main():
         src = e.get("source") or {}
         if not is_https(src.get("url")):
             err("source.url missing or not https")
-        if not src.get("name"):
+        if not (isinstance(src.get("name"), str) and src["name"]):
             err("source.name missing")
+        if isinstance(e.get("official"), dict) and not isinstance(e["official"].get("name", ""), str):
+            err("official.name must be a string")
         try:
             checked = date(e.get("checkedAt"))
             vfrom, vto = date(e.get("validFrom")), date(e.get("validTo"))
@@ -118,6 +126,10 @@ def main():
                 err(f"benefit must be one of {sorted(BENEFITS)}")
             if not is_https((e.get("official") or {}).get("url")):
                 err("municipal entry needs an https official.url")
+        elif e.get("official"):
+            official = e["official"]
+            if not is_https(official.get("url") if isinstance(official, dict) else official):
+                err("official.url not https")
         status = e.get("status")
         if status is not None and status not in STATUSES:
             err(f"status '{status}' not in {sorted(STATUSES)}")

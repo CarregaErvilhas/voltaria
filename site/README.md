@@ -23,8 +23,8 @@ O site para pessoas, em https://voltaria.ocarroeletrico.com: explica o que é o 
 `scripts/build-site.py` junta tudo em `_site/`:
 
 - os cartões do catálogo, o índice de secções e as fontes oficiais, extraídos de `skills/<área>/<nome>/SKILL.md`, com os filtros por área de `areas.json`;
-- o resumo de factos datados, extraído de `knowledge/incentives.json`;
-- a tabela do glossário, extraída de `glossario.md`;
+- o explorador dos factos datados, extraído de `knowledge/incentives.json` (o estado «em vigor» ou «terminado» é calculado no browser, pela data de quem lê);
+- a tabela do glossário, extraída de `glossario.md`, com uma âncora estável por termo (`#termo-…`);
 - `robots.txt`, `sitemap.xml` (com `lastmod` e `hreflang`) e `llms.txt`.
 
 ## Mudar alguma coisa
@@ -34,7 +34,7 @@ scripts/build-site.py --check   # o mesmo que o CI: chaves iguais nas duas líng
 scripts/build-site.py           # gera _site/; abre _site/index.html no browser para veres
 ```
 
-Sem JavaScript, todo o conteúdo lê-se na mesma, o menu abre nativamente por `popover="auto"` onde suportado e o tema segue o do sistema. O script acrescenta a filtragem do catálogo e do glossário, o diálogo de detalhes das skills, os separadores de instalação e a sincronização do tema/visão.
+Sem JavaScript, todo o conteúdo lê-se na mesma, o menu abre nativamente por `popover="auto"` onde suportado e o tema segue o do sistema. O script acrescenta a filtragem do catálogo, dos factos e do glossário, o realce da pesquisa, o diálogo de detalhes das skills (com os filtros e o diálogo no URL, `#q=…&area=…&skill=…`), os separadores de instalação e a sincronização do tema/visão.
 
 ## Cabeçalhos de segurança
 
