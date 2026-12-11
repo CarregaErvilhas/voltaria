@@ -11,7 +11,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - Distingue sempre o que é obrigação europeia (AFIR) do que é legislação nacional portuguesa (DL 93/2025, DL 155/2026) e do que é a operação concreta do NAP (MOBI.E, IMT-IP).
 - Não cites números (prazos, distâncias, potências mínimas) de memória. Consulta o texto do AFIR e os decretos-lei para valores exatos. O AFIR fixa potências mínimas por nó da rede TEN-T e prazos de implantação; confirma sempre na versão oficial.
-- Quando o utilizador pedir a lista de NAPs europeus, de OPCs ou de eMSPs, remete para os ficheiros de referência do Voltaria (`docs/nap-europeus.md`, `docs/opcs-europeus.md`, `docs/emps-europeus.md`) e para os registos IDRO nacionais, que são a fonte autoritativa.
+- Quando o utilizador pedir a lista de NAPs europeus, de OPCs ou de eMSPs, remete para as listas de referência do Voltaria, no seu repositório (NAPs, OPCs e eMSPs europeus: `docs/nap-europeus.md`, `docs/opcs-europeus.md`, `docs/emps-europeus.md`) e para os registos IDRO nacionais, que são a fonte autoritativa.
 - Para preços e estados em tempo real de postos portugueses, usa as ferramentas do ohmigo (`find_chargers`, `lookup_charger`), que leem o NAP da MOBI.E.
 
 ## O AFIR em duas linhas
@@ -92,7 +92,7 @@ As classes de potência do AFIR (Anexo III) são as usadas para reporte: até 22
 ### Onde encontrar o DATEX II
 
 - Documentação e schemas (v3): https://datex2.eu
-- Portal DATEX@NAPs: https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html
+- Portal de consulta dos NAPs em DATEX II: https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html
 
 ## Fontes
 
