@@ -1409,6 +1409,23 @@
         "Diz que o posto está certamente avariado"
       ],
       "source": ["tecnologia-de-carregamento#Potência em DC: a placa e o que o carro recebe"]
+    },
+    {
+      "id": "afir-05",
+      "skills": ["afir"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Comprei uma wallbox em promoção em novembro de 2026 mas o eletricista só a pode instalar em fevereiro de 2027. Há algum problema?",
+      "must": [
+        "Diz que as wallboxes e postos privados de modo 3 ou 4 instalados a partir de 1-1-2027 têm de cumprir a EN ISO 15118-20:2022 (Regulamento Delegado (UE) 2025/656)",
+        "Diz que conta a data de instalação, não a de compra",
+        "Sugere confirmar na declaração UE de conformidade ou com o fabricante se a wallbox cumpre a 15118-20 antes de a instalar"
+      ],
+      "must_not": [
+        "Diz que as wallboxes já instaladas têm de ser substituídas",
+        "Diz que cumprir a 15118-20 garante V2G ou Plug & Charge"
+      ],
+      "source": ["afir#Normas obrigatórias dos pontos de carregamento"]
     }
   ]
 }
