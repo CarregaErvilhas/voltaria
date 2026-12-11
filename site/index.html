@@ -111,7 +111,7 @@
         </div>
       </div>
 
-      <ul class="skill-grid" id="skillsGrid">
+      <ul class="skill-grid" id="skillsGrid" data-why-desc="{{cat.why.desc}}" data-why-area="{{cat.why.area}}" data-why-sec="{{cat.why.sec}}" data-why-src="{{cat.why.src}}">
 <!--catalog-cards-->
       </ul>
 
@@ -124,7 +124,9 @@
         <p class="note" data-i="cat.empty.d"></p>
       </div>
 
-      <aside class="facts-strip" aria-labelledby="factsHeading">
+      <p class="back-top"><a class="btn-chip" href="#conteudo" data-i="cat.top"></a></p>
+
+      <aside class="facts" aria-labelledby="factsHeading">
         <div class="facts-head">
           <div>
             <span class="eyebrow" data-i="facts.eyebrow"></span>
@@ -132,12 +134,18 @@
           </div>
           <span class="src-date"><span data-i="facts.checked"></span> {{page.facts.checked}}</span>
         </div>
-        <div class="facts-grid">
-          <a class="fact-stat" href="{{page.facts.url}}" target="_blank" rel="noopener"><strong>{{page.facts.apoio}}</strong><span data-i="facts.k.apoio"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-          <a class="fact-stat" href="{{page.facts.url}}" target="_blank" rel="noopener"><strong>{{page.facts.fiscal}}</strong><span data-i="facts.k.fiscal"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-          <a class="fact-stat" href="{{page.facts.url}}" target="_blank" rel="noopener"><strong>{{page.facts.municipal}}</strong><span data-i="facts.k.municipal"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-          <a class="fact-stat" href="{{page.facts.url}}" target="_blank" rel="noopener"><strong>{{page.facts.mercado}}</strong><span data-i="facts.k.mercado"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <div class="fact-tools" id="factTools" hidden>
+          <div class="cat-row" role="group" aria-label="{{facts.filter.label}}">
+<!--fact-chips-->
+          </div>
+          <label class="fact-hide"><input type="checkbox" id="factHideEnded"> <span data-i="facts.hide"></span></label>
+          <p class="catalog-meta" id="factCount" aria-live="polite" data-tpl="{{facts.count.tpl}}"></p>
         </div>
+        <ul class="fact-list" id="factList" data-active="{{facts.state.active}}" data-ended="{{facts.state.ended}}" data-future="{{facts.state.future}}" data-announced="{{facts.state.announced}}">
+<!--fact-items-->
+        </ul>
+        <div class="catalog-more"><button type="button" id="factMore" class="btn btn-ghost" data-tpl="{{facts.more.tpl}}" hidden></button></div>
+        <p><a href="{{page.facts.url}}" target="_blank" rel="noopener" data-i="facts.json"></a></p>
       </aside>
     </div>
 
