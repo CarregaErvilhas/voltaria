@@ -539,7 +539,7 @@ def csp(page_html):
         "default-src 'none'",
         "script-src 'self'" + "".join(f" {h}" for h in hashes["script"]),
         "style-src 'self'" + "".join(f" {h}" for h in hashes["style"]),
-        "img-src 'self' data:", "font-src 'self'", "manifest-src 'self'",
+        "img-src 'self' data:", "font-src 'self'", "connect-src 'self'", "manifest-src 'self'",
         "base-uri 'none'", "form-action 'none'",
     ])
     tags = (f'<meta http-equiv="Content-Security-Policy" content="{policy}">\n'
@@ -732,6 +732,8 @@ def build(out):
     # The group's shared files, at the paths this site serves them from.
     for part in ("grupo", "fonts"):
         shutil.copytree(BRAND / part, out / part, dirs_exist_ok=True)
+    for name in ("vizinho.js", "vizinho.css", "group.json"):
+        shutil.copy2(BRAND / name, out / name)
     not_found = out / "404.html"
     # Same theme and vision bootstrap as the other pages.
     page_404 = INCLUDE_RE.sub(lambda m: Path("site/partials", m.group(1) + ".html").read_text(encoding="utf-8"),
