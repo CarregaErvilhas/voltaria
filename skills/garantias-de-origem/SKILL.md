@@ -48,9 +48,9 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### De onde vêm as GO
 
 - Os produtores de eletricidade renovável **têm de pedir à EEGO** as GO da energia que produzem (DL 219-A/2026, art. 50.º, n.º 1). Ficam isentas as instalações dos regimes de pequena produção e de autoconsumo que o n.º 11 lista (entre eles o DL 15/2022), na eletricidade que injetam na rede, quando têm 1 MW ou menos.
-- Um produtor com apoio direto ao preço, CAE ou acordo de cessação de CAE **tem de entregar as GO à DGEG**, ou o regime de apoio tem de descontar o valor de mercado das GO. Sem isso não recebe a remuneração (art. 50.º, n.º 8).
+- Um produtor com apoio direto ao preço, CAE ou acordo de cessação de CAE **tem de entregar as GO à DGEG**, ou o regime de apoio tem de ter outro mecanismo que tenha em consideração, no apoio, o valor de mercado das GO dessa produção. Sem uma das duas não recebe a remuneração (art. 50.º, n.º 8). A lei não diz que esse mecanismo desconta o valor: não o digas.
 - Os produtores com regime remuneratório bonificado não podem vender as GO à parte (n.º 5). A exceção são os que adquiriram título de capacidade de injeção, e os casos em que o regime deles constitui um ganho para os sistemas energéticos nacionais, o que é verificado periodicamente (n.os 6 e 7).
-- Ou seja: as GO entregues à DGEG, da eólica, da hídrica, da solar e da térmica renovável que os consumidores já pagam através das tarifas, são do Sistema Elétrico Nacional, e é a DGEG que as vende. Quando o regime de apoio desconta o valor de mercado das GO em vez da entrega, essas GO não passam pela DGEG.
+- Ou seja: as GO entregues à DGEG, da eólica, da hídrica, da solar e da térmica renovável que os consumidores já pagam através das tarifas, são do Sistema Elétrico Nacional, e é a DGEG que as vende. Quando o regime de apoio usa esse outro mecanismo em vez da entrega, essas GO não passam pela DGEG.
 
 ### Como funcionam
 
