@@ -123,7 +123,7 @@ Diplomas do regime de 2010 já revogados:
 
 ### DGEG
 
-Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-04 (ver `docs/fontes/dgeg.md`):
+Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-04
 
 - [DGEG, regime transitório] "Regime transitório de comercialização de eletricidade para a mobilidade elétrica"
 - Lista de CEME registados

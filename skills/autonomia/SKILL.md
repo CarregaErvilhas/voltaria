@@ -122,4 +122,4 @@ Da UVE – Associação de Utilizadores de Veículos Elétricos, verificado a 20
 
 - [UVE, manual] "Parabéns! Comprou um veículo elétrico e agora?" (manual, jul. 2024), licença CC BY 4.0
 
-O que vem da UVE está assinalado com [UVE, …]. O manual está sob CC BY 4.0 e foi adaptado, não copiado (ver `docs/fontes/uve.md` no Voltaria). Cita a UVE quando usares esses pontos.
+O que vem da UVE está assinalado com [UVE, …]. O manual está sob CC BY 4.0 e foi adaptado, não copiado. Cita a UVE quando usares esses pontos.

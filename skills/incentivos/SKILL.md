@@ -110,4 +110,4 @@ Da UVE – Associação de Utilizadores de Veículos Elétricos, verificado a 20
 - [UVE, dístico IMT] "Dístico Identificativo de Veículo Elétrico do IMT"
 - [UVE, vantagens] "Vantagens de um Veículo Elétrico"
 
-O que vem da UVE está assinalado com [UVE, …] ou tem a UVE em `source`, e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). Cita a UVE quando usares esses pontos.
+O que vem da UVE está assinalado com [UVE, …] ou tem a UVE em `source`, e foi reescrito, com autorização da UVE. Cita a UVE quando usares esses pontos.

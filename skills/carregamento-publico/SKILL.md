@@ -176,7 +176,7 @@ Mais regras que protegem o condutor:
 ## Quando o posto não funciona
 
 - O apoio é dado pelo OPC do posto, não pela MOBI.E [UVE, rede de carregamento]. O OPC é obrigado a ter apoio ao condutor disponível durante todo o tempo em que o posto está a funcionar (DL 93/2025, art. 13.º, n.º 1, k).
-- **Dá logo o número de apoio.** Se tiveres uma ferramenta que identifica o posto (no ohmigo: `lookup_charger`), o telefone de apoio do OPC vem no resultado (`support.phone`), tal como o OPC o publica no Ponto de Acesso Nacional. Usa esse e diz que vem do OPC. Um telefone de outra origem, por exemplo do OpenStreetMap, pode ser da loja ou do dono do local, e não do apoio ao posto.
+- **Dá logo o número de apoio.** Se tiveres uma ferramenta que identifica o posto (no ohmigo: `lookup_charger`), o telefone de apoio do OPC vem no resultado (o campo `phone` dentro de `support`), tal como o OPC o publica no Ponto de Acesso Nacional. Usa esse e diz que vem do OPC. Um telefone de outra origem, por exemplo do OpenStreetMap, pode ser da loja ou do dono do local, e não do apoio ao posto.
 - Sem ferramenta, o número está na etiqueta do posto e na app do OPC. Não o dês de memória: os números mudam. As listas da DGEG de OPC e de CEME não têm telefones.
 - Se o cabo estiver cortado ou o posto vandalizado, sugere avisar o OPC. Os furtos de cabos têm afetado sobretudo postos rápidos [UVE, furto e vandalismo].
 - **Perigo** (fumo, cheiro a queimado, cabo descarnado): não tocar no posto nem no cabo, afastar as pessoas e ligar o 112 se houver risco. Muitos postos têm um botão de corte de emergência: é obrigatório nas instalações acima de 22 kVA, mas os postos instalados antes de 2019 podem não o ter [DGEG, acesso público; DGEG, inspeções periódicas]. Depois, avisar o OPC: o OPC tem de comunicar qualquer acidente elétrico à DGEG e à ENSE (art. 14.º, n.º 8).
@@ -242,7 +242,7 @@ Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-04:
 - Lista de OPC licenciados
 - Lista de CEME (regime transitório)
 
-Os pontos da DGEG estão escritos por palavras nossas (ver `docs/fontes/dgeg.md` no Voltaria).
+Os pontos da DGEG estão escritos por palavras nossas.
 
 Da ENSE – Entidade Nacional para o Setor Energético, verificado a 2026-11-06:
 
@@ -271,4 +271,4 @@ Da UVE – Associação de Utilizadores de Veículos Elétricos, verificado a 20
 - Comparativo 100 km, elétrico vs. combustão (mensal)
 - Observatório da Mobilidade Elétrica
 
-O que vem da UVE está assinalado com [UVE, …] e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). O manual da UVE está sob CC BY 4.0 e os pontos que vêm dele foram adaptados. Cita a UVE quando usares esses pontos.
+O que vem da UVE está assinalado com [UVE, …] e foi reescrito, com autorização da UVE. O manual da UVE está sob CC BY 4.0 e os pontos que vêm dele foram adaptados. Cita a UVE quando usares esses pontos.

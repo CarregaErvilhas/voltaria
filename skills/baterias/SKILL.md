@@ -106,4 +106,4 @@ Republicado pela UVE, de outro autor:
 
 - [VOLT, carro parado] VOLT (Exame Informática), "Veículos elétricos parados: como tratar bem da bateria?" (16-3-2020), republicado pela UVE
 
-O que vem da UVE está assinalado com [UVE, …] e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). Os pontos do manual da UVE, que está sob CC BY 4.0, foram adaptados. O artigo da VOLT não é da UVE: a autorização não o cobre, e por isso só se usam dele factos gerais, por palavras nossas. Cita a fonte quando usares esses pontos.
+O que vem da UVE está assinalado com [UVE, …] e foi reescrito, com autorização da UVE. Os pontos do manual da UVE, que está sob CC BY 4.0, foram adaptados. O artigo da VOLT não é da UVE: a autorização não o cobre, e por isso só se usam dele factos gerais, por palavras nossas. Cita a fonte quando usares esses pontos.

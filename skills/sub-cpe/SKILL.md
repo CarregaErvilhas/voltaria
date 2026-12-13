@@ -85,9 +85,11 @@ A E-REDES fixa as condições por escalão da ligação de submedição [E-REDES
 
 **Por escalão:**
 - **BT até 41,4 kVA.** Possível com a instalação principal em AT, MT, BTE ou **BTN**. Basta a caixa do contador. Os cabos que chegam ao contador têm no máximo 16 mm² em cobre ou 25 mm² em alumínio.
-- **BT acima de 41,4 kVA e até 630 kVA.** Só com a instalação principal em AT, MT ou BTE: **numa instalação em BTN, o sub-CPE fica limitado a 41,4 kVA**. Além da caixa do contador, é preciso caixa para os transformadores de corrente e um **órgão de corte telecomandável** a jusante do contador, de preferência no armário do posto, acessível ao ORD. A E-REDES põe um gateway de comunicação na caixa do contador: o cliente garante o relé de potência junto ao órgão de corte, a régua de bornes para o estado (aberto/fechado) e as ordens de abrir e fechar, e a polaridade. As caixas têm de poder ser seladas.
-- **MT.** Só a 10, 15 ou 30 kV, e só com a instalação principal em AT ou MT. Cela de contagem qualificada pela E-REDES, armário de contagem junto dela e órgão de corte MT telecomandável ligado ao equipamento da E-REDES.
-- **AT.** Caso a caso, entre o ORD e o cliente: espaço para transformadores de corrente e de tensão, armário de contagem e órgão de corte telecomandável.
+- **BT acima de 41,4 kVA e até 630 kVA.** Só com a instalação principal em AT, MT ou BTE: **numa instalação em BTN, o sub-CPE fica limitado a 41,4 kVA**. Além da caixa do contador, é preciso caixa para os transformadores de corrente e um **órgão de corte telecomandável** a jusante do contador, de preferência no armário do posto, acessível ao ORD. As caixas têm de poder ser seladas.
+- **MT.** Só a 10, 15 ou 30 kV, e só com a instalação principal em AT ou MT. Cela de contagem qualificada pela E-REDES, que tem de poder ser selada, armário de contagem junto dela e órgão de corte MT telecomandável a jusante da cela, de preferência no andar MT, acessível ao ORD.
+- **AT.** Só com a instalação principal em AT. Espaço para transformadores de corrente e de tensão, com bornes secundários que possam ser selados, armário de contagem e órgão de corte telecomandável a jusante dos transformadores, de preferência no andar AT, acessível ao ORD. Outras configurações podem ser acordadas caso a caso entre a E-REDES e o promotor.
+
+**O comando do corte, acima de 41,4 kVA (BT, MT e AT):** a E-REDES põe um gateway de comunicação na caixa do contador, com duas entradas para ler o estado do órgão de corte e duas saídas para o abrir e fechar. O cliente garante o relé de potência junto ao órgão de corte, que isola o comando, a régua de bornes na caixa do contador para o estado (aberto/fechado) e as ordens de abrir e fechar, e a polaridade.
 
 O corte telecomandável acima de 41,4 kVA é o lado técnico da regra da falta de pagamento: o ORD tem de conseguir cortar o ponto interno à distância (ver "Faturação, dados e autoconsumo").
 

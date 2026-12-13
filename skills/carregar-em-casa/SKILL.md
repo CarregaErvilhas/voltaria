@@ -229,7 +229,7 @@ Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-04:
 - [DGEG, acesso privado]
 - [DGEG, FAQ …] Perguntas frequentes, com o número da pergunta
 
-Os pontos da DGEG estão escritos por palavras nossas (ver `docs/fontes/dgeg.md` no Voltaria). As FAQ da DGEG são uma leitura da lei pela entidade licenciadora: não substituem o texto da lei nem um parecer jurídico.
+Os pontos da DGEG estão escritos por palavras nossas. As FAQ da DGEG são uma leitura da lei pela entidade licenciadora: não substituem o texto da lei nem um parecer jurídico.
 
 Da UVE:
 
@@ -237,4 +237,4 @@ Da UVE:
 - UVE, minuta da comunicação ao condomínio
 - [UVE, tomada ou wallbox] UVE, "Tomada vs Wallbox" (10-11-2023), verificado a 2026-11-04
 
-O que vem da UVE – Associação de Utilizadores de Veículos Elétricos está assinalado com [UVE, …] e foi reescrito, com autorização da UVE (ver `docs/fontes/uve.md` no Voltaria). Cita a UVE quando usares esses pontos.
+O que vem da UVE – Associação de Utilizadores de Veículos Elétricos está assinalado com [UVE, …] e foi reescrito, com autorização da UVE. Cita a UVE quando usares esses pontos.

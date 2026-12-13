@@ -237,4 +237,4 @@ Da DGEG – Direção-Geral de Energia e Geologia, verificado a 2026-11-06:
 - [DGEG, guia técnico] Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos, 3.ª edição (2023-09-14), da CTE 64, aprovado pela DGEG a 2023-09-18
 - [DGEG, esclarecimento 2024] "Esclarecimento | Instalações Elétricas para Alimentação de Veículos Elétricos" (2-12-2024)
 
-Os pontos da DGEG estão escritos por palavras nossas (ver `docs/fontes/dgeg.md` no Voltaria).
+Os pontos da DGEG estão escritos por palavras nossas.
