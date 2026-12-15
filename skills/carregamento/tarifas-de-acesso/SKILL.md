@@ -9,7 +9,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Regras
 
-- **Os preços vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series: "tar"`), com o ano. A ERSE fixa as TAR todos os anos, em dezembro, para o ano seguinte. Usa a entrada do ano do consumo (`validFrom` e `validTo`): pode haver entradas de mais do que um ano. Não dês preços de memória e diz sempre de que ano são.
+- **Os preços vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series: "tar"`), com o ano. A ERSE fixa as TAR todos os anos, em dezembro, para o ano seguinte. Usa a entrada do ano do consumo (`validFrom` e `validTo`): pode haver entradas de mais do que um ano, e as do ano seguinte podem só aparecer quando ele começar. Se não tiveres a do ano pedido, di-lo e não uses a de outro ano como se fosse essa. Não dês preços de memória e diz sempre de que ano são.
 - **A TAR é só a parte da rede.** O OPC paga ainda a energia e a margem do comercializador, e os impostos. Não apresentes a TAR como o custo total da eletricidade do posto.
 - **Os documentos da ERSE de 2025 falam de um período transitório até 31-12-2026.** O DL 155/2026 alargou-o até 31-12-2027. Usa 2027.
 - **As contas de impacto são estimativas.** Diz os pressupostos (potência de pico, kWh por mês, parte do consumo em horas de ponta) e que o valor real depende do ciclo, da opção tarifária e do comercializador. Não dês conselhos de investimento: mostra a conta e o que a faz mudar.
