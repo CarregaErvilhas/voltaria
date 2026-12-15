@@ -12,8 +12,8 @@
       "homepage": "https://voltaria.ocarroeletrico.com",
       "license": "CC-BY-4.0",
       "source": {
-        "source": "github",
-        "repo": "CarregaErvilhas/voltaria",
+        "source": "url",
+        "url": "https://github.com/CarregaErvilhas/voltaria.git",
         "ref": "plugin"
       }
     }
