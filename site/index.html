@@ -262,6 +262,7 @@
               <div>
                 <a class="btn btn-go" href="{{use.href}}" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 260 300"><use href="#ohmi"/></svg><span data-i="use.cta"></span></a>
               </div>
+              <p class="note"><strong data-i="use.claude.q"></strong> <span data-i="use.claude.d"></span> <a href="{{use.claude.href}}" target="_blank" rel="noopener" data-i="use.claude.cta"></a></p>
               <p class="note" data-i="use.note"></p>
               <div class="prompts-box">
                 <span class="prompts-label" data-i="use.prompts.h"></span>
@@ -283,35 +284,22 @@
           </div>
 
           <div class="tablist" id="agentTabs" role="tablist" aria-label="{{use.agents.label}}" hidden>
-            <button type="button" class="tab-btn" id="agTabCC" role="tab" aria-selected="true" aria-controls="agPanelCC" data-agent-tab="cc">Claude Code</button>
-            <button type="button" class="tab-btn" id="agTabClaudeAI" role="tab" aria-selected="false" aria-controls="agPanelClaudeAI" data-agent-tab="claudeai">Claude.ai</button>
+            <button type="button" class="tab-btn" id="agTabClaude" role="tab" aria-selected="true" aria-controls="agPanelClaude" data-agent-tab="claude">Claude</button>
             <button type="button" class="tab-btn" id="agTabChatGPT" role="tab" aria-selected="false" aria-controls="agPanelChatGPT" data-agent-tab="chatgpt">ChatGPT</button>
             <button type="button" class="tab-btn" id="agTabCLI" role="tab" aria-selected="false" aria-controls="agPanelCLI" data-agent-tab="cli" data-i="use.ag.cli.tab"></button>
           </div>
 
-          <div id="agPanelCC" class="agent-card" role="tabpanel" aria-labelledby="agTabCC">
-            <h4 data-i="use.ag.cc.h"></h4>
+          <div id="agPanelClaude" class="agent-card" role="tabpanel" aria-labelledby="agTabClaude">
+            <h4 data-i="use.ag.claude.h"></h4>
             <ol>
-              <li data-i="use.ag.cc.s1"></li>
-              <li data-i="use.ag.cc.s2"></li>
-              <li data-i="use.ag.cc.s3"></li>
-            </ol>
-            <div class="codebox"><pre role="region" aria-label="Claude Code" tabindex="0"><code>npx skills add CarregaErvilhas/voltaria</code></pre></div>
-            <div>
-              <button type="button" class="btn-chip js-copy" data-copy="npx skills add CarregaErvilhas/voltaria" data-target="copyStatusSkill"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="use.copy.cmd"></span></button>
-            </div>
-          </div>
-
-          <div id="agPanelClaudeAI" class="agent-card" role="tabpanel" aria-labelledby="agTabClaudeAI">
-            <h4 data-i="use.ag.claudeai.h"></h4>
-            <ol>
-              <li data-i="use.ag.claudeai.s1"></li>
-              <li data-i="use.ag.claudeai.s2"></li>
-              <li data-i="use.ag.claudeai.s3"></li>
+              <li data-i="use.ag.claude.s1"></li>
+              <li data-i="use.ag.claude.s2"></li>
+              <li data-i="use.ag.claude.s3"></li>
             </ol>
             <div>
-              <a class="btn-chip btn-chip-primary" href="https://github.com/CarregaErvilhas/voltaria/releases" target="_blank" rel="noopener"><span data-i="use.ag.releases"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+              <a class="btn-chip btn-chip-primary" href="{{use.claude.href}}" target="_blank" rel="noopener"><span data-i="use.claude.cta"></span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
             </div>
+            <p class="note" data-i="use.ag.claude.note"></p>
           </div>
 
           <div id="agPanelChatGPT" class="agent-card" role="tabpanel" aria-labelledby="agTabChatGPT">
@@ -332,9 +320,9 @@
               <li data-i="use.ag.cli.s1"></li>
               <li data-i="use.ag.cli.s2"></li>
               <li data-i="use.ag.cli.s3"></li>
+              <li data-i="use.ag.cli.s4"></li>
             </ol>
-            <div class="codebox"><pre role="region" aria-label="Agent Skills CLI" tabindex="0"><code>npx skills add CarregaErvilhas/voltaria
-# ou copia skills/&lt;tema&gt;/ para ~/.agents/skills/</code></pre></div>
+            <div class="codebox"><pre role="region" aria-label="Agent Skills CLI" tabindex="0"><code>npx skills add CarregaErvilhas/voltaria</code></pre></div>
             <div>
               <button type="button" class="btn-chip js-copy" data-copy="npx skills add CarregaErvilhas/voltaria" data-target="copyStatusSkill"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i="use.copy.cmd"></span></button>
             </div>

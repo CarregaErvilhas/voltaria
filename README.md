@@ -10,7 +10,9 @@ Agent Skills com conhecimento atual e fiável sobre mobilidade elétrica e energ
 
 ## Plugin para o Claude
 
-O Voltaria é também um plugin do Claude (chat, Cowork e Claude Code): as skills, os factos e o [ohmigo](https://ohmigo.ocarroeletrico.com), o servidor MCP com os preços de carregamento em Portugal. O plugin vive no branch `plugin`, que o `release.yml` gera em cada tag `vX.Y.Z` com `scripts/build-plugin.py`, só com o que o Claude lê e sem as pastas das áreas. O manifesto e o README do plugin estão em `plugin/`. Não se edita o branch à mão.
+O Voltaria é também um plugin do Claude (chat, Cowork e Claude Code): as skills, os factos e o [ohmigo](https://ohmigo.ocarroeletrico.com), o servidor MCP com os preços de carregamento em Portugal. Está no diretório de plugins da Anthropic: [abre-o no Claude](https://claude.ai/customize/plugins/id/b5ae0f0c-81d0-4792-9bc0-393ac59b067f%40anthropic-plugin-directory?via=directory) ou procura Voltaria no diretório. Com outros agentes, instala as skills deste repositório: `npx skills add CarregaErvilhas/voltaria`.
+
+O plugin vive no branch `plugin`, que o `release.yml` gera em cada tag `vX.Y.Z` com `scripts/build-plugin.py`, só com o que o Claude lê e sem as pastas das áreas. O manifesto e o README do plugin estão em `plugin/`. Não se edita o branch à mão.
 
 ## Licença
 
