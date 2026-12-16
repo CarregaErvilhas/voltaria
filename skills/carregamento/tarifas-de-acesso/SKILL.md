@@ -9,7 +9,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Regras
 
-- **Os preços vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series: "tar"`), com o ano. A ERSE fixa as TAR todos os anos, em dezembro, para o ano seguinte. Não dês preços de memória e diz sempre de que ano são.
+- **Os preços vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series: "tar"`), com o ano. A ERSE fixa as TAR todos os anos, em dezembro, para o ano seguinte. Usa a entrada do ano do consumo (`validFrom` e `validTo`): pode haver entradas de mais do que um ano, e as do ano seguinte podem só aparecer quando ele começar. Se não tiveres a do ano pedido, di-lo e não uses a de outro ano como se fosse essa. Não dês preços de memória e diz sempre de que ano são.
 - **A TAR é só a parte da rede.** O OPC paga ainda a energia e a margem do comercializador, e os impostos. Não apresentes a TAR como o custo total da eletricidade do posto.
 - **Os documentos da ERSE de 2025 falam de um período transitório até 31-12-2026.** O DL 155/2026 alargou-o até 31-12-2027. Usa 2027.
 - **As contas de impacto são estimativas.** Diz os pressupostos (potência de pico, kWh por mês, parte do consumo em horas de ponta) e que o valor real depende do ciclo, da opção tarifária e do comercializador. Não dês conselhos de investimento: mostra a conta e o que a faz mudar.
@@ -42,10 +42,10 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## A TAR da mobilidade elétrica (modelo MOBI.E)
 
 - Nos postos integrados na rede MOBI.E, a energia dos carregamentos paga uma TAR própria, a TAR da mobilidade elétrica, **só com preços por kWh**, em opção bi-horária ou tri-horária. Não tem potência contratada nem potência em horas de ponta (Regulamento Tarifário, arts. 57.º e 58.º).
-- A ERSE converte os preços de potência da TAR em BTN em preços por kWh, por período horário, com base no perfil de consumo da rede de mobilidade elétrica. Justifica-o por a carga (os carros) variar no tempo e no espaço. Há quatro variantes, conforme o nível de tensão da ligação do posto (BT, MT, AT, MAT): todas partem da TAR em BTN, e as de tensão mais alta tiram o uso das redes que não usam [ERSE, estrutura tarifária 2026].
+- A ERSE converte os preços de potência da TAR em BTN em preços por kWh, por período horário, com base no perfil de consumo da rede de mobilidade elétrica. Justifica-o por a carga (os carros) variar no tempo e no espaço. Há quatro variantes, conforme o nível de tensão da ligação do posto (BT, MT, AT, MAT): todas partem da TAR em BTN, e as de tensão mais alta tiram o uso das redes que não usam [ERSE, estrutura tarifária 2027].
 - O ORD fatura a TAR ME ao comercializador que abastece o CEME (Regulamento n.º 7/2026, art. 10.º), e o CEME repercute-a na fatura do condutor, à parte da tarifa do OPC.
 - **O que isto dá ao OPC**: o custo fixo da rede de um posto MOBI.E é pago pelo condutor, por kWh. Um posto rápido que quase não é usado não paga a potência que tem. O custo da rede só existe quando há carregamentos.
-- A TAR ME só se aplica durante o período transitório e só às entregas dos CEME em postos que continuem integrados na MOBI.E [ERSE, estrutura tarifária 2026]. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E. Até 2026-11-06 não encontrámos nenhuma proposta da ERSE nesse sentido; se o utilizador falar de uma, pede a fonte.
+- A TAR ME só se aplica durante o período transitório e só às entregas dos CEME em postos que continuem integrados na MOBI.E [ERSE, estrutura tarifária 2027]. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E. Até 2026-11-06 não encontrámos nenhuma proposta da ERSE nesse sentido; se o utilizador falar de uma, pede a fonte.
 
 ## Fora da MOBI.E e depois de 2027
 
@@ -68,7 +68,7 @@ A conta, para um mês de 30 dias em BTE ou MT, com os preços dos factos:
 Compara com a TAR ME: kWh de cada período × preço da TAR ME desse período.
 
 - O termo fixo não depende dos kWh. **Abaixo de um certo consumo mensal, a TAR normal sai mais cara por kWh do que a TAR ME, e quanto menos uso, pior.** Acima desse consumo, a TAR normal pode até sair mais barata, porque a energia ativa em BTE e MT é mais barata do que a TAR ME por kWh.
-- Os factos têm um exemplo calculado pelo Voltaria (posto de 150 kW em BTE, preços de 2026), com o ponto de equilíbrio. Usa-o como ordem de grandeza e refaz a conta com os números do utilizador.
+- Os factos têm um exemplo calculado pelo Voltaria (posto de 150 kW em BTE), um por ano de preços, com o ponto de equilíbrio. O ponto de equilíbrio muda com as TAR de cada ano. Usa-o como ordem de grandeza e refaz a conta com os números do utilizador.
 - Quem mais sente a mudança: postos rápidos em locais de passagem rara, postos de redes municipais ou de cobertura (instalados para cumprir metas, não pela procura), e parques com muitos postos ligados a uma só ligação em BTE ou MT que raramente estão todos ocupados.
 
 ### Formas de baixar o custo
@@ -113,9 +113,13 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 
 ### Outras fontes
 
+Verificadas a 2026-12-15:
+
+- [ERSE, estrutura tarifária 2027] ERSE, "Estrutura tarifária do setor elétrico em 2027", secções 2.6 e 3.4: https://www.erse.pt/media/pnuf1vi1/estrutura-tarif%C3%A1ria-se-2027.pdf
+- ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027; TAR no art. 15.º e TAR ME no art. 23.º): https://www.erse.pt/media/lmrpbrm5/diretiva-erse-7-2026-tep-se-2027.pdf
+
 Verificadas a 2026-11-06:
 
-- [ERSE, estrutura tarifária 2026] ERSE, "Estrutura tarifária do setor elétrico em 2026", secções 2.6 e 3.4: https://www.erse.pt/media/lipjxgih/estrutura-tarif%C3%A1ria-se-2026.pdf
 - ERSE, Diretiva n.º 10/2025 (tarifas e preços da energia elétrica para 2026; TAR no art. 15.º e TAR ME no art. 23.º): https://www.erse.pt/media/lamnmp31/diretiva-erse-10-2025-tep-se-2026.pdf
 - Texto consolidado do Regulamento Tarifário publicado pela ERSE (janeiro de 2026): https://www.erse.pt/media/5ewbseeb/articulado_rt-se_publicado-dr-com-dretif.pdf
 - [E-REDES, manual de ligações] E-REDES, Manual de Ligações à Rede Elétrica de Serviço Público (11.ª edição): https://www.e-redes.pt/sites/eredes/files/2026-01/Manual%20Ligaco%CC%83es%20a%CC%80%20Rede%20Revisto_11_%20Edica%CC%83o_2025_26Dez.pdf
