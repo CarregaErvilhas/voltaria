@@ -49,6 +49,7 @@ PAGES = {
     "index": {"template": "index.html", "path": {"pt": "", "en": "en/"}},
     "glossary": {"template": "glossario.html", "path": {"pt": "glossario/", "en": "en/glossary/"}},
     "privacy": {"template": "privacy.html", "path": {"pt": "privacidade/", "en": "en/privacy/"}},
+    "terms": {"template": "terms.html", "path": {"pt": "condicoes/", "en": "en/terms/"}},
     "group": {"template": "grupo.html", "path": {"pt": "grupo/", "en": "en/group/"}},
 }
 INCLUDE_RE = re.compile(r"<!--include:([\w-]+)-->")
@@ -73,6 +74,7 @@ LASTMOD_PATHS = {
     "index": ("site/index.html", "site/strings.json", "site/partials", "skills", "areas.json", "knowledge", "glossario.md", "scripts/build-site.py"),
     "glossary": ("site/glossario.html", "site/strings.json", "site/partials", "glossario.md", "scripts/build-site.py"),
     "privacy": ("site/privacy.html", "site/strings.json", "site/partials", "scripts/build-site.py"),
+    "terms": ("site/terms.html", "site/strings.json", "site/partials", "scripts/build-site.py"),
     "group": ("site/grupo.html", "site/strings.json", "site/partials", "brand", "scripts/build-site.py"),
 }
 
@@ -454,6 +456,17 @@ def json_ld(lang, strings, page="index", group=None):
             "publisher": pub,
             "isPartOf": {"@id": site_id},
         }
+    elif page == "terms":
+        data = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": strings[lang]["terms.meta.title"],
+            "description": strings[lang]["terms.meta.desc"],
+            "url": f"{SITE_URL}/{PAGES['terms']['path'][lang]}",
+            "inLanguage": conf["lang"],
+            "publisher": pub,
+            "isPartOf": {"@id": site_id},
+        }
     else:
         data = {
             "@context": "https://schema.org",
@@ -508,6 +521,7 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.href.en": root + paths["en"],
         "page.href.glossary": root + PAGES["glossary"]["path"][lang],
         "page.href.privacy": root + PAGES["privacy"]["path"][lang],
+        "page.href.terms": root + PAGES["terms"]["path"][lang],
         "page.href.group": root + PAGES["group"]["path"][lang],
         "page.og.locale": conf["locale"],
         # Marks the Portuguese text of the skills and glossary on the English pages.
@@ -519,6 +533,7 @@ def page_values(lang, strings, page, group=None, stats=None):
         "page.current.glossary": 'aria-current="page"' if page == "glossary" else "",
         "page.current.group": 'aria-current="page"' if page == "group" else "",
         "page.current.privacy": 'aria-current="page"' if page == "privacy" else "",
+        "page.current.terms": 'aria-current="page"' if page == "terms" else "",
         "page.skills.count": str(stats.get("skills", 0)),
         "page.facts.url": f"{REPO_URL}/blob/main/knowledge/incentives.json",
         "page.facts.checked": long_date(facts.get("checked", ""), lang),
@@ -623,6 +638,7 @@ def llms_txt(catalog, facts, areas):
     about = {"index": ("Home", "what Voltaria is, the searchable topics index, and how to use it via ohmigo MCP or standalone Agent Skills"),
              "glossary": ("Glossary", "the European Portuguese EV terminology enforced across all skills, terms to avoid, and short definitions"),
              "privacy": ("Privacy", "what the site does not collect"),
+             "terms": ("Terms of service", "rules for using the hosted site and hosted MCP access; commercial use requires a licence"),
              "group": ("The group", "the other sites of the O Carro Elétrico group, what each one does and where its code is")}
     lines += ["", "## Site", ""]
     for key, page in PAGES.items():
