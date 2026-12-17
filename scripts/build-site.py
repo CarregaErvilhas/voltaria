@@ -638,7 +638,7 @@ def llms_txt(catalog, facts, areas):
     about = {"index": ("Home", "what Voltaria is, the searchable topics index, and how to use it via ohmigo MCP or standalone Agent Skills"),
              "glossary": ("Glossary", "the European Portuguese EV terminology enforced across all skills, terms to avoid, and short definitions"),
              "privacy": ("Privacy", "what the site does not collect"),
-             "terms": ("Terms of service", "rules for using the hosted site and hosted MCP access; commercial use requires a licence"),
+             "terms": ("Terms of service", "rules for using the hosted site and hosted MCP access; commercial or heavy use requires a licence"),
              "group": ("The group", "the other sites of the O Carro Elétrico group, what each one does and where its code is")}
     lines += ["", "## Site", ""]
     for key, page in PAGES.items():
