@@ -67,7 +67,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### O que pagam os fornecedores de combustíveis
 
 - **Rodoviário**: os fornecedores têm de incorporar combustíveis renováveis ou de carbono reciclado, em teor energético, sobre o que introduzem no consumo: 13 % em 2026, 19 % em 2027, 22 % em 2028, 25 % em 2029 e 28 % a partir de 2030 (art. 10.º, n.º 1).
-- E, dentro disso, um mínimo de biocombustíveis avançados, biogás da parte A e combustíveis renováveis de origem não biológica: 3 % em 2026, 8 % em 2027, 10 % em 2028, 12,5 % em 2029, 15 % a partir de 2030 e 22 % a partir de 2040, com sub-quotas crescentes de combustíveis de origem não biológica (art. 10.º, n.º 3).
+- E, dentro disso, um mínimo de biocombustíveis avançados, biogás da parte A e combustíveis renováveis de origem não biológica: 3 % em 2026, 8 % em 2027, 10 % em 2028, 12,5 % em 2029, 15 % a partir de 2030 e 22 % a partir de 2040, com subquotas crescentes de combustíveis de origem não biológica (art. 10.º, n.º 3).
 - **Marítimo** (sem bancas internacionais): 9 % em 2027 até 18 % a partir de 2030, com um mínimo de avançados e não biológicos de 4,5 % a 9 % (art. 11.º).
 - **Ferroviário não eletrificado**: 8 % em 2027 até 14 % a partir de 2030 (art. 12.º).
 - Cumprem apresentando títulos à ENSE até ao fim de janeiro do ano seguinte (arts. 10.º, n.os 2 e 5, 11.º e 12.º). Quem falha paga uma compensação por cada título em falta (art. 27.º, n.os 1 a 3). A ENSE faz contas provisórias depois de março, junho e setembro e pode exigir o pagamento antecipado (art. 10.º, n.os 7 e 8).

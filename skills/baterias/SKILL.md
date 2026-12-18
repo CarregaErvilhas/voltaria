@@ -24,13 +24,13 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Bateria NMC**: manter a carga numa faixa intermédia no dia a dia e deixar os 100 % para quando é precisa a autonomia toda, por exemplo antes de uma viagem. Ficar muito tempo com carga alta acelera a degradação [UVE, química das baterias]. A UVE recomenda, com base na experiência dos associados, carregar até cerca de 80 % e não deixar descer abaixo de 10 % [UVE, vida das baterias].
 - **Bateria LFP**: pode, e em regra deve, carregar até 100 % com regularidade. É assim que o carro calibra a estimativa do estado de carga [UVE, química das baterias].
 - **Não deixar chegar a vazio**: os 0 % do painel não são 0 % nas células, porque o fabricante deixa uma margem de segurança. Mas descer a níveis muito baixos encurta a vida da bateria [VOLT, carro parado].
-- Não há um número exato para o mínimo. O manual da UVE fala em voltar a carregar por volta dos 20 a 25 % [UVE, manual]. Se a carga estiver abaixo de 10%, deve carregar de imediato. Deixar o carro parado com carga muito baixa pode levar ao desequilíbrio das células (cell leveling), resultando num desvio entre o que o BMS indica e a carga real. Além disso, em caso de *voltage sag* (queda de tensão), o sistema pode não ter carga suficiente para o arranque, o que pode drenar a bateria de 12V e impedir o funcionamento do sistema de alta tensão.
+- Não há um número exato para o mínimo. O manual da UVE fala em voltar a carregar por volta dos 20 a 25 % [UVE, manual]. Se a carga estiver abaixo de 10 %, deve carregar de imediato. Deixar o carro parado com carga muito baixa pode levar ao desequilíbrio das células (cell imbalance), com um desvio entre o que o BMS indica e a carga real. Além disso, em caso de *voltage sag* (queda de tensão), o sistema pode não ter carga suficiente para o arranque, o que pode descarregar a bateria de 12 V e impedir o funcionamento do sistema de alta tensão.
 - Muitos carros deixam limitar a carga máxima. Sugere usar essa opção a quem tem bateria NMC.
 
 ## Carregamentos rápidos
 
 - Carregamentos rápidos diários e seguidos podem degradar a bateria mais depressa. Para o uso de todos os dias, o melhor é carregar em AC, em casa, no trabalho ou num posto normal, e deixar os rápidos para viagens [UVE, vida das baterias].
-- Não assustes: a UVE diz que esse desgaste só se viu em casos extremos, como táxis e TVDE [UVE, formas de carregamento].
+- Não assustes o utilizador: a UVE diz que esse desgaste só se viu em casos extremos, como táxis e TVDE [UVE, formas de carregamento].
 
 ## Frio e calor
 
@@ -63,7 +63,7 @@ Não há uma química melhor, há compromissos [UVE, química das baterias]:
 
 ## Garantia
 
-Ajuda a ler a garantia da bateria, não só os anos [UVE, química das baterias]. Embora o padrão de mercado seja de 8 anos ou 160.000 km, confirma sempre a da versão e do ano exatos. Nota: para uso profissional (ex: TVDE), a garantia pode ter condições mais restritas ou prazos reduzidos. Olha para:
+Ajuda a ler a garantia da bateria, não só os anos [UVE, química das baterias]. Embora o padrão de mercado seja de 8 anos ou 160.000 km, confirma sempre a da versão e do ano exatos. Nota: para uso profissional (por exemplo, TVDE), a garantia pode ter condições mais restritas ou prazos reduzidos. Olha para:
 
 - a capacidade mínima garantida no fim do período (o SoH mínimo);
 - o limite de quilómetros;

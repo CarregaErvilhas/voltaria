@@ -18,7 +18,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## O que é uma garantia de origem
 
-- Um documento eletrónico que certifica a produção de energia: serve para o fornecedor informar o cliente final da origem do que vende, mas não prova a origem física da energia que lhe é entregue. Na eletricidade, uma GO renovável prova que 1 MWh foi produzido a partir de fontes renováveis (DL 219-A/2026, art. 51.º, n.º 1). Cada MWh só pode ter uma GO (n.º 2). Também há GO de cogeração de elevada eficiência, que prova essa origem mas não que a energia seja renovável, de gases de baixo teor de carbono, de gases de origem renovável (incluindo o hidrogénio renovável) e de aquecimento e arrefecimento (n.º 4, a)).
+- Um documento eletrónico que certifica a produção de energia: serve para o fornecedor informar o cliente final da origem do que vende, mas não prova a origem física da energia que lhe é entregue. Na eletricidade, uma GO renovável prova que 1 MWh foi produzido a partir de fontes renováveis (DL 219-A/2026, art. 51.º, n.º 1). Cada MWh só pode ter uma GO (n.º 2). Também há GO de cogeração de elevada eficiência (que provam essa origem, mas não que a energia seja renovável), de gases de baixo teor de carbono, de gases de origem renovável (incluindo o hidrogénio renovável) e de aquecimento e arrefecimento (n.º 4, a)).
 - Serve para o comercializador provar ao cliente a quota de renovável no seu cabaz (art. 50.º, n.º 3); **não serve para cumprir as metas nacionais de renováveis** (Diretiva (UE) 2018/2001, art. 19.º, n.º 2).
 - Pode ser vendida separada da energia que a originou (art. 50.º, n.º 4). Como cada MWh só tem uma GO e só conta uma vez, a energia cuja GO foi vendida e cancelada por outro deixa de poder ser apresentada como renovável por quem a produziu (art. 51.º, n.º 2). É isto que evita a dupla contagem.
 - **Validade**: 12 meses depois da produção do MWh, e tem de ser cancelada até 6 meses depois do fim da validade (art. 51.º, n.º 6). Depois de usada para provar a origem, é cancelada (n.º 8). As GO que caducam sem uso entram no cabaz energético residual (n.º 7).
@@ -54,7 +54,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ### Como funcionam
 
-- Leilão eletrónico na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Desde 2026 são seis por ano, e em 2027 são cinco. O calendário está nos factos.
+- Leilão eletrónico na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Quantos há em cada ano, e quando, está no calendário, nos factos.
 - A DGEG publica a convocatória pelo menos 20 dias antes, com a data, as quantidades por tecnologia e período de produção (os "lotes"), o preço de reserva, os custos de participação e eventuais restrições (n.os 4 e 5).
 - Só entram pessoas coletivas registadas na EEGO, admitidas como participantes no OMIP e qualificadas com garantia financeira até dois dias úteis antes do leilão (regras do OMIP). Um particular não compra GO no leilão.
 - O resultado sai por lote, com um preço marginal. A EEGO transfere as GO para a conta de quem ganhou (Despacho, n.º 14), e o OMIP publica o histórico dos resultados.

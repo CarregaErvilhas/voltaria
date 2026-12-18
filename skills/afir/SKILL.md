@@ -49,7 +49,7 @@ Como explicar ao utilizador:
 
 ## Transposição em Portugal
 
-- **DL 93/2025** (14/08/2025), alterado pelo **DL 155/2026** (31/07/2026): aprova o Regime Jurídico da Mobilidade Elétrica (RJME). Modelo mais aberto, simples e competitivo, acesso universal aos pontos de carregamento, liberalização do mercado. Normas para instalação e operação, energia renovável, carregamento inteligente/bidirecional, transmissão de dados conforme padrões europeus. Reforça responsabilização dos operadores, fiscalização do Estado e proteção dos utilizadores.
+- **DL 93/2025** (14/08/2025), alterado pelo **DL 155/2026** (31/07/2026): aprova o Regime Jurídico da Mobilidade Elétrica (RJME). Modelo mais aberto, simples e competitivo, acesso universal aos pontos de carregamento, liberalização do mercado. Normas para instalação e operação, energia renovável, carregamento inteligente/bidirecional, transmissão de dados conforme as normas europeias. Reforça a responsabilização dos operadores, a fiscalização do Estado e a proteção dos utilizadores.
 - Coexistência do modelo antigo (CEME + MOBI.E) até 31-12-2027.
 
 ### Portarias do DL 93/2025

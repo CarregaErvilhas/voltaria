@@ -1,6 +1,6 @@
 ---
 name: empresas-e-frotas
-description: "Ajuda empresas, trabalhadores independentes e gestores de frota em Portugal com carros elétricos: vantagens fiscais (IVA, depreciações e tributação autónoma até ao limite de custo da portaria, sem IVA, IUC, ISV), o que não é dedutível (carregadores, despesas de utilização), e como carregar a frota nas instalações, na rede pública e em casa de quem conduz, com a empresa como DPC e um sub-CPE em nome da empresa. Usa quando o utilizador pergunta se compensa a empresa ter um elétrico, se pode deduzir o IVA do carro, da wallbox ou da eletricidade, ou como pagar o carregamento em casa do colaborador."
+description: "Ajuda empresas, trabalhadores independentes e gestores de frota em Portugal com carros elétricos: vantagens fiscais (IVA, depreciações e tributação autónoma, até ao limite de custo sem IVA fixado na portaria, e ainda IUC e ISV), o que não é dedutível (carregadores, despesas de utilização), e como carregar a frota nas instalações, na rede pública e em casa de quem conduz, com a empresa como DPC e um sub-CPE em nome da empresa. Usa quando o utilizador pergunta se compensa a empresa ter um elétrico, se pode deduzir o IVA do carro, da wallbox ou da eletricidade, ou como pagar o carregamento em casa do colaborador."
 ---
 
 # Empresas e frotas
