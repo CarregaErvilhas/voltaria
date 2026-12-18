@@ -32,7 +32,7 @@ Pergunta só o que não souberes, uma coisa de cada vez:
 - A lei permite carregar numa tomada doméstica em locais não acessíveis ao público, desde que se cumpram as regras técnicas e de segurança (DL 93/2025, art. 21.º, n.º 2).
 - É a opção mais lenta. Chega quando o carro fica ligado muitas horas e os quilómetros por dia são poucos.
 - Recomenda que um eletricista verifique o circuito antes do primeiro uso: um carregamento longo puxa muita corrente durante horas. Nada de extensões nem fichas múltiplas.
-- O cabo que vem com o carro para a tomada doméstica é um carregador ocasional: serve para um recurso, não para ser a forma habitual de carregar durante muito tempo. Se a tomada for a solução de todos os dias, recomenda uma tomada reforçada e a instalação revista por um eletricista certificado [UVE, tomada ou wallbox].
+- O cabo que vem com o carro para a tomada doméstica é um carregador ocasional: serve como recurso, não como forma habitual de carregar durante muito tempo. Se a tomada for a solução de todos os dias, recomenda uma tomada reforçada e a instalação revista por um eletricista certificado [UVE, tomada ou wallbox].
 - Numa tomada doméstica comum (Schuko) a corrente de carregamento não deve passar de **10 A**. Só uma tomada marcada de fábrica para carregar veículos aguenta mais. Muitos cabos de carregamento ocasional deixam escolher a corrente: diz ao utilizador para a pôr em 10 A ou menos numa Schuko que não seja própria para carregar. O guia da DGEG recomenda usar tomadas domésticas só em instalações existentes e, numa obra na instalação, pôr uma tomada própria para carregar [DGEG, guia técnico, 5.1.2.5.1].
 - Regras do guia técnico que o eletricista deve cumprir, para o utilizador saber o que pedir [DGEG, guia técnico, 3.1.5, 4.3, 5.1.2.1.1]: um **circuito dedicado** para cada carro, para pelo menos 16 A e com cabos de 2,5 mm² ou mais; e um **diferencial próprio** (DR) de 30 mA ou menos, no mínimo do tipo A, para cada ponto de ligação.
 - Nada de extensões nem de um segundo cabo. Adaptadores só os feitos para carregar veículos, marcados para isso e aprovados pelos fabricantes do carro e do equipamento [DGEG, guia técnico, 2.2.1 e 2.2.2].
@@ -58,7 +58,7 @@ Pergunta só o que não souberes, uma coisa de cada vez:
 
 - **EVSE móvel (carregador portátil)**: um cabo com eletrónica de segurança que liga uma tomada (doméstica Schuko ou industrial CEE) ao carro. Não é uma tomada "burra": tem proteção contra sobrecorrente, deteção de fuga de corrente e controlo do arranque. É o que vem com muitos carros (cabo ocasional). Limita-se à potência da tomada (numa Schuko comum até 10 A, cerca de 2,3 kW, ver acima; até 22 kW numa CEE vermelha de 32 A). É prático para viagens, casas de férias ou quando não há wallbox, mas não é pensado para uso diário prolongado.
 - **Wallbox (EVSE fixo)**: unidade fixa à parede, ligada a um circuito dedicado. Dá mais potência (até ao limite do carregador de bordo do carro e da instalação), tem balanceamento dinâmico, programação de horários, medição e, em muitos modelos, modo solar. É a solução recomendada para carregamento habitual em casa.
-- Diferença prática: o EVSE móvel depende da tomada existente e da sua proteção; a wallbox tem circuito próprio e proteções dimensionadas. Para uso diário, prefere-se wallbox; para ocasional ou em viagem, o EVSE móvel serve.
+- Diferença prática: o EVSE móvel depende da tomada existente e da sua proteção; a wallbox tem circuito próprio e proteções dimensionadas. Para uso diário, prefere-se a wallbox; para uso ocasional ou em viagem, o EVSE móvel serve.
 - Ambos são EVSE (Electric Vehicle Supply Equipment): o que carrega a bateria é o carregador de bordo do carro, não a wallbox nem o cabo.
 
 ### Carregar com painéis solares
@@ -97,20 +97,20 @@ As tomadas CEE industriais (azul e vermelha), as fichas DC (CCS, CHAdeMO) e as d
 - A utilização de carregamento inteligente ou bidirecional para prestação de serviços à rede não carece de regulamentação específica para além da já existente.
 - O carregamento bidirecional está previsto no DL 93/2025, mas a sua implementação depende de veículos compatíveis e de uma norma europeia ainda não consolidada para AC ou DC.
 
-### Protocolos e standards
+### Protocolos e normas
 
-- **ISO 15118-20**: standard de comunicação entre veículo e EVSE, base para carregamento inteligente e bidirecional. Suporta AC_BPT (bidirecional em AC) e DC_BPT (bidirecional em DC), Plug & Charge (autenticação por certificado) e controlo dinâmico.
+- **ISO 15118-20**: norma de comunicação entre veículo e EVSE, base para carregamento inteligente e bidirecional. Suporta AC_BPT (bidirecional em AC) e DC_BPT (bidirecional em DC), Plug & Charge (autenticação por certificado) e controlo dinâmico.
 - **ISO 15118-2**: primeira geração, carregamento unidirecional.
-- **OCPP (Open Charge Point Protocol)**: protocolo entre posto e backoffice; versões recentes suportam funcionalidades de smart charging.
-- **IEC 61851**: standard para sistemas de carregamento condutivo.
-- **IEC 62196**: standard para fichas e tomadas (Tipo 1, Tipo 2, CCS).
-- **AFIR (Regulamento (UE) 2023/1804)**: impõe carregamento ad hoc e inteligente em postos públicos; as normas de comunicação para bidirecional são as previstas no AFIR.
+- **OCPP (Open Charge Point Protocol)**: protocolo entre posto e backoffice; versões recentes suportam funcionalidades de carregamento inteligente.
+- **IEC 61851**: norma para sistemas de carregamento condutivo.
+- **IEC 62196**: norma para fichas e tomadas (Tipo 1, Tipo 2, CCS).
+- **AFIR (Regulamento (UE) 2023/1804)**: impõe carregamento ad hoc e inteligente em postos públicos; as normas de comunicação para o carregamento bidirecional são as previstas no AFIR.
 - **Redes de distribuição**: na UE, a interligação e certificação seguem a norma EN 50549 e os códigos de rede (RfG, DCC), ainda em consolidação para V2G.
 
 ### Estado atual
 
-- Menos de 10 % dos modelos de VE em produção suportavam bidirecional em 2026. A maioria dos carros novos ainda é unidirecional.
-- A interoperabilidade é o principal obstáculo: não existe ainda uma norma europeia consolidada para bidirecional em AC ou DC.
+- Menos de 10 % dos modelos de VE em produção suportavam carregamento bidirecional em 2026. A maioria dos carros novos ainda é unidirecional.
+- A interoperabilidade é o principal obstáculo: não existe ainda uma norma europeia consolidada para o carregamento bidirecional em AC ou DC.
 - Em Portugal, o DL 93/2025 abre a porta ao V2H (via autoconsumo), mas o V2G comercial ainda é residual.
 
 ## Num prédio (condomínio)
@@ -155,8 +155,8 @@ A regra antiga, para licenciamentos desde 1-7-2010, pedia também que cada lugar
 
 - A decisão é tomada **no prazo máximo de 30 dias** após a comunicação e, se for da administração do condomínio, precisa de maioria simples do valor total do prédio. Isto é a maioria da permilagem, não a maioria dos votos dos presentes na assembleia [UVE, casa ou condomínio].
 - Fica em ata, é comunicada por escrito aos condóminos ausentes **no prazo de 15 dias** e, se for negativa, tem de ser fundamentada.
-- **Sem oposição fundamentada no prazo, o condómino pode instalar.** O direito de instalar vem do n.º 1; a oposição é a exceção e só vale num dos casos do n.º 3, decidida nos 30 dias do n.º 4. Se a administração não comunicar no prazo uma razão desses casos, a instalação pode avançar na data comunicada.
-- Recomenda guardar prova da comunicação e da data em que foi recebida (carta registada com aviso de receção ou email com confirmação): é ela que conta os 30 dias. Se o condomínio contestar depois, sugere apoio jurídico.
+- **Sem oposição fundamentada no prazo, o condómino pode instalar.** O direito de instalar vem do n.º 1; a oposição é a exceção e só vale num dos casos do n.º 3, decidida nos 30 dias do n.º 4. Se a administração não comunicar no prazo uma razão que caiba num desses casos, a instalação pode avançar na data comunicada.
+- Recomenda guardar prova da comunicação e da data em que foi recebida (carta registada com aviso de receção ou email com confirmação): é a partir dela que se contam os 30 dias. Se o condomínio contestar depois, sugere apoio jurídico.
 
 Se o utilizador falar em 60 dias, dois terços ou "linha arquitetónica", são regras do regime anterior (DL 39/2010, art. 29.º). Corrige com as de hoje; a skill `regime-2010` explica as antigas.
 
