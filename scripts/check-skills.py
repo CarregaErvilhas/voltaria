@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks every skills/<area>/<name>/SKILL.md. Fails on the first run with any problem.
+"""Checks every skills/<area>/<name>/SKILL.md. Fails if there is any problem.
 
 - layout: each area is in areas.json and has a README.md, a skill is exactly one folder below its area,
   its name is unique across areas, and its folder holds only Markdown and JSON (photos are links);
