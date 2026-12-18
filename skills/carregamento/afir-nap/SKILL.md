@@ -11,7 +11,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - Distingue sempre o que é obrigação europeia (AFIR) do que é legislação nacional portuguesa (DL 93/2025, DL 155/2026) e do que é a operação concreta do NAP (MOBI.E, IMT-IP).
 - Não cites números (prazos, distâncias, potências mínimas) de memória. Consulta o texto do AFIR e os decretos-lei para valores exatos. O AFIR fixa potências mínimas por nó da rede TEN-T e prazos de implantação; confirma sempre na versão oficial.
-- Quando o utilizador pedir a lista de NAPs europeus, de OPCs ou de eMSPs, remete para as listas de referência do Voltaria, no seu repositório (NAPs, OPCs e eMSPs europeus: `docs/nap-europeus.md`, `docs/opcs-europeus.md`, `docs/emps-europeus.md`) e para os registos IDRO nacionais, que são a fonte autoritativa.
+- Quando o utilizador pedir a lista de NAP europeus, de OPC ou de eMSP, remete para as listas de referência do Voltaria, no seu repositório (NAP, OPC e eMSP europeus: `docs/nap-europeus.md`, `docs/opcs-europeus.md`, `docs/emps-europeus.md`) e para os registos IDRO nacionais, que são a fonte que faz fé.
 - Para preços e estados em tempo real de postos portugueses, usa as ferramentas do ohmigo (`find_chargers`, `lookup_charger`), que leem o NAP da MOBI.E.
 
 ## O AFIR em duas linhas
@@ -20,7 +20,7 @@ O **Regulamento (UE) 2023/1804** (AFIR) aplica-se diretamente em todos os Estado
 
 ## O que é um NAP
 
-Um **Ponto de Acesso Nacional (NAP)** é a plataforma central de cada Estado-membro onde se publicam os dados sobre infraestruturas de combustíveis alternativos, incluindo os postos de carregamento de VE. O conceito não nasceu com o AFIR: já existia no âmbito da Diretiva ITS 2010/40/UE e das suas regulamentações delegadas (MMTIS, RTTI, SRTI, SSTP), para dados de mobilidade em geral. O AFIR estende-o aos combustíveis alternativos, em particular ao carregamento elétrico (art. 20.º).
+Um **Ponto de Acesso Nacional (NAP)** é a plataforma central de cada Estado-membro onde se publicam os dados sobre infraestruturas de combustíveis alternativos, incluindo os postos de carregamento de VE. O conceito não nasceu com o AFIR: já existia no âmbito da Diretiva ITS 2010/40/UE e dos seus regulamentos delegados (MMTIS, RTTI, SRTI, SSTP), para dados de mobilidade em geral. O AFIR estende-o aos combustíveis alternativos, em particular ao carregamento elétrico (art. 20.º).
 
 - Cada Estado-membro opera o seu próprio NAP. Não há um NAP europeu único.
 - O NAP é um **ponto de acesso**, não uma base de dados centralizada: agrega e disponibiliza os dados que os OPC (e outras entidades) lhe entregam.
@@ -28,7 +28,7 @@ Um **Ponto de Acesso Nacional (NAP)** é a plataforma central de cada Estado-mem
 
 ## CEAP — o ponto de acesso europeu
 
-O AFIR prevê um **Ponto de Acesso Comum Europeu (CEAP)**, hospedado no Observatório Europeu dos Combustíveis Alternativos (EAFO), que funciona como **porta de entrada** para descobrir os dados publicados em cada NAP nacional. O CEAP não armazena dados: liga o utilizador à informação disponível nos NAPs. A sua criação está prevista até 31 de dezembro de 2026. Ver: https://alternative-fuels-observatory.ec.europa.eu
+O AFIR prevê um **Ponto de Acesso Comum Europeu (CEAP)**, alojado no Observatório Europeu dos Combustíveis Alternativos (EAFO), que funciona como **porta de entrada** para descobrir os dados publicados em cada NAP nacional. O CEAP não armazena dados: liga o utilizador à informação disponível nos NAP. A sua criação está prevista até 31 de dezembro de 2026. Ver: https://alternative-fuels-observatory.ec.europa.eu
 
 ## O que os OPC publicam no NAP (AFIR, art. 20.º)
 
@@ -66,13 +66,13 @@ A Portaria n.º 31/2026/1 manda a EADME fixar as regras técnicas. A **Regra Té
 
 ## Acesso e licença
 
-Os endpoints do NAP português são publicados sob licenças de livre acesso (ver as páginas NAP do IMT-IP). O tarifário OPC do MOBI.E é publicado em CSV no sítio da MOBI.E. A lista atualizada de OPC registados está na DGEG; a de CEME também (regime transitório).
+Os endpoints do NAP português são publicados sob licenças de livre acesso (ver as páginas NAP do IMT-IP). O tarifário OPC da MOBI.E é publicado em CSV no sítio da MOBI.E. A lista atualizada de OPC registados está na DGEG; a de CEME também (regime transitório).
 
-## DATEX II — o que é e como aparece nos NAPs
+## DATEX II — o que é e como aparece nos NAP
 
-O **DATEX II** é a norma europeia (CEN/TS 16157) para a troca de dados de tráfego e de mobilidade. No contexto do AFIR, é o formato de referência para publicar dados de infraestrutura de combustíveis alternativos nos NAPs, de forma interoperável entre Estados-membros.
+O **DATEX II** é a norma europeia (CEN/TS 16157) para a troca de dados de tráfego e de mobilidade. No contexto do AFIR, é o formato de referência para publicar dados de infraestrutura de combustíveis alternativos nos NAP, de forma interoperável entre Estados-membros.
 
-### Estrutura de dados nos NAPs
+### Estrutura de dados nos NAP
 
 Um NAP AFIR publica, para cada posto, dois conjuntos de dados:
 
@@ -92,7 +92,7 @@ As classes de potência do AFIR (Anexo III) são as usadas para reporte: até 22
 ### Onde encontrar o DATEX II
 
 - Documentação e schemas (v3): https://datex2.eu
-- Portal de consulta dos NAPs em DATEX II: https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html
+- Portal de consulta dos NAP em DATEX II: https://datex2.naps.inqms.tamtamresearch.com/naps-browser/nap/index.html
 
 ## Fontes
 
@@ -118,15 +118,15 @@ As classes de potência do AFIR (Anexo III) são as usadas para reporte: até 22
 - [EADME, regra técnica 1/2026] Regra Técnica n.º 1/EADME/2026, requisitos para a comunicação de dados dos OPC à EADME (aprovada a 18-05-2026; o ficheiro mantém o nome da proposta), verificada a 2026-11-06: https://www.mobie.pt/documents/699315/699782/Proposta+Regra+T%C3%A9cnica+1_EADME_Consulta_Publica.pdf/28f8cc57-7748-ef63-099b-840de7103d5f?t=1769427353886
 - [MOBI.E, EADME 2026] MOBI.E, notícia de 10-09-2026 sobre a integração de novos OPC na EADME e o MOBI.DATA: https://www.mobie.pt/w/mais-de-250-mil-utilizadores-carregam-na-rede-conectada-%C3%A0-mobi.e-mais-89-do-que-h%C3%A1-um-ano-duplicado-0
 - NAP português: https://nap-portugal.imt-ip.pt
-- MOBI.E endpoints (XML DATEX II 3.3): https://pgm.mobie.pt/integration/nap/evChargingInfra e `https://pgm.mobie.pt/integration/nap/evActualStatus`
+- Endpoints da MOBI.E (XML DATEX II 3.3): https://pgm.mobie.pt/integration/nap/evChargingInfra e `https://pgm.mobie.pt/integration/nap/evActualStatus`
 - CEAP / EAFO: https://alternative-fuels-observatory.ec.europa.eu
-- NAPCORE (coordenação de NAPs): https://napcore.eu
-- Lista de NAPs europeus (AFIR, carregamento): https://evnapdata.eu/naps
-- NAPCORE — lista de NAPs (ITS): https://napcore.eu/description-naps/national-access-point/
+- NAPCORE (coordenação de NAP): https://napcore.eu
+- Lista de NAP europeus (AFIR, carregamento): https://evnapdata.eu/naps
+- NAPCORE — lista de NAP (ITS): https://napcore.eu/description-naps/national-access-point/
 - GreenFlux — guia de reporte ao NAP para OPC: https://www.greenflux.com/expertise/blogs/afir-national-access-point-nap-reporting-complete-guide-charge-point-operators/
 - Spirii — AFIR art. 20.º para OPC: https://spiriipartnerhelp.zendesk.com/hc/en-gb/articles/41027320032913-AFIR-Article-20-What-CPOs-need-to-know-about-it
 - Monta — conformidade de reporte AFIR por país: https://monta.com/help/monta-hub-reporting-compliance-afir-compliance/charge-point-data-reporting-afir
 
 ---
 
-Vê também a skill `afir` (infraestrutura AFIR em geral: cobertura TEN-T, ad hoc, transparência) e `regime-2010` (modelo MOBI.E antigo) e `carregamento-publico`.
+Vê também as skills `afir` (infraestrutura AFIR em geral: cobertura TEN-T, ad hoc, transparência), `regime-2010` (modelo MOBI.E antigo) e `carregamento-publico`.

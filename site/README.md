@@ -6,7 +6,7 @@ O site para pessoas, em https://voltaria.ocarroeletrico.com: explica o que é o 
 
 - `index.html`, `glossario.html`, `privacy.html` e `grupo.html` são os modelos; o cabeçalho, o rodapé, o CSS e os scripts, partilhados, estão em `partials/` (`<!--include:nome-->`).
 - Um elemento com `data-i="chave"` recebe o texto de `strings.json`; uma chave entre chavetas duplas recebe-o escapado (para atributos e para o `<head>`). As chaves `page.*` vêm do `scripts/build-site.py`.
-- `strings.json` tem o texto, com as mesmas chaves em `pt` e `en`. O português segue o AO90 e o `glossario.md`, como as skills.
+- `strings.json` tem o texto, com as mesmas chaves em `pt` e `en`. O português segue o `brand/VOZ.md` e o `glossario.md`, como as skills.
 - `static/` é copiado tal e qual (`favicon.ico`, `icon.svg`, `apple-touch-icon.png`, `site.webmanifest`, `og-pt.png`, `og-en.png`, `404.html`).
 - `og-card.html` é o desenho das imagens de pré-visualização. Não é publicado.
 

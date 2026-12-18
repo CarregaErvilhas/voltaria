@@ -72,7 +72,7 @@ O guia dá a potência máxima de cada circuito conforme o disjuntor [DGEG, guia
 - um diferencial do tipo B;
 - um do tipo A com um detetor de corrente contínua (IEC 62955);
 - um do tipo F com um detetor de corrente contínua (IEC 62955).
-- Se ainda não se sabe o que vai carregar, pode ficar um tipo A, A ou F com detetor, ou B. Quando se instalar o posto, o técnico tem de confirmar que o diferencial serve [DGEG, guia técnico, 5.1.2.1.1, nota 1].
+- Se ainda não se sabe o que vai carregar, pode ficar um diferencial do tipo A, um do tipo A ou F com detetor, ou um do tipo B. Quando se instalar o posto, o técnico tem de confirmar que o diferencial serve [DGEG, guia técnico, 5.1.2.1.1, nota 1].
 - Diz ao utilizador para confirmar na ficha técnica da wallbox se a deteção de corrente contínua já vem integrada: muda o diferencial que é preciso pôr no quadro.
 - O guia é mais exigente do que o texto da secção 722 das RTIEBT, porque a normalização internacional mudou depois de 2015 [DGEG, guia técnico, 5.1.2.1.1, nota 2]. Segue o guia.
 - Deve haver seletividade entre este diferencial e os que estão a montante, para uma falha no carro não cortar a casa toda [DGEG, guia técnico, 5.1.2.1.1].

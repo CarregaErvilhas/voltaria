@@ -80,7 +80,7 @@ The default backend `cli` runs a nested `claude -p` (no tools, no MCP, no CLAUDE
 - Closed entries stay as history and are never presented as open.
 - `status: "anunciado"` marks a support the government announced that has no notice yet. It doesn't count as in force, and any `validFrom` it has must be in the future.
 - Bump `checkedAt` only when the source was actually re-read.
-- **`knowledge/vehicles/<brand>/<model>.json`** (`schema: 1`) has the specifications of each vehicle, and `fields.json` next to it every field allowed, with type, unit, limits and labels. Every value has a source with a market and a date, and a missing value stays missing: never fill one from memory. ev-database and evkx are blocked in `check-vehicles.py` until there is written permission (`docs/fontes/bases-de-veiculos.md`). ohmigo and the plugin don't read this folder yet.
+- **`knowledge/vehicles/<brand>/<model>.json`** (`schema: 1`) has the specifications of each vehicle, and `fields.json` next to it lists every field allowed, with type, unit, limits and labels. Every value has a source with a market and a date, and a missing value stays missing: never fill one from memory. ev-database and evkx are blocked in `check-vehicles.py` until there is written permission (`docs/fontes/bases-de-veiculos.md`). ohmigo and the plugin don't read this folder yet.
 
 ## Workflow
 

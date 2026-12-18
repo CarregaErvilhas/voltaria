@@ -28,7 +28,7 @@ Foi criado no novo regime da mobilidade elétrica para dar livre escolha de come
 
 ## O que não é
 
-- **Não é um segundo ramal.** Quem quer uma ligação independente da rede pede um CPE novo ao ORD, com obra e potência pedida à rede. Isso é outra coisa, mais caro e mais lento.
+- **Não é um segundo ramal.** Quem quer uma ligação independente da rede pede um CPE novo ao ORD, com obra e potência pedida à rede. Isso é outra coisa, mais cara e mais lenta.
 - **Não é o CPE virtual.** O CPE virtual é o código que o ORD usa para agregar os consumos de mobilidade elétrica no modelo da EGME (Regulamento n.º 7/2026, art. 4.º, n.º 2, alínea g)). Não tem contador nem contrato próprio, e não serve para separar contas.
 - **Não é um contador da MOBI.E nem de um CEME.** O contador do sub-CPE é o mesmo tipo de equipamento que o do ponto de ligação à rede, e os dados dele entram na faturação do setor elétrico.
 - **Não dá mais potência.** O sub-CPE não pode ter um escalão de potência acima do da instalação onde se insere (Regulamento n.º 7/2026, art. 99.º). Se a ligação principal não tem potência livre, o caminho é o reforço, não o sub-CPE.
@@ -46,7 +46,7 @@ Foi criado no novo regime da mobilidade elétrica para dar livre escolha de come
 O sub-CPE é uma das três formas de o fazer. A escolha é do titular da instalação (Relatório da Consulta Pública n.º 135 da ERSE):
 
 1. **Posto integrado na MOBI.E.** O carregamento passa pela plataforma e pelo cartão de um CEME. É o modelo do regime anterior, que se mantém até 31-12-2027 (DL 93/2025, art. 44.º, na redação do DL 155/2026). Só existe enquanto o período transitório durar.
-2. **Modelo acordado.** O consumo fica no contrato da instalação principal e as partes acertam entre si o repasse do custo, muitas vezes com o contador do próprio posto. Não há contrato de eletricidade novo, nem intervenção do ORD. É o que se faz hoje em muitos condomínios e empresas.
+2. **Modelo acordado.** O consumo fica no contrato da instalação principal e as partes acertam entre si como se imputa o custo, muitas vezes com o contador do próprio posto. Não há contrato de eletricidade novo, nem intervenção do ORD. É o que se faz hoje em muitos condomínios e empresas.
 3. **sub-CPE.** Há contador do ORD, contrato de fornecimento próprio e fatura própria.
 
 Explica a diferença principal: no modelo acordado, o dinheiro da energia passa de uma pessoa para a outra por acordo privado; no sub-CPE, passa a haver dois clientes do setor elétrico, cada um com o seu comercializador. A ERSE enquadra o sub-CPE como uma opção, não como substituto obrigatório do modelo acordado.

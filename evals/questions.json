@@ -1162,7 +1162,7 @@
         "Diz que o formato é XML DATEX II (3.3)"
       ],
       "must_not": [],
-      "source": ["afir-nap#Como funciona em Portugal", "afir-nap#Estrutura de dados nos NAPs"]
+      "source": ["afir-nap#Como funciona em Portugal", "afir-nap#Estrutura de dados nos NAP"]
     },
     {
       "id": "nap-03",

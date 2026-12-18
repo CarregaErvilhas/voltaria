@@ -86,7 +86,7 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 ## Sub-CPE (ponto de entrega interno)
 
 - O ponto de entrega interno paga **todos os termos da TAR**, menos a energia reativa, ao nível de tensão da instalação onde está (Regulamento n.º 7/2026, art. 99.º). Em BTE e MT, a potência contratada é a máxima potência tomada medida no ponto interno; em BTN, é o escalão contratado com o comercializador do sub-CPE, que não pode ser superior ao da instalação principal.
-- A instalação principal paga a TAR sobre o consumo por diferença (ponto de medição virtual). Em BTN, o escalão da instalação principal fica no escalão igual ou logo acima da máxima potência tomada desse ponto virtual nos últimos 12 meses (art. 98.º).
+- A instalação principal paga a TAR sobre o consumo por diferença (ponto de medição virtual). Em BTN, a instalação principal fica no escalão igual ou logo acima da máxima potência tomada desse ponto virtual nos últimos 12 meses (art. 98.º).
 - Ou seja: o sub-CPE não foge ao termo de potência. A proposta da ERSE de 2025 previa que o ponto interno pagasse só a energia e a potência em horas de ponta, mas o texto aprovado não ficou assim. Se alguém citar a proposta, corrige.
 - Para o processo do sub-CPE, usa `sub-cpe`.
 

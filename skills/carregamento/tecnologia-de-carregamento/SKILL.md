@@ -134,7 +134,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### O operador pode limitar
 
 - O operador pode limitar a potência de cada tomada abaixo do que o carregador consegue, por exemplo por causa da ligação à rede elétrica do local. Uma bateria estacionária (BESS) pode compensar parte disso (ver "BESS (baterias estacionárias)").
-- O que o posto declara no PAN é a declaração do operador. O ohmigo diz, para muitos postos, que modelo de carregador é e quanto dá a um carro de 400 V ou de 800 V, sozinho ou com outro ligado.
+- O que o posto declara no NAP, o Ponto de Acesso Nacional (PAN), é a declaração do operador. O ohmigo diz, para muitos postos, que modelo de carregador é e quanto dá a um carro de 400 V ou de 800 V, sozinho ou com outro ligado.
 
 ### Confusões a corrigir
 
