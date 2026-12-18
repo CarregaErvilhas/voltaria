@@ -54,7 +54,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ### Como funcionam
 
-- Leilão eletrónico na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Em 2026 foram seis, e o calendário de 2027 prevê cinco. O calendário está nos factos.
+- Leilão eletrónico na plataforma do OMIP, com periodicidade mensal, trimestral ou semestral (Despacho n.º 6560-B/2021, n.º 1). Quantos há em cada ano, e quando, está no calendário, nos factos.
 - A DGEG publica a convocatória pelo menos 20 dias antes, com a data, as quantidades por tecnologia e período de produção (os "lotes"), o preço de reserva, os custos de participação e eventuais restrições (n.os 4 e 5).
 - Só entram pessoas coletivas registadas na EEGO, admitidas como participantes no OMIP e qualificadas com garantia financeira até dois dias úteis antes do leilão (regras do OMIP). Um particular não compra GO no leilão.
 - O resultado sai por lote, com um preço marginal. A EEGO transfere as GO para a conta de quem ganhou (Despacho, n.º 14), e o OMIP publica o histórico dos resultados.
