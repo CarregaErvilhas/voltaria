@@ -1436,12 +1436,14 @@
       "must": [
         "Diz que decide a potência dos inversores em kW/kVA, não os kWh da bateria",
         "Diz que uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1)",
-        "Diz que acima de 800 W e até 30 kW é comunicação prévia, entre 30 kW e 1 MW é registo prévio e acima de 1 MW é licença",
+        "Diz que o armazenamento colocalizado com UPAC até 1 MW está previsto para registo prévio no Despacho n.º 12991-A/2026, aplicando-se o procedimento mais exigente",
+        "Diz que acima de 1 MW é licença",
         "Avisa que um inversor maior pode fazer subir o escalão"
       ],
       "must_not": [
         "Diz que 10 kWh obrigam a licença",
-        "Diz que não precisa de tratar de nada"
+        "Diz que não precisa de tratar de nada",
+        "Diz que uma UPAC com bateria fica sempre em comunicação prévia"
       ],
       "source": ["licenciamento-de-baterias#Quem precisa de quê", "bateria-em-casa#Registo e licenciamento (resumo)"]
     },
@@ -1538,7 +1540,8 @@
       "question": "A bateria começou a deitar fumo. Apago com o extintor de CO2?",
       "must": [
         "Diz que extintores gasosos abafam a chama mas não travam a fuga térmica",
-        "Diz que a prioridade é evacuar, chamar o 112 e arrefecer com água sem a aplicar em equipamento energizado, protegendo as exposições",
+        "Diz que o condutor deve evacuar e chamar o 112",
+        "Diz que o arrefecimento com água, feito por bombeiros treinados, é a estratégia de extinção, protegendo as exposições",
         "Diz que os gases são inflamáveis e tóxicos (H2, CO, por vezes HF)",
         "Diz que o lado DC continua energizado mesmo com o inversor desligado"
       ],

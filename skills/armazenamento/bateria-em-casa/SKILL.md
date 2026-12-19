@@ -50,7 +50,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - Um inversor ligado à rede usa-a como referência de tensão e frequência. Sem rede, tem de se separar: é a **proteção anti-ilhamento**, obrigatória para proteger quem trabalha na linha. A EN 50549-1 exclui do seu âmbito a operação em ilha; o ensaio de anti-ilhamento é a IEC 62116.
 - **Consequência:** só painéis, sem bateria e sem inversor que forme rede, não dão luz num apagão, mesmo com sol.
-- **Com bateria e backup:** alimenta os circuitos ligados à saída EPS enquanto houver carga; de dia pode usar PV e carregar. A potência contínua e de pico do EPS e a energia da bateria limitam o que se pode apoiar.
+- **Com bateria e backup:** alimenta os circuitos ligados à saída EPS enquanto houver carga. De dia pode usar PV e carregar **só se o sistema PV estiver configurado para funcionar em ilha**: um inversor PV AC acoplado do lado da rede desliga-se no apagão e não carrega a bateria. A potência contínua e de pico do EPS e a energia da bateria limitam o que se pode apoiar.
 - **Tempo de comutação:** de milissegundos (inversor com função UPS) a segundos (caixa de backup externa). Para um router ou um computador, 10 a 20 ms passa despercebido; para certos equipamentos médicos, não. Não compares números de arquiteturas diferentes sem ler o que medem.
 - **Island mode vs. off-grid:** em modo ilha a casa continua ligada à rede e isola-se quando ela falha; off-grid não há ligação. Uma instalação isolada não segue o procedimento de UPAC, mas cumpre as regras elétricas e de segurança. Confirma o enquadramento concreto com a DGEG.
 - Contexto do apagão ibérico de 28-04-2025: o relatório final da ENTSO-E descreve problemas de controlo de tensão e reativa, oscilações e disparos em cascata. O restabelecimento em Portugal continental ficou completo no início da madrugada seguinte (fonte: ERSE Explica e ENTSO-E).
@@ -86,7 +86,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 
 ## Registo e licenciamento (resumo)
 
-- Uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1). Uma bateria sem produção é armazenamento autónomo, com registo prévio e certificado de exploração até 1 MW e licença acima disso (art. 11.º).
+- Uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1). Uma bateria sem produção ligada diretamente à rede é armazenamento autónomo, com registo prévio e certificado de exploração até 1 MW e licença acima disso (art. 11.º). Atrás do contador de uma casa, integrada na instalação de utilização, o enquadramento não está expressamente resolvido: confirma o caso concreto na DGEG antes de indicar um procedimento.
 - Os escalões de UPAC (isenção até 800 W sem injeção, comunicação prévia até 30 kW, registo prévio até 1 MW, licença acima) estão em `licenciamento-de-baterias`.
 - A potência dos inversores pode fazer subir o escalão. Uma alteração de bateria na UPAC trata-se pelos mecanismos de alteração do título (art. 82.º).
 - O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração.

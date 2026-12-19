@@ -12,7 +12,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Nunca digas que um equipamento é seguro porque tem marcação CE ou um certificado.** A marcação CE cobre as diretivas aplicáveis ao produto; não substitui as regras de instalação, de incêndio nem de ligação à rede.
 - Distingue sempre as camadas: **produto** (bateria e conversor), **instalação** (elétrica, ventilação, compartimentação), **incêndio** (SCIE) e **rede** (RfG e requisitos do operador). Cada uma responde a uma pergunta diferente e somam-se.
 - Em caso de incêndio, gás ou cheiro estranho: manda chamar o 112 e afastar pessoas. Não mandes ninguém apagar uma bateria em fuga térmica.
-- Não dês distâncias de segurança como se fossem lei portuguesa: a lei não fixa uma distância numérica para BESS. Diz de onde vêm as que existem (normas dos EUA, seguradoras) com quem as diz [NFPA 855; seguradora].
+- Não dês distâncias de segurança como se fossem lei portuguesa: a lei não fixa distâncias de separação por incêndio para BESS. O Despacho Conjunto APA/DGEG n.º 2/2025 exige 5 m entre a instalação e a vedação no âmbito da AIA, que não é uma distância de combate a incêndio. Diz de onde vêm as outras (normas dos EUA, seguradoras) com quem as diz [NFPA 855; seguradora].
 - Não dês de memória datas de obrigações do Regulamento (UE) 2023/1542 nem limiares de potência: mudam por atos delegados e por alterações legais. Confirma na EUR-Lex ou na APA.
 - Para o licenciamento (DGEG, TRC, AIA), usa a skill `licenciamento-de-baterias`. Para a bateria do carro, `baterias`; para V2G/V2H, `carregar-em-casa`.
 
