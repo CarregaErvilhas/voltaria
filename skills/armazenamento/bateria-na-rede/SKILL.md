@@ -104,7 +104,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - **TRC** prévio à licença (art. 18.º); acesso com restrições regulado pela ERSE (art. 52.º-A do DL 15/2022, aditado pelo DL 130/2026).
 - Acima de 50 MVA liga-se à RNT; entre 10 e 50 MVA à RND; abaixo de 10 MVA à RND (Regulamento de Relações Comerciais).
-- **AIA:** no armazenamento autónomo, o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação. No colocalizado dentro da área de um centro renovável já com decisão ambiental, a inclusão não exige nova AIA se cumprir a decisão e a área licenciada; os limiares acima são os do autónomo. Para o armazenamento autónomo acima dos limiares, há AIA: um grande projeto de baterias no Carregado ficou sujeito por os ultrapassar.
+- **AIA:** no armazenamento autónomo, o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação. No colocalizado dentro da área de um centro renovável já com decisão ambiental, a inclusão não exige nova AIA se cumprir a decisão e a área licenciada; os limiares acima são os do autónomo. Para o armazenamento autónomo acima dos limiares, há AIA, sem prejuízo das isenções do DL 130/2026 (art. 42.º) para armazenamento em edifícios ou estruturas artificiais: um grande projeto de baterias no Carregado ficou sujeito por os ultrapassar.
 - O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede.
 
 ## Comparação com Espanha

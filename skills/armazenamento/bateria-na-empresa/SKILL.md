@@ -42,7 +42,7 @@ O EMS decide, o BMS protege, o PCS executa. Se o EMS pedir mais potência do que
 
 O Regulamento Tarifário da ERSE (Regulamento n.º 1218/2025) tem quatro parcelas relevantes em BTE, MT, AT e MAT:
 
-1. **Potência contratada** (por kW e dia): a potência disponibilizada no ponto de entrega. Em BTE/MT/AT/MAT é atualizada pela **máxima potência tomada nos 12 meses anteriores, incluindo o mês da fatura**.
+1. **Potência contratada** (por kW e dia): a potência disponibilizada no ponto de entrega. Em BTE/MT/AT/MAT é atualizada pela **máxima potência tomada nos 12 meses anteriores, incluindo o mês da fatura**. Há um mínimo regulamentar para a potência contratada (Regulamento de Relações Comerciais, art. 193.º): o corte de picos não reduz a contratada abaixo desse valor sem acordo escrito, por isso não estimes poupanças lineares.
 2. **Potência em horas de ponta** (por kW e dia): `Pp = Ep ÷ Hp`, a energia ativa consumida em ponta a dividir pelas horas de ponta do período.
 3. **Energia ativa** (por kWh), em quatro períodos: ponta, cheias, vazio normal e super vazio.
 4. **Energia reativa** (por kvarh), indutiva e capacitiva.
@@ -70,7 +70,7 @@ Como dimensionar:
 1. Obtém a curva de 15 minutos de 12 meses e a energia por período.
 2. Identifica o pico recorrente (kW e duração) e a energia em ponta.
 3. Fixa o objetivo: cortar X kW médios em ponta e/ou limitar o máximo a Y kW.
-4. Calcula a energia necessária: `X kW × horas de ponta` (para Pp) ou `X kW × duração do pico` (para a potência tomada), mais margem de estado de carga e reserva de backup, a dividir pelo rendimento. Dimensiona pela descarga diária (ou pelo intervalo entre carregamentos), não pela energia de todos os dias de ponta do período de faturação: se a bateria recarrega entre dias, a energia de um dia não se soma.
+4. Calcula a energia necessária: `X kW × horas de ponta` (para Pp) ou `X kW × duração do pico` (para a potência tomada), mais margem de estado de carga e reserva de backup, a dividir pelo rendimento. Dimensiona pela descarga diária (ou pelo intervalo entre carregamentos), não pela energia de todos os dias de ponta do período de faturação: se a bateria recarrega entre dias, a energia de um dia não se soma. A potência do PCS também tem de cobrir o pico: se a carga está concentrada numa hora, uma redução média não se obtém com um PCS do valor médio.
 5. Verifica a potência de carregamento: a bateria também carrega e não pode criar um novo pico.
 6. Conta a degradação: no fim da vida útil há menos capacidade; pode ser preciso sobredimensionar ou aumentar módulos depois.
 7. Valida com 12 meses de dados.

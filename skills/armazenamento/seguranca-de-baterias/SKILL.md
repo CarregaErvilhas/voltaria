@@ -72,7 +72,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 - A **fuga térmica** é uma reação exotérmica autossustentada (abuso térmico, elétrico ou mecânico) que aquece a célula, liberta gases e pode propagar às vizinhas.
 - O gás ventilado é uma mistura **inflamável e tóxica**: H₂, CO, CO₂, CH₄, hidrocarbonetos, solventes e, em certas condições, HF. Não digas que é "só hidrogénio".
 - Num compartimento fechado (garagem, cave, contentor) pode acumular-se e deflagrar com uma fonte de ignição. A ventilação de emergência e os painéis de alívio de pressão são medidas de projeto.
-- **Extinção:** a prioridade é arrefecer com água (sem a lançar sobre equipamento energizado), proteger as exposições e deixar consumir, monitorizando temperatura e gases. Extintores gasosos ou de pó abafam a chama, não travam a fuga térmica, e podem esgotar-se numa única descarga.
+- **Extinção:** para o utilizador, a prioridade é sair da área e ligar 112. Arrefecer com água (sem a lançar sobre equipamento energizado), proteger as exposições e monitorizar temperatura e gases são ações dos bombeiros treinados. Extintores gasosos ou de pó abafam a chama, não travam a fuga térmica, e podem esgotar-se numa única descarga.
 - O lado DC da bateria continua energizado mesmo com o inversor desligado: o seccionamento separa os circuitos, mas não descarrega a bateria, e os terminais podem manter tensão perigosa.
 
 ## Ligação à rede

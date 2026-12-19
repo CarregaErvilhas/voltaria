@@ -51,7 +51,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - Um inversor ligado à rede usa-a como referência de tensão e frequência. Sem rede, tem de se separar: é a **proteção anti-ilhamento**, obrigatória para proteger quem trabalha na linha. A EN 50549-1 exclui do seu âmbito a operação em ilha; o ensaio de anti-ilhamento é a IEC 62116.
 - **Consequência:** só painéis, sem bateria e sem inversor que forme rede, não dão luz num apagão, mesmo com sol.
 - **Com bateria e backup:** alimenta os circuitos ligados à saída EPS enquanto houver carga. De dia pode usar PV e carregar **só se o sistema PV estiver configurado para funcionar em ilha**: um inversor PV AC acoplado do lado da rede desliga-se no apagão e não carrega a bateria. A potência contínua e de pico do EPS e a energia da bateria limitam o que se pode apoiar.
-- **Tempo de comutação:** de milissegundos (inversor com função UPS) a segundos (caixa de backup externa). Para um router ou um computador, 10 a 20 ms passa despercebido; para certos equipamentos médicos, não. Não compares números de arquiteturas diferentes sem ler o que medem.
+- **Tempo de comutação:** de milissegundos (inversor com função UPS) a segundos (caixa de backup externa). Para um router ou um computador, 10 a 20 ms pode passar despercebido, mas a compatibilidade depende do equipamento (a reserva da fonte de alimentação varia) e deve ser verificada; para certos equipamentos médicos, não chega. Não compares números de arquiteturas diferentes sem ler o que medem.
 - **Island mode vs. off-grid:** em modo ilha a casa continua ligada à rede e isola-se quando ela falha; off-grid não há ligação. Uma instalação isolada não segue o procedimento de UPAC, mas cumpre as regras elétricas e de segurança. Confirma o enquadramento concreto com a DGEG.
 - Contexto do apagão ibérico de 28-04-2025: o relatório final da ENTSO-E descreve problemas de controlo de tensão e reativa, oscilações e disparos em cascata. O restabelecimento em Portugal continental ficou completo no início da madrugada seguinte (fonte: ERSE Explica e ENTSO-E).
 
@@ -115,7 +115,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - **«As baterias pagam IVA a 6 %.»** A taxa reduzida terminou em 30-06-2025, salvo reposição.
 - **«Há um apoio do Fundo Ambiental para baterias.»** Verifica a data: os avisos mudam e muitos estão encerrados.
 - **«A bateria muda o regime da UPAC.»** Segue o procedimento da produção; pode mudar o escalão e o carregamento da rede.
-- **«Até 30 kW não preciso de tratar de nada.»** Até 800 W sem injeção há isenção; entre 800 W e 30 kW há comunicação prévia; a UPAC tem de estar registada.
+- **«Até 30 kW não preciso de tratar de nada.»** Até 800 W sem injeção há isenção; acima disso e até 30 kW há comunicação prévia, exceto se a isenção se aplicar; mesmo uma UPAC isenta é inscrita no portal da DGEG.
 - **«O inversor híbrido é sempre a melhor escolha.»** Num retrofit, uma bateria AC pode ser mais simples e barata.
 - **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
 - **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.

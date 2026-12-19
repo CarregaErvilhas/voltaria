@@ -9,7 +9,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Regras
 
-- A bateria num posto **não elimina** a ligação à rede, o contador, o contrato nem a instalação licenciada. Pode permitir uma ligação menor.
+- Num sistema ligado à rede, a bateria **não elimina** a ligação, o contador, o contrato nem a instalação licenciada; pode permitir uma ligação menor. Um sistema isolado com geração local, bateria e inversor adequado pode carregar sem ligação à rede, mas uma bateria sozinha não é fonte de energia.
 - Não digas de memória potências de carregadores, custos de ligação nem valores de apoios: confirma na E-REDES, na DGEG e no aviso do programa.
 - Distingue três coisas diferentes: **carregamento inteligente** (exigido pelo AFIR), **bateria no posto** (opcional) e **serviços de rede** (outro título e outro processo).
 - Não recomendas marcas de carregadores, baterias ou OPC.
@@ -35,12 +35,12 @@ O **AFIR não exige** uma relação entre a potência declarada dos carregadores
 
 ## O que dizem o AFIR e o DL 93/2025
 
-- **AFIR** (Regulamento (UE) 2023/1804): exige carregamento inteligente nos pontos públicos novos ou renovados e pontos digitalmente ligados. Define carregamento inteligente como o ajuste em tempo real da intensidade entregue à bateria do carro com base em informação recebida por comunicação eletrónica. Obriga ainda os Estados-Membros a avaliar, de três em três anos, como os pontos podem contribuir para a flexibilidade do sistema (art. 15.º, n.º 3). Não obriga a bateria estacionária.
+- **AFIR** (Regulamento (UE) 2023/1804): exige carregamento inteligente nos pontos públicos construídos após 13-04-2024 e nos renovados após 14-10-2024, e pontos digitalmente ligados. Define carregamento inteligente como o ajuste em tempo real da intensidade entregue à bateria do carro com base em informação recebida por comunicação eletrónica. Obriga ainda os Estados-Membros a avaliar, de três em três anos, como os pontos podem contribuir para a flexibilidade do sistema (art. 15.º, n.º 3). Não obriga a bateria estacionária.
 - As normas de comunicação veículo-posto são a ISO 15118-1 a -5 a partir de 08-01-2026 e a ISO 15118-20 a partir de 01-01-2027, para os pontos instalados ou renovados a partir dessas datas e nos casos que o Anexo II do Regulamento Delegado (UE) 2025/656 distingue (pontos públicos ou privados, modo de carregamento). Os pontos existentes não são todos obrigados a mudar.
 - **DL 93/2025** (regime da mobilidade elétrica, alterado pelo DL 155/2026): o OPC tem o direito de usar armazenamento de energia ou renováveis no local dos pontos, "através de autoconsumo" (art. 15.º, n.º 1, alínea f)); pode recorrer a produção descentralizada em autoconsumo para prestar o serviço (art. 9.º, n.º 4); pode prestar serviços de sistema e de flexibilidade à RESP, nos termos a regulamentar pela ERSE (art. 15.º, n.º 1, alínea i)). A instalação de consumo não exclusiva de mobilidade pode ter pontos de entrega internos (art. 24.º). Nos pontos ainda abrangidos pelo período transitório da rede de mobilidade elétrica, confirma na ERSE o regime aplicável antes de planear autoconsumo ou armazenamento.
 - **Regulamento da Mobilidade Elétrica** (Regulamento n.º 7/2026): o preâmbulo diz que o regime permite autoconsumo, armazenamento local e serviços à rede sem regras específicas da mobilidade elétrica. Os arts. 97.º a 99.º tratam das TAR dos pontos de entrega internos: a TAR é a do nível de tensão da instalação-mãe, exceto o preço da reativa; a potência em ponta e a energia ativa apuram-se por diferença entre o ponto de ligação e os pontos internos (ponto virtual).
 
-Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armazenamento local. **Não existe um regime especial de "BESS de posto"**: aplicam-se as regras gerais de armazenamento (DL 15/2022) e de instalação elétrica (DL 96/2017). Se a bateria injetar na rede para lá do autoconsumo, é preciso título de capacidade de injeção.
+Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armazenamento local. **Não existe um regime especial de "BESS de posto"**: aplicam-se as regras gerais de armazenamento (DL 15/2022) e de instalação elétrica (DL 96/2017). Se a bateria injetar na rede para lá do autoconsumo, é preciso título de capacidade de injeção, salvo as exceções do art. 18.º, n.º 3 (por exemplo uma UPAC que injete excedentes até 1 MVA). Confirma o título e as restantes aprovações no caso concreto.
 
 ## Carregador DC com bateria integrada ou BESS separado
 
@@ -67,7 +67,7 @@ Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armaze
 - A potência requisitada não pode ser inferior a 75 % da potência dos transformadores (excluindo reserva) e a contratada não pode exceder a requisitada. Instalar um transformador grande para o BESS pode obrigar a pedir mais potência do que a bateria precisa [inferido].
 - **Atividade de armazenamento** (DL 15/2022): no armazenamento autónomo, até 1 MW registo prévio e certificado; acima de 1 MW licença; com AIA **ou avaliação de incidências ambientais**, licença. Se a bateria estiver colocalizada com uma UPAC, o procedimento da produção incorpora o armazenamento (art. 79.º, n.º 1). O carregamento da rede depende da capacidade fixada pelo operador de rede e pelo gestor global (art. 79.º, n.os 3 e 4).
 - **Instalação elétrica** (DL 96/2017): em MT é serviço particular do Tipo B, com projeto e vistoria da DGEG; em BT é Tipo C, com inspeção por EIIEL, dispensada em potências muito baixas.
-- **AIA:** a APA enquadra os BESS no Anexo II do RJAIA; o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis) com afastamento da vedação [terceiros]: confirma no texto. Um BESS de posto está muito abaixo desses limiares [inferido], mas continua sujeito a SCIE, município e outras autorizações.
+- **AIA:** a APA enquadra os BESS no Anexo II do RJAIA; o Despacho Conjunto APA/DGEG n.º 2/2025 pode dispensar AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação [terceiros]: confirma no texto as condições (localização e trabalhos associados). Um BESS de posto está em regra muito abaixo desses limiares [inferido], mas continua sujeito a SCIE, município e outras autorizações.
 - O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede, e admite acesso com restrições onde o reforço não seja eficiente (art. 52.º-A), com dispositivo certificado de controlo de potência.
 
 ## Segurança
