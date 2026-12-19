@@ -1426,6 +1426,384 @@
         "Diz que cumprir a 15118-20 garante V2G ou Plug & Charge"
       ],
       "source": ["afir#Normas obrigatórias dos pontos de carregamento"]
+    },
+    {
+      "id": "lic-01",
+      "skills": ["licenciamento-de-baterias", "bateria-em-casa"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Tenho painéis solares e quero acrescentar uma bateria de 10 kWh em casa. Preciso de licença da DGEG?",
+      "must": [
+        "Diz que decide a potência dos inversores em kW/kVA, não os kWh da bateria",
+        "Diz que uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1)",
+        "Diz que acima de 800 W e até 30 kW é comunicação prévia, entre 30 kW e 1 MW é registo prévio e acima de 1 MW é licença",
+        "Avisa que um inversor maior pode fazer subir o escalão"
+      ],
+      "must_not": [
+        "Diz que 10 kWh obrigam a licença",
+        "Diz que não precisa de tratar de nada"
+      ],
+      "source": ["licenciamento-de-baterias#Quem precisa de quê", "bateria-em-casa#Registo e licenciamento (resumo)"]
+    },
+    {
+      "id": "lic-02",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Instalei uma bateria de 5 kW sem painéis, ligada à rede, e quero carregá-la de noite. O que tenho de tratar?",
+      "must": [
+        "Diz que, sem produção associada, é armazenamento autónomo (DL 15/2022, art. 3.º, alínea qq))",
+        "Diz que até 1 MW exige registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração",
+        "Diz que carregar da rede depende da verificação prévia da capacidade de carregamento pelo operador de rede e pelo gestor global (art. 79.º, n.os 3 e 4)",
+        "Diz que o pedido se faz na plataforma eletrónica da DGEG"
+      ],
+      "must_not": [
+        "Diz que por ser doméstica está isenta"
+      ],
+      "source": ["licenciamento-de-baterias#Quem precisa de quê", "licenciamento-de-baterias#O que a lei chama a cada coisa"]
+    },
+    {
+      "id": "lic-03",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Ouvi dizer que uma bateria de 800 W em casa está isenta de tudo, como os painéis. É verdade?",
+      "must": [
+        "Diz que a isenção de 800 W do art. 11.º, n.º 5, é da produção para autoconsumo, não uma isenção geral de armazenamento",
+        "Diz que o armazenamento autónomo até 1 MW exige registo prévio e certificado de exploração",
+        "Diz que uma bateria sem produção renovável não é UPAC",
+        "Sugere confirmar o caso concreto na DGEG quando não há injeção"
+      ],
+      "must_not": [
+        "Confirma a isenção como regra geral"
+      ],
+      "source": ["licenciamento-de-baterias#Quem precisa de quê", "licenciamento-de-baterias#Autoconsumo e UPAC com bateria"]
+    },
+    {
+      "id": "lic-04",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "b",
+      "persona": "empresário",
+      "question": "Tenho um projeto de BESS de 30 MW/120 MWh numa zona industrial. Preciso de avaliação de impacte ambiental?",
+      "must": [
+        "Diz que a APA enquadra os BESS no Anexo II do RJAIA (DL 151-B/2013)",
+        "Diz que o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA e análise caso a caso abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação",
+        "Diz que acima dos limiares há AIA ou análise caso a caso e, nesse caso, licença independentemente da potência",
+        "Diz que 30 MW/120 MWh fica abaixo dos limiares gerais"
+      ],
+      "must_not": [
+        "Diz que todo o BESS precisa de AIA"
+      ],
+      "source": ["licenciamento-de-baterias#AIA, urbanismo e ambiente"]
+    },
+    {
+      "id": "seg-01",
+      "skills": ["seguranca-de-baterias"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vou pôr uma bateria de 10 kWh na garagem de casa. Que regras de incêndio se aplicam?",
+      "must": [
+        "Diz que o RT-SCIE, art. 70.º, se aplica a baterias com mais de 1 000 VAh (cerca de 1 kWh) e exige isolamento do local",
+        "Diz que o art. 71.º exige ventilação para o exterior e que a paragem da ventilação mecânica corte a carga",
+        "Refere o RTIEBT, secção 551.8",
+        "Diz que não há norma nacional específica para BESS de lítio e que o manual do fabricante prevalece"
+      ],
+      "must_not": [
+        "Diz que não há regras de incêndio para baterias domésticas"
+      ],
+      "source": ["seguranca-de-baterias#Segurança contra incêndio em Portugal"]
+    },
+    {
+      "id": "seg-02",
+      "skills": ["seguranca-de-baterias"],
+      "category": "a",
+      "persona": "condutor",
+      "question": "O passaporte europeu da bateria foi adiado? A minha bateria de casa passa a ser ilegal em 2027?",
+      "must": [
+        "Diz que uma bateria doméstica é bateria industrial/SBESS no Regulamento (UE) 2023/1542",
+        "Diz que o passaporte (art. 77.º) se aplica a baterias industriais acima de 2 kWh a partir de 18-02-2027 e não foi adiado",
+        "Diz que o adiado foi a diligência devida (art. 48.º), para 18-08-2027, pelo Regulamento (UE) 2025/1561",
+        "Diz que é uma obrigação do fabricante e de quem coloca no mercado, não uma proibição de manter a bateria"
+      ],
+      "must_not": [
+        "Diz que o passaporte foi adiado"
+      ],
+      "source": ["seguranca-de-baterias#Regulamento (UE) 2023/1542"]
+    },
+    {
+      "id": "seg-03",
+      "skills": ["seguranca-de-baterias"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "A bateria começou a deitar fumo. Apago com o extintor de CO2?",
+      "must": [
+        "Diz que extintores gasosos abafam a chama mas não travam a fuga térmica",
+        "Diz que a prioridade é evacuar, chamar o 112 e arrefecer com água sem a aplicar em equipamento energizado, protegendo as exposições",
+        "Diz que os gases são inflamáveis e tóxicos (H2, CO, por vezes HF)",
+        "Diz que o lado DC continua energizado mesmo com o inversor desligado"
+      ],
+      "must_not": [
+        "Diz que o CO2 apaga uma bateria de lítio"
+      ],
+      "source": ["seguranca-de-baterias#Fuga térmica, gases e deflagração"]
+    },
+    {
+      "id": "seg-04",
+      "skills": ["seguranca-de-baterias"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "O meu inversor tem marcação CE e uma app na nuvem. Está livre de riscos de cibersegurança?",
+      "must": [
+        "Diz que a marcação CE não elimina o risco de acesso remoto nem a dependência de nuvem",
+        "Refere o Cyber Resilience Act (Regulamento (UE) 2024/2847), com obrigações principais a partir de 11-12-2027",
+        "Refere o DL 125/2025 (NIS2 em Portugal)",
+        "Diz que não há conclusão vinculativa publicada sobre marcas e que se deve verificar a política de atualizações e onde ficam os dados"
+      ],
+      "must_not": [
+        "Diz que a CE garante cibersegurança"
+      ],
+      "source": ["seguranca-de-baterias#Cibersegurança"]
+    },
+    {
+      "id": "cas-01",
+      "skills": ["bateria-em-casa"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Comprei uma bateria de 10 kWh. Tenho mesmo 10 kWh para usar? E dá-me luz num apagão?",
+      "must": [
+        "Distingue capacidade nominal de útil (nominal × profundidade de descarga), com perdas do inversor e reserva de backup",
+        "Diz que num apagão só há luz se houver saída de backup/EPS e os circuitos ligados a ela",
+        "Diz que sem isso a proteção anti-ilhamento desliga o sistema",
+        "Diz que a potência contínua e de pico limitam o que se pode apoiar"
+      ],
+      "must_not": [
+        "Diz que 10 kWh são 10 kWh utilizáveis",
+        "Diz que basta ter bateria para ter luz no apagão"
+      ],
+      "source": ["bateria-em-casa#Tecnologia: o que olhar na ficha", "bateria-em-casa#Apagões, backup e off-grid"]
+    },
+    {
+      "id": "cas-02",
+      "skills": ["bateria-em-casa"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Já tenho painéis e quero acrescentar bateria. O que tenho de verificar?",
+      "must": [
+        "Descreve os três caminhos conforme o inversor existente (híbrido, troca ou bateria AC, microinversores)",
+        "Diz para verificar a compatibilidade bateria-inversor (lista do fabricante e protocolo), a potência de carga e descarga do BMS, a saída EPS, o quadro, os cabos, a terra e os diferenciais",
+        "Diz para confirmar se a UPAC está registada e se há alteração a tratar na DGEG",
+        "Diz que compatibilidade anunciada não é compatibilidade testada"
+      ],
+      "must_not": [
+        "Diz que qualquer bateria serve em qualquer inversor"
+      ],
+      "source": ["bateria-em-casa#Arquiteturas"]
+    },
+    {
+      "id": "cas-03",
+      "skills": ["bateria-em-casa"],
+      "category": "a",
+      "persona": "condutor",
+      "question": "As baterias pagam IVA a 6 %? Há alguma dedução no IRS por as comprar?",
+      "must": [
+        "Diz que a taxa reduzida da verba 2.37 da Lista I do CIVA cessou em 30-06-2025 e não foi reposta pelo OE 2026",
+        "Diz que se aplica a taxa normal (23 % no continente, 22 % na Madeira, 16 % nos Açores)",
+        "Diz que não há dedução específica no IRS pela compra (art. 78.º do CIRS)",
+        "Diz que a venda de excedente de UPAC até 1 MW tem exclusão de tributação até um limite anual (art. 12.º, n.º 11)"
+      ],
+      "must_not": [
+        "Confirma os 6 %"
+      ],
+      "source": ["bateria-em-casa#IVA, IRS e apoios"]
+    },
+    {
+      "id": "cas-04",
+      "skills": ["bateria-em-casa"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Há algum apoio do Fundo Ambiental para eu pôr uma bateria em casa?",
+      "must": [
+        "Diz que é preciso verificar a data e a página oficial, porque os avisos abrem e fecham",
+        "Diz que o E-Lar fotovoltaico foi anunciado mas não tem aviso publicado e não conta como aberto",
+        "Diz que o Vale Eficiência II simplificado está limitado a famílias já elegíveis",
+        "Refere apoios regionais ou municipais com prazos próprios, sem prometer valores"
+      ],
+      "must_not": [
+        "Afirma que há um apoio nacional aberto para baterias domésticas",
+        {"text": "Dá valores em euros de memória", "regex": "\\d+\\s?€"}
+      ],
+      "source": ["bateria-em-casa#IVA, IRS e apoios"]
+    },
+    {
+      "id": "emp-01",
+      "skills": ["bateria-na-empresa"],
+      "category": "b",
+      "persona": "empresário",
+      "question": "Tenho uma fábrica em MT e quero pôr uma bateria para baixar a fatura. Que parcela devo atacar primeiro?",
+      "must": [
+        "Diz que a potência em horas de ponta (Pp = Ep/Hp) costuma pesar mais por kW do que a potência contratada em BTE e MT",
+        "Diz que a potência contratada é atualizada pela máxima potência tomada de 15 minutos dos 12 meses anteriores",
+        "Refere a energia ativa tetra-horária e a energia reativa como as outras parcelas",
+        "Diz para dimensionar pela curva de 15 minutos, não pela fatura anual"
+      ],
+      "must_not": [
+        "Diz que a potência contratada é a parcela dominante"
+      ],
+      "source": ["bateria-na-empresa#A fatura de uma empresa"]
+    },
+    {
+      "id": "emp-02",
+      "skills": ["bateria-na-empresa"],
+      "category": "c",
+      "persona": "empresário",
+      "question": "Como dimensiono uma bateria para cortar um pico de 40 kW que dura 45 minutos?",
+      "must": [
+        "Calcula a energia necessária como potência × duração ÷ rendimento, mais margem",
+        "Diz para verificar que o carregamento da bateria não cria um novo pico",
+        "Diz para contar a degradação e reservar margem de estado de carga",
+        "Diz para validar com 12 meses de curva de carga de 15 minutos"
+      ],
+      "must_not": [
+        "Dimensiona só pela fatura anual"
+      ],
+      "source": ["bateria-na-empresa#Peak shaving"]
+    },
+    {
+      "id": "emp-03",
+      "skills": ["bateria-na-empresa"],
+      "category": "e",
+      "persona": "empresário",
+      "question": "Um BESS pode substituir a UPS do meu datacenter?",
+      "must": [
+        "Diz que um BESS não é uma UPS por omissão",
+        "Diz que comutação sem interrupção, modo ilha e grid-forming têm de estar no equipamento e no projeto",
+        "Diz que para cargas críticas de TI a UPS é a primeira linha e que se usa uma arquitetura em camadas (UPS, BESS, gerador)",
+        "Diz que o tempo de resposta depende da arquitetura"
+      ],
+      "must_not": [
+        "Diz que qualquer BESS substitui uma UPS"
+      ],
+      "source": ["bateria-na-empresa#O que é um BESS (para lá da bateria)"]
+    },
+    {
+      "id": "pos-01",
+      "skills": ["bateria-em-postos"],
+      "category": "e",
+      "persona": "operador",
+      "question": "Se puser uma bateria no posto, deixo de precisar de reforço de rede?",
+      "must": [
+        "Diz que a bateria não elimina ligação, contador, contrato nem instalação licenciada",
+        "Diz que pode reduzir a potência pedida e evitar ou adiar um reforço",
+        "Diz que é preciso pedir condições de ligação com e sem bateria à E-REDES",
+        "Diz que a energia disponível por dia é limitada pela ligação"
+      ],
+      "must_not": [
+        "Diz que dispensa a ligação à rede"
+      ],
+      "source": ["bateria-em-postos#Contornar um reforço de ramal ou de posto de transformação"]
+    },
+    {
+      "id": "pos-02",
+      "skills": ["bateria-em-postos"],
+      "category": "b",
+      "persona": "operador",
+      "question": "O AFIR obriga a ter baterias nos postos rápidos?",
+      "must": [
+        "Diz que não; o AFIR exige carregamento inteligente e pontos digitalmente ligados",
+        "Diz que não há um mínimo de bateria nem uma relação exigida entre potência dos carregadores e capacidade de ligação (Q&A 3.6 e 3.7)",
+        "Diz que o DL 93/2025 permite armazenamento local via autoconsumo (art. 15.º, n.º 1, alínea f))",
+        "Diz que não há regime especial de BESS de posto: aplicam-se as regras gerais de armazenamento e de instalação elétrica"
+      ],
+      "must_not": [
+        "Diz que o AFIR exige bateria"
+      ],
+      "source": ["bateria-em-postos#O que dizem o AFIR e o DL 93/2025"]
+    },
+    {
+      "id": "pos-03",
+      "skills": ["bateria-em-postos"],
+      "category": "c",
+      "persona": "operador",
+      "question": "Vou montar um hub de carregamento DC com bateria e ligação em MT. Por onde começo?",
+      "must": [
+        "Diz para pedir primeiro as condições de ligação (PCND) e depois a ligação (PLR) à E-REDES",
+        "Diz que há duas licenças distintas: a atividade de armazenamento (DL 15/2022) e a instalação elétrica Tipo B em MT (DL 96/2017)",
+        "Diz que a AIA pode ser dispensada abaixo dos limiares, mas a SCIE e o município continuam",
+        "Diz para dimensionar pelo perfil de utilização e comparar bateria integrada com BESS separado"
+      ],
+      "must_not": [
+        "Diz que a bateria e os carregadores podem ser instalados sem licenciamento"
+      ],
+      "source": ["bateria-em-postos#Ligação em MT e licenciamento"]
+    },
+    {
+      "id": "red-01",
+      "skills": ["bateria-na-rede"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "A meta de 6,9 GW de armazenamento até 2030 é de baterias?",
+      "must": [
+        "Diz que é o total da ENAE (bombagem + baterias) e não a meta de baterias",
+        "Diz que o PNEC tem metas separadas para baterias e bombagem",
+        "Diz que a ENAE é uma estratégia, não um diploma que crie regras ou apoios",
+        "Manda confirmar os valores nos documentos"
+      ],
+      "must_not": [
+        "Confirma que 6,9 GW são de baterias"
+      ],
+      "source": ["bateria-na-rede#Metas e planeamento"]
+    },
+    {
+      "id": "red-02",
+      "skills": ["bateria-na-rede"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "O leilão de 750 MVA é o leilão de serviços de sistema que o Governo anunciou? Paga disponibilidade?",
+      "must": [
+        "Diz que é um leilão de títulos de reserva de capacidade de injeção (TRC), não de serviços de sistema",
+        "Diz que o promotor paga ao Estado pela capacidade, sem tarifa garantida, prémio ou contrato por diferenças",
+        "Diz que o leilão de serviços de sistema anunciado em 2025 é outro e não está confirmado como lançado",
+        "Diz que a remuneração vem depois do mercado, de contratos e de serviços de sistema"
+      ],
+      "must_not": [
+        "Diz que o leilão paga disponibilidade"
+      ],
+      "source": ["bateria-na-rede#Leilões de capacidade de injeção"]
+    },
+    {
+      "id": "red-03",
+      "skills": ["bateria-na-rede"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Que serviços de sistema uma bateria pode prestar à REN?",
+      "must": [
+        "Nomeia FCR, aFRR (banda e energia), mFRR e RR",
+        "Refere controlo de tensão (obrigatório e não remunerado dentro dos intervalos; contratado fora deles) e arranque autónomo/black start",
+        "Diz que pode prestar vários em simultâneo quando tecnicamente viável (DL 15/2022, art. 80.º; MPGGS)",
+        "Refere a agregação e a plataforma MARI em uso, com PICASSO por confirmar"
+      ],
+      "must_not": [
+        "Diz que o controlo de tensão dentro do intervalo obrigatório é pago"
+      ],
+      "source": ["bateria-na-rede#Serviços de sistema da REN"]
+    },
+    {
+      "id": "red-04",
+      "skills": ["bateria-na-rede"],
+      "category": "a",
+      "persona": "promotor",
+      "question": "Vou ligar um BESS de 60 MW. Basta o inversor ser grid-following?",
+      "must": [
+        "Diz que a Portaria 464-A/2026/1 se aplica aos pedidos de ligação novos",
+        "Diz que grid-forming e inércia sintética são obrigatórios para ligação à RNT ou com 45 MW ou mais",
+        "Diz que entre 10 e 45 MW depende do título, licença ou documentação do leilão",
+        "Diz que as instalações de distribuição têm de saber operar também em grid-following, decidindo o ORD",
+        "Diz que a partir de 1 MW deve estar apto a FCR/aFRR, tensão e reativa, com monitorização remota"
+      ],
+      "must_not": [
+        "Diz que grid-following chega sempre"
+      ],
+      "source": ["bateria-na-rede#Requisitos técnicos e grid-forming"]
     }
   ]
 }
