@@ -76,7 +76,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Como uma bateria utility-scale ganha dinheiro
 
 1. Arbitragem no mercado diário e intradiário (depende do spread, muito variável).
-2. Serviços de sistema (FCR, aFRR banda e energia, mFRR, RR, tensão contratada, black start).
+2. Serviços de sistema remunerados (aFRR banda e energia, mFRR, RR, tensão contratada, black start). A FCR é obrigatória e não remunerada nos termos do MPGGS, salvo disposição contratual em contrário.
 3. Mecanismos de capacidade (em Portugal, ainda em preparação).
 4. Contratos bilaterais ou PPA e otimização de um centro eletroprodutivo associado.
 5. Evitar curtailment, quando remunerado.
@@ -86,7 +86,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Requisitos técnicos e grid-forming
 
 - A **Portaria n.º 464-A/2026/1**, em vigor desde 23-10-2026, fixa as condições técnicas de ligação de armazenamento à RESP e exige capacidades de formação de rede.
-- Segundo a síntese publicada pela imprensa da especialidade (confirma no texto da portaria): grid-forming e inércia sintética obrigatórias para instalações ligadas à RNT ou com 45 MW ou mais; para instalações entre 10 e 45 MW, conforme o título, licença ou documentação do leilão; acima de 110 kV, os requisitos são definidos pelos operadores; as instalações de distribuição têm de saber operar também em grid-following, cabendo ao ORD decidir.
+- Segundo a síntese publicada pela imprensa da especialidade (confirma no texto da portaria): grid-forming e inércia sintética obrigatórias para instalações ligadas à RNT ou com 45 MW ou mais; para instalações entre 10 e 45 MW, conforme o título, licença ou documentação do leilão; a 110 kV ou mais (Tipo D do RfG), os requisitos são definidos pelos operadores; as instalações de distribuição têm de saber operar também em grid-following, cabendo ao ORD decidir.
 - A inércia sintética aplica-se numa faixa de frequência e com limites de taxa de variação (RoCoF), amortecimento para oscilações e comutação automática de carga em subfrequência. Instalações de 1 MW ou mais devem estar aptas a prestar FCR/aFRR, controlo de tensão e reativa, com monitorização remota.
 - A bombagem e o armazenamento que já dão inércia síncrona ficam excluídos desta obrigação.
 - A UE está a rever o RfG; Portugal decidiu não esperar [imprensa da especialidade].
@@ -104,7 +104,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - **TRC** prévio à licença (art. 18.º); acesso com restrições regulado pela ERSE (art. 52.º-A do DL 15/2022, aditado pelo DL 130/2026).
 - Acima de 50 MVA liga-se à RNT; entre 10 e 50 MVA à RND; abaixo de 10 MVA à RND (Regulamento de Relações Comerciais).
-- **AIA:** o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação. Acima disso, há AIA: um grande projeto de baterias no Carregado ficou sujeito por ultrapassar os limiares.
+- **AIA:** no armazenamento autónomo, o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação. No colocalizado dentro da área de um centro renovável já com decisão ambiental, a inclusão não exige nova AIA se cumprir a decisão e a área licenciada; os limiares acima são os do autónomo. Acima dos limiares, há AIA: um grande projeto de baterias no Carregado ficou sujeito por os ultrapassar.
 - O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede.
 
 ## Comparação com Espanha

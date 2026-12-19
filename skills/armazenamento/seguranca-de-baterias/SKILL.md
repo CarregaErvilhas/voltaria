@@ -54,7 +54,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 
 - Para o regulamento, uma bateria doméstica é uma **bateria industrial**: a categoria "sistema de bateria estacionário de armazenamento de energia" (SBESS) é uma bateria industrial, "independentemente do local onde é utilizada e de quem a utiliza" (art. 3.º, n.º 1, alínea 15)).
 - O art. 12.º e o Anexo V exigem que a documentação técnica demonstre segurança em operação normal, ensaiada para: ciclos térmicos, curto-circuito externo, sobrecarga, sobredescarga, sobretemperatura, propagação térmica, danos mecânicos, curto-circuito interno, abuso térmico, ensaio de fogo e emissão de gases. A obrigação é de resultado e de documentação, não de certificação por organismo notificado.
-- Datas principais (confirma na EUR-Lex): desempenho e durabilidade e estado de saúde desde 2024; rotulagem em 2026; código QR e passaporte da bateria em 18-02-2027; valores mínimos de desempenho e conteúdo reciclado mais tarde; diligência devida adiada para 18-08-2027 pelo Regulamento (UE) 2025/1561.
+- Datas principais (confirma na EUR-Lex): desempenho e durabilidade e estado de saúde desde 2024; rotulagem a partir de 18-08-2026 ou 18 meses após o ato de execução, se posterior; código QR e passaporte da bateria em 18-02-2027; valores mínimos de desempenho e conteúdo reciclado mais tarde; diligência devida adiada para 18-08-2027 pelo Regulamento (UE) 2025/1561.
 - O passaporte aplica-se a baterias industriais acima de 2 kWh (e às LMT e EV), com QR a partir da mesma data. O estado de saúde tem de estar acessível, por leitura, ao proprietário, a operadores independentes e a gestores de resíduos.
 - **Segunda vida:** quem prepara para reutilização, reorienta ou remanufatura e coloca no mercado é considerado fabricante (art. 38.º, n.º 11), refaz a avaliação de conformidade e assume o novo passaporte e a responsabilidade de produtor.
 - **Em Portugal** o produtor regista-se no SILIAMB, financia a gestão dos resíduos (sistema individual ou entidade gestora licenciada) e entrega declarações anuais até 31 de março. A APA tem as FAQ e a lista de entidades gestoras.
@@ -62,7 +62,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 ## Segurança contra incêndio em Portugal
 
 - **RJ-SCIE** (DL 220/2008, alterado) e **RT-SCIE** (Portaria 1532/2008, alterada pela Portaria 135/2020).
-- O **RT-SCIE, art. 70.º**, exige isolamento de locais afetos a serviços elétricos para baterias de acumuladores de capacidade superior a **1 000 VAh** (equivalente a cerca de 1 kWh: quase todas as baterias domésticas), e o art. 71.º exige ventilação direta para o exterior, com ventiladores apoiados por fonte de emergência cuja paragem corte a carga.
+- O **RT-SCIE, art. 70.º**, exige isolamento de locais afetos a serviços elétricos para baterias de acumuladores de capacidade superior a **1 000 VAh** (equivalente a cerca de 1 kWh: quase todas as baterias domésticas), e o art. 71.º exige ventilação direta para o exterior; se a ventilação for mecânica, os ventiladores têm de ser apoiados por fonte de emergência e a sua paragem tem de cortar a carga.
 - O **RTIEBT** (Portaria 949-A/2006), secção 551.8, tem regras de ventilação para baterias de acumuladores. A fórmula de caudal é a clássica de gases de carga de chumbo-ácido; para lítio, a fuga térmica exige análise própria (deteção de gás, ventilação de emergência, alívio de deflagração), segundo a IEC 62485-5 e a IEC 62933-5-2.
 - Não há orientação técnica nacional específica para BESS de lítio publicada que se possa citar como regra. A aplicação da SCIE a contentores ao ar livre é analisada caso a caso [consultora, análise].
 - O manual da ANEPC de emergências com matérias perigosas inclui o Guia 147 para baterias de ião de lítio: isolar, evacuar, usar proteção respiratória de pressão positiva, atenção ao fluoreto de hidrogénio e água pulverizada em incêndio grande.
@@ -73,13 +73,13 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 - O gás ventilado é uma mistura **inflamável e tóxica**: H₂, CO, CO₂, CH₄, hidrocarbonetos, solventes e, em certas condições, HF. Não digas que é "só hidrogénio".
 - Num compartimento fechado (garagem, cave, contentor) pode acumular-se e deflagrar com uma fonte de ignição. A ventilação de emergência e os painéis de alívio de pressão são medidas de projeto.
 - **Extinção:** a prioridade é arrefecer com água (sem a lançar sobre equipamento energizado), proteger as exposições e deixar consumir, monitorizando temperatura e gases. Extintores gasosos ou de pó abafam a chama, não travam a fuga térmica, e podem esgotar-se numa única descarga.
-- O lado DC da bateria continua energizado mesmo com o inversor desligado: a tensão só desaparece quando a bateria é isolada.
+- O lado DC da bateria continua energizado mesmo com o inversor desligado: o seccionamento separa os circuitos, mas não descarrega a bateria, e os terminais podem manter tensão perigosa.
 
 ## Ligação à rede
 
 - O **Regulamento (UE) 2016/631** (RfG) categoriza os módulos geradores em Tipos A a D. Em Portugal continental, o Manual de Ligações da E-REDES fixa os limiares (Tipo A desde 0,8 kW, B a partir de 1 MW, C a partir de 10 MW, D a partir de 45 MW ou ligação a 110 kV ou mais). Os requisitos são cumulativos.
 - A **Portaria n.º 73/2020** define requisitos de ligação à RESP; a **Portaria n.º 464-A/2026/1** fixa as condições técnicas de ligação de armazenamento, e a E-REDES publicou em novembro de 2026 o Anexo II com condições técnicas de proteções e osciloperturbografia para BESS.
-- As instalações de armazenamento seguem, segundo a E-REDES, o mesmo procedimento de ligação das instalações de produção: TRC, título de controlo prévio e pedido de ligação.
+- Para o armazenamento autónomo, a E-REDES segue o mesmo procedimento de ligação das instalações de produção: TRC, título de controlo prévio e pedido de ligação. Na hibridização sem aumento da capacidade de injeção, o caminho é a autorização ou o averbamento do título existente, não um TRC novo [E-REDES, análise]: confirma no procedimento.
 - A normativa de rede europeia está a ser revista (RfG 2.0, com regras para módulos de armazenamento): até estar adotada, vale o Regulamento de 2016.
 
 ## Cibersegurança

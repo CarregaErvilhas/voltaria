@@ -50,7 +50,7 @@ DL 15/2022, art. 11.º, na redação em vigor. A potência que a lei conta é a 
 
 - O limiar de isenção das UPAC passou de 700 W para **800 W** com o DL 130/2026 (em vigor desde 28-08-2026).
 - O art. 11.º, n.º 7, manda aplicar **o procedimento mais exigente** quando se quer exercer mais de uma atividade (produção e armazenamento, por exemplo). O n.º 8 admite averbar armazenamento a um título existente; o n.º 9 exige novo procedimento para alteração substancial.
-- A isenção de 800 W é a da produção para autoconsumo. **Não é uma isenção geral para armazenamento autónomo** de 800 W (leitura literal do art. 11.º, n.º 5).
+- A isenção de 800 W é a da produção para autoconsumo e **só vale sem injeção de excedente**: com injeção, mesmo abaixo de 800 W, aplica-se comunicação prévia (confirma o caso na DGEG). **Não é uma isenção geral para armazenamento autónomo** de 800 W (leitura literal do art. 11.º, n.º 5).
 
 ## O processo do armazenamento autónomo acima de 1 MW
 
@@ -60,7 +60,7 @@ DL 15/2022, art. 11.º, na redação em vigor. A potência que a lei conta é a 
 4. **Licença de produção**, construção, inspeção e **licença de exploração**.
 5. Registo como agente de mercado ou representação por agregador, contrato de uso da rede e participação em mercados e serviços de sistema.
 
-Prazos que a lei fixa:
+Prazos que a lei fixa (estão redigidos para os procedimentos de produção renovável; para armazenamento autónomo confirma a aplicação dos arts. 14.º-A e 14.º-B antes de contar com o deferimento tácito):
 
 - Registo prévio de armazenamento: procedimento não superior a **3 meses**.
 - Reconhecimento da completude do pedido pela DGEG: **45 dias** (30 em ZAER).
@@ -86,15 +86,15 @@ Prazos que a lei fixa:
 
 - A APA entende (nota de 28-05-2025) que os projetos BESS se enquadram sobretudo no Anexo II do RJAIA (DL 151-B/2013), com análise caso a caso quando não atingem limiares.
 - O **Despacho Conjunto n.º 2/APA/DGEG** (jul. 2025) dispensou de AIA e de análise caso a caso o armazenamento autónomo que não ultrapasse os limiares do Anexo II: **50 MW/200 MWh** no caso geral, **20 MW/80 MWh** em áreas sensíveis, com afastamento de 5 m da vedação. Para o colocalizado, a inclusão em centro já com decisão ambiental favorável não é sujeita a AIA se ficar na área licenciada e cumprir a decisão e o afastamento.
-- O **DL 130/2026** isentou de AIA o armazenamento instalado em edifícios ou estruturas artificiais e os projetos em ZAER que cumpram a avaliação ambiental do programa setorial (art. 42.º).
-- Acima dos limiares, ou fora das isenções, há AIA ou análise caso a caso e, por isso, licença, qualquer que seja a potência.
-- **Urbanismo:** o art. 48.º do DL 15/2022 sujeita a comunicação prévia no RJUE, com exceção de projetos até 1 MW e em ZAER. O art. 4.º, n.º 4, presume superior interesse público do armazenamento e da ligação à rede; o art. 20.º, n.º 13, dá utilidade pública para servidões e expropriações. Em reserva agrícola nacional há regras próprias (art. 50.º).
+- O **DL 130/2026** isentou de AIA o armazenamento instalado em edifícios ou estruturas artificiais e os projetos em ZAER que cumpram a avaliação ambiental do programa setorial (art. 42.º), sem prejuízo das exceções do n.º 3 (por exemplo imóveis protegidos e projetos com impactos transfronteiriços significativos).
+- Acima dos limiares, ou fora das isenções, o projeto é sujeito a AIA ou a análise caso a caso. Só se a decisão da análise o sujeitar a AIA (ou a avaliação de incidências) é que a alínea d) do art. 11.º exige licença, qualquer que seja a potência.
+- **Urbanismo:** o art. 48.º do DL 15/2022 sujeita a comunicação prévia no RJUE, com exceção de projetos até 1 MW e em ZAER. O art. 4.º, n.º 4, presume superior interesse público do armazenamento e da ligação à rede; o art. 20.º, n.º 13, dá utilidade pública para servidões e expropriações. Mesmo quando há isenção de controlo prévio urbanístico, o art. 48.º prevê deveres de notificação ao município, com prova na plataforma da DGEG: confirma antes de iniciar. Em reserva agrícola nacional há regras próprias (art. 50.º).
 
 ## Autoconsumo e UPAC com bateria
 
 - A UPAC pode incluir armazenamento e segue o regime de controlo prévio normal. O Regulamento do Autoconsumo (Regulamento n.º 815/2023) cria a **IA** (instalação de armazenamento autónomo participante em autoconsumo): licenciada nos termos do DL 15/2022, ligada à RESP diretamente ou por rede interna.
 - A DGEG trata o registo no portal com «Nova MCP» (comunicação prévia até 30 kW) ou «Nova UPAC» (registo acima de 30 kW); há uma opção de armazenamento nos procedimentos.
-- A potência dos inversores da bateria conta para a potência da UPAC e pode fazer subir o escalão (por exemplo, de comunicação prévia para registo prévio). O instalador e o técnico responsável declaram a UPAC e a conformidade.
+- A potência dos inversores da bateria conta para a potência da UPAC e pode fazer subir o escalão (por exemplo, de comunicação prévia para registo prévio). Num inversor híbrido conta uma vez; numa bateria AC com inversor próprio soma-se [leitura do art. 3.º, alínea fff)]. Como se soma no retrofit com inversores separados não está confirmado: confirma na DGEG. O instalador e o técnico responsável declaram a UPAC e a conformidade.
 - **Bateria sem renovável e sem injeção:** não há norma que diga expressamente que está isenta de controlo prévio. A leitura defensável é que é parte da instalação elétrica de utilização, mas não está confirmada: di-lo e sugere confirmar na DGEG.
 - **Condomínio:** a Lei n.º 29/2026 alterou o Código Civil (art. 1425.º) e sujeita a UPAC renovável a maioria simples dos condóminos. A mesma lei criou o contrato de aproveitamento energético renovável (CAER), até 15 anos, para ceder telhados ou solos com partilha de receitas.
 

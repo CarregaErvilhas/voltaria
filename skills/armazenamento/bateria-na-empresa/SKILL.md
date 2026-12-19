@@ -70,7 +70,7 @@ Como dimensionar:
 1. Obtém a curva de 15 minutos de 12 meses e a energia por período.
 2. Identifica o pico recorrente (kW e duração) e a energia em ponta.
 3. Fixa o objetivo: cortar X kW médios em ponta e/ou limitar o máximo a Y kW.
-4. Calcula a energia necessária: `X kW × horas de ponta` (para Pp) ou `X kW × duração do pico` (para a potência tomada), mais margem de estado de carga e reserva de backup, a dividir pelo rendimento.
+4. Calcula a energia necessária: `X kW × horas de ponta` (para Pp) ou `X kW × duração do pico` (para a potência tomada), mais margem de estado de carga e reserva de backup, a dividir pelo rendimento. Dimensiona pela descarga diária (ou pelo intervalo entre carregamentos), não pela energia de todos os dias de ponta do período de faturação: se a bateria recarrega entre dias, a energia de um dia não se soma.
 5. Verifica a potência de carregamento: a bateria também carrega e não pode criar um novo pico.
 6. Conta a degradação: no fim da vida útil há menos capacidade; pode ser preciso sobredimensionar ou aumentar módulos depois.
 7. Valida com 12 meses de dados.
@@ -109,7 +109,7 @@ Receita aproximada por ciclo:
 
 ## Autoconsumo industrial e comunidades
 
-- Uma UPAC acima de 1 MW exige licença de produção e de exploração; até 1 MW, registo prévio e certificado de exploração (ver `licenciamento-de-baterias`).
+- Uma UPAC acima de 800 W e até 30 kW exige comunicação prévia; acima de 30 kW e até 1 MW, registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração (ver `licenciamento-de-baterias`).
 - O armazenamento numa UPAC segue o procedimento da produção, que o incorpora (DL 15/2022, art. 79.º, n.º 1). O carregamento da rede depende da capacidade fixada pelo operador de rede e pelo gestor global do SEN (art. 79.º, n.os 3 e 4).
 - **Autoconsumo coletivo (ACC):** tem regulamento interno, entidade gestora e regras de partilha; a partilha incide sobre a energia injetada por produção, armazenamento ou consumo com UPAC, apurada em períodos de 15 minutos. O armazenamento segue as regras da UPAC ou da instalação de consumo, conforme carrega ou descarrega (Regulamento do Autoconsumo, Regulamento n.º 815/2023).
 - **CER:** pode produzir, consumir, armazenar, comprar e vender energia renovável e aceder aos mercados, incluindo serviços de sistema, diretamente ou por agregação (DL 15/2022, art. 189.º, n.º 2).
@@ -117,11 +117,11 @@ Receita aproximada por ciclo:
 
 ## Licenciamento (resumo)
 
-- **Atividade de armazenamento** (DGEG, DL 15/2022): até 1 MW, registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração; se sujeito a AIA, licença qualquer que seja a potência. Prazos e títulos estão em `licenciamento-de-baterias`.
+- **Atividade de armazenamento autónomo** (DGEG, DL 15/2022): até 1 MW, registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração; se sujeito a AIA, licença qualquer que seja a potência. Se a bateria estiver integrada numa UPAC, segue o procedimento da produção, que incorpora o armazenamento (art. 79.º, n.º 1). Prazos e títulos estão em `licenciamento-de-baterias`.
 - **Instalação elétrica** (DL 96/2017): em MT é instalação de serviço particular do Tipo B, com projeto obrigatório e vistoria da DGEG para a licença de exploração; em BT é Tipo C. As duas licenças são processos diferentes: um projeto pode ter uma e falhar a outra.
 - **Ligação à rede:** pedido de condições (PCND) e pedido de ligação (PLR) à E-REDES. A potência requisitada não pode ser inferior a 75 % da potência dos transformadores (excluindo reserva), e a contratada não pode exceder a requisitada (Manual de Ligações da E-REDES). Ter título de injeção não dá direito a carregar da rede.
 - **AIA:** a APA enquadra os BESS no Anexo II do RJAIA; o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação [terceiros]: confirma no texto. O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede.
-- **Municipal:** o RJUE aplica-se conforme a potência e o PDM; há isenção de controlo prévio urbanístico até 1 MW e comunicação prévia acima (DL 30-A/2022, art. 4.º-A, segundo o guia municipal EMER 2030).
+- **Municipal:** o RJUE aplica-se conforme a potência e o PDM; há isenção de controlo prévio urbanístico até 1 MW e comunicação prévia acima (DL 30-A/2022, art. 4.º-A, segundo o guia municipal EMER 2030). Mesmo com isenção, confirma os deveres de notificação ao município (DL 15/2022, art. 48.º).
 
 ## Modelos de negócio e apoios
 
