@@ -72,7 +72,7 @@ Contas úteis:
 ```
 energia AC noite = capacidade nominal × DoD × eficiência de descarga × (1 − reserva de backup)
 potência contínua ≥ soma das cargas simultâneas do backup
-potência de pico ≥ potência contínua + maior arranque
+potência de pico ≥ outras cargas em funcionamento + maior arranque
 ciclos/ano = energia descarregada por dia / (nominal × DoD) × 365
 ```
 
@@ -89,7 +89,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - Uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1). Uma bateria sem produção ligada diretamente à rede é armazenamento autónomo, com registo prévio e certificado de exploração até 1 MW e licença acima disso (art. 11.º). Atrás do contador de uma casa, integrada na instalação de utilização, o enquadramento não está expressamente resolvido: confirma o caso concreto na DGEG antes de indicar um procedimento.
 - Os escalões de UPAC (isenção até 800 W sem injeção, comunicação prévia até 30 kW, registo prévio até 1 MW, licença acima) estão em `licenciamento-de-baterias`.
 - A potência dos inversores pode fazer subir o escalão. Uma alteração de bateria na UPAC trata-se pelos mecanismos de alteração do título (art. 82.º).
-- O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração.
+- O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração. Com armazenamento colocalizado há também o registo prévio da instalação de armazenamento (Despacho n.º 12991-A/2026): a comunicação prévia da produção não é o procedimento completo.
 - Acima de 800 W, a instalação tem de ser feita por entidade instaladora de instalações elétricas de serviço particular ou por técnico responsável, nos termos da Lei n.º 14/2015 e do DL n.º 96/2017. Em baixa tensão até 41,4 kVA, um técnico responsável pode executar a título individual, com seguro de responsabilidade civil.
 
 ## Instalação e segurança (resumo)
@@ -115,7 +115,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - **«As baterias pagam IVA a 6 %.»** A taxa reduzida terminou em 30-06-2025, salvo reposição.
 - **«Há um apoio do Fundo Ambiental para baterias.»** Verifica a data: os avisos mudam e muitos estão encerrados.
 - **«A bateria muda o regime da UPAC.»** Segue o procedimento da produção; pode mudar o escalão e o carregamento da rede.
-- **«Até 30 kW não preciso de tratar de nada.»** Até 800 W sem injeção há isenção; acima disso e até 30 kW há comunicação prévia, exceto se a isenção se aplicar; mesmo uma UPAC isenta é inscrita no portal da DGEG.
+- **«Até 30 kW não preciso de tratar de nada.»** Até 800 W sem injeção há isenção; acima disso e até 30 kW há comunicação prévia, exceto se a isenção se aplicar; mesmo uma UPAC isenta é inscrita no portal da DGEG. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
 - **«O inversor híbrido é sempre a melhor escolha.»** Num retrofit, uma bateria AC pode ser mais simples e barata.
 - **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
 - **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.

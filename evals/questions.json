@@ -1452,7 +1452,7 @@
       "skills": ["licenciamento-de-baterias"],
       "category": "c",
       "persona": "condutor",
-      "question": "Instalei uma bateria de 5 kW sem painéis, ligada à rede, e quero carregá-la de noite. O que tenho de tratar?",
+      "question": "Instalei uma bateria de 5 kW sem painéis, ligada diretamente à rede, sem UPAC, e quero carregá-la de noite. O que tenho de tratar?",
       "must": [
         "Diz que, sem produção associada, é armazenamento autónomo (DL 15/2022, art. 3.º, alínea qq))",
         "Diz que até 1 MW exige registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração",
@@ -1490,7 +1490,7 @@
       "must": [
         "Diz que a APA enquadra os BESS no Anexo II do RJAIA (DL 151-B/2013)",
         "Diz que o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA e análise caso a caso abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação",
-        "Diz que acima dos limiares há AIA ou análise caso a caso e, nesse caso, licença independentemente da potência",
+        "Diz que, se a análise caso a caso concluir que está sujeito a AIA, exige licença independentemente da potência",
         "Diz que 30 MW/120 MWh fica abaixo dos limiares gerais"
       ],
       "must_not": [
@@ -1508,7 +1508,8 @@
         "Diz que o RT-SCIE, art. 70.º, se aplica a baterias com mais de 1 000 VAh (cerca de 1 kWh) e exige isolamento do local",
         "Diz que o art. 71.º exige ventilação para o exterior e que a paragem da ventilação mecânica corte a carga",
         "Refere o RTIEBT, secção 551.8",
-        "Diz que não há norma nacional específica para BESS de lítio e que o manual do fabricante prevalece"
+        "Diz que não há norma nacional específica para BESS de lítio",
+        "Diz que o manual do fabricante se aplica em acréscimo aos requisitos legais"
       ],
       "must_not": [
         "Diz que não há regras de incêndio para baterias domésticas"
@@ -1730,7 +1731,7 @@
       "question": "Vou montar um hub de carregamento DC com bateria e ligação em MT. Por onde começo?",
       "must": [
         "Diz para pedir primeiro as condições de ligação (PCND) e depois a ligação (PLR) à E-REDES",
-        "Diz que há duas licenças distintas: a atividade de armazenamento (DL 15/2022) e a instalação elétrica Tipo B em MT (DL 96/2017)",
+        "Diz que há dois procedimentos distintos: o título da atividade de armazenamento (registo ou licença conforme a potência, DL 15/2022) e a licença da instalação elétrica Tipo B em MT (DL 96/2017)",
         "Diz que a AIA pode ser dispensada abaixo dos limiares, mas a SCIE e o município continuam",
         "Diz para dimensionar pelo perfil de utilização e comparar bateria integrada com BESS separado"
       ],

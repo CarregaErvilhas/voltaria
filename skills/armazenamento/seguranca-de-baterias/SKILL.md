@@ -53,16 +53,16 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 ## Regulamento (UE) 2023/1542
 
 - Para o regulamento, uma bateria doméstica é uma **bateria industrial**: a categoria "sistema de bateria estacionário de armazenamento de energia" (SBESS) é uma bateria industrial, "independentemente do local onde é utilizada e de quem a utiliza" (art. 3.º, n.º 1, alínea 15)).
-- O art. 12.º e o Anexo V exigem que a documentação técnica demonstre segurança em operação normal, ensaiada para: ciclos térmicos, curto-circuito externo, sobrecarga, sobredescarga, sobretemperatura, propagação térmica, danos mecânicos, curto-circuito interno, abuso térmico, ensaio de fogo e emissão de gases. A obrigação é de resultado e de documentação, não de certificação por organismo notificado.
+- O art. 12.º e o Anexo V exigem que a documentação técnica demonstre segurança em operação normal, ensaiada para: ciclos térmicos, curto-circuito externo, sobrecarga, sobredescarga, sobretemperatura, propagação térmica, danos mecânicos, curto-circuito interno, abuso térmico, ensaio de fogo e emissão de gases. Cada parâmetro aplica-se onde o perigo correspondente existe nas condições de uso previstas pelo fabricante. A obrigação é de resultado e de documentação, não de certificação por organismo notificado.
 - Datas principais (confirma na EUR-Lex): desempenho e durabilidade e estado de saúde desde 2024; rotulagem a partir de 18-08-2026 ou 18 meses após o ato de execução, se posterior; código QR e passaporte da bateria em 18-02-2027; valores mínimos de desempenho e conteúdo reciclado mais tarde; diligência devida adiada para 18-08-2027 pelo Regulamento (UE) 2025/1561.
-- O passaporte aplica-se a baterias industriais acima de 2 kWh (e às LMT e EV), com QR a partir da mesma data. O estado de saúde tem de estar acessível, por leitura, ao proprietário, a operadores independentes e a gestores de resíduos.
+- O passaporte aplica-se a baterias industriais acima de 2 kWh (e às LMT e EV), com QR a partir da mesma data. O estado de saúde tem de estar acessível, por leitura, ao comprador legítimo ou a terceiros que atuem em seu nome, como operadores independentes e gestores de resíduos.
 - **Segunda vida:** quem prepara para reutilização, reorienta ou remanufatura e coloca no mercado é considerado fabricante (art. 38.º, n.º 11), refaz a avaliação de conformidade e assume o novo passaporte e a responsabilidade de produtor.
 - **Em Portugal** o produtor regista-se no SILIAMB, financia a gestão dos resíduos (sistema individual ou entidade gestora licenciada) e entrega declarações anuais até 31 de março. A APA tem as FAQ e a lista de entidades gestoras.
 
 ## Segurança contra incêndio em Portugal
 
 - **RJ-SCIE** (DL 220/2008, alterado) e **RT-SCIE** (Portaria 1532/2008, alterada pela Portaria 135/2020).
-- O **RT-SCIE, art. 70.º**, exige isolamento de locais afetos a serviços elétricos para baterias de acumuladores de capacidade superior a **1 000 VAh** (equivalente a cerca de 1 kWh: quase todas as baterias domésticas), e o art. 71.º exige ventilação direta para o exterior; se a ventilação for mecânica, os ventiladores têm de ser apoiados por fonte de emergência e a sua paragem tem de cortar a carga.
+- O **RT-SCIE, art. 70.º**, exige isolamento de locais afetos a serviços elétricos para baterias de acumuladores de capacidade superior a **1 000 VAh** (equivalente a cerca de 1 kWh: quase todas as baterias domésticas), com acesso reservado a pessoal de exploração ou manutenção e sinalização do local, e o art. 71.º exige ventilação direta para o exterior; se a ventilação for mecânica, os ventiladores têm de ser apoiados por fonte de emergência e a sua paragem tem de cortar a carga.
 - O **RTIEBT** (Portaria 949-A/2006), secção 551.8, tem regras de ventilação para baterias de acumuladores. A fórmula de caudal é a clássica de gases de carga de chumbo-ácido; para lítio, a fuga térmica exige análise própria (deteção de gás, ventilação de emergência, alívio de deflagração), segundo a IEC 62485-5 e a IEC 62933-5-2.
 - Não há orientação técnica nacional específica para BESS de lítio publicada que se possa citar como regra. A aplicação da SCIE a contentores ao ar livre é analisada caso a caso [consultora, análise].
 - O manual da ANEPC de emergências com matérias perigosas inclui o Guia 147 para baterias de ião de lítio: isolar, evacuar, usar proteção respiratória de pressão positiva, atenção ao fluoreto de hidrogénio e água pulverizada em incêndio grande.
@@ -100,7 +100,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 - **«Todas as baterias têm passaporte em 2027.»** Só LMT, industrial acima de 2 kWh e EV; as outras têm QR com outra informação.
 - **«A UL 9540A certifica a BESS.»** É um método de ensaio, sem critério de aprovação; a certificação do sistema é a UL 9540.
 - **«A NFPA 855 é lei em Portugal.»** Não. Em Portugal aplica-se a SCIE.
-- **«A EN 50549 certifica o inversor.»** É uma norma de ligação à rede, não de segurança de produto; o conversor também precisa da IEC 62477-1 e da IEC 62109.
+- **«A EN 50549 certifica o inversor.»** É uma norma de ligação à rede, não de segurança de produto; o conversor também precisa da IEC 62477-1 e, quando se aplica a conversores fotovoltaicos, da IEC 62109.
 - **«A IEC 62619 certifica o sistema completo.»** É de célula/bateria industrial; o sistema está na IEC 62933-5-2.
 - **«Basta a ventilação do RTIEBT para uma bateria de lítio.»** A fórmula é de chumbo-ácido; a fuga térmica exige análise própria.
 - **«1 000 VAh é um limiar alto.»** 1 000 VAh = 1 kWh; uma bateria de 10 kWh tem 10 000 VAh.

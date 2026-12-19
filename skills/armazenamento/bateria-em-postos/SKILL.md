@@ -85,10 +85,10 @@ Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armaze
 ## Confusões a corrigir
 
 - **«O AFIR obriga a bateria no posto.»** Não; exige carregamento inteligente e digitalmente ligado.
-- **«Com bateria, já não preciso de ligação.»** Precisa de ligação, contador e contrato, só pode ser menor.
+- **«Com bateria, já não preciso de ligação.»** Num sistema ligado à rede, precisa de ligação, contador e contrato, que pode ser menor; um sistema isolado com geração local e inversor adequado pode carregar sem ligação, mas uma bateria sozinha não é fonte de energia.
 - **«A bateria dá carregamentos rápidos iguais à potência da rede.»** Durante algum tempo, dentro da energia e da potência disponíveis; depois carrega à velocidade da ligação.
 - **«O BESS do posto é uma UPS.»** Só se a arquitetura o prever.
-- **«A bateria pode sempre vender à rede.»** Para injetar para lá do autoconsumo é preciso título de capacidade.
+- **«A bateria pode sempre vender à rede.»** Para injetar para lá do autoconsumo é preciso título de capacidade, salvo as exceções do art. 18.º, n.º 3 (por exemplo uma UPAC com excedentes até 1 MVA).
 - **«A licença da atividade cobre a instalação elétrica.»** São processos distintos.
 - **«Qualquer pico se resolve com bateria.»** É preciso potência e energia suficientes, e reserva para o pico seguinte.
 
