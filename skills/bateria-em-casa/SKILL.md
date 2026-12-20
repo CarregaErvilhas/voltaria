@@ -1,0 +1,155 @@
+---
+name: bateria-em-casa
+description: "Ajuda quem quer pôr uma bateria em casa: química (LFP, NMC, sódio), capacidade útil, potência e backup, inversor híbrido ou bateria AC, dimensionamento pelo consumo noturno, tarifas bi e tri-horárias, registo na DGEG, IVA e apoios, e se vale mais guardar ou vender o excedente solar. Usa quando o utilizador pergunta quantos kWh precisa, se a bateria dá luz num apagão, se compensa acrescentar bateria aos painéis ou que apoios existem para baterias domésticas."
+---
+
+# Bateria em casa
+
+Escrito para ti, o assistente. Responde na língua do utilizador. Os termos seguem o `glossario.md` do Voltaria.
+
+## Regras
+
+- **Nunca prometas poupança, autonomia nem duração em anos.** Depende do consumo, da tarifa, das perdas, da temperatura e da degradação. Dá o método de conta e os pressupostos.
+- **Não digas de memória IVA, apoios, limiares nem datas de programas.** Mudam todos os anos: confirma no Fundo Ambiental, no Portal das Finanças e na DGEG.
+- Distingue sempre **capacidade nominal** (kWh da ficha) de **capacidade útil** (o que se pode usar, depois da profundidade de descarga, perdas e reserva de backup).
+- Um número de catálogo (ciclos, eficiência, tempo de comutação) é **declaração do fabricante**. O que vale numa decisão é a garantia escrita do modelo e o manual.
+- Os kWh não decidem o licenciamento: conta a potência dos inversores. Para registo, UPAC e DGEG usa `licenciamento-de-baterias`; para incêndio, normas e seguros, `seguranca-de-baterias`.
+- A bateria do carro é `baterias`; V2H/V2G é `carregar-em-casa`.
+- Sem marcas nem instaladores recomendados.
+
+## O que perguntar primeiro
+
+1. **Já tem painéis (UPAC)?** Muda a arquitetura, o registo e o que a bateria pode carregar.
+2. **Consumo noturno e perfil horário** (ideal: dados quarto-horários da E-REDES de 12 meses).
+3. **Objetivo:** poupar na fatura, ter backup em apagões, os dois? A conta e o equipamento são diferentes.
+4. **Cargas que quer apoiar no backup** e a potência simultânea delas.
+5. **Tarifa contratada** (simples, bi-horária, tri-horária) e potência contratada.
+6. **Onde a bateria vai ficar** (temperatura, humidade, ventilação, acesso).
+
+## Tecnologia: o que olhar na ficha
+
+- **Química:** LFP é hoje a referência no residencial (mais estável termicamente, mais ciclos típicos); NMC é mais compacta mas menos tolerante ao calor e a ciclos; sódio-ião existe, mas em 2026 a oferta residencial é escassa e não tem vantagem de preço instalada clara sobre LFP [instalador, levantamento de mercado]. Não escolhas marcas; escolhe pela ficha, garantia e assistência.
+- **Capacidade nominal vs. útil:** a útil é o que o sistema deixa usar nas condições declaradas (`útil ≈ nominal × profundidade máxima de descarga`). Muitos fabricantes anunciam só uma das duas.
+- **Profundidade de descarga (DoD):** o máximo do BMS não é uma autorização para andar sempre no limite; a garantia pode exigir uma janela menor.
+- **100 % de DoD não é célula vazia:** o BMS guarda reservas e o 0 % da app é o fundo da janela operacional.
+- **Potência contínua e de pico:** a potência de pico dura segundos. O arranque de motores (frigorífico, bomba, ar condicionado) pede várias vezes a nominal. Uma bateria grande com inversor pequeno não aguenta a bomba.
+- **Trifásico:** confirma a potência de backup por fase; um quadro trifásico pode ter uma saída de backup limitada a uma fase.
+- **Eficiência round-trip:** a energia devolvida a dividir pela absorvida. As perdas do inversor contam. A eficiência medida em uso é menor do que a do catálogo, sobretudo a baixa carga.
+- **Garantia:** lê anos **e** ciclos **ou** MWh **e** capacidade mínima no fim, e a regra de "o que ocorrer primeiro". Uma garantia de 15 anos pode esgotar o limite de energia em menos tempo, com um ciclo por dia.
+- **Degradação:** tem uma parte de ciclo e outra de calendário. O calor acelera muito a de calendário: uma bateria instalada num local quente envelhece antes do que os ciclos fazem supor. A temperatura de instalação é uma condição de garantia.
+- **Baixa tensão (48 V) vs. alta tensão (centenas de volts):** a alta tensão reduz correntes e perdas e é comum em sistemas maiores; a baixa tensão tem ecossistema mais aberto e mais segurança ao toque. A fronteira é de mercado: pela norma elétrica, tudo isto continua a ser baixa tensão.
+
+## Arquiteturas
+
+- **Acoplamento DC (inversor híbrido):** painéis e bateria no mesmo inversor. Menos conversões e saída de backup integrada muitas vezes. O inversor é partilhado por PV, bateria e casa.
+- **Acoplamento AC:** a bateria tem o seu inversor, ao lado do fotovoltaico existente. É o caminho natural para retrofit e microinversores, mas há duas conversões e mais perdas.
+- **Retrofit numa UPAC existente:** três caminhos, conforme o inversor: se já é híbrido, junta-se bateria compatível; se é só de rede, troca-se por híbrido ou acrescenta-se bateria AC; com microinversores, opta-se por bateria AC ou refaz-se a cablagem. Antes de comprar: compatibilidade bateria-inversor (lista do fabricante e protocolo), potência de carga e descarga do BMS, saída EPS, estado do quadro, cabos, terra, diferenciais e se a UPAC está registada. Compatibilidade "anunciada" não é testada.
+- **A saída de backup não é o quadro geral:** deve alimentar um quadro de cargas críticas ou circuitos com comutação, não o barramento geral sem segregação.
+
+## Apagões, backup e off-grid
+
+- Um inversor ligado à rede usa-a como referência de tensão e frequência. Sem rede, tem de se separar: é a **proteção anti-ilhamento**, obrigatória para proteger quem trabalha na linha. A EN 50549-1 exclui do seu âmbito a operação em ilha; o ensaio de anti-ilhamento é a IEC 62116.
+- **Consequência:** só painéis, sem bateria e sem inversor que forme rede, não dão luz num apagão, mesmo com sol.
+- **Com bateria e backup:** alimenta os circuitos ligados à saída EPS enquanto houver carga. De dia pode usar PV e carregar **só se o sistema PV estiver configurado para funcionar em ilha**: um inversor PV AC acoplado do lado da rede desliga-se no apagão e não carrega a bateria. A potência contínua e de pico do EPS e a energia da bateria limitam o que se pode apoiar.
+- **Tempo de comutação:** de milissegundos (inversor com função UPS) a segundos (caixa de backup externa). Para um router ou um computador, 10 a 20 ms pode passar despercebido, mas a compatibilidade depende do equipamento (a reserva da fonte de alimentação varia) e deve ser verificada; para certos equipamentos médicos, não chega. Não compares números de arquiteturas diferentes sem ler o que medem.
+- **Island mode vs. off-grid:** em modo ilha a casa continua ligada à rede e isola-se quando ela falha; off-grid não há ligação. Uma instalação isolada não segue o procedimento de UPAC, mas cumpre as regras elétricas e de segurança. Confirma o enquadramento concreto com a DGEG.
+- Contexto do apagão ibérico de 28-04-2025: o relatório final da ENTSO-E descreve problemas de controlo de tensão e reativa, oscilações e disparos em cascata. O restabelecimento em Portugal continental ficou completo no início da madrugada seguinte (fonte: ERSE Explica e ENTSO-E).
+
+## Dimensionamento
+
+Método:
+
+1. Mede o consumo quarto-horário de 12 meses (Balcão Digital da E-REDES).
+2. Separa o consumo noturno: é o que a bateria pode deslocar.
+3. Calcula o excedente solar diário que a bateria pode carregar (pouco no inverno, muito no verão).
+4. Verifica o pico simultâneo das cargas que queres apoiar e o arranque dos motores.
+5. Define o que fica no backup: só os circuitos ligados à saída EPS.
+6. Compara com a tarifa: só arbitra se o diferencial entre períodos pagar perdas e desgaste.
+7. Conta o carro: é uma carga que pode dominar a noite.
+
+Contas úteis:
+
+```
+energia AC noite = capacidade nominal × DoD × eficiência de descarga × (1 − reserva de backup)
+potência contínua ≥ soma das cargas simultâneas do backup
+potência de pico ≥ outras cargas em funcionamento + maior arranque
+ciclos/ano = energia descarregada por dia / (nominal × DoD) × 365
+```
+
+Exemplo aritmético, sem preços: 10 kWh, DoD 90 %, eficiência 90 %, reserva 20 % → 6,48 kWh AC numa noite. Para consumos de referência, a ERSE publica consumidores-tipo (casal sem filhos e casal com dois filhos) e a fração em vazio que usa nas contas tarifárias: é uma hipótese de referência, não a tua casa.
+
+Tarifas horárias: guardar 1 kWh no vazio e usá-lo na ponta só compensa se `eficiência × preço final da ponta − preço final do vazio − custo do ciclo` for positivo. Compara preços finais da fatura, não só as tarifas de acesso às redes. Os períodos horários são fixados anualmente pela ERSE: confirma a diretiva em vigor.
+
+Vender excedente vs. guardar: o excedente vale, em regra, muito menos do que o kWh que compras. Guardar evita comprar à tarifa de consumo, mas tem perdas e desgaste. A resposta depende do preço da tua tarifa, do preço de venda e dos ciclos que a bateria fará. Vender não desgasta.
+
+Carregar da rede para usar na ponta: só é possível se o inversor o permitir e se o carregamento estiver dentro da capacidade autorizada pelo operador de rede (DL 15/2022, art. 79.º, n.os 3 e 4).
+
+## Registo e licenciamento (resumo)
+
+- Uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1). Uma bateria sem produção ligada diretamente à rede é armazenamento autónomo, com registo prévio e certificado de exploração até 1 MW e licença acima disso (art. 11.º). Atrás do contador de uma casa, integrada na instalação de utilização, o enquadramento não está expressamente resolvido: confirma o caso concreto na DGEG antes de indicar um procedimento.
+- Os escalões de UPAC (isenção até 800 W sem injeção, comunicação prévia até 30 kW, registo prévio até 1 MW, licença acima) estão em `licenciamento-de-baterias`.
+- A potência dos inversores pode fazer subir o escalão. Uma alteração de bateria na UPAC trata-se pelos mecanismos de alteração do título (art. 82.º).
+- O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração. Com armazenamento colocalizado há também o registo prévio da instalação de armazenamento (Despacho n.º 12991-A/2026): a comunicação prévia da produção não é o procedimento completo.
+- Acima de 800 W, a instalação tem de ser feita por entidade instaladora de instalações elétricas de serviço particular ou por técnico responsável, nos termos da Lei n.º 14/2015 e do DL n.º 96/2017. Em baixa tensão até 41,4 kVA, um técnico responsável pode executar a título individual, com seguro de responsabilidade civil.
+
+## Instalação e segurança (resumo)
+
+- RTIEBT (Portaria 949-A/2006), secção 551.8: baterias fixas em locais afetos a serviços elétricos ou recintos fechados de acesso condicionado, com ventilação quando aplicável.
+- Manual do fabricante: prevalece para temperatura, afastamentos, IP, humidade e orientação.
+- Boas práticas de incêndio (ex.: PAS 63100:2024, Reino Unido, não é lei portuguesa): não instalar em dormitórios, vias de evacuação, sótãos ou caves sem acesso ao exterior; prever ventilação e deteção.
+- Em Portugal não há norma específica para BESS residencial: aplica-se a SCIE ao local e aos circuitos de serviços elétricos (ver `seguranca-de-baterias`).
+- Local mais comum: garagem técnica ou compartimento técnico, longe de água, calor e colisão. Um sótão quente ou um armário pequeno costumam ser má ideia.
+
+## IVA, IRS e apoios
+
+- **IVA:** a taxa reduzida da verba 2.37 da Lista I do CIVA (equipamentos de aproveitamento solar) cessou em 30-06-2025 e não foi reposta pelo OE 2026. Desde então aplica-se a taxa normal (23 % no continente, 22 % na Madeira, 16 % nos Açores). Baterias vendidas em kit com solar beneficiaram dela até essa data; isoladas, só se a utilização se esgotasse na aplicação solar (informações vinculativas da AT). Não aceites um orçamento com 6 % sem justificação escrita.
+- **IRS:** não há dedução específica pela compra de painéis ou baterias (art. 78.º do CIRS). Existe a exclusão de tributação dos rendimentos da venda de excedente de UPAC até 1 MW, até um limite anual (art. 12.º, n.º 11 do CIRS; acima disso entra uma parte no regime simplificado).
+- **Apoios:** em dezembro de 2026 não encontrei aviso nacional aberto para uma bateria doméstica isolada. Existem programas regionais e municipais com prazos próprios, e o Vale Eficiência II simplificado, limitado a famílias já elegíveis. O Governo anunciou um "E-Lar fotovoltaico" sem aviso publicado: trata-o como **anunciado, não aberto**, e não prometas o apoio. Confirma sempre no Fundo Ambiental e no site da tua câmara.
+
+## Confusões a corrigir
+
+- **«Tenho painéis e bateria, por isso tenho luz num apagão.»** Só com saída de backup/EPS e os circuitos certos ligados a ela.
+- **«10 kWh de bateria são 10 kWh que posso usar.»** São nominais; com DoD e eficiência chegam menos, e a reserva de backup retira mais.
+- **«100 % de profundidade de descarga quer dizer que a célula fica vazia.»** Não; o BMS guarda reservas e o 0 % da app é um limite operacional.
+- **«Quanto mais kWh, melhor o backup.»** O backup depende também da potência contínua e de pico.
+- **«As baterias pagam IVA a 6 %.»** A taxa reduzida terminou em 30-06-2025, salvo reposição.
+- **«Há um apoio do Fundo Ambiental para baterias.»** Verifica a data: os avisos mudam e muitos estão encerrados.
+- **«A bateria muda o regime da UPAC.»** Segue o procedimento da produção; pode mudar o escalão e o carregamento da rede.
+- **«Até 30 kW não preciso de tratar de nada.»** Até 800 W sem injeção há isenção; acima disso e até 30 kW há comunicação prévia, exceto se a isenção se aplicar; mesmo uma UPAC isenta é inscrita no portal da DGEG. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
+- **«O inversor híbrido é sempre a melhor escolha.»** Num retrofit, uma bateria AC pode ser mais simples e barata.
+- **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
+- **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.
+- **«A bateria paga-se só com arbitragem tarifária.»** Muitas vezes a conta só fecha juntando backup e resiliência; outras não fecha de todo.
+- **«O excedente vale o mesmo que o kWh que compro.»** Não; o preço de venda é muito menor.
+- **«Uma garantia de 10 anos cobre tudo.»** Cobre o que o documento disser: anos, ciclos ou MWh, capacidade final e condições.
+
+## Fontes
+
+### Legislação
+
+- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional, UPAC e armazenamento)
+- Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao regime do SEN)
+- Código do IRS (art. 12.º, n.º 11, venda de excedente)
+- CIVA, Lista I (taxas reduzidas)
+- Lei n.º 14/2015, de 21 de fevereiro (exercício das atividades de instalação elétrica)
+- Regulamento (UE) 2023/1542 (pilhas e baterias)
+
+### Normas e standards
+
+- IEC 60364-5-57:2022 (instalações BT: baterias secundárias estacionárias)
+- IEC 62485-5:2020 (operação segura de baterias estacionárias de iões de lítio)
+- EN 50549-1:2019+A1:2023 (ligação de geradores à rede de distribuição BT)
+- IEC 62116 (ensaio de anti-ilhamento)
+- PAS 63100:2024 (instalação de baterias em edifícios, Reino Unido)
+
+### Outras fontes
+
+- ERSE, Tarifas e preços 2026
+- ERSE, períodos horários (Diretiva)
+- ERSE, FAQ do regime de autoconsumo
+- E-REDES, Guia explicativo do autoconsumo (07/2025)
+- DGEG, autoconsumo e CER (pedido de inscrição e registo)
+- Fundo Ambiental, apoios 2026
+- IEA-4E, eficiência energética de sistemas domésticos de armazenamento (01/2025)
+- Le Varlet et al., avaliação de ciclo de vida de baterias residenciais (Imperial College London)
+- ENTSO-E, relatório final do incidente ibérico de 28-04-2025
