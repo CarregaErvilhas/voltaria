@@ -53,7 +53,7 @@ Notas:
 
 - A opção **tetra-horária** é a do segmento não residencial (BTE, MT, AT, MAT).
 - Em BTE/MT já não há tarifa regulada de venda: a energia é contratada no mercado liberalizado.
-- Os períodos horários mudam por diretiva anual da ERSE. Confirma a diretiva em vigor e os novos períodos antes de programar o EMS: uma alteração de horários muda os picos da empresa.
+- No continente, os períodos horários mudam em 2027 (Diretiva n.º 3/2026; em BTE, MT, AT e MAT, a partir de 1 de abril): ver `tarifas-de-eletricidade`. Confirma os períodos em vigor antes de programar o EMS: uma alteração de horários muda os picos da empresa.
 
 ## Peak shaving
 
@@ -102,7 +102,7 @@ Receita aproximada por ciclo:
 ## Energia reativa
 
 - Paga-se em BTE, MT, AT e MAT; em BTN até 41,4 kVA não se fatura reativa.
-- Indutiva fora de vazio: paga-se o que exceder 30 % da energia ativa, em três escalões de tg φ, com fatores agravantes (Diretiva n.º 1/2026 da ERSE, art. 24.º).
+- Indutiva fora de vazio: paga-se o que exceder 30 % da energia ativa, em três escalões de tg φ, com fatores agravantes (Diretiva anual de tarifas da ERSE, art. 24.º; em 2027, a n.º 7/2026).
 - Capacitiva em vazio: paga-se a reativa injetada na rede, em regra por condensadores ligados sem carga.
 - Os escalões medem **tg φ**, não cos φ.
 - A bateria pode absorver ou injetar reativa e regular o fator de potência **se** o PCS e o EMS o permitirem (PCS de quatro quadrantes). Não substitui automaticamente uma bateria de condensadores: é preciso medir a reativa da instalação e evitar injeção capacitiva em vazio.
@@ -164,7 +164,7 @@ Receita aproximada por ciclo:
 ### Outras fontes
 
 - ERSE, Tarifas e preços 2026: https://www.erse.pt/media/irglmtt3/tarifas-e-pre%C3%A7os-se-2026.pdf
-- ERSE, períodos horários (Diretiva): https://www.erse.pt/media/yhtlkvzs/diretiva-per%C3%ADodos-hor%C3%A1rios.pdf
+- ERSE, Diretiva n.º 3/2026 (períodos horários): https://www.erse.pt/media/3hanbooq/diretiva-n%C2%BA-3_2026-19-de-agosto-aprova-os-per%C3%ADodos-hor%C3%A1rios.pdf
 - E-REDES, faturação de energia reativa: https://www.e-redes.pt/sites/eredes/files/2023-09/Factura%C3%A7%C3%A3o%20de%20energia%20reactiva.pdf
 - E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://www.e-redes.pt/sites/eredes/files/2026-01/Manual%20Ligaco%CC%83es%20a%CC%80%20Rede%20Revisto_11%20Edica%CC%83o_2025_26Dez.pdf
 - E-REDES, perguntas frequentes sobre pedidos de ligação: https://www.e-redes.pt/pt-pt/ajuda/perguntas-frequentes/pedidos-de-ligacao-a-rede
