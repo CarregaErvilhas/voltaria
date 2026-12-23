@@ -18,7 +18,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Tarifa regulada e mercado livre
 
 - A **tarifa regulada** chama-se, na lei, tarifa transitória de venda a clientes finais. A ERSE fixa-a todos os anos e é o comercializador de último recurso (CUR) que a aplica.
-- **Só existe em BTN** (casas e pequenos negócios, até 41,4 kVA). Em BTE, MT, AT e MAT, a energia compra-se no mercado livre.
+- **No continente, só existe em BTN** (casas e pequenos negócios, até 41,4 kVA). Em BTE, MT, AT e MAT, a energia compra-se no mercado livre.
 - Um cliente do mercado livre em BTN pode pedir o **regime equiparado**, com os preços da tarifa regulada (Lei n.º 105/2017).
 - No mercado livre, o preço é o do contrato. Para comparar ofertas, manda o utilizador ao simulador de preços da ERSE: https://simuladorprecos.erse.pt/
 

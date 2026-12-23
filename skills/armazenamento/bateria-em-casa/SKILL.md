@@ -78,7 +78,7 @@ ciclos/ano = energia descarregada por dia / (nominal × DoD) × 365
 
 Exemplo aritmético, sem preços: 10 kWh, DoD 90 %, eficiência 90 %, reserva 20 % → 6,48 kWh AC numa noite. Para consumos de referência, a ERSE publica consumidores-tipo (casal sem filhos e casal com dois filhos) e a fração em vazio que usa nas contas tarifárias: é uma hipótese de referência, não a tua casa.
 
-Tarifas horárias: guardar 1 kWh no vazio e usá-lo na ponta só compensa se `eficiência × preço final da ponta − preço final do vazio − custo do ciclo` for positivo. Compara preços finais da fatura, não só as tarifas de acesso às redes. Os períodos horários mudam em 2027 (Diretiva n.º 3/2026), em datas diferentes conforme o contador: ver `tarifas-de-eletricidade`.
+Tarifas horárias: guardar 1 kWh no vazio e usá-lo na ponta só compensa se `eficiência × preço final da ponta − preço final do vazio − custo do ciclo` for positivo. Compara preços finais da fatura, não só as tarifas de acesso às redes. No continente, os períodos horários mudam em 2027 (Diretiva n.º 3/2026), em datas diferentes conforme o contador: ver `tarifas-de-eletricidade`.
 
 Vender excedente vs. guardar: o excedente vale, em regra, muito menos do que o kWh que compras. Guardar evita comprar à tarifa de consumo, mas tem perdas e desgaste. A resposta depende do preço da tua tarifa, do preço de venda e dos ciclos que a bateria fará. Vender não desgasta.
 

@@ -53,7 +53,7 @@ Notas:
 
 - A opção **tetra-horária** é a do segmento não residencial (BTE, MT, AT, MAT).
 - Em BTE/MT já não há tarifa regulada de venda: a energia é contratada no mercado liberalizado.
-- Os períodos horários mudam em 2027 (Diretiva n.º 3/2026; em BTE, MT, AT e MAT, a partir de 1 de abril): ver `tarifas-de-eletricidade`. Confirma os períodos em vigor antes de programar o EMS: uma alteração de horários muda os picos da empresa.
+- No continente, os períodos horários mudam em 2027 (Diretiva n.º 3/2026; em BTE, MT, AT e MAT, a partir de 1 de abril): ver `tarifas-de-eletricidade`. Confirma os períodos em vigor antes de programar o EMS: uma alteração de horários muda os picos da empresa.
 
 ## Peak shaving
 
