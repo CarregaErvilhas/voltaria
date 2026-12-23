@@ -36,7 +36,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 | Energia reativa | Não | Sim |
 
 - **Potência tomada**: o maior valor da potência ativa média em qualquer período ininterrupto de 15 minutos (Regulamento Tarifário, art. 44.º). Um só quarto de hora a plena potência num mês fixa a potência contratada para os 12 meses seguintes. Uma sessão curta conta pela média desses 15 minutos, não pelo pico instantâneo.
-- **Horas de ponta**: no ciclo semanal do continente, 5 h por dia útil na hora legal de inverno e 3 h na de verão, sem ponta aos fins de semana. No ciclo diário, 4 h por dia todos os dias (Regulamento Tarifário, Quadro 8). O preço por kW da potência em horas de ponta é muito mais alto do que o da potência contratada (ver os factos).
+- **Horas de ponta**: no ciclo semanal do continente, 5 h por dia útil na hora legal de inverno e 3 h na de verão, sem ponta aos fins de semana. No ciclo diário, 4 h por dia todos os dias (Regulamento Tarifário, Quadro 8). **As horas do dia mudam** com a Diretiva n.º 3/2026: a partir de 1-4-2027 em BTE e MT, e de 1-7 a 31-12-2027 em BTN com bi ou tri-horária. O número de horas de ponta mantém-se. Os horários novos estão em `tarifas-de-eletricidade`. O preço por kW da potência em horas de ponta é muito mais alto do que o da potência contratada (ver os factos).
 - Em BTE não há escalões: pode contratar-se qualquer potência acima de 41,4 kVA. A potência contratada não pode passar a potência requisitada da ligação [E-REDES, manual de ligações].
 
 ## A TAR da mobilidade elétrica (modelo MOBI.E)
@@ -116,7 +116,7 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 Verificadas a 2026-12-15:
 
 - [ERSE, estrutura tarifária 2027] ERSE, "Estrutura tarifária do setor elétrico em 2027", secções 2.6 e 3.4: https://www.erse.pt/media/pnuf1vi1/estrutura-tarif%C3%A1ria-se-2027.pdf
-- ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027; TAR no art. 15.º e TAR ME no art. 23.º): https://www.erse.pt/media/lmrpbrm5/diretiva-erse-7-2026-tep-se-2027.pdf
+- ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027; TAR no art. 15.º e TAR ME no art. 23.º): https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf
 
 Verificadas a 2026-11-06:
 

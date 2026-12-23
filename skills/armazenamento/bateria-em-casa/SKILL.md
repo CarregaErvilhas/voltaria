@@ -78,7 +78,7 @@ ciclos/ano = energia descarregada por dia / (nominal × DoD) × 365
 
 Exemplo aritmético, sem preços: 10 kWh, DoD 90 %, eficiência 90 %, reserva 20 % → 6,48 kWh AC numa noite. Para consumos de referência, a ERSE publica consumidores-tipo (casal sem filhos e casal com dois filhos) e a fração em vazio que usa nas contas tarifárias: é uma hipótese de referência, não a tua casa.
 
-Tarifas horárias: guardar 1 kWh no vazio e usá-lo na ponta só compensa se `eficiência × preço final da ponta − preço final do vazio − custo do ciclo` for positivo. Compara preços finais da fatura, não só as tarifas de acesso às redes. Os períodos horários são fixados anualmente pela ERSE: confirma a diretiva em vigor.
+Tarifas horárias: guardar 1 kWh no vazio e usá-lo na ponta só compensa se `eficiência × preço final da ponta − preço final do vazio − custo do ciclo` for positivo. Compara preços finais da fatura, não só as tarifas de acesso às redes. Os períodos horários mudam em 2027 (Diretiva n.º 3/2026), em datas diferentes conforme o contador: ver `tarifas-de-eletricidade`.
 
 Vender excedente vs. guardar: o excedente vale, em regra, muito menos do que o kWh que compras. Guardar evita comprar à tarifa de consumo, mas tem perdas e desgaste. A resposta depende do preço da tua tarifa, do preço de venda e dos ciclos que a bateria fará. Vender não desgasta.
 
@@ -145,7 +145,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 ### Outras fontes
 
 - ERSE, Tarifas e preços 2026: https://www.erse.pt/media/irglmtt3/tarifas-e-pre%C3%A7os-se-2026.pdf
-- ERSE, períodos horários (Diretiva): https://www.erse.pt/media/yhtlkvzs/diretiva-per%C3%ADodos-hor%C3%A1rios.pdf
+- ERSE, Diretiva n.º 3/2026 (períodos horários): https://www.erse.pt/media/3hanbooq/diretiva-n%C2%BA-3_2026-19-de-agosto-aprova-os-per%C3%ADodos-hor%C3%A1rios.pdf
 - ERSE, FAQ do regime de autoconsumo: https://www.erse.pt/media/441ar2pe/faq-do-regime-de-autoconsumo_v20250513.pdf
 - E-REDES, Guia explicativo do autoconsumo (07/2025): https://www.e-redes.pt/sites/eredes/files/2025-07/Guia_Explicativo_do_Autoconsumo.pdf
 - DGEG, autoconsumo e CER (pedido de inscrição e registo): https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/producao-descentralizada-autoconsumo-e-upp-mp-mn/autoconsumo-e-cer/1-pedido-de-inscricao-e-registo/

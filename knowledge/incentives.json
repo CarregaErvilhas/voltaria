@@ -737,10 +737,10 @@
         "en": "2027 network access tariffs (excl. VAT). BTE (special low voltage): contracted power €0.0464/kW/day; peak-hour power €0.5034/kW/day; active energy €0.0304 (peak), 0.0252 (half-peak), 0.0210 (off-peak), 0.0180 (super off-peak)/kWh. MT (medium voltage): contracted power €0.0335/kW/day; peak-hour power €0.2124/kW/day; energy €0.0168, 0.0145, 0.0120, 0.0110/kWh."
       },
       "source": {
-        "url": "https://www.erse.pt/media/lmrpbrm5/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
         "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-23",
       "validFrom": "2027-01-01",
       "validTo": "2027-12-31"
     },
@@ -753,10 +753,10 @@
         "en": "2027 e-mobility network access tariff (energy only, excl. VAT). LV (BT) connection: three-period €0.1947 (peak), 0.0622 (half-peak), 0.0252 (off-peak)/kWh; two-period €0.0897 (outside off-peak), 0.0252 (off-peak). MV (MT) connection: three-period 0.1607, 0.0294, 0.0149; two-period 0.0576, 0.0149 €/kWh. Only for charge points integrated in MOBI.E."
       },
       "source": {
-        "url": "https://www.erse.pt/media/lmrpbrm5/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
         "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-23",
       "validFrom": "2027-01-01",
       "validTo": "2027-12-31"
     },
@@ -769,10 +769,138 @@
         "en": "Voltaria example (2027 TAR prices, 30-day month): 150 kW charger on BTE, 20% of kWh in peak hours, 50% in half-peak hours, 30% off-peak, 110 peak hours a month. Standard TAR ≈ €209 fixed + €0.052/kWh; e-mobility TAR (BT, three-period) ≈ €0.078/kWh. Break-even near 8,300 kWh/month (about 8% utilisation). At 1,000 kWh/month: ≈€0.26/kWh of network cost vs ≈0.08; at 15,000 kWh/month: ≈0.07 vs ≈0.08. Estimate, not a bill."
       },
       "source": {
-        "url": "https://www.erse.pt/media/lmrpbrm5/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
         "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tar-2027-btn-ate-20-7",
+      "kind": "mercado",
+      "series": "tar",
+      "text": {
+        "pt": "TAR 2027 em BTN até 20,7 kVA (casas e pequenos negócios; sem IVA nem outros impostos; já dentro do preço do comercializador). Potência contratada, €/dia: 1,15 kVA 0,0539; 2,3 kVA 0,1079; 3,45 kVA 0,1618; 4,6 kVA 0,2157; 5,75 kVA 0,2697; 6,9 kVA 0,3236; 10,35 kVA 0,4854; 13,8 kVA 0,6472; 17,25 kVA 0,8090; 20,7 kVA 0,9708. Energia, €/kWh: simples 0,0457; bi-horária 0,0609 (fora de vazio), 0,0150 (vazio); tri-horária 0,1658 (ponta), 0,0333 (cheias), 0,0150 (vazio).",
+        "en": "2027 network access tariffs (TAR), standard low voltage (BTN) up to 20.7 kVA (homes and small businesses; excl. VAT and other taxes; already included in the supplier's price). Contracted power, €/day: 1.15 kVA 0.0539; 2.3 kVA 0.1079; 3.45 kVA 0.1618; 4.6 kVA 0.2157; 5.75 kVA 0.2697; 6.9 kVA 0.3236; 10.35 kVA 0.4854; 13.8 kVA 0.6472; 17.25 kVA 0.8090; 20.7 kVA 0.9708. Energy, €/kWh: single rate 0.0457; two-period 0.0609 (outside off-peak), 0.0150 (off-peak); three-period 0.1658 (peak), 0.0333 (half-peak), 0.0150 (off-peak)."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
+      },
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tar-2027-btn-acima-20-7",
+      "kind": "mercado",
+      "series": "tar",
+      "text": {
+        "pt": "TAR 2027 em BTN acima de 20,7 kVA e até 41,4 kVA (sem IVA nem outros impostos). Só há opção tri-horária. Potência contratada, €/dia: 27,6 kVA 1,2944; 34,5 kVA 1,6181; 41,4 kVA 1,9417. Energia, €/kWh: 0,1758 (ponta), 0,0433 (cheias), 0,0150 (vazio).",
+        "en": "2027 network access tariffs, standard low voltage (BTN) above 20.7 and up to 41.4 kVA (excl. VAT and other taxes). Three-period only. Contracted power, €/day: 27.6 kVA 1.2944; 34.5 kVA 1.6181; 41.4 kVA 1.9417. Energy, €/kWh: 0.1758 (peak), 0.0433 (half-peak), 0.0150 (off-peak)."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
+      },
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tar-2027-at-mat",
+      "kind": "mercado",
+      "series": "tar",
+      "text": {
+        "pt": "TAR 2027 para a indústria em alta e muito alta tensão (sem IVA; BTE e MT estão noutra entrada). AT: potência em horas de ponta 0,1326 €/kW/dia; potência contratada 0,0062 €/kW/dia; energia ativa 0,0113 (ponta), 0,0101 (cheias), 0,0091 (vazio normal), 0,0087 (super vazio) €/kWh. MAT: potência em horas de ponta 0,0624 €/kW/dia; contratada 0,0087 €/kW/dia; energia 0,0078, 0,0071, 0,0069, 0,0067 €/kWh. Os clientes com estatuto de eletrointensivo têm tarifas próprias (arts. 16.º e 18.º).",
+        "en": "2027 network access tariffs for industry at high and very high voltage (excl. VAT; BTE and MV are in another entry). HV (AT): peak-hour power €0.1326/kW/day; contracted power €0.0062/kW/day; active energy €0.0113 (peak), 0.0101 (half-peak), 0.0091 (off-peak), 0.0087 (super off-peak)/kWh. VHV (MAT): peak-hour power €0.0624/kW/day; contracted €0.0087/kW/day; energy €0.0078, 0.0071, 0.0069, 0.0067/kWh. Customers with electro-intensive status have their own tariffs (arts. 16 and 18)."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
+      },
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tar-2027-variacao",
+      "kind": "mercado",
+      "series": "tar",
+      "text": {
+        "pt": "Variação média das TAR de 2026 para 2027 no continente, por nível de tensão: MAT −3,6 %, AT −11,4 %, MT −17,7 %, BTE −17,8 %, BTN −18,6 % (sem clientes eletrointensivos). A variação de cada cliente depende do seu perfil de consumo. A TAR é só uma parte da fatura.",
+        "en": "Average change in mainland network access tariffs from 2026 to 2027, by voltage level: VHV −3.6%, HV −11.4%, MV −17.7%, BTE −17.8%, BTN −18.6% (excluding electro-intensive customers). Each customer's change depends on their consumption profile. The network tariff is only one part of the bill."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/nrzbuoja/tarifas-e-pre%C3%A7os-se-2027.pdf",
+        "name": "ERSE, Tarifas e preços para a energia elétrica e outros serviços em 2027 (sumário executivo)"
+      },
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tarifa-regulada-2027-variacao",
+      "kind": "mercado",
+      "series": "tarifa-regulada",
+      "text": {
+        "pt": "Tarifa regulada (transitória) 2027 no continente: só existe em BTN; em BTE, MT, AT e MAT está extinta. Sobe em média 4,2 % face à média de 2026 e 1,9 % entre dezembro de 2026 e janeiro de 2027.",
+        "en": "2027 regulated (transitional) tariff in mainland Portugal: only exists for standard low voltage (BTN); it has been abolished for BTE, MV, HV and VHV. It rises 4.2% on average against the 2026 average and 1.9% from December 2026 to January 2027."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/nrzbuoja/tarifas-e-pre%C3%A7os-se-2027.pdf",
+        "name": "ERSE, Tarifas e preços para a energia elétrica e outros serviços em 2027 (sumário executivo)"
+      },
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tarifa-regulada-2027-btn-ate-20-7",
+      "kind": "mercado",
+      "series": "tarifa-regulada",
+      "text": {
+        "pt": "Tarifa regulada (transitória) 2027, continente, BTN até 20,7 kVA (sem IVA nem outros impostos e taxas). Potência, €/dia: 1,15 kVA 0,0923; 2,3 kVA 0,1527; 3,45 kVA 0,1981; 4,6 kVA 0,2583; 5,75 kVA 0,3138; 6,9 kVA 0,3720; 10,35 kVA 0,5468; 13,8 kVA 0,7216; 17,25 kVA 0,8964; 20,7 kVA 1,0712. Energia, €/kWh: simples 0,1740 (até 2,3 kVA: 0,1716); bi-horária 0,2064 (fora de vazio), 0,1181 (vazio); tri-horária 0,2638 (ponta), 0,1756 (cheias), 0,1181 (vazio). Há ainda tarifas sazonais e de iluminação pública, não incluídas aqui.",
+        "en": "2027 regulated (transitional) tariff, mainland, BTN up to 20.7 kVA (excl. VAT and other taxes and levies). Power, €/day: 1.15 kVA 0.0923; 2.3 kVA 0.1527; 3.45 kVA 0.1981; 4.6 kVA 0.2583; 5.75 kVA 0.3138; 6.9 kVA 0.3720; 10.35 kVA 0.5468; 13.8 kVA 0.7216; 17.25 kVA 0.8964; 20.7 kVA 1.0712. Energy, €/kWh: single rate 0.1740 (up to 2.3 kVA: 0.1716); two-period 0.2064 (outside off-peak), 0.1181 (off-peak); three-period 0.2638 (peak), 0.1756 (half-peak), 0.1181 (off-peak). Seasonal and street-lighting tariffs also exist and are not listed here."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
+      },
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tarifa-regulada-2027-btn-acima-20-7",
+      "kind": "mercado",
+      "series": "tarifa-regulada",
+      "text": {
+        "pt": "Tarifa regulada (transitória) 2027, continente, BTN acima de 20,7 kVA (sem IVA nem outros impostos). Médias utilizações: potência 27,6 kVA 1,3833, 34,5 kVA 1,7186, 41,4 kVA 2,0540 €/dia; energia 0,3204 (ponta), 0,1723 (cheias), 0,1055 (vazio) €/kWh. Longas utilizações: potência 2,0248, 2,5232, 3,0215 €/dia; energia 0,2762, 0,1672, 0,1044 €/kWh.",
+        "en": "2027 regulated (transitional) tariff, mainland, BTN above 20.7 kVA (excl. VAT and other taxes). Medium-use option: power 27.6 kVA 1.3833, 34.5 kVA 1.7186, 41.4 kVA 2.0540 €/day; energy 0.3204 (peak), 0.1723 (half-peak), 0.1055 (off-peak)/kWh. Long-use option: power 2.0248, 2.5232, 3.0215 €/day; energy 0.2762, 0.1672, 0.1044/kWh."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
+      },
+      "checkedAt": "2026-12-23",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-12-31"
+    },
+    {
+      "id": "tarifa-social-2027",
+      "kind": "mercado",
+      "series": "tarifa-social",
+      "text": {
+        "pt": "Tarifa social de eletricidade 2027: desconto de 33,8 % face à tarifa regulada (Despacho n.º 12419/2026), igual ao de 2026, também para quem está no mercado livre. Em BTN até 6,9 kVA, o desconto é de 0,0499 €/kWh em todos os períodos; na potência, €/dia: 1,15 kVA 0,0366; 2,3 kVA 0,0734; 3,45 kVA 0,1100; 4,6 kVA 0,1467; 5,75 kVA 0,1834; 6,9 kVA 0,2201. Valores sem IVA.",
+        "en": "2027 social electricity tariff: a 33.8% discount against the regulated tariff (Despacho 12419/2026), the same as 2026, also for customers in the free market. For BTN up to 6.9 kVA the discount is €0.0499/kWh in every period; on power, €/day: 1.15 kVA 0.0366; 2.3 kVA 0.0734; 3.45 kVA 0.1100; 4.6 kVA 0.1467; 5.75 kVA 0.1834; 6.9 kVA 0.2201. Excl. VAT."
+      },
+      "source": {
+        "url": "https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf",
+        "name": "ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027)"
+      },
+      "checkedAt": "2026-12-23",
       "validFrom": "2027-01-01",
       "validTo": "2027-12-31"
     }

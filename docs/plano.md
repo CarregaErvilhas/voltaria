@@ -7,11 +7,11 @@ Só o trabalho em aberto: o que fica feito sai daqui. As decisões estão em [de
   - veículos: comprar novo, comprar usado, importar; motas, bicicletas e pesados;
   - solar: equipamento e inversores, dimensionamento e posição, registo e licenciamento, compra e instalação;
   - armazenamento: em casa, na indústria, em postos (hoje em `tecnologia-de-carregamento`), à escala da rede;
-  - energia: comunidades de energia e autoconsumo coletivo; tarifas e contrato de casa;
+  - energia: comunidades de energia e autoconsumo coletivo; contrato de casa (escolher potência e opção horária, mudar de comercializador);
   - edifícios: segurança contra incêndio em garagens; bombas de calor e eficiência.
 - **Especificações de veículos:** mais modelos, e os valores em falta nos primeiros (fichas, bomba de calor, capacidade útil); pedir autorização ao evkx; confirmar os dados da Agência Europeia do Ambiente; servi-las no ohmigo.
 - **Nome da ferramenta do ohmigo:** `ev_rules_portugal` só fala de carros. Antes da primeira skill de outra área, testar com evals se os assistentes a escolhem para perguntas de solar ou baterias.
-- **Perguntas de avaliação em falta:** `garantias-de-origem`, `metas-de-renovaveis` e `tarifas-de-acesso` não têm nenhuma.
+- **Perguntas de avaliação em falta:** `garantias-de-origem`, `metas-de-renovaveis`, `tarifas-de-acesso` e `tarifas-de-eletricidade` não têm nenhuma.
 - **Crédito em cada guia (ohmigo):** cada guia servido por `ev_rules_portugal` leva a linha de crédito do Voltaria, como pede a licença ([decisoes.md](decisoes.md), "Licença").
 - **Verificação nos assistentes (ohmigo):** no Claude Code (limite de 2048 caracteres) e no ChatGPT, perguntar em português sobre uma wallbox em casa e sobre um incentivo, e confirmar que o assistente chama `ev_rules_portugal` e cita a fonte e a data.
 - **Histórico 2017 e 2018:** os despachos n.º 1612-B/2017 e n.º 1607/2018 só foram encontrados em cópias da UVE. Falta a ligação oficial no Diário da República para os acrescentar.
