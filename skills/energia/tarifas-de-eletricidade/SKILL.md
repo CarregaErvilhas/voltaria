@@ -1,6 +1,6 @@
 ---
 name: tarifas-de-eletricidade
-description: "Explica as tarifas de eletricidade em Portugal continental para casas e empresas: tarifa regulada (transitória) em BTN e mercado livre, tarifas de acesso às redes (TAR) de BTN a MAT, opções simples, bi-horária e tri-horária, os novos períodos horários de 2027 e a tarifa social. Usa quando o utilizador pergunta quanto muda a eletricidade no próximo ano, quanto é a tarifa regulada, o que são as TAR, a que horas é o vazio ou a ponta, ou quem tem tarifa social. Para postos de carregamento, usa tarifas-de-acesso."
+description: "Explica as tarifas de eletricidade em Portugal, no continente, nos Açores e na Madeira, para casas e empresas: tarifa regulada (transitória) em BTN e mercado livre, tarifas de acesso às redes (TAR) de BTN a MAT, opções simples, bi-horária e tri-horária, os novos períodos horários de 2027, a tarifa sazonal e a tarifa social. Usa quando o utilizador pergunta quanto muda a eletricidade no próximo ano, quanto é a tarifa regulada, o que são as TAR, a que horas é o vazio ou a ponta, ou quem tem tarifa social. Para postos de carregamento, usa tarifas-de-acesso; para o gás, tarifas-de-gas."
 ---
 
 # Tarifas de eletricidade em casa e nas empresas
@@ -13,7 +13,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Diz sempre o que o preço inclui.** Os preços publicados pela ERSE não têm IVA nem outros impostos e taxas: não são o total da fatura.
 - **Não somes a TAR ao preço da tarifa regulada ou de um comercializador**: já está lá dentro.
 - **Uma descida da TAR não é uma descida da fatura.** A fatura tem também a energia e a comercialização. Em 2027, as TAR descem e a tarifa regulada sobe.
-- Estas regras são do continente. Os Açores e a Madeira têm tarifas e períodos horários próprios.
+- **Pergunta onde é a casa ou a empresa.** A tarifa regulada e os períodos horários dos Açores e da Madeira são próprios: ver "Açores e Madeira".
 
 ## Tarifa regulada e mercado livre
 
@@ -21,6 +21,12 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Só existe em BTN** (casas e pequenos negócios, até 41,4 kVA). Em BTE, MT, AT e MAT, a energia compra-se no mercado livre.
 - Um cliente do mercado livre em BTN pode pedir o **regime equiparado**, com os preços da tarifa regulada (Lei n.º 105/2017).
 - No mercado livre, o preço é o do contrato. Para comparar ofertas, manda o utilizador ao simulador de preços da ERSE: https://simuladorprecos.erse.pt/
+
+## Tarifas sazonais
+
+- São para **consumos sazonais**: atividades económicas com pelo menos cinco meses seguidos sem consumo num ano. Casas de habitação não contam, mesmo de férias (Regulamento Tarifário, definição de consumos sazonais).
+- Existem em BTN, com opção simples, bi-horária e tri-horária (acima de 20,7 kVA só tri-horária). Têm preços próprios de potência e de energia.
+- Para quem consome o ano todo, não se aplicam.
 
 ## Tarifas de acesso às redes (TAR)
 
@@ -66,6 +72,32 @@ O comercializador tem de avisar cada cliente pelo menos 30 dias antes.
 - MT, AT e MAT têm também um ciclo semanal por épocas, com horas que dependem da área de rede: está na diretiva.
 - Quem programa carregamentos, termoacumuladores ou baterias para o vazio deve rever os horários quando o contador mudar.
 
+## Açores e Madeira
+
+- A ERSE fixa as **tarifas de venda a clientes finais** de cada região, aplicadas pela empresa responsável pela rede elétrica da região. Existem em BTN, BTE e MT, também para empresas.
+- As TAR da diretiva são as mesmas que no continente, e a tarifa social também se aplica.
+- Os **períodos horários são diferentes** dos do continente, e diferentes entre as duas regiões. A mudança da Diretiva n.º 3/2026 não se aplica.
+
+**Ciclo diário nos Açores** (todos os níveis de tensão):
+
+| Período | Hora legal de inverno | Hora legal de verão |
+|---|---|---|
+| Ponta | 09:30 às 11:00 e 17:30 às 20:00 | 09:00 às 11:30 e 19:30 às 21:00 |
+| Cheias | 08:00 às 09:30, 11:00 às 17:30 e 20:00 às 22:00 | 08:00 às 09:00, 11:30 às 19:30 e 21:00 às 22:00 |
+| Vazio normal | 05:30 às 08:00 e 22:00 às 01:30 | igual |
+| Super vazio | 01:30 às 05:30 | igual |
+
+**Ciclo diário na Madeira** (todos os níveis de tensão):
+
+| Período | Hora legal de inverno | Hora legal de verão |
+|---|---|---|
+| Ponta | 10:30 às 12:00 e 18:30 às 21:00 | 10:30 às 13:00 e 20:30 às 22:00 |
+| Cheias | 09:00 às 10:30, 12:00 às 18:30 e 21:00 às 23:00 | 09:00 às 10:30, 13:00 às 20:30 e 22:00 às 23:00 |
+| Vazio normal | 06:00 às 09:00 e 23:00 às 02:00 | igual |
+| Super vazio | 02:00 às 06:00 | igual |
+
+Em BTN há também um ciclo semanal, e em MT e BTE (na Madeira também em AT) um ciclo diário opcional: estão nos arts. 46.º e 47.º da diretiva.
+
 ## Tarifa social
 
 - É um desconto para clientes vulneráveis em BTN, na tarifa regulada ou no mercado livre. A percentagem e os valores estão nos factos.
@@ -88,7 +120,7 @@ O comercializador tem de avisar cada cliente pelo menos 30 dias antes.
 
 Verificadas a 2026-12-23:
 
-- [ERSE, tarifas 2027] ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027; arts. 15.º, 26.º, 41.º e 42.º; a aguardar publicação no Diário da República): https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf
+- [ERSE, tarifas 2027] ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027; arts. 15.º, 26.º, 35.º, 38.º, 41.º, 42.º, 46.º e 47.º; a aguardar publicação no Diário da República): https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf
 - ERSE, Tarifas e preços para a energia elétrica e outros serviços em 2027 (documento justificativo): https://www.erse.pt/media/nrzbuoja/tarifas-e-pre%C3%A7os-se-2027.pdf
 - ERSE, Diretiva n.º 3/2026, de 19 de agosto (períodos horários): https://www.erse.pt/media/3hanbooq/diretiva-n%C2%BA-3_2026-19-de-agosto-aprova-os-per%C3%ADodos-hor%C3%A1rios.pdf
 - ERSE, Declaração de Retificação n.º 889/2026/2 (à Diretiva n.º 3/2026): https://www.erse.pt/media/wxjme3wb/dr-889_2026_2-periodos-hor%C3%A1rios.pdf
