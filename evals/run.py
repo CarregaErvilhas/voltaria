@@ -221,7 +221,14 @@ class CliBackend:
         self.cwd = tempfile.mkdtemp(prefix="cwd-", dir=CACHE)
 
     def call(self, model, effort, system, user, schema=None):
-        cmd = [self.exe, "-p", "--model", model, "--effort", effort, "--system-prompt", system,
+        # In a file: Linux refuses a single argument over 128 KiB, and a skill with its facts passes that.
+        with tempfile.NamedTemporaryFile("w", suffix=".txt", dir=CACHE, encoding="utf-8") as f:
+            f.write(system)
+            f.flush()
+            return self._call(model, effort, f.name, user, schema)
+
+    def _call(self, model, effort, system_file, user, schema):
+        cmd = [self.exe, "-p", "--model", model, "--effort", effort, "--system-prompt-file", system_file,
                "--tools", "", "--strict-mcp-config", "--setting-sources", "", "--safe-mode",
                "--disable-slash-commands", "--no-session-persistence", "--output-format", "json"]
         if schema:

@@ -221,3 +221,5 @@ A lei não é clara ou não encontrámos posição oficial. A skill diz que a le
 - **evkx e ev-database:** sem autorização escrita, não se usam.
 - **ISO, UNECE e MOBI.E** recusam programas ou não respondem (tabela acima): estas ligações têm de ser vistas num browser.
 - **Garantias de origem:** que regras do Despacho n.º 6560-B/2021 ficam depois do DL 219-A/2026. Perguntar à DGEG.
+- **Carros com carregamento bidirecional:** a skill `carregar-em-casa` diz "menos de 10 % dos modelos" em 2026, sem fonte. Procurar uma ou tirar o número.
+- **Quem é o IDRO em Portugal:** a skill `afir-nap` diz que a função "se enquadra na DGEG e na estrutura da MOBI.E", sem artigo nem fonte. Perguntar à DGEG.
