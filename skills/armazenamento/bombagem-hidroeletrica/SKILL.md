@@ -11,7 +11,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - **É armazenamento, não é produção.** Gasta mais eletricidade a subir a água do que devolve ao descê-la. O ganho está na hora em que o faz.
 - **Não a confundas com a hídrica comum.** Uma barragem sem bombas também guarda água, mas só a que a chuva traz.
-- Separa sempre **potência** (GW, quanto dá de cada vez) de **energia** (GWh, durante quanto tempo). Quem compara só GW de bombagem e de baterias engana-se.
+- Separa sempre **potência** (GW, quanto dá de cada vez) de **energia** (GWh, quanto está guardado). As horas são a energia a dividir pela potência: 1 GWh dá uma hora a 1 GW ou dez a 0,1 GW. Quem compara só GW de bombagem e de baterias engana-se.
 - Não cites de memória potências instaladas nem metas: manda ver a REN e o plano.
 - Baterias na rede, leilões e mercados: `bateria-na-rede`. Turbinas pequenas e títulos de água: `mini-hidrica`. Ligação à rede, prazos e avaliação de impacte ambiental (AIA): `licenciamento-de-renovaveis`. Guardar energia em casa: `bateria-em-casa`.
 
@@ -64,7 +64,7 @@ Os números são dos Estados Unidos: servem para comparar, não para prever uma 
 - **AIA:** a bombagem segue as linhas da hídrica e das barragens do DL 151-B/2013. Basta passar um limiar:
   - central de 20 MW ou mais; em área sensível, quase todas (anexo II, n.º 3, al. h)): `licenciamento-de-renovaveis`;
   - barragem ou reservatório acima dos limites de altura, volume, área ou coroamento (anexo II, n.º 10, al. g)): `mini-hidrica`;
-  - mais de 10 milhões de m³ de água retida: há sempre AIA (anexo I, n.º 15).
+  - barragem ou reservatório em que a água retida **nova ou a mais** passe de 10 milhões de m³: há sempre AIA (anexo I, n.º 15). Juntar bombas sem guardar mais água não entra nesta linha, mas pode entrar pela da alteração do projeto, acima.
 - **A dispensa de AIA do armazenamento autónomo** até 50 MW/200 MWh (`licenciamento-de-baterias`) não diz «baterias», mas remete para outra linha do anexo, a das centrais em geral (Despacho Conjunto n.º 2 da APA e da DGEG, art. 3.º). Lemos que não dispensa reservatórios nem uma central hídrica. Confirma na APA.
 - **Seca:** um circuito aberto depende da água que há. O gestor global vigia as cotas das grandes albufeiras e a bombagem e, se o abastecimento estiver em causa, pode propor reservas mínimas (DL 15/2022, anexo II, base III, n.º 2, al. i)).
 
