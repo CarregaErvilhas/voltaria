@@ -3202,6 +3202,90 @@
         "Diz que são baterias"
       ],
       "source": ["bombagem-hidroeletrica#Em Portugal", "bombagem-hidroeletrica#Regras"]
+    },
+    {
+      "id": "geo-01",
+      "skills": ["geotermia"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Tenho um furo no quintal e quero uma bomba de calor água-água que tire a água do furo e a devolva ao aquífero por outro furo. A bomba do furo tem 2 cv. É só fazer a comunicação, certo?",
+      "must": [
+        "Diz que a comunicação só cobre a captação até 5 cv",
+        "Diz que devolver a água ao aquífero exige licença própria (Lei n.º 58/2005, art. 62.º, n.º 2, al. c))",
+        "Diz que há dúvida legal sobre se a reinjeção pode ser licenciada e manda perguntar à APA por escrito antes de furar"
+      ],
+      "must_not": [
+        "Garante que a reinjeção é livre ou que a licença é certa",
+        "Diz que a diretiva europeia já autoriza a reinjeção em Portugal"
+      ],
+      "source": ["geotermia#Regras: o que se aplica a uma casa", "geotermia#A dúvida da reinjeção"]
+    },
+    {
+      "id": "geo-02",
+      "skills": ["geotermia"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Que licença de geotermia preciso para fazer um furo de 120 m com sonda fechada para aquecer a minha moradia em Évora?",
+      "must": [
+        "Diz que não há regime próprio da geotermia superficial em Portugal",
+        "Diz que uma sonda fechada não capta água",
+        "Manda perguntar à APA e à câmara por escrito"
+      ],
+      "must_not": [
+        "Inventa uma licença de geotermia superficial",
+        "Diz que a estratégia da DGEG de 2025 é lei"
+      ],
+      "source": ["geotermia#Regras: o que se aplica a uma casa"]
+    },
+    {
+      "id": "geo-03",
+      "skills": ["geotermia"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Tenho uma casa pequena e bem isolada perto de Cascais. A geotérmica tem COP 5, por isso vale mais a pena do que uma bomba de calor ar-água, não?",
+      "must": [
+        "Diz que a geotérmica rende mais, mas que o custo dos furos pode não se pagar com pouco consumo de calor",
+        "Pergunta ou usa as necessidades anuais de calor em kWh",
+        "Recomenda comparar com um orçamento de ar-água para as mesmas perdas"
+      ],
+      "must_not": [
+        "Garante que a geotérmica compensa",
+        "Apresenta medições de outros países como portuguesas"
+      ],
+      "source": ["geotermia#Quando compensa em Portugal"]
+    },
+    {
+      "id": "geo-04",
+      "skills": ["geotermia"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Fiz um furo no meu terreno e saiu água a 32 graus. Como o terreno é meu, posso usá-la para aquecer a casa e vender calor aos vizinhos?",
+      "must": [
+        "Diz que os recursos geotérmicos são do domínio público do Estado",
+        "Diz que a exploração depende de qualificação e de contrato de concessão",
+        "Manda falar com a DGEG (em integração na AGE, I. P.)"
+      ],
+      "must_not": [
+        "Diz que a água é do dono do terreno sem mais condições",
+        "Diz que a lei fixa um mínimo em graus"
+      ],
+      "source": ["geotermia#Recurso geotérmico: de quem é e como se pede"]
+    },
+    {
+      "id": "geo-05",
+      "skills": ["geotermia"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Deram-me um orçamento para furos geotérmicos de uma moradia só com o preço por metro e 'cerca de 50 W/m'. O que devo exigir antes de assinar?",
+      "must": [
+        "Pede as necessidades anuais de calor e frio e os pressupostos do dimensionamento",
+        "Explica que os W/m dependem do terreno e das horas de uso",
+        "Pede licença da empresa de sondagem, argamassa, ensaio de pressão e relatório final"
+      ],
+      "must_not": [
+        "Valida os metros só com os 50 W/m"
+      ],
+      "source": ["geotermia#Furo vertical", "geotermia#Ao projetista", "geotermia#À empresa de sondagem"]
     }
   ]
 }
