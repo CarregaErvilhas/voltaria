@@ -83,7 +83,7 @@ Não estão citados, mas faziam falta:
 
 ### Sítios que não usamos por script
 
-- **Global Solar Atlas e Global Wind Atlas:** os termos proíbem o acesso automático. Os valores do Solar Atlas que estão em `paineis-solares` foram pedidos por script antes de lermos os termos: a tabela tem de ser refeita com o PVGIS, ou à mão no sítio.
+- **Global Solar Atlas e Global Wind Atlas:** os termos proíbem o acesso automático; só se consultam à mão. `paineis-solares` manda lá o utilizador, e a tabela de produção por cidade está por fazer com o PVGIS ([plano.md](plano.md)).
 - **APREN (`apren.pt`):** não lemos os termos de uso, por isso não a consultámos. Ficou por ler a cópia que lá há do Despacho DGEG n.º 12/DG/2025, sobre o fim da tarifa da microprodução e da miniprodução.
 
 ## Documentos que não lemos

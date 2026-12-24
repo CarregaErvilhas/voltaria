@@ -43,7 +43,7 @@ As classes não se comparam entre os três grupos:
 4. **Temperatura bivalente.** Abaixo dela a máquina já não chega sozinha e pode entrar a resistência de apoio, que rende 1.
 5. **Potência sonora** (ver "Ruído"), **gás e carga** em kg.
 
-**Mínimos legais** para máquinas novas: ar condicionado de menos de 6 kW com gás de PAG acima de 150, SEER 4,60 e SCOP 3,80 na estação média; de 6 a 12 kW, SEER 4,30 e o mesmo SCOP (206/2012, anexo I, quadro 6); ar-água, ηs de 110 %, ou 125 % nas de baixa temperatura (813/2013, anexo II, ponto 1). Uma **"bomba de calor de baixa temperatura"** é a que não consegue dar água a 52 °C com -7 °C na rua (813/2013, anexo I, 52): não serve para radiadores antigos.
+**Mínimos legais** para máquinas novas: ar condicionado de menos de 6 kW com gás de PAG acima de 150, SEER 4,60 e SCOP 3,80 na estação média; de 6 a 12 kW, SEER 4,30 e o mesmo SCOP (206/2012, anexo I, quadro 6). Os portáteis de conduta simples ou dupla não entram nesta conta: o mínimo deles é em EER e COP nominais, que não se comparam com SEER e SCOP. Na ar-água, ηs de 110 %, ou 125 % nas de baixa temperatura (813/2013, anexo II, ponto 1). Uma **"bomba de calor de baixa temperatura"** é a que não consegue dar água a 52 °C com -7 °C na rua (813/2013, anexo I, 52): não serve para radiadores antigos.
 
 A Comissão propôs em novembro de 2026 substituir o 813/2013 (COM(2026) 639). É só proposta.
 
@@ -82,7 +82,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9:
 
 | Máquina | A partir de | O que fica proibido |
 |---|---|---|
-| Split de uma só unidade interior (single split), com menos de 3 kg de gás | 01-01-2025 | PAG de 750 ou mais (o R410A) |
+| Split de uma só unidade interior (single split), com menos de 3 kg de gás (ver a nota) | 01-01-2025 | PAG de 750 ou mais (o R410A) |
 | Monobloco até 50 kW | 01-01-2027 | PAG de 150 ou mais (o R32) |
 | Split ar-água até 12 kW | 01-01-2027 | PAG de 150 ou mais (o R32) |
 | Split ar-ar até 12 kW | 01-01-2029 | PAG de 150 ou mais (o R32) |
@@ -90,6 +90,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9:
 | Monobloco até 12 kW | 01-01-2032 | Todos os gases fluorados |
 | Split até 12 kW | 01-01-2035 | Todos os gases fluorados |
 
+- **Nota sobre o R410A:** o texto inglês fala de uma só unidade interior; o português diz só «sistemas em dois componentes», sem essa limitação. Seguimos o inglês. Para um multi-split novo com R410A, confirma com a APA.
 - **Há exceção quando as regras de segurança do local não deixam usar a alternativa.** Nos monoblocos o limite passa então a 750.
 - **"Colocar no mercado" é a primeira venda na União.** O que já lá estava pode continuar a ser vendido; passado um ano da data, só com prova disso. Um aparelho posto no mercado ilegalmente depois da data não pode ser vendido nem usado (art. 11.º, n.º 1).
 - **O que tens em casa pode continuar a trabalhar** e a ser reparado, desde que a reparação não aumente a potência, a carga nem o PAG do gás (art. 11.º, n.º 1).

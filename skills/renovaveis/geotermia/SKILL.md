@@ -82,7 +82,8 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **O que isso vale em kWh** [conta nossa]: numa casa que precise de 3000 kWh de calor por ano, a poupança anda pelos 250 kWh de eletricidade por ano. Com 12 000 kWh, pelos 1000. Compara isso com o orçamento dos furos.
 - **O inverno ameno joga contra o furo:** há menos horas de uso para o pagar, e a ar-água trabalha com ar menos frio [raciocínio nosso].
 - **Uma simulação portuguesa** (Figueira da Foz, moradia, 2016) deu 28 % mais eficiência à fonte geotérmica com condensação a 40 °C e só 15 % a 65 °C. **Com radiadores muito quentes a vantagem encolhe.** É uma dissertação, não uma medição.
-- **Medição portuguesa:** num piso de escritórios em Coimbra, sete furos de 125 m deram água a 16 °C no inverno e 20 °C no verão. Nos oito edifícios do projeto europeu, o rendimento a aquecer foi de 3,6 a 5,9, contando a bomba do circuito do solo [Ground-Med, 2016]. São protótipos, acompanhados por investigadores.
+- **Medição portuguesa:** num piso de escritórios em Coimbra, sete furos de 125 m deram água a 16 °C no inverno e 20 °C no verão [Ground-Med, 2016].
+- **Medição no sul da Europa, não portuguesa:** nos oito edifícios desse projeto, em vários países e só um deles em Portugal, o rendimento a aquecer foi de 3,6 a 5,9, contando a bomba do circuito do solo [Ground-Med, 2016]. São protótipos, acompanhados por investigadores.
 - Não encontrámos medições publicadas em moradias portuguesas. Perante um prazo de retorno, pergunta contra que sistema foi calculado.
 
 Critério nosso, não de uma fonte [raciocínio nosso]:

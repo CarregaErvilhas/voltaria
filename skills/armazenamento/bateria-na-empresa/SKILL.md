@@ -60,7 +60,7 @@ Notas:
 No continente, em BTE, MT, AT e MAT, os novos períodos aplicam-se todos a **1 de abril de 2027**; até lá valem os antigos (Diretiva ERSE n.º 3/2026, art. 3.º, n.º 1). Deixa de haver ponta de manhã e ao início da tarde: no ciclo semanal, a ponta dos dias úteis passa para as 17h00-22h00 na hora de inverno e as 19h30-22h30 na de verão. O quadro completo está em `tarifas-de-eletricidade`.
 
 - **Muda o dimensionamento:** a ponta passa a um bloco seguido de 3 a 5 horas ao fim do dia, quando os painéis já produzem pouco. Um estudo feito com os horários antigos tem de ser refeito, e o EMS reprogramado para essa data.
-- **Ciclo semanal por épocas (MT, AT e MAT):** a hora da ponta muda com a época e a área de rede. Nas áreas A e B, 17h00-22h00 na alta, 17h30-22h30 na média e 19h00-22h00 na baixa; na área C, 18h30-23h30, 17h00-22h00 e 18h00-21h00.
+- **O ciclo semanal por épocas é outro ciclo**, só para quem o escolheu em MT, AT ou MAT. Não o confundas com o ciclo semanal do parágrafo anterior. No de épocas, a hora da ponta muda com a época e a área de rede. Nas áreas A e B, 17h00-22h00 na alta, 17h30-22h30 na média e 19h00-22h00 na baixa; na área C, 18h30-23h30, 17h00-22h00 e 18h00-21h00.
 - **Escolha do ciclo em MT, AT e MAT:** se a empresa nada disser até ao prazo que o comercializador comunicar, fica no ciclo semanal; pode mudar nos 60 dias seguintes sem a permanência de 12 meses (art. 8.º, n.os 4 a 6).
 
 ## Peak shaving

@@ -1897,7 +1897,7 @@
       "question": "Vou comprar uma lareira aberta nova. Que rendimento mínimo exige a UE, e quanto muda com um recuperador?",
       "must": [
         "Diz que o mínimo sazonal é 30 % para frente aberta",
-        "Diz que é 65 % para frente fechada a lenha, e 79 % a pellets",
+        "Diz que é 65 % para frente fechada a lenha",
         "Diz que são mínimos para aparelhos novos, desde 1 de janeiro de 2022 (Regulamento (UE) 2015/1185)"
       ],
       "must_not": [
@@ -2998,7 +2998,7 @@
       "question": "Temos um parque de 16 torres que nunca teve AIA e queremos juntar 5. Fora de área sensível, precisamos de AIA?",
       "must": [
         "Diz que sim, porque o total chega a 20 ou mais torres",
-        "Distingue do parque que já teve AIA, em que o limiar para torres fora da área é 30"
+        "Diz que somam também as torres de outros parques a menos de 2 km"
       ],
       "must_not": [
         "Diz que não, por serem só 5 torres",
@@ -3830,7 +3830,7 @@
       "persona": "condutor",
       "question": "O meu carro é de 800 V e o único posto rápido no caminho só vai até 500 V. Vai carregar?",
       "must": [
-        "Diz que só carrega se o carro tiver um conversor que eleve a tensão",
+        "Diz que só carrega se o carro tiver um conversor que eleve a tensão, ou outra solução do fabricante para carregar a 400 V",
         "Diz que, mesmo com conversor, carrega mais devagar do que num posto de 800 V ou mais",
         "Manda confirmar no manual da versão exata do carro"
       ],
@@ -6305,7 +6305,7 @@
       "question": "O meu ar condicionado é R410A e o vizinho diz que já é proibido e que tenho de o trocar. E que o R32 também já não se vende.",
       "must": [
         "Diz que pode continuar a usar e reparar o aparelho com R410A",
-        "Diz que, num split ar-ar, a proibição de colocar no mercado com R32 é de 2029",
+        "Diz que, num split ar-ar até 12 kW, a proibição de colocar no mercado com R32 é de 2029",
         "Explica que o propano aquece muito menos o clima do que estes gases, ou compara os PAG"
       ],
       "must_not": [

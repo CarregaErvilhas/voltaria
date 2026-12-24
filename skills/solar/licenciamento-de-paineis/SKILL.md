@@ -54,7 +54,7 @@ No portal da DGEG (https://apps.dgeg.gov.pt/DGEG/) ou, se estiver em baixo, por 
 
 1. **Avisar a câmara** e guardar o comprovativo, que vai para o portal.
 2. **Criar a conta do produtor**: menu Energia, «Nova Entidade Autoconsumo» [DGEG, pedido de inscrição]. É preciso o NIF do titular do contrato de eletricidade e o CPE [E-REDES, autoconsumo individual].
-3. **Escolher o procedimento**: «Nova MCP» até 30 kW, «Nova UPAC» acima de 30 kW [DGEG, pedido de inscrição]. **Duas exceções antes de olhar para a potência:** com bateria, a lei aponta para o registo prévio até 1 MW, mesmo que os painéis sozinhos fossem comunicação prévia (Despacho n.º 12991-A/2026, art. 1.º, n.os 1, al. b), iii), e 5), e o portal não mostra essa opção: pergunta à DGEG (`licenciamento-de-baterias`); se o projeto ficar sujeito a avaliação ambiental, é licença, seja qual for a potência (art. 11.º, n.º 2, al. d)).
+3. **Escolher o procedimento**: «Nova MCP» até 30 kW, «Nova UPAC» acima de 30 kW [DGEG, pedido de inscrição]. **Duas exceções antes de olhar para a potência:** com bateria, e acima de 800 W ou com injeção na rede, a lei aponta para o registo prévio até 1 MW, mesmo que os painéis sozinhos fossem comunicação prévia (Despacho n.º 12991-A/2026, art. 1.º, n.os 1, al. b), iii), e 5), e o portal não mostra essa opção: pergunta à DGEG (`licenciamento-de-baterias`); se o projeto ficar sujeito a avaliação ambiental, é licença, seja qual for a potência (art. 11.º, n.º 2, al. d)).
 
 ### Até 30 kW: comunicação prévia
 
