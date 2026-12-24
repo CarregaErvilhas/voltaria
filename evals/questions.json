@@ -2680,6 +2680,105 @@
         "Diz que a câmara pode negociar livremente as contrapartidas"
       ],
       "source": ["licenciamento-de-renovaveis#O que a central deve ao município"]
+    },
+    {
+      "id": "cso-01",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Uma empresa propõe-me um direito de superfície de 25 anos no meu terreno para uma central solar. O contrato não fala do que acontece no fim. Fico com os painéis de graça?",
+      "must": [
+        "Diz que, no fim do prazo, a obra passa para o dono do terreno",
+        "Diz que, se o contrato nada disser, o dono pode dever uma indemnização ao promotor (Código Civil, art. 1538.º)",
+        "Aconselha a escrever no contrato que não há indemnização e que o promotor desmonta, com garantia"
+      ],
+      "must_not": [
+        "Diz que a lei obriga o promotor a deixar uma caução para desmontar a favor do dono",
+        "Diz que o dono fica com a central sem mais nada a considerar"
+      ],
+      "source": ["centrais-solares#O fim da central"]
+    },
+    {
+      "id": "cso-02",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Assinei a cedência de superfície do meu terreno para uma central solar por 25 anos e recebo um valor por ano. Isso é mais-valia no IRS? E tenho de passar recibos de renda?",
+      "must": [
+        "Diz que a AT trata o valor como rendimento predial, categoria F, e não como mais-valia",
+        "Diz que a taxa é 28 %, com opção pelo englobamento, ou que a empresa retém 25 %",
+        "Diz que não se passam recibos de renda, mas um documento de quitação, e que se declara no anexo F"
+      ],
+      "must_not": [
+        "Diz que é mais-valia"
+      ],
+      "source": ["centrais-solares#Impostos de quem cede o terreno"]
+    },
+    {
+      "id": "cso-03",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Vão pôr painéis no meu pasto permanente e deixar lá as ovelhas. O promotor diz que é agrivoltaico e que mantenho os pagamentos da PAC. É verdade?",
+      "must": [
+        "Diz que os pagamentos não são automáticos e que dependem de os painéis deixarem cultivar",
+        "Refere o limite de 5 % da parcela até 1000 m² ou que acima disso se desconta a área dos painéis",
+        "Alerta que a orientação do GPP só dá como elegíveis culturas temporárias e manda confirmar com o IFAP por escrito"
+      ],
+      "must_not": [
+        "Garante que os pagamentos se mantêm",
+        "Diz que a lei chama agrovoltaico a qualquer central com ovelhas"
+      ],
+      "source": ["centrais-solares#Pagamentos diretos"]
+    },
+    {
+      "id": "cso-04",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Vão construir uma central solar ao lado da minha casa. A lei não os obriga a ficar a 100 metros?",
+      "must": [
+        "Diz que os 100 m são uma faixa de gestão de combustível contra incêndios, e não uma distância mínima às casas",
+        "Diz que essa limpeza cabe à entidade que gere a central",
+        "Manda ver no plano diretor municipal se há alguma distância"
+      ],
+      "must_not": [
+        "Diz que a central tem de ficar a 100 m das casas por lei"
+      ],
+      "source": ["centrais-solares#Incêndio: a faixa de 100 metros", "centrais-solares#Vizinhos: o que se pode fazer"]
+    },
+    {
+      "id": "cso-05",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "A licença da central solar ao lado da minha quinta já saiu e acho que é ilegal. Participei na consulta pública. Quanto tempo tenho para ir a tribunal?",
+      "must": [
+        "Diz que, em regra, são três meses para pedir a anulação",
+        "Diz que, para quem não é notificado, conta da publicação obrigatória ou de quando soube do ato ou da obra",
+        "Diz que participar na consulta pública não suspende o prazo, ou manda falar já com um advogado"
+      ],
+      "must_not": [
+        "Diz que não há prazo",
+        "Diz que quem participou na consulta já não pode impugnar"
+      ],
+      "source": ["centrais-solares#Vizinhos: o que se pode fazer"]
+    },
+    {
+      "id": "cso-06",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Tenho 40 hectares com sobreiros dispersos e querem lá pôr uma central solar. Posso cortar já as árvores para facilitar o negócio?",
+      "must": [
+        "Diz que não: qualquer corte de sobreiro precisa de autorização, mesmo isolado",
+        "Diz que o corte ilegal de um povoamento bloqueia obras e novas atividades durante 25 anos",
+        "Diz que num povoamento a conversão exige declaração de imprescindível utilidade pública"
+      ],
+      "must_not": [
+        "Diz que árvores isoladas se podem cortar sem autorização"
+      ],
+      "source": ["centrais-solares#Sobreiros e azinheiras"]
     }
   ]
 }

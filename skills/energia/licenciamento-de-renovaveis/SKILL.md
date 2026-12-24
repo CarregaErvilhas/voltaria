@@ -141,7 +141,7 @@ A DIA **caduca em quatro anos** se a obra não começar ou, no estudo prévio, s
 ### RAN, REN e Rede Natura
 
 - **RAN (solo agrícola):** admite renováveis sem alternativa viável fora dela e sem prejuízo grave, com parecer vinculativo da entidade regional (DL 73/2009, arts. 22.º, n.º 1, al. d), e 23.º) e projeto de desenvolvimento agrícola (DL 15/2022, art. 50.º, n.º 1). Se a RAN for menos de 10 % da área contratada e menos de 1 ha, considera-se utilizável (n.º 2). Um parecer favorável dentro da AIA do projeto de execução dispensa outro (DL 73/2009, art. 23.º, n.º 7).
-- **REN (solo com função ecológica ou de risco):** depende da categoria da mancha. Em zonas de infiltração de aquíferos, de erosão, ameaçadas por cheias ou contíguas à margem de albufeiras, basta **comunicação prévia à CCDR**; em sapais, dunas, arribas ou no leito e na margem das albufeiras é interdito (DL 166/2008, arts. 20.º e 22.º e anexo II, ponto II, al. f)), salvo reconhecimento de relevante interesse público (art. 21.º).
+- **REN (solo com função ecológica ou de risco):** depende da categoria da mancha. Em zonas de infiltração de aquíferos, de erosão, ameaçadas por cheias ou contíguas à margem de albufeiras, a regra é a **comunicação prévia à CCDR**, e na erosão e nas cheias é preciso também parecer vinculativo da APA (Portaria n.º 419/2012, anexo II); em sapais, dunas, arribas ou no leito e na margem das albufeiras é interdito (DL 166/2008, arts. 20.º e 22.º e anexo II, ponto II, al. f)), salvo reconhecimento de relevante interesse público (art. 21.º).
 - **Rede Natura:** não é proibição automática. Os efeitos avaliam-se dentro da AIA ou das incidências (DL 15/2022, art. 46.º, n.º 3).
 
 ## Zonas de aceleração e interesse público
@@ -232,6 +232,7 @@ Art. 49.º, para centrais e baterias com mais de 1 MVA de potência de ligação
 - Declaração de Retificação n.º 6/2025/1, de 24 de janeiro (reequipamento e AIA, art. 62.º do DL 15/2022): https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2025-904742816
 - Decreto-Lei n.º 73/2009, versão consolidada (RAN): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34546775
 - Decreto-Lei n.º 166/2008, versão consolidada (REN): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34501775
+- Portaria n.º 419/2012, de 20 de dezembro (usos na REN com parecer da APA): https://data.dre.pt/eli/port/419/2012/12/20/p/dre/pt/html
 - Decreto-Lei n.º 124/2019, de 28 de agosto (anexo II da REN, usos compatíveis): https://files.diariodarepublica.pt/1s/2019/08/16400/0006000118.pdf
 - Lei n.º 29/2026, de 23 de junho (deferimento tácito, processos pendentes): https://diariodarepublica.pt/dr/detalhe/lei/29-2026-1135578391
 - Portaria n.º 433-A/2026/1, de 21 de setembro (procedimentos do DL 100/2026): https://diariodarepublica.pt/dr/detalhe/portaria/433-a-2026-1172329723
