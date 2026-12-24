@@ -69,7 +69,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | lastro | contrapeso | Peso que segura a estrutura dos painéis numa cobertura plana sem a furar. |
 | UPAC | — | Unidade de produção para autoconsumo: os painéis (ou outra fonte renovável), com ou sem bateria, ligados a uma instalação de consumo (DL 15/2022, art. 3.º, al. vvv)). |
 | excedente | — | Energia que a UPAC produz e que não é consumida nem armazenada: vai para a rede, vendida ou dada (DL 15/2022, art. 3.º, al. dd)). |
-| comunicação prévia (autoconsumo) | — | O procedimento da DGEG para UPAC até 30 kW: o comprovativo sai na hora e já deixa instalar (DL 15/2022, art. 59.º). No portal chama-se «MCP». |
+| comunicação prévia (autoconsumo) | — | O procedimento da DGEG para UPAC até 30 kW, exceto as de até 800 W sem injeção, que no continente estão isentas: o comprovativo sai na hora e já deixa instalar (DL 15/2022, art. 59.º). No portal chama-se «MCP». |
 | agregador | — | Empresa que compra energia a pequenos produtores e autoconsumidores e a vende em mercado. É a quem se vende o excedente. Não confundir com a EADME. |
 | comercializador de último recurso (CUR) | — | Comercializador regulado que, enquanto não houver agregador de último recurso, tem de comprar o excedente a quem lho pedir, até 1 MW, a preço de mercado menos encargos (DL 15/2022, art. 288.º). |
 | CAER | — | Contrato de aproveitamento energético renovável: o proprietário cede o aproveitamento do telhado ou do terreno para uma UPAC até 1 MW, por até 15 anos, prorrogáveis uma vez (Lei n.º 29/2026, arts. 2.º e 4.º). |

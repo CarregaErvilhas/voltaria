@@ -33,7 +33,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 |---|---|
 | 800 W, 30 kW, 1 MW | Procedimento na DGEG (DL 15/2022, art. 11.º) |
 | 1 MVA | Máximo do regime dos moinhos (DL 49/2015, art. 2.º, n.º 1, al. d)) |
-| 20 MW, ou 1 MW em área sensível | AIA da central (as barragens têm outros limiares, mais abaixo) |
+| 20 MW; em área sensível, qualquer potência, salvo a exceção até 1 MW | AIA da central (a exceção e os limiares das barragens estão mais abaixo) |
 | 10 MVA de ligação | Acima disto, a hídrica não pode sobre-equipar, não aumenta a ligação ao reequipar e, sem tarifa garantida, não vende ao agregador de último recurso (DL 15/2022, arts. 64.º, 71.º e 148.º) |
 
 ## Quanto dá
@@ -108,7 +108,7 @@ Paga-se pelo volume de água usado, também na hidroeletricidade, mesmo devolven
 - **Açudes sem licença ou parados:** quando uma portaria impuser medidas num rio, para eles as medidas devem incluir o desmantelamento, total ou parcial (DL 112/2017, art. 26.º, n.º 3).
 - **Lei europeia do restauro:** os Estados têm de fazer o levantamento das barreiras nos rios e remover as que nele identificarem, conforme o plano nacional, a começar pelas obsoletas. Obsoleta é a que já não serve para energia renovável, navegação, água, cheias ou outro uso (Regulamento (UE) 2024/1991, art. 9.º). **Não manda demolir todos os açudes**, nem dá prazo a um dono em concreto. O projeto de plano português seguiu para Bruxelas a 28-08-2026 e a versão final é esperada até agosto de 2027 [Governo, comunicado].
 - **Estado do rio:** uma obra que o piore só passa por exceção, com mitigação, interesse público superior e sem alternativa claramente melhor (Lei 58/2005, art. 51.º, n.os 4 e 5). Para uma central renovável esse interesse presume-se (DL 15/2022, art. 4.º, n.º 4, al. b)), mas as outras condições mantêm-se.
-- **AIA da central:** obrigatória a partir de 20 MW. Em área sensível é sempre obrigatória, exceto até 1 MW sem alterar o regime do rio nem fazer obra hidráulica nova (DL 151-B/2013, anexo II, n.º 3, al. h)). Abaixo dos limiares, também nas barragens, pode haver análise caso a caso (art. 1.º, n.º 3, al. b)): `licenciamento-de-renovaveis`.
+- **AIA da central:** obrigatória a partir de 20 MW. Em área sensível é sempre obrigatória, exceto até 1 MW, inclusive, se não alterar o regime do rio nem implantar infraestruturas hidráulicas novas (reparar uma que já existe não é, por si, implantar uma nova) (DL 151-B/2013, anexo II, n.º 3, al. h)). Abaixo dos limiares, também nas barragens, pode haver análise caso a caso (art. 1.º, n.º 3, al. b)): `licenciamento-de-renovaveis`.
 
 ### Barragens e açudes: limiares de AIA
 

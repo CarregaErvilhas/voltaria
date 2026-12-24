@@ -118,7 +118,7 @@ O RJUE não pede esta notificação para painéis de telhado: o aviso deles vem 
 
 ## DGEG, em duas linhas
 
-Contam os mesmos escalões dos painéis, porque o art. 11.º do DL 15/2022 não distingue a fonte. No continente, até 800 W **sem injetar na rede** não há procedimento na DGEG; o resto até 30 kW faz comunicação prévia. **A isenção da DGEG não dispensa a notificação à câmara.** **Se já há painéis**, a turbina entra na mesma UPAC (art. 3.º, als. nn) e vvv)): conta com as potências somadas, que podem fazer subir o escalão, e pergunta à DGEG como averbar [leitura nossa]. Madeira, Açores, condomínio e seguro: `licenciamento-de-paineis`.
+Contam os mesmos escalões dos painéis, porque o art. 11.º do DL 15/2022 não distingue a fonte. No continente, até 800 W **sem injetar na rede** não há procedimento na DGEG; o resto até 30 kW faz comunicação prévia. Se a turbina ficar sujeita a avaliação ambiental, o que numa área sensível pode acontecer após análise caso a caso, é precisa licença, seja qual for a potência (art. 11.º, n.º 2, al. d)). **A isenção da DGEG não dispensa a notificação à câmara.** **Se já há painéis**, a turbina entra na mesma UPAC (art. 3.º, als. nn) e vvv)): conta com as potências somadas, que podem fazer subir o escalão, e pergunta à DGEG como averbar [leitura nossa]. Madeira, Açores, condomínio e seguro: `licenciamento-de-paineis`.
 
 ## Ruído
 

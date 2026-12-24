@@ -125,7 +125,7 @@ Pontos de partida a confirmar com a conta acima [raciocínio nosso]. O resto est
 3. **Split**, se o calor é frequente.
 4. **Portátil**, só se não houver alternativa.
 
-**Portátil contra split.** O portátil de um tubo usa ar da sala para arrefecer o condensador e deita-o fora; a sala puxa ar de fora para o compensar [LBNL, EUA]. Os mínimos da UE mostram a distância (Regulamento (UE) n.º 206/2012, anexo I, quadro 6: até 6 kW e gás com PAG acima de 150; com PAG menor descem 10 %): split com SEER 4,60 e SCOP 3,80, portátil de um tubo com EER 2,60 e COP 2,04. Não os subtraias: SEER e SCOP são sazonais, EER e COP são de um só ponto de ensaio.
+**Portátil contra split.** O portátil de um tubo usa ar da sala para arrefecer o condensador e deita-o fora; a sala puxa ar de fora para o compensar [LBNL, EUA]. Os mínimos da UE mostram a distância (Regulamento (UE) n.º 206/2012, anexo I, quadro 6: menos de 6 kW e gás com PAG acima de 150; com PAG menor descem 10 %): split com SEER 4,60 e SCOP 3,80, portátil de um tubo com EER 2,60 e COP 2,04. Não os subtraias: SEER e SCOP são sazonais, EER e COP são de um só ponto de ensaio.
 
 **A mesma letra não quer dizer o mesmo.** As escalas da etiqueta são diferentes: um portátil com A só precisa de EER 2,60, um split com A precisa de SEER 5,10 (Regulamento Delegado (UE) n.º 626/2011, anexo II).
 

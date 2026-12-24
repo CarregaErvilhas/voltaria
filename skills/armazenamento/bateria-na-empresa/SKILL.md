@@ -127,7 +127,7 @@ Receita aproximada por ciclo:
 - **Instalação elétrica** (DL 96/2017): em MT é instalação de serviço particular do Tipo B, com projeto obrigatório e vistoria da DGEG para a licença de exploração (uma inspeção por EIIEL pode substituir a vistoria nos termos do DL 96/2017, art. 12.º); em BT é Tipo C. As duas licenças são processos diferentes: um projeto pode ter uma e falhar a outra.
 - **Ligação à rede:** pedido de condições (PCND) e pedido de ligação (PLR) à E-REDES. A potência requisitada não pode ser inferior a 75 % da potência dos transformadores (excluindo reserva), e a contratada não pode exceder a requisitada (Manual de Ligações da E-REDES). Ter título de injeção não dá direito a carregar da rede.
 - **AIA:** uma bateria autónoma de empresa fica em regra muito abaixo dos limiares (50 MW/200 MWh; 20 MW/80 MWh em áreas sensíveis) [inferido]. Com produção que precise de AIA, avalia-se o conjunto. Condições em `licenciamento-de-baterias`.
-- **Municipal:** até 1 MW não há controlo prévio urbanístico, mas é obrigatório notificar a câmara antes do registo na DGEG; acima, comunicação prévia (DL 15/2022, art. 48.º, n.os 1, 3 e 6).
+- **Municipal:** até 1 MW não há controlo prévio urbanístico, mas é obrigatório notificar a câmara antes do registo na DGEG; acima, comunicação prévia, salvo em zona de aceleração de renováveis (ZAER) (DL 15/2022, art. 48.º, n.os 1, 3 e 6). O que cabe nestas zonas: `licenciamento-de-renovaveis`.
 - **Depois de ligada:** seguro obrigatório, inspeção de 8 em 8 anos e participação de acidentes, em `licenciamento-de-baterias`.
 
 ## Modelos de negócio e apoios

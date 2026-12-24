@@ -93,7 +93,7 @@ Fora dessa página há um aviso para alguns **agricultores**, gerido pelo IFAP (
 - **Empréstimo para eficiência energética em casa** (facto `emprestimo-eficiencia-residencial`): foi criado pela Portaria n.º 442-A/2025/1 e abrange painéis, baterias e bombas de calor. É dinheiro para devolver, não um subsídio. Manda perguntar ao Banco Português de Fomento se já há bancos aderentes.
 - **«E-Lar fotovoltaico» ou vales para painéis e baterias**: só conhecemos declarações do Governo ao longo de 2026 [imprensa]. Não encontrámos aviso nem diploma. Não dês valores nem datas.
 
-**Antes de assinar um orçamento «com apoio incluído»:** pede ao vendedor o número do aviso e procura-o no Fundo Ambiental. Se não estiver aberto, o preço a comparar é o preço sem apoio. Não digas a ninguém que espere por um apoio sem data, nem que compre já a contar que um apoio futuro pague a compra: só o aviso diz a partir de que data contam as despesas.
+**Antes de assinar um orçamento «com apoio incluído»:** pede ao vendedor o número do aviso e procura-o em quem o publicou: Fundo Ambiental, programa regional (como o ALGARVE 2030) ou câmara. Se não estiver aberto, o preço a comparar é o preço sem apoio. Não digas a ninguém que espere por um apoio sem data, nem que compre já a contar que um apoio futuro pague a compra: só o aviso diz a partir de que data contam as despesas.
 
 **Impostos sobre estes equipamentos:**
 

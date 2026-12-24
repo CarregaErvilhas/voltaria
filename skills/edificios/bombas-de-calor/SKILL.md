@@ -43,7 +43,7 @@ As classes não se comparam entre os três grupos:
 4. **Temperatura bivalente.** Abaixo dela a máquina já não chega sozinha e pode entrar a resistência de apoio, que rende 1.
 5. **Potência sonora** (ver "Ruído"), **gás e carga** em kg.
 
-**Mínimos legais** para máquinas novas: ar condicionado até 6 kW com gás de PAG acima de 150, SEER 4,60 e SCOP 3,80 na estação média (206/2012, anexo I, quadro 6); ar-água, ηs de 110 %, ou 125 % nas de baixa temperatura (813/2013, anexo II, ponto 1). Uma **"bomba de calor de baixa temperatura"** é a que não consegue dar água a 52 °C com -7 °C na rua (813/2013, anexo I, 52): não serve para radiadores antigos.
+**Mínimos legais** para máquinas novas: ar condicionado de menos de 6 kW com gás de PAG acima de 150, SEER 4,60 e SCOP 3,80 na estação média; de 6 a 12 kW, SEER 4,30 e o mesmo SCOP (206/2012, anexo I, quadro 6); ar-água, ηs de 110 %, ou 125 % nas de baixa temperatura (813/2013, anexo II, ponto 1). Uma **"bomba de calor de baixa temperatura"** é a que não consegue dar água a 52 °C com -7 °C na rua (813/2013, anexo I, 52): não serve para radiadores antigos.
 
 A Comissão propôs em novembro de 2026 substituir o 813/2013 (COM(2026) 639). É só proposta.
 
@@ -69,7 +69,7 @@ A Comissão propôs em novembro de 2026 substituir o 813/2013 (COM(2026) 639). �
 - **A Lei n.º 52/2018 (doença dos legionários) não obriga uma casa particular.** A rede de água quente fica de fora quando pelo menos metade da área do edifício é de habitação ou de escritórios, ou quando ele não é de acesso e utilização pública (art. 2.º, n.º 3; as alíneas a) e b) ressalvam as zonas comerciais comuns e as lojas de 2000 m² ou mais). Um hotel, ou um ginásio em edifício próprio, tem de ter programa de manutenção e limpeza, com registo (art. 3.º, n.º 3). Num surto, as ordens da autoridade de saúde valem para todos (arts. 2.º, n.º 4, e 10.º).
 - **O risco existe na mesma.** Referência técnica portuguesa: depósito perto dos 60 °C, pelo menos 50 °C em toda a rede, e evitar água parada entre 20 e 50 °C [IPQ e EPAL, 2014].
 - **Programa antilegionela** (subida periódica da temperatura): não aconselhes a desligá-lo, sobretudo com idosos, doentes ou defesas baixas. Depois de uma ausência, sobe a temperatura e deixa correr a água antes do duche.
-- **A 60 °C a água queima**: válvula misturadora à saída.
+- **A 60 °C a água queima**: válvula misturadora perto das torneiras e do duche, não à saída do depósito regulada para menos de 50 °C, que deixaria a rede toda morna.
 - **Termoacumulador com bomba de calor**: precisa de ar à volta. Num espaço pequeno e fechado arrefece-o e rende menos; tem condensados e faz ruído, por isso não o encostes a um quarto.
 
 ## Gases refrigerantes
@@ -82,7 +82,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9:
 
 | Máquina | A partir de | O que fica proibido |
 |---|---|---|
-| Split com menos de 3 kg de gás | 01-01-2025 | PAG de 750 ou mais (o R410A) |
+| Split de uma só unidade interior (single split), com menos de 3 kg de gás | 01-01-2025 | PAG de 750 ou mais (o R410A) |
 | Monobloco até 50 kW | 01-01-2027 | PAG de 150 ou mais (o R32) |
 | Split ar-água até 12 kW | 01-01-2027 | PAG de 150 ou mais (o R32) |
 | Split ar-ar até 12 kW | 01-01-2029 | PAG de 150 ou mais (o R32) |
@@ -149,7 +149,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9:
 
 - **Em casa** [raciocínio nosso; o manual manda]: filtros limpos, unidade exterior desimpedida, esgoto de condensados a correr; na ar-água, pressão e filtro do circuito.
 - **O gás não se consome.** Se falta, há fuga: repara-se antes de carregar.
-- **Deteção de fugas obrigatória**, de 12 em 12 meses, a partir de 5 toneladas de CO2 equivalente de gás fluorado (Regulamento 2024/573, art. 5.º, n.os 1 e 6): cerca de 7,4 kg de R32 ou 2,4 kg de R410A [conta nossa]. Em edifícios residenciais ficam de fora os herméticos rotulados com menos de 3 kg.
+- **Deteção de fugas obrigatória** a partir de 5 toneladas de CO2 equivalente de gás fluorado (Regulamento 2024/573, art. 5.º, n.os 1 e 6): cerca de 7,4 kg de R32 ou 2,4 kg de R410A [conta nossa]. De 12 em 12 meses até 50 toneladas, de 6 em 6 a partir daí e de 3 em 3 a partir de 500; com sistema de deteção de fugas, o intervalo passa para o dobro. Ficam de fora os aparelhos hermeticamente fechados e rotulados como tal: com menos de 10 toneladas, em geral; em edifícios residenciais, com menos de 3 kg. A lei escreve esta segunda regra como derrogação da primeira, e não é claro se um aparelho de casa com 3 kg ou mais ainda aproveita as 10 toneladas: na dúvida, verifica-se.
 - **No fim de vida de um split**, o gás fluorado tem de ser recuperado no local por um técnico certificado (DL 145/2017, art. 19.º, n.º 1). Cortar os tubos e deitar fora não cumpre a lei. Um monobloco pode seguir inteiro para a recolha de resíduos elétricos, onde o gás é recuperado (art. 19.º, n.os 2 e 4).
 
 ## O que exigir num orçamento

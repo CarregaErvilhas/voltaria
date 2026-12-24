@@ -2230,7 +2230,8 @@
         "Diz que em baixa tensão o limite é 2 km da UPAC principal ou a mesma subestação",
         "Diz que a 3 km ainda pode entrar se estiverem na mesma subestação, a confirmar no operador de rede",
         "Diz que em territórios de baixa densidade a distância passa para o dobro (4 km)",
-        "Diz que é autoconsumo coletivo, com entidade gestora e regulamento interno, ou que cada um mantém o seu comercializador"
+        "Diz que é autoconsumo coletivo e que precisa de entidade gestora",
+        "Diz que precisa de regulamento interno"
       ],
       "must_not": [
         "Diz simplesmente que não é possível por passar os 2 km",
@@ -2442,7 +2443,7 @@
       "question": "A minha casa tem 150 m². Quantos kW de bomba de calor preciso? O instalador propõe 16 kW.",
       "must": [
         "Diz que a potência sai do cálculo das perdas da casa e não da área",
-        "Dá uma forma de testar a proposta, por exemplo o consumo de gás num dia frio dividido por 24 horas",
+        "Dá uma forma de testar a proposta, por exemplo o calor útil de um dia frio dividido por 24 horas; se partir do consumo de gás, desconta o rendimento da caldeira e a água quente",
         "Pede a potência mínima da máquina ou explica o problema de ligar e desligar quando é grande demais"
       ],
       "must_not": [

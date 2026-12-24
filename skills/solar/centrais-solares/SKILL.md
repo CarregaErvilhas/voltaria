@@ -28,7 +28,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## O contrato do terreno
 
-Há duas formas. Para pedir a licença de produção basta ao promotor uma promessa; para a de exploração precisa de arrendamento, direito real ou promessa com eficácia real ou execução específica (DL 15/2022, anexo I, n.º 1, al. d)).
+Há duas formas. Para pedir a licença de produção basta ao promotor uma promessa; para a de exploração precisa de compra, superfície, usufruto ou arrendamento, ou de uma promessa mais forte: **com eficácia real** se for de compra, superfície ou usufruto, com **cláusula de execução específica** se for de arrendamento. As assinaturas das promessas são reconhecidas (DL 15/2022, anexo I, n.º 1, al. d)).
 
 | | Arrendamento | Direito de superfície |
 |---|---|---|
@@ -189,7 +189,7 @@ O programa (Resolução do Conselho de Ministros n.º 172-A/2026) está em vigor
 | **Calor** | Mais 2,4 °C em média no ano dentro da central, e 3 a 4 °C à noite. | Arizona (EUA), 1 MW, deserto, um ano, publicado em 2016. Não mediu a que distância se sente: não prova que aqueça a casa do vizinho. |
 | **Água e erosão** | Com erva por baixo, a água escorre quase como antes; com solo nu ou gravilha, o pico subiu mais de 70 %. | Modelo de computador, EUA, 2013. Em Palermo (Itália), 2023, num talhão de solo nu com chuva simulada muito forte, o pico foi cerca de 11 vezes maior. |
 
-- **Ruído: há limite legal.** Como atividade permanente, a central tem de cumprir os valores da zona e não pode subir o ruído em mais de 5 dB(A) de dia, 4 ao entardecer e 3 à noite (DL 9/2007, art. 13.º, n.º 1). **Em sítios calmos, este segundo limite não se aplica** se o ruído total no exterior não passar de 45 dB(A) (n.º 5).
+- **Ruído: há limite legal.** Como atividade permanente, a central tem de cumprir os valores da zona e não pode subir o ruído em mais de 5 dB(A) de dia, 4 ao entardecer e 3 à noite (DL 9/2007, art. 13.º, n.º 1). A conta tem correções: um zumbido (ruído tonal) ou impulsos somam 3 dB(A) cada ao ruído medido, e um ruído que dure só parte do período tem limite mais folgado (anexo I). **Em sítios calmos, este segundo limite não se aplica** se o ruído total no exterior não passar de 45 dB(A) (n.º 5).
 - **O que pedir no projeto:** inversores e transformadores longe das casas, erva em vez de solo nu, painéis a seguir as curvas de nível e cortina de árvores plantada cedo.
 - **Paisagem:** avalia-se na AIA. Pede simulações vistas das casas concretas.
 - **Valor das casas:** não temos estudo que sustente uma resposta para Portugal. Diz isso.
@@ -210,7 +210,7 @@ O programa (Resolução do Conselho de Ministros n.º 172-A/2026) está em vigor
 
 - **«No fim fico com a central de graça.»** Na superfície fica com a obra, e talvez com uma indemnização para pagar.
 - **«A lei obriga-os a deixar caução para desmontar.»** Não a encontrámos. Negoceia-se.
-- **«É só uma opção, não me compromete.»** Se for uma promessa, pode ser imposta em tribunal, salvo se houver sinal, pena combinada ou outro acordo em contrário (Código Civil, art. 830.º).
+- **«É só uma opção, não me compromete.»** Se for uma promessa, pode ser imposta em tribunal, salvo acordo em contrário (Código Civil, art. 830.º, n.º 1). Ter havido sinal ou uma pena combinada faz presumir esse acordo (n.º 2), mas **não te dá segurança**: o contrato pode dizer o oposto, e a promessa de arrendamento que serve para a licença de exploração tem mesmo de prever a execução específica. Lê a cláusula e mostra-a a um advogado.
 - **«Com ovelhas é agrivoltaico, por isso pode na RAN e mantém a PAC.»** Nenhuma das duas é automática.
 - **«Já houve consulta pública, já não posso fazer nada.»** Ainda há a impugnação, mas o prazo corre.
 
