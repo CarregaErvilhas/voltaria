@@ -35,7 +35,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Metas e planeamento
 
 - O **PNEC 2030 revisto** foi aprovado pela Resolução da Assembleia da República n.º 127/2025 e fixa metas para baterias e bombagem em 2030. Confirma os valores no documento.
-- A **ENAE** (Estratégia Nacional de Armazenamento de Energia), proposta do Governo em consulta pública em 2026, aponta metas mais ambiciosas para baterias em 2030 e 2040. Não altera leis, não cria apoios nem atribui capacidade de rede [advogados, análise]: é orientação.
+- A **ENAE** (Estratégia Nacional de Armazenamento de Energia), proposta do Governo que esteve em consulta de 28-08 a 30-09-2026 e continua «em análise», sem aprovação publicada (lido a 23-12-2026), aponta metas mais ambiciosas para baterias em 2030 e 2040. Não altera leis, não cria apoios nem atribui capacidade de rede [advogados, análise]: é orientação.
 - **Não são a mesma coisa:** a meta total de armazenamento da ENAE soma bombagem e baterias. Dizer "a meta de baterias é o total" é o erro mais comum.
 - Os estudos da ENAE concluem que durações de cerca de 4 horas captam a maior parte dos benefícios, sem ganho evidente para durações superiores na integração de renováveis e arbitragem [INESC TEC, estudo].
 
@@ -48,11 +48,20 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Leilões de capacidade de injeção
 
-- Para armazenamento autónomo acima de 1 MW é preciso um **TRC** antes da licença de produção (DL 15/2022, art. 18.º), por acesso geral, acordo com o operador ou procedimento concorrencial.
-- Em 2026 abriram os primeiros procedimentos concorrenciais para TRC de armazenamento autónomo e de renovável com armazenamento colocalizado (Despachos n.º 12924-C/2026 e 12924-B/2026, de 22-10). O leilão é de relógio ascendente, em €/MVA, por localização na RNT, e o promotor **paga ao Estado** pela capacidade.
+- Para armazenamento autónomo acima de 1 MW é preciso um **TRC** antes da licença de produção (DL 15/2022, art. 18.º), por acesso geral, acordo com o operador ou procedimento concorrencial. A hibridização está dispensada (n.º 3, al. b)): ver `licenciamento-de-baterias`.
+- Em 2026 abriram os primeiros procedimentos concorrenciais para TRC de armazenamento autónomo e de renovável com armazenamento colocalizado (Despachos n.º 12924-C/2026 e 12924-B/2026, de 22-10). O leilão é de relógio ascendente, em €/MVA, por localização na RNT, e **é o promotor que paga** pela capacidade. No autónomo, a receita vai 70 % para o Sistema Elétrico Nacional (abate às tarifas) e 30 % para os municípios (Programa do Procedimento).
 - **Não há tarifa garantida, prémio nem contrato por diferenças:** as receitas vêm do mercado, de contratos bilaterais e de serviços de sistema.
 - O leilão de 2026 **não é** o "leilão de serviços de sistema" anunciado em 2025, com remuneração de disponibilidade. A confusão vem de ambos terem sido anunciados com a mesma dimensão em MVA. A associação do setor nota que o promotor fica exposto ao mercado sem mecanismo de capacidade [APREN, posição].
-- Os títulos impõem prazos: licença de produção e licença de exploração contadas do TRC, e limites de restrição de rede (horas equivalentes por ano).
+- **Estado, lido na DGEG a 23-12-2026:** os dois leilões recebem candidaturas **até às 23h59 de 05-01-2027**, prazo prorrogado a 22-12-2026 (ata n.º 4 de cada júri). Só depois há qualificação e licitação: ainda não há vencedores nem preços. Depois dessa data, volta à página da DGEG antes de responder.
+- **O que exigem** [DGEG, peças dos procedimentos]:
+
+| | Armazenamento autónomo | Renovável com armazenamento colocalizado |
+|---|---|---|
+| Capacidade total | Até 750 MVA | Até 300 MVA |
+| Potência da bateria | Pelo menos 100 % da capacidade atribuída | Pelo menos 20 % da capacidade atribuída |
+| Duração | Pelo menos 4 horas à potência máxima de injeção | Pelo menos 4 horas à potência máxima de injeção |
+
+- **No autónomo**, a rede pode cortar injeção ou carregamento até 500 horas equivalentes por ano, somando os dois sentidos (Programa do Procedimento). A licença de exploração tem de sair em 42 meses a contar do TRC, 48 com AIA ou análise de incidências; em ZAER, 36 e 42 (Caderno de Encargos, cláusula 18.ª).
 
 ## Serviços de sistema da REN
 
@@ -86,8 +95,11 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Requisitos técnicos e grid-forming
 
 - A **Portaria n.º 464-A/2026/1**, em vigor desde 23-10-2026, fixa as condições técnicas de ligação de armazenamento à RESP e exige capacidades de formação de rede. Aplica-se aos pedidos de ligação novos; instalações existentes só são abrangidas nos casos de alteração significativa previstos na portaria.
-- Segundo a síntese publicada pela imprensa da especialidade (confirma no texto da portaria): grid-forming e inércia sintética obrigatórias para instalações ligadas à RNT ou Tipo D do RfG (45 MW ou mais, ou ponto de ligação a 110 kV ou mais), independentemente da potência; abaixo de 110 kV, para instalações abaixo de 45 MW (incluindo Tipo A e B), conforme o título, licença ou documentação do leilão; os requisitos concretos acima de 110 kV são detalhados pelos operadores; as instalações de distribuição têm de saber operar também em grid-following, cabendo ao ORD decidir.
-- A inércia sintética aplica-se numa faixa de frequência e com limites de taxa de variação (RoCoF), amortecimento para oscilações e comutação automática de carga em subfrequência. Instalações de 1 MW ou mais devem estar aptas a prestar FCR/aFRR/mFRR, controlo de tensão e reativa, com monitorização remota.
+- **O tipo decide**, e conta a maior de duas potências de injeção: a da bateria ou a da central com que se combina (art. 2.º, n.º 3). Tipo A, de 0,8 kW a menos de 1 MW; B, até 10 MW; C, até 45 MW; D, 45 MW ou mais, ou ligação a 110 kV ou mais.
+- **Grid-forming e inércia sintética:** obrigatórios no tipo D e em qualquer ligação à RNT (art. 4.º, n.º 3, al. a); anexo II, art. 5.º, tabela 1). Nos tipos A, B e C, o grid-forming aplica-se quando o TRC, o título ou as peças do leilão o preveem; no tipo A não se exige inércia sintética. No tipo C os textos não coincidem: o art. 4.º, n.º 3, al. b), dá os requisitos como obrigatórios sem essa condição. Confirma com o operador.
+- **Na distribuição**, a bateria tem de saber operar também em grid-following, e é o operador que indica o modo (art. 4.º, n.º 4).
+- **Todas menos o tipo A** têm de estar aptas a prestar FCR, aFRR e mFRR, controlo de tensão e reativa (art. 2.º, n.os 11 e 14). Acima de 1 MW há medidas em tempo real e comando pelo gestor global; na distribuição, a partir de 250 kVA de injeção, também pelo operador de rede (n.os 7 e 10).
+- **A partir de 500 kW**, a bateria passa sozinha de carga a injeção em subfrequência e desliga-se por frequência (art. 2.º, n.os 17 e 18). O titular mantém a conformidade durante toda a vida da instalação e avisa se perder funções (art. 7.º).
 - A bombagem e o armazenamento que já dão inércia síncrona ficam excluídos desta obrigação.
 - A UE está a rever o RfG; Portugal decidiu não esperar [imprensa da especialidade].
 
@@ -102,10 +114,9 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Ligação à rede e ambiente
 
-- **TRC** prévio à licença (art. 18.º); acesso com restrições regulado pela ERSE (art. 52.º-A do DL 15/2022, aditado pelo DL 130/2026).
-- Acima de 50 MVA liga-se à RNT; entre 10 e 50 MVA à RND; abaixo de 10 MVA à RND (Regulamento de Relações Comerciais).
-- **AIA:** no armazenamento autónomo, o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação. No colocalizado dentro da área de um centro renovável já com decisão ambiental, a inclusão não exige nova AIA se cumprir a decisão e a área licenciada; os limiares acima são os do autónomo. Para o armazenamento autónomo acima dos limiares, há AIA, sem prejuízo das isenções do DL 130/2026 (art. 42.º) para armazenamento em edifícios ou estruturas artificiais e em ZAER que cumpram a avaliação ambiental do programa setorial: um grande projeto de baterias no Carregado ficou sujeito por os ultrapassar.
-- O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede.
+- Acesso com restrições regulado pela ERSE (art. 52.º-A do DL 15/2022, aditado pelo DL 130/2026).
+- Acima de 50 MVA liga-se à RNT; até 50 MVA, à distribuição. De 10 MVA para cima pode ser ao contrário, com acordo entre os operadores (Regulamento de Relações Comerciais, Regulamento n.º 827/2023).
+- **AIA:** no armazenamento autónomo, há dispensa de AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis); acima há AIA, salvo as isenções do DL 130/2026: um grande projeto de baterias no Carregado ficou sujeito por ultrapassar os limiares. As condições, e o caso do colocalizado, estão em `licenciamento-de-baterias`.
 
 ## Comparação com Espanha
 
@@ -113,13 +124,12 @@ Espanha tem muito mais solar e mais bombagem, uma meta de armazenamento muito ma
 
 ## Confusões a corrigir
 
-- **«Portugal tem X GW de baterias até 2030.»** O total da ENAE soma bombagem e baterias; o PNEC tem outro valor. Confirma as metas nos documentos.
+- **«A meta de 6,9 GW até 2030 é de baterias.»** É o total da ENAE, com bombagem; o PNEC tem outros valores. Confirma as metas nos documentos.
 - **«O leilão de 2020 adjudicou baterias.»** Adjudicou potência solar com uma percentagem mínima de armazenamento; a bateria efetivamente construída é desconhecida.
 - **«Já há centenas de MW de baterias em Portugal.»** A potência em serviço é muito menor; as centenas de MW estão em desenvolvimento ou licenciamento. Vê o Datahub da REN.
 - **«O leilão de 2026 paga serviços de sistema.»** É um leilão de títulos de ligação, em que o promotor paga; a remuneração vem depois.
-- **«Ganhar o leilão dá tarifa garantida.»** Não.
+- **«O resultado do leilão de baterias já saiu.»** A 23-12-2026 ainda se recebiam candidaturas.
 - **«A ENAE é lei.»** É estratégia em consulta; não cria regras nem apoios.
-- **«A meta de 6,9 GW é de baterias.»** É o total de armazenamento da ENAE, incluindo bombagem.
 - **«Armazenamento é uma fonte renovável.»** Não é; armazena energia.
 - **«O leilão solar de 2020 já construiu tudo.»** A execução atrasou-se e a componente de bateria construída é desconhecida.
 - **«Serviços de sistema são a mesma coisa que TRC.»** Um é capacidade de injeção, o outro é remuneração de serviços.
@@ -129,11 +139,12 @@ Espanha tem muito mais solar e mais bombagem, uma meta de armazenamento muito ma
 
 ### Legislação
 
-- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016
+- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
 - Decreto-Lei n.º 99/2024, de 3 de dezembro (armazenamento e hibridização): https://files.diariodarepublica.pt/1s/2024/12/23400/0000200217.pdf
 - Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao SEN): https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687
 - Portaria n.º 464-A/2026/1, de 22 de outubro (ligação de armazenamento à RESP): https://diariodarepublica.pt/dr/detalhe/portaria/464-a-2026-1184484214
 - Despacho n.º 12924-C/2026, de 22 de outubro (leilão de armazenamento autónomo): https://diariodarepublica.pt/dr/detalhe/despacho/12924-c-2026-1184835251
+- Regulamento n.º 827/2023 da ERSE (relações comerciais): https://diariodarepublica.pt/dr/detalhe/regulamento/827-2023-216305857
 - Resolução da Assembleia da República n.º 127/2025, de 10 de abril (PNEC 2030): https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/127-2025-914597185
 - Regulamento (UE) 2016/631 (RfG): https://eur-lex.europa.eu/eli/reg/2016/631/oj
 
@@ -152,5 +163,9 @@ Espanha tem muito mais solar e mais bombagem, uma meta de armazenamento muito ma
 - ENTSO-E, página do apagão ibérico: https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/
 - ENAE, consulta pública: https://participa.pt/pt/consulta/estrategia-nacional-de-armazenamento-de-energia-enae
 - E-REDES, Anexo II - condições técnicas para BESS (nov. 2026): https://www.e-redes.pt/sites/eredes/files/2026-11/Anexo%20II%20-%20Condicoes%20Tecnicas%20-%20Protecoes%20de%20Interligacao%20e%20Sistema%20de%20Oscilopertubografia_BESS.pdf
+- DGEG, armazenamento autónomo, Programa do Procedimento: https://www.dgeg.gov.pt/media/j0xd1uxq/20261022_pp_aa.pdf
+- DGEG, armazenamento autónomo, Caderno de Encargos: https://www.dgeg.gov.pt/media/mqgd4pqp/20261022_ce_aa.pdf
+- DGEG, armazenamento autónomo, ata n.º 4 do júri (prazo até 05-01-2027): https://www.dgeg.gov.pt/media/jwrmuolf/ata_n4_armazenamento_autonomo_final_signed_signed_signed_signed_dg.pdf
+- DGEG, procedimento concorrencial para renovável com armazenamento colocalizado: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/procedimentos-concorrenciais/atribuicao-de-titulos-de-reserva-de-capacidade-de-injecao-na-rede-eletrica-de-servico-publico-destinados-a-centros-eletroprodutores-renovaveis-com-armazenamento-colocalizado/
 - DGEG, procedimento concorrencial para armazenamento autónomo: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/procedimentos-concorrenciais/atribuicao-de-titulos-de-reserva-de-capacidade-de-injecao-na-rede-eletrica-de-servico-publico-destinados-a-instalacoes-de-armazenamento-autonomo-de-eletricidade/
 - OMIE, informe anual 2025: https://www.omie.es/sites/default/files/2026-03/informe-anual-2025-pt_0.pdf
