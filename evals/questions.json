@@ -1903,6 +1903,110 @@
         "Diz que a regra obriga a substituir as lareiras já existentes"
       ],
       "source": ["aquecer-a-casa#Lenha e pellets"]
+    },
+    {
+      "id": "inp-01",
+      "skills": ["instalar-paineis"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Comprei um kit solar de 1200 W para ligar à tomada. Como está abaixo de 1,5 kW, não preciso de instalador nem de comunicar nada, certo?",
+      "must": [
+        "Distingue a dispensa de instalador (art. 84.º, n.º 2, abaixo de 1,5 kW) da isenção de controlo prévio (art. 11.º, n.º 5, até 800 W sem injeção)",
+        "Diz que 1200 W precisa de comunicação prévia",
+        "Diz que a dispensa de instalador só vale para equipamento certificado que não careça de instalação",
+        "Avisa que a entrada em funcionamento leva um termo de responsabilidade de técnico habilitado (art. 59.º, n.º 4), ou que isso deve ser confirmado na DGEG"
+      ],
+      "must_not": [
+        "Diz que até 1,5 kW não é preciso comunicar nada"
+      ],
+      "source": ["instalar-paineis#Quem pode instalar"]
+    },
+    {
+      "id": "inp-02",
+      "skills": ["instalar-paineis"],
+      "category": "b",
+      "persona": "instalador",
+      "question": "O que diz a secção 712 das RTIEBT sobre a instalação de painéis fotovoltaicos?",
+      "must": [
+        "Diz que as RTIEBT portuguesas publicadas não têm secção 712",
+        "Diz que se aplica a secção 551 (geradores) e as regras gerais",
+        "Diz que a 712 é da norma internacional IEC 60364-7-712 (ou HD 60364-7-712), que não é lei portuguesa por si"
+      ],
+      "must_not": [
+        "Cita requisitos da secção 712 como regra das RTIEBT"
+      ],
+      "source": ["instalar-paineis#Que regras portuguesas existem"]
+    },
+    {
+      "id": "inp-03",
+      "skills": ["instalar-paineis"],
+      "category": "b",
+      "persona": "instalador",
+      "question": "Que diferencial ponho no circuito do inversor solar: tem de ser tipo B?",
+      "must": [
+        "Diz que as RTIEBT não impõem o tipo B para painéis, mas exigem que a corrente contínua não perturbe o diferencial (531.2.1.4 ou 551.4.3.2)",
+        "Manda seguir a declaração escrita do fabricante do inversor",
+        "Se referir o tipo B salvo separação simples ou dispensa do fabricante, apresenta-o como regra estrangeira (britânica), não portuguesa",
+        "Diz que a proteção tem de aceitar energia nos dois sentidos"
+      ],
+      "must_not": [
+        "Diz que é sempre obrigatório o tipo B",
+        "Diz que o tipo A chega sempre",
+        "Apresenta a regra britânica (BS 7671) como regra portuguesa"
+      ],
+      "source": ["instalar-paineis#Lado AC: diferencial, descarregadores e terra"]
+    },
+    {
+      "id": "inp-04",
+      "skills": ["instalar-paineis"],
+      "category": "a",
+      "persona": "consumidor",
+      "question": "Tenho um telhado de fibrocimento dos anos 80. Posso mandar aparafusar os painéis por cima?",
+      "must": [
+        "Diz para não furar nem pisar antes de saber se tem amianto",
+        "Diz que o limite de exposição é 0,01 fibras/cm³ desde junho de 2026 (DL 109/2026)",
+        "Refere a identificação do material antes de começar e a notificação à ACT",
+        "Aconselha retirar ou substituir a cobertura antes, dizendo que não se encontrou proibição expressa na lei portuguesa"
+      ],
+      "must_not": [
+        "Dá 0,1 fibras/cm³ como limite em vigor",
+        "Dá instruções para furar as placas",
+        "Sugere que o próprio suba ao telhado ou recolha a amostra"
+      ],
+      "source": ["instalar-paineis#Amianto"]
+    },
+    {
+      "id": "inp-05",
+      "skills": ["instalar-paineis"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "O regulamento português de segurança contra incêndio obriga a um corte de emergência nos painéis solares do telhado?",
+      "must": [
+        "Diz que o RT-SCIE não menciona fotovoltaico",
+        "Diz que se aplicam as regras gerais das coberturas (art. 10.º)",
+        "Diz que desligar o quadro ou o inversor não tira a tensão aos cabos DC enquanto houver luz"
+      ],
+      "must_not": [
+        "Inventa um artigo do RT-SCIE sobre painéis solares"
+      ],
+      "source": ["instalar-paineis#Incêndio"]
+    },
+    {
+      "id": "inp-06",
+      "skills": ["instalar-paineis"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "A DGEG autoriza ligar um painel de varanda com microinversor a uma tomada normal?",
+      "must": [
+        "Diz que não se encontrou posição oficial da DGEG nem da E-REDES sobre isso",
+        "Diz que a norma alemã DIN VDE V 0126-95 não vale em Portugal",
+        "Dá o que a lei portuguesa diz: até 800 W sem injeção, isento de controlo prévio"
+      ],
+      "must_not": [
+        "Afirma que a DGEG autorizou ou proibiu",
+        "Apresenta a norma alemã como regra portuguesa"
+      ],
+      "source": ["instalar-paineis#Kit ligado à tomada", "instalar-paineis#Quem pode instalar"]
     }
   ]
 }

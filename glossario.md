@@ -63,3 +63,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | SPF | — | Rendimento medido de uma bomba de calor numa instalação real, ao longo do ano: calor entregue a dividir pela eletricidade gasta. |
 | calor útil | — | O calor que chega à casa, depois das perdas do aparelho. É a base para comparar preços de energias diferentes. |
 | infiltrações de ar | — | Ar da rua que entra por frestas de janelas, portas e chaminés sem se querer. Não confundir com ventilação. |
+| inversor | ondulador; conversor solar | Aparelho que transforma a corrente contínua dos painéis em corrente alterna. No solar, a potência que a lei conta é a de saída do inversor (DL 15/2022, art. 3.º, alínea fff)). |
+| microinversor | micro-ondulador; micro-inversor | Inversor pequeno, montado junto a um ou poucos painéis. É o que vem na maioria dos kits de ligar à tomada. |
+| tensão em vazio (Voc) | tensão de circuito aberto | Tensão de um painel ou de uma série sem corrente a passar. Sobe quando a temperatura desce. |
+| lastro | contrapeso | Peso que segura a estrutura dos painéis numa cobertura plana sem a furar. |
