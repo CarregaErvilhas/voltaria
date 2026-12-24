@@ -10,7 +10,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Regras
 
 - **Duas perguntas decidem quase tudo: que potência têm os inversores, e se algum excedente vai para a rede, vendido ou não.** A lei conta a potência nominal de saída dos inversores, não a soma dos painéis (DL 15/2022, art. 3.º, al. fff)): 10 painéis de 500 W com um inversor de 4 kW são 4 kW.
-- O limiar de isenção passou de 700 W para **800 W** a 28-08-2026. Na Madeira continua em 700 W.
+- O limiar de isenção passou de 700 W para **800 W** a 28-08-2026, no continente. Na Madeira continua em 700 W, e nos Açores está por confirmar.
 - Não dês valores de venda, de taxas nem o teto do IRS: diz onde se veem (comparador da ERSE, DGEG, Portal das Finanças).
 - Isto é o autoconsumo de uma só instalação. Partilhar com outros: `autoconsumo-coletivo`. Bateria: `licenciamento-de-baterias`. Técnica e quem pode instalar: `instalar-paineis`. Quantos painéis: `paineis-solares`. Acima de 1 MW ou venda total à rede: `licenciamento-de-renovaveis`.
 
@@ -183,7 +183,11 @@ Só para quem **vende**. Produzir para consumo próprio não é sujeito a IVA [A
 - No condomínio, a comunicação faz-se com 20 dias, não 60, e a falta de resposta tem de ser comprovada pela DREN (art. 13.º, n.os 1 e 5).
 - Contratos de autoconsumo antigos, do DL 153/2014, valem até ao seu termo ou até 31-12-2026, o que vier primeiro (art. 44.º, n.º 3).
 
-**Açores:** não encontrámos diploma regional próprio de autoconsumo. O DL 15/2022 aplica-se com os serviços regionais no lugar da DGEG (art. 264.º, n.º 3), e o registo é no Portal da Energia dos Açores [ERSE, perguntas sobre autoconsumo, 2025]. As regras do mercado organizado não se aplicam lá (art. 264.º, n.º 1): não prometas a venda a um agregador. Antes de comprar, confirmar na Direção Regional da Energia os 800 W e se a rede da ilha aceita injeção.
+**Açores** têm o DLR n.º 2/2026/A, em vigor desde julho de 2026, que adapta o DL 15/2022:
+
+- **Quem licencia:** a direção regional da energia (art. 59.º), com registo no Portal da Energia dos Açores [ERSE, perguntas sobre autoconsumo, 2025]. Pedidos anteriores seguem o regime antigo (art. 120.º, n.º 4).
+- **Isenções e escalões:** o diploma não os fixa. Remete para regulamentação complementar (art. 62.º), que não encontrámos: não dês os 800 W nem os 30 kW como certos. Antes de comprar, mesmo um kit, manda perguntar lá.
+- **Quem compra o excedente:** não prometas a venda a um agregador. A concessionária da rede (EDA) deve comprá-lo, até ao limite que não comprometa a segurança e a qualidade do serviço em cada ilha, e **não compensa** o que ficar por injetar (art. 60.º, n.os 2 e 4). O preço segue metodologias reconhecidas pela ERSE, e as condições são as do contrato (art. 61.º).
 
 ## Que redação vigora
 
@@ -213,6 +217,7 @@ Dois diplomas de junho de 2026 mexeram nos mesmos artigos do DL 15/2022. Usa a v
 - Código do IRS, art. 12.º: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12.aspx
 - Código dos Regimes Contributivos, Lei n.º 110/2009, consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34514575
 - Decreto Legislativo Regional n.º 9/2026/M, de 11 de maio (autoconsumo na Madeira): https://www.madeira.gov.pt//Portals/62/Documentos/DLR%20n%C2%BA%209-2026-M%20-%20regime%20jur%C3%ADdico%20autoconsumo%20energia%20renov%C3%A1vel%20RAM.pdf
+- Decreto Legislativo Regional n.º 2/2026/A, de 21 de janeiro (Sistema Elétrico dos Açores; autoconsumo nos arts. 57.º a 62.º e 70.º): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036
 
 ### Normas e standards
 
