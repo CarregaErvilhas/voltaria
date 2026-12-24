@@ -54,17 +54,25 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 
 - Para o regulamento, uma bateria doméstica é uma **bateria industrial**: a categoria "sistema de bateria estacionário de armazenamento de energia" (SBESS) é uma bateria industrial, "independentemente do local onde é utilizada e de quem a utiliza" (art. 3.º, n.º 1, alínea 15)).
 - O art. 12.º e o Anexo V exigem que a documentação técnica demonstre segurança em operação normal, ensaiada para: ciclos térmicos, curto-circuito externo, sobrecarga, sobredescarga, sobretemperatura, propagação térmica, danos mecânicos, curto-circuito interno, abuso térmico, ensaio de fogo e emissão de gases. Cada parâmetro aplica-se onde o perigo correspondente existe nas condições de uso previstas pelo fabricante. A obrigação é de resultado e de documentação, não de certificação por organismo notificado.
-- Datas principais (confirma na EUR-Lex): desempenho e durabilidade e estado de saúde desde 2024; rotulagem a partir de 18-08-2026 ou 18 meses após o ato de execução, se posterior; código QR e passaporte da bateria em 18-02-2027; valores mínimos de desempenho e conteúdo reciclado mais tarde; diligência devida adiada para 18-08-2027 pelo Regulamento (UE) 2025/1561.
-- O passaporte aplica-se a baterias industriais acima de 2 kWh (e às LMT e EV), com QR a partir da mesma data. O estado de saúde tem de estar acessível, por leitura, ao comprador legítimo ou a terceiros que atuem em seu nome, como operadores independentes e gestores de resíduos.
-- **Segunda vida:** quem prepara para reutilização, reorienta ou remanufatura e coloca no mercado é considerado fabricante (art. 38.º, n.º 11), refaz a avaliação de conformidade e assume o novo passaporte e a responsabilidade de produtor.
+- Datas principais, na versão consolidada de 11-11-2026 (confirma se há outra mais recente):
+  - **18-08-2024:** documento com desempenho e durabilidade, para industriais acima de 2 kWh (art. 10.º, n.º 1), e estado de saúde no BMS (art. 14.º, n.º 1).
+  - **18-08-2025:** símbolo de recolha seletiva (art. 13.º, n.º 4).
+  - **18-08-2026**, ou 18 meses após o ato de execução, se for depois: rótulo com informações gerais (art. 13.º, n.º 1).
+  - **18-02-2027:** código QR e passaporte (arts. 13.º, n.º 6, e 77.º, n.º 1).
+  - **18-08-2027:** diligência devida, adiada pelo Regulamento (UE) 2025/1561 (art. 48.º). Na mesma data, ou 18 meses após o ato delegado, se for depois, valores mínimos de desempenho (art. 10.º, n.º 2).
+  - **18-08-2028**, ou 24 meses após o ato delegado, se for depois: informação sobre conteúdo reciclado; percentagens mínimas a partir de **18-08-2031** (art. 8.º, n.os 1 e 2).
+- O passaporte aplica-se a baterias industriais acima de 2 kWh (e às LMT e EV), com QR a partir da mesma data. O estado de saúde tem de estar acessível, por leitura, ao comprador legítimo ou a terceiros que atuem em seu nome, como operadores independentes e gestores de resíduos, também para avaliar o valor residual (art. 14.º, n.º 2).
+- **Segunda vida:** quem prepara para reutilização, reorienta ou remanufatura e coloca no mercado é considerado fabricante (art. 38.º, n.º 11), refaz a avaliação de conformidade e a documentação de segurança (art. 12.º, n.º 2) e assume a responsabilidade de produtor. A bateria leva **passaporte novo, ligado ao original** (art. 77.º, n.º 7), e **rótulo novo** que diz que mudou de estado (art. 13.º, n.º 9). Quem compra uma deve pedir a declaração de conformidade, o rótulo e, a partir de 18-02-2027, o passaporte.
 - **Em Portugal** o produtor regista-se no SILIAMB, financia a gestão dos resíduos (sistema individual ou entidade gestora licenciada) e entrega declarações anuais até 31 de março. A APA tem as FAQ e a lista de entidades gestoras.
 
 ## Segurança contra incêndio em Portugal
 
 - **RJ-SCIE** (DL 220/2008, alterado) e **RT-SCIE** (Portaria 1532/2008, alterada pela Portaria 135/2020).
-- O **RT-SCIE, art. 70.º**, exige isolamento de locais afetos a serviços elétricos para baterias de acumuladores de capacidade superior a **1 000 VAh** (equivalente a cerca de 1 kWh: quase todas as baterias domésticas), com acesso reservado a pessoal de exploração ou manutenção e sinalização do local, e o art. 71.º exige ventilação direta para o exterior; se a ventilação for mecânica, os ventiladores têm de ser apoiados por fonte de emergência e a sua paragem tem de cortar a carga.
-- O **RTIEBT** (Portaria 949-A/2006), secção 551.8, tem regras de ventilação para baterias de acumuladores. A fórmula de caudal é a clássica de gases de carga de chumbo-ácido; para lítio, a fuga térmica exige análise própria (deteção de gás, ventilação de emergência, alívio de deflagração), segundo a IEC 62485-5 e a IEC 62933-5-2.
-- Não há orientação técnica nacional específica para BESS de lítio publicada que se possa citar como regra. A aplicação da SCIE a contentores ao ar livre é analisada caso a caso [consultora, análise].
+- O **RT-SCIE, art. 70.º**, exige que as baterias de acumuladores acima de **1 000 VAh** (cerca de 1 kWh: quase todas as domésticas) fiquem em local separado do resto do edifício por elementos com a resistência ao fogo dos locais de risco C, com acesso reservado a pessoal de exploração ou manutenção e sinalização. O art. 71.º exige evacuação do ar direta para o exterior; se a ventilação for mecânica, os ventiladores têm de ser apoiados por fonte de emergência e a sua paragem tem de cortar a carga.
+- **Dentro de casa também se aplica.** O interior de cada habitação está fora do regime geral de incêndio, mas não das condições de segurança das **instalações técnicas** (DL 220/2008, art. 3.º, n.º 4), que são o título do RT-SCIE onde estão os arts. 70.º e 71.º.
+- **Ao ar livre**, o art. 70.º, n.º 2, só prevê transformadores e geradores. Não menciona baterias: não é uma proibição, é uma lacuna. Trata o caso com quem fiscaliza: a câmara na 1.ª categoria de risco, a ANEPC nas outras (DL 220/2008, art. 5.º, n.º 1).
+- O **RTIEBT** (Portaria 949-A/2006), secção 551.8, pede para a bateria fixa um local afeto a serviços elétricos ou um recinto fechado de acesso condicionado (551.8.2.1); até 1 000 VAh aceita outro local, desde que ventilado (551.8.2.6). A ventilação pode ser dispensada com acumuladores que não libertem gases explosivos e carregador adequado (551.8.2.3), mas o art. 71.º do RT-SCIE não tem essa dispensa. A fórmula de caudal é a clássica de gases de carga de chumbo-ácido; para lítio, a fuga térmica exige análise própria (deteção de gás, ventilação de emergência, alívio de deflagração), segundo a IEC 62485-5 e a IEC 62933-5-2.
+- Não há orientação técnica nacional específica para BESS de lítio publicada que se possa citar como regra.
 - O manual da ANEPC de emergências com matérias perigosas inclui o Guia 147 para baterias de ião de lítio: isolar, evacuar, usar proteção respiratória de pressão positiva, atenção ao fluoreto de hidrogénio e água pulverizada em incêndio grande.
 
 ## Fuga térmica, gases e deflagração
@@ -79,7 +87,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 
 - O **Regulamento (UE) 2016/631** (RfG) categoriza os módulos geradores em Tipos A a D. Em Portugal continental, o Manual de Ligações da E-REDES fixa os limiares (Tipo A desde 0,8 kW, B a partir de 1 MW, C a partir de 10 MW, D a partir de 45 MW ou ligação a 110 kV ou mais). Os requisitos são cumulativos.
 - A **Portaria n.º 73/2020** define requisitos de ligação à RESP; a **Portaria n.º 464-A/2026/1** fixa as condições técnicas de ligação de armazenamento, e a E-REDES publicou em novembro de 2026 o Anexo II com condições técnicas de proteções e osciloperturbografia para BESS.
-- Para o armazenamento autónomo, a E-REDES segue o mesmo procedimento de ligação das instalações de produção: TRC, título de controlo prévio e pedido de ligação. Na hibridização sem aumento da capacidade de injeção, o caminho é a autorização ou o averbamento do título existente, não um TRC novo [E-REDES, análise]: confirma no procedimento.
+- Para o armazenamento autónomo, a E-REDES segue o mesmo procedimento de ligação das instalações de produção: TRC, título de controlo prévio e pedido de ligação. A hibridização dispensa TRC novo: ver `licenciamento-de-baterias`.
 - A normativa de rede europeia está a ser revista (RfG 2.0, com regras para módulos de armazenamento): até estar adotada, vale o Regulamento de 2016.
 
 ## Cibersegurança
@@ -95,7 +103,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 
 ## Confusões a corrigir
 
-- **«Uma bateria de casa não é uma bateria industrial.»** Para o Regulamento 2023/1542 é: a SBESS é uma bateria industrial, independentemente do local e de quem a usa.
+- **«Uma bateria de casa não é uma bateria industrial.»** Para o Regulamento 2023/1542 é.
 - **«O passaporte da bateria foi adiado.»** Não. O adiado foi a diligência devida (art. 48.º), para 2027; o passaporte (art. 77.º) continua em 18-02-2027.
 - **«Todas as baterias têm passaporte em 2027.»** Só LMT, industrial acima de 2 kWh e EV; as outras têm QR com outra informação.
 - **«A UL 9540A certifica a BESS.»** É um método de ensaio, sem critério de aprovação; a certificação do sistema é a UL 9540.
@@ -103,9 +111,8 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 - **«A EN 50549 certifica o inversor.»** É uma norma de ligação à rede, não de segurança de produto; o conversor também precisa da IEC 62477-1 e, quando se aplica a conversores fotovoltaicos, da IEC 62109.
 - **«A IEC 62619 certifica o sistema completo.»** É de célula/bateria industrial; o sistema está na IEC 62933-5-2.
 - **«Basta a ventilação do RTIEBT para uma bateria de lítio.»** A fórmula é de chumbo-ácido; a fuga térmica exige análise própria.
-- **«1 000 VAh é um limiar alto.»** 1 000 VAh = 1 kWh; uma bateria de 10 kWh tem 10 000 VAh.
+- **«Em casa não há regras de incêndio para a bateria.»** Há, acima de 1 000 VAh, que é 1 kWh: uma bateria de 10 kWh tem 10 000 VAh.
 - **«O pó químico ou o CO₂ apagam uma bateria de lítio.»** Abafam a chama, não travam a fuga térmica.
-- **«O gás que sai é só hidrogénio.»** É uma mistura, com CO, hidrocarbonetos e por vezes HF.
 - **«A bateria está apagada quando o inversor está desligado.»** O lado DC continua energizado.
 - **«O seguro de casa cobre a bateria.»** Pode não cobrir; confirmar com o mediador.
 - **«O inversor com CE é ciberseguro.»** A marcação CE não elimina o risco de acesso remoto.
@@ -114,7 +121,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 
 ### Legislação
 
-- Regulamento (UE) 2023/1542 (pilhas e baterias): https://eur-lex.europa.eu/eli/reg/2023/1542/oj
+- Regulamento (UE) 2023/1542 (pilhas e baterias), consolidado a 11-11-2026: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:02023R1542-20261111
 - Regulamento (UE) 2016/631 (código de rede RfG): https://eur-lex.europa.eu/eli/reg/2016/631/oj
 - Regulamento (UE) 2024/2847 (Cyber Resilience Act): https://eur-lex.europa.eu/eli/reg/2024/2847/oj
 - Decreto-Lei n.º 220/2008, de 12 de novembro (RJ-SCIE): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-72828985
@@ -123,7 +130,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 - Portaria n.º 949-A/2006, de 11 de setembro (RTIEBT): https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-70055500
 - Portaria n.º 73/2020, de 16 de março (requisitos de ligação dos módulos geradores à RESP): https://files.dre.pt/1s/2020/03/05300/0003900056.pdf
 - Portaria n.º 464-A/2026/1, de 22 de outubro (ligação de armazenamento à RESP): https://diariodarepublica.pt/dr/detalhe/portaria/464-a-2026-1184484214
-- Decreto-Lei n.º 152-D/2017, de 11 de dezembro (regime UNILEX): https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114562249
+- Decreto-Lei n.º 152-D/2017, de 11 de dezembro (regime UNILEX): https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042
 - Decreto-Lei n.º 125/2025, de 4 de dezembro (cibersegurança, NIS2): https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401
 
 ### Normas e standards
@@ -145,7 +152,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 
 - E-REDES, armazenamento: https://www.e-redes.pt/pt-pt/armazenamento
 - E-REDES, Anexo II — condições técnicas de proteções de interligação e osciloperturbografia para BESS (nov. 2026): https://www.e-redes.pt/sites/eredes/files/2026-11/Anexo%20II%20-%20Condicoes%20Tecnicas%20-%20Protecoes%20de%20Interligacao%20e%20Sistema%20de%20Oscilopertubografia_BESS.pdf
-- E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://www.e-redes.pt/sites/eredes/files/2026-01/Manual%20Ligaco%CC%83es%20a%CC%80%20Rede%20Revisto_11%20Edica%CC%83o_2025_26Dez.pdf
+- E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://provedordocliente.e-redes.pt/Files/PDF/Manual_Ligacoes_a_Rede_Revisto_11_%20Edicao_2025_26Dez.pdf
 - ANEPC, Manual de intervenção em emergências com matérias perigosas (Guia 147): https://prociv.gov.pt/media/ppcmw1sw/manual-interven%C3%A7%C3%A3o-emerg%C3%AAncias-mat%C3%A9rias-perigosas.pdf
 - APA, baterias e resíduos de baterias: https://apambiente.pt/residuos/baterias-e-residuos-de-baterias
 - JRC, análise das normas de segurança de baterias face ao Regulamento 2023/1542: https://publications.jrc.ec.europa.eu/repository/bitstream/JRC135870/JRC135870_01.pdf

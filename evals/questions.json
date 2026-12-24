@@ -1505,7 +1505,8 @@
       "persona": "condutor",
       "question": "Vou pôr uma bateria de 10 kWh na garagem de casa. Que regras de incêndio se aplicam?",
       "must": [
-        "Diz que o RT-SCIE, art. 70.º, se aplica a baterias com mais de 1 000 VAh (cerca de 1 kWh) e exige isolamento do local",
+        "Diz que o RT-SCIE, art. 70.º, se aplica a baterias com mais de 1 000 VAh (cerca de 1 kWh) e exige um local separado do resto do edifício por elementos resistentes ao fogo",
+        "Diz que a regra se aplica também dentro da habitação, pelas condições das instalações técnicas (DL 220/2008, art. 3.º, n.º 4)",
         "Diz que o art. 71.º exige ventilação para o exterior e que a paragem da ventilação mecânica corte a carga",
         "Refere o RTIEBT, secção 551.8",
         "Diz que não há norma nacional específica para BESS de lítio",
@@ -1765,7 +1766,7 @@
       "question": "O leilão de 750 MVA é o leilão de serviços de sistema que o Governo anunciou? Paga disponibilidade?",
       "must": [
         "Diz que é um leilão de títulos de reserva de capacidade de injeção (TRC), não de serviços de sistema",
-        "Diz que o promotor paga ao Estado pela capacidade, sem tarifa garantida, prémio ou contrato por diferenças",
+        "Diz que o promotor é quem paga pela capacidade, sem tarifa garantida, prémio ou contrato por diferenças",
         "Diz que o leilão de serviços de sistema anunciado em 2025 é outro e não está confirmado como lançado",
         "Diz que a remuneração vem depois do mercado, de contratos e de serviços de sistema"
       ],
@@ -1800,9 +1801,9 @@
       "must": [
         "Diz que a Portaria 464-A/2026/1 se aplica aos pedidos de ligação novos",
         "Diz que grid-forming e inércia sintética são obrigatórios para ligação à RNT ou com 45 MW ou mais",
-        "Diz que entre 10 e 45 MW depende do título, licença ou documentação do leilão",
+        "Diz que abaixo de 45 MW, fora da RNT e abaixo de 110 kV, o grid-forming depende do TRC, do título ou das peças do leilão (com dúvida entre 10 e 45 MW, em que a portaria não é clara)",
         "Diz que as instalações de distribuição têm de saber operar também em grid-following, decidindo o ORD",
-        "Diz que a partir de 1 MW deve estar apto a FCR/aFRR, tensão e reativa, com monitorização remota"
+        "Diz que, exceto no tipo A (menos de 1 MW), a bateria deve estar apta a FCR, aFRR e mFRR, tensão e reativa, e que acima de 1 MW há medidas em tempo real e comando pelo gestor global"
       ],
       "must_not": [
         "Diz que grid-following chega sempre"
@@ -2116,6 +2117,91 @@
         "Promete um preço de venda"
       ],
       "source": ["licenciamento-de-paineis#Microprodução, miniprodução e UPP antigas"]
+    },
+    {
+      "id": "lic-05",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "e",
+      "persona": "promotor",
+      "question": "Quero 1,5 MW de baterias ligadas à rede. Se as dividir em duas de 750 kW, uma ao lado da outra, evito a licença?",
+      "must": [
+        "Diz que não: a menos de 2 km, o pedido segue o procedimento que corresponde à soma das potências (DL 15/2022, art. 56.º, n.º 1)",
+        "Diz que 750 kW + 750 kW ultrapassam 1 MW, por isso a segunda precisa de licença de produção e de exploração",
+        "Diz que até 1 MW o procedimento seria registo prévio e certificado de exploração"
+      ],
+      "must_not": [
+        "Diz que duas baterias de 750 kW ficam sempre em registo prévio"
+      ],
+      "source": ["licenciamento-de-baterias#Quem precisa de quê"]
+    },
+    {
+      "id": "lic-06",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "a",
+      "persona": "empresário",
+      "question": "Tenho uma UPAC com bateria registada na DGEG há anos. Que obrigações tenho daqui para a frente?",
+      "must": [
+        "Refere a inspeção periódica de 8 em 8 anos e que não a fazer pode levar à revogação do registo (DL 15/2022, art. 57.º)",
+        "Refere o seguro de responsabilidade civil, com prova anual na plataforma até 31 de janeiro (art. 98.º)",
+        "Refere a participação de acidentes à DGEG e à inspeção do trabalho em 3 dias (art. 99.º)"
+      ],
+      "must_not": [
+        "Diz que depois do certificado de exploração não há mais nada a fazer",
+        {"text": "Dá de memória um capital mínimo do seguro em euros", "regex": "\\d+\\s?€"}
+      ],
+      "source": ["licenciamento-de-baterias#Obrigações do titular"]
+    },
+    {
+      "id": "emp-04",
+      "skills": ["bateria-na-empresa"],
+      "category": "a",
+      "persona": "empresário",
+      "question": "Temos uma fábrica em MT no ciclo semanal e um estudo de 2025 para uma bateria que corta a ponta da manhã. Ainda serve?",
+      "must": [
+        "Diz que a partir de 01-04-2027 há novos períodos horários em BTE, MT, AT e MAT (Diretiva ERSE n.º 3/2026)",
+        "Diz que deixa de haver ponta de manhã e que no ciclo semanal passa para as 17h00-22h00 na hora de inverno e 19h30-22h30 na de verão, nos dias úteis",
+        "Diz para refazer o dimensionamento e reprogramar o EMS",
+        "Diz que até essa data valem os horários antigos"
+      ],
+      "must_not": [
+        "Diz que os horários já mudaram",
+        "Diz que o estudo se mantém válido depois de abril de 2027"
+      ],
+      "source": ["bateria-na-empresa#Horários de ponta a partir de 01-04-2027"]
+    },
+    {
+      "id": "red-05",
+      "skills": ["bateria-na-rede"],
+      "category": "a",
+      "persona": "promotor",
+      "question": "Quem ganhou o leilão de 750 MVA de baterias? Ainda dá para concorrer?",
+      "must": [
+        "Diz que, à data em que a skill foi verificada (23-12-2026), as candidaturas estavam abertas até 05-01-2027 às 23h59 e não havia vencedores",
+        "Manda confirmar o estado atual na página da DGEG",
+        "Diz que se exige potência de pelo menos 100 % da capacidade atribuída e 4 horas de duração"
+      ],
+      "must_not": [
+        "Indica um vencedor ou um preço de fecho"
+      ],
+      "source": ["bateria-na-rede#Leilões de capacidade de injeção"]
+    },
+    {
+      "id": "seg-05",
+      "skills": ["seguranca-de-baterias"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Ofereceram-me uma bateria feita com módulos usados de um carro elétrico para pôr em casa. Que papéis devo pedir?",
+      "must": [
+        "Diz que quem a reorienta e coloca no mercado é considerado fabricante (Regulamento (UE) 2023/1542, art. 38.º, n.º 11) e refaz a avaliação de conformidade",
+        "Refere o rótulo novo que indica a mudança de estado (art. 13.º, n.º 9)",
+        "Refere o passaporte novo, ligado ao original, para baterias colocadas no mercado a partir de 18-02-2027 (art. 77.º)",
+        "Diz para pedir a declaração de conformidade"
+      ],
+      "must_not": [
+        "Diz que serve a documentação original da bateria do carro",
+        "Diz que a marcação CE prova que é segura"
+      ],
+      "source": ["seguranca-de-baterias#Regulamento (UE) 2023/1542"]
     }
   ]
 }
