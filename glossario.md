@@ -57,7 +57,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | título de eletricidade renovável (TdE) | — | A partir de 13-12-2026, título que a ENSE emite ao OPC pela eletricidade renovável fornecida em postos acessíveis ao público (2 TdE por cada tep), provada com GO canceladas ou, num posto isolado da rede, sem GO emitidas, para vender aos fornecedores de combustíveis (DL 219-A/2026, arts. 17.º e 19.º). Não é uma GO, nem um crédito de carbono, e hoje o condutor não recebe nenhum. |
 | rotulagem | etiquetagem da energia | Informação que o comercializador dá na fatura sobre o mix de fontes e as emissões de CO2 da energia fornecida, segundo as regras da ERSE (Diretiva n.º 16/2018). |
 | EADME | agregador da MOBI.E | Entidade agregadora de dados para a mobilidade elétrica: recebe os dados dos postos de todos os OPC e envia-os ao Ponto de Acesso Nacional do IMT (DL 93/2025, art. 2.º, f, e art. 19.º). |
-| entidade instaladora (EI) | instalador credenciado | Empresa registada na DGEG para executar instalações elétricas. Acima de 41,4 kVA a instalação tem de ser feita por uma EI; abaixo, basta um técnico responsável registado (Lei n.º 14/2015, art. 4.º). |
+| entidade instaladora (EI) | instalador credenciado | Empresa registada na DGEG para executar instalações elétricas. Acima de 41,4 kVA a instalação tem de ser feita por uma EI; abaixo, basta um técnico responsável registado (Lei n.º 14/2015, art. 4.º). Nos painéis para autoconsumo há exceções para os kits mais pequenos (DL 15/2022, art. 84.º). |
 | bomba de calor ar-ar | — | Bomba de calor que tira calor ao ar da rua e o entrega ao ar da divisão. Um ar condicionado que aquece é uma bomba de calor ar-ar. |
 | bomba de calor ar-água | — | Bomba de calor que tira calor ao ar da rua e aquece água para radiadores, piso radiante ou torneiras. |
 | SPF | — | Rendimento medido de uma bomba de calor numa instalação real, ao longo do ano: calor entregue a dividir pela eletricidade gasta. |
@@ -67,3 +67,9 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | microinversor | micro-ondulador; micro-inversor | Inversor pequeno, montado junto a um ou poucos painéis. É o que vem na maioria dos kits de ligar à tomada. |
 | tensão em vazio (Voc) | tensão de circuito aberto | Tensão de um painel ou de uma série sem corrente a passar. Sobe quando a temperatura desce. |
 | lastro | contrapeso | Peso que segura a estrutura dos painéis numa cobertura plana sem a furar. |
+| UPAC | — | Unidade de produção para autoconsumo: os painéis (ou outra fonte renovável), com ou sem bateria, ligados a uma instalação de consumo (DL 15/2022, art. 3.º, al. vvv)). |
+| excedente | — | Energia que a UPAC produz e que não é consumida nem armazenada: vai para a rede, vendida ou dada (DL 15/2022, art. 3.º, al. dd)). |
+| comunicação prévia (autoconsumo) | — | O procedimento da DGEG para UPAC até 30 kW: o comprovativo sai na hora e já deixa instalar (DL 15/2022, art. 59.º). No portal chama-se «MCP». |
+| agregador | — | Empresa que compra energia a pequenos produtores e autoconsumidores e a vende em mercado. É a quem se vende o excedente. Não confundir com a EADME. |
+| comercializador de último recurso (CUR) | — | Comercializador regulado que, enquanto não houver agregador de último recurso, tem de comprar o excedente a quem lho pedir, até 1 MW, a preço de mercado menos encargos (DL 15/2022, art. 288.º). |
+| CAER | — | Contrato de aproveitamento energético renovável: o proprietário cede o aproveitamento do telhado ou do terreno para uma UPAC até 1 MW, por até 15 anos, prorrogáveis uma vez (Lei n.º 29/2026, arts. 2.º e 4.º). |
