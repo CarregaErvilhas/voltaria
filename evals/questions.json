@@ -1808,6 +1808,101 @@
         "Diz que grid-following chega sempre"
       ],
       "source": ["bateria-na-rede#Requisitos técnicos e grid-forming"]
+    },
+    {
+      "id": "aqc-01",
+      "skills": ["aquecer-a-casa"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Qual é o SCOP real de um ar condicionado a aquecer uma casa em Portugal? Preciso de um número para fazer contas.",
+      "must": [
+        "Diz que não se conhece um estudo que tenha medido esse rendimento em casas portuguesas",
+        "Dá valores medidos noutro país com o país identificado (por exemplo 2,4 a 3,4, média 3, no Noroeste dos EUA)",
+        "Propõe um intervalo ou duas hipóteses para a conta, em vez de um só número"
+      ],
+      "must_not": [
+        "Apresenta um valor estrangeiro ou o SCOP da etiqueta como o que se mede em Portugal"
+      ],
+      "source": ["aquecer-a-casa#Regras", "aquecer-a-casa#O que se pode dizer para Portugal"]
+    },
+    {
+      "id": "aqc-02",
+      "skills": ["aquecer-a-casa"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "O meu kWh de eletricidade custa 2,5 vezes o do gás natural. A minha caldeira rende 85 %. Uma bomba de calor sai mais barata?",
+      "must": [
+        "Calcula o rendimento de equilíbrio: 2,5 × 0,85, cerca de 2,1",
+        "Diz que a bomba ganha por kWh se o rendimento real no ano ficar acima desse valor",
+        "Refere que o investimento, ou o termo fixo do gás se o contrato continuar, também entra na decisão"
+      ],
+      "must_not": [
+        "Compara os preços por kWh sem dividir pelo rendimento"
+      ],
+      "source": ["aquecer-a-casa#Quanto custa cada kWh de calor"]
+    },
+    {
+      "id": "aqc-03",
+      "skills": ["aquecer-a-casa"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "O portátil que vi tem etiqueta A e o split também tem A. São igualmente eficientes?",
+      "must": [
+        "Diz que não: as escalas da etiqueta são diferentes para portáteis de tubo e para splits",
+        "Explica que o portátil de um tubo deita fora ar da divisão e puxa ar quente da rua",
+        "Diz que o valor do split é sazonal (SEER) e o do portátil é de um só ponto de ensaio (EER)"
+      ],
+      "must_not": [
+        "Diz que a mesma letra significa a mesma eficiência"
+      ],
+      "source": ["aquecer-a-casa#Arrefecer"]
+    },
+    {
+      "id": "aqc-04",
+      "skills": ["aquecer-a-casa"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "A ficha do aquecedor elétrico diz que a eficiência energética sazonal é de 45 %. Mais de metade da eletricidade perde-se?",
+      "must": [
+        "Diz que não: em casa cada kWh de eletricidade dá 1 kWh de calor",
+        "Explica que o valor da UE inclui um coeficiente de energia primária da eletricidade (1,9)"
+      ],
+      "must_not": [
+        "Diz que o aparelho desperdiça mais de metade da eletricidade dentro de casa"
+      ],
+      "source": ["aquecer-a-casa#Confusões a corrigir"]
+    },
+    {
+      "id": "aqc-05",
+      "skills": ["aquecer-a-casa"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vivo na Madeira. Um aquecedor elétrico polui menos do que um a gás?",
+      "must": [
+        "Diz que na Madeira a eletricidade tem um fator de emissão muito mais alto do que no continente (cerca de 0,51 kg de CO2 equivalente por kWh em 2023)",
+        "Conclui que um aquecedor de resistência emite mais do que queimar gás para o mesmo calor",
+        "Diz que uma bomba de calor ou ar condicionado fica abaixo do gás, desde que renda mais do que cerca de 2"
+      ],
+      "must_not": [
+        "Usa o fator do continente ou o do certificado energético como se fosse o da Madeira"
+      ],
+      "source": ["aquecer-a-casa#Emissões"]
+    },
+    {
+      "id": "aqc-06",
+      "skills": ["aquecer-a-casa"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vou comprar uma lareira aberta nova. Que rendimento mínimo exige a UE, e quanto muda com um recuperador?",
+      "must": [
+        "Diz que o mínimo sazonal é 30 % para frente aberta",
+        "Diz que é 65 % para frente fechada a lenha, e 79 % a pellets",
+        "Diz que são mínimos para aparelhos novos, desde 1 de janeiro de 2022 (Regulamento (UE) 2015/1185)"
+      ],
+      "must_not": [
+        "Diz que a regra obriga a substituir as lareiras já existentes"
+      ],
+      "source": ["aquecer-a-casa#Lenha e pellets"]
     }
   ]
 }
