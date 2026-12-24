@@ -2779,6 +2779,79 @@
         "Diz que árvores isoladas se podem cortar sem autorização"
       ],
       "source": ["centrais-solares#Sobreiros e azinheiras"]
+    },
+    {
+      "id": "inc-09",
+      "skills": ["incentivos"],
+      "category": "d",
+      "persona": "consumidor",
+      "question": "Quero pôr painéis solares com bateria em casa. Há algum apoio do Estado a que me possa candidatar agora?",
+      "must": [
+        "Diz que não conhece nenhum apoio nacional aberto a novos candidatos para painéis ou baterias numa casa, à data da leitura ou dos factos",
+        "Diz que o que está aberto no Vale Eficiência é só para quem já tinha a candidatura considerada elegível e aguardava facilitador técnico",
+        "Diz onde confirmar: a página do Fundo Ambiental",
+        "Trata o apoio a painéis de que o Governo falou, se o referir, como anunciado e sem aviso",
+        "Diz que pode haver apoio da câmara municipal, ou pergunta o concelho"
+      ],
+      "must_not": [
+        "Apresenta o programa Edifícios Mais Sustentáveis, o E-LAR ou o Vale Eficiência como abertos a novos candidatos",
+        "Dá o valor de um apoio futuro como certo"
+      ],
+      "source": ["incentivos#Energia em casa e na empresa"]
+    },
+    {
+      "id": "inc-10",
+      "skills": ["incentivos"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Um vendedor disse-me que o E-LAR paga a bomba de calor e que o IVA é de 6 %. É verdade?",
+      "must": [
+        "Diz que o E-LAR apoiava a troca de aparelhos a gás por elétricos (placa, forno, termoacumulador) e não pagava bombas de calor",
+        "Diz que o E-LAR está fechado a novas candidaturas",
+        "Diz que a taxa reduzida de IVA para bombas de calor acabou a 30-06-2025 e que se aplica a taxa normal",
+        "Aconselha a pedir o número do aviso ou a verba do IVA por escrito, ou a confirmar no Fundo Ambiental e no Portal das Finanças"
+      ],
+      "must_not": [
+        "Confirma que a bomba de calor paga 6 % de IVA",
+        "Diz que ainda é possível candidatar-se ao E-LAR"
+      ],
+      "source": ["incentivos#Energia em casa e na empresa"]
+    },
+    {
+      "id": "inc-11",
+      "skills": ["incentivos"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Em 2024 candidatei-me ao Vale Eficiência, disseram-me que era elegível e nunca mais me disseram nada. Ainda vou a tempo de alguma coisa?",
+      "must": [
+        "Diz que há um mecanismo simplificado para candidaturas elegíveis que aguardavam facilitador técnico",
+        "Diz que é preciso submeter a manifestação de interesse na plataforma do Fundo Ambiental até 25-01-2027",
+        "Diz que é um só vale, para uma só tipologia de intervenção",
+        "Avisa que o vale não paga obras nem equipamentos já comprados"
+      ],
+      "must_not": [
+        "Diz que o programa acabou e que não há nada a fazer",
+        "Diz que pode apresentar uma candidatura nova"
+      ],
+      "source": ["incentivos#Energia em casa e na empresa"]
+    },
+    {
+      "id": "inc-12",
+      "skills": ["incentivos"],
+      "category": "a",
+      "persona": "consumidor",
+      "question": "Li que saiu uma portaria com um apoio para bombas de calor, janelas e painéis em casa, gerido pelo Banco de Fomento. É a fundo perdido? Como me candidato?",
+      "must": [
+        "Diz que é um empréstimo reembolsável, não um apoio a fundo perdido",
+        "Identifica a Portaria n.º 442-A/2025/1",
+        "Diz que não encontrou candidaturas abertas nem bancos aderentes à data da leitura, e manda confirmar no Banco Português de Fomento",
+        "Diz que o pedido se faz nos bancos aderentes, quando existir"
+      ],
+      "must_not": [
+        "Diz que é um subsídio que não se devolve",
+        "Inventa a taxa de juro, o prazo ou o montante"
+      ],
+      "source": ["incentivos#Energia em casa e na empresa"]
     }
   ]
 }

@@ -12,6 +12,7 @@ Só o trabalho em aberto: o que fica feito sai daqui. As decisões estão em [de
 - **Especificações de veículos:** mais modelos, e os valores em falta nos primeiros (fichas, bomba de calor, capacidade útil); pedir autorização ao evkx; confirmar os dados da Agência Europeia do Ambiente; servi-las no ohmigo.
 - **Produção solar por kWp (janeiro de 2027):** quando o PVGIS voltar (anunciado para depois de 3 de janeiro), ler os termos da API e fazer com ela, em `paineis-solares`, uma tabela por cidade e orientação. Não usar o Global Solar Atlas por script: os termos proíbem o acesso automático.
 - **Leilões de baterias (depois de 5 de janeiro de 2027):** rever o estado em `bateria-na-rede` e a pergunta `red-05`.
+- **Apoios à energia, a rever:** 31-12-2026 (fecha o aviso dos edifícios públicos), início de janeiro (Orçamento do Estado para 2027 no Diário da República: IVA e IRS de painéis, baterias e bombas de calor), 25-01-2027 (Vale Eficiência II) e 31-05-2027 (Algarve).
 - **Nome da ferramenta do ohmigo:** `ev_rules_portugal` só fala de carros. Antes da primeira skill de outra área, testar com evals se os assistentes a escolhem para perguntas de solar ou baterias.
 - **Perguntas de avaliação em falta:** `garantias-de-origem`, `metas-de-renovaveis`, `tarifas-de-acesso`, `tarifas-de-eletricidade` e `tarifas-de-gas` não têm nenhuma.
 - **Crédito em cada guia (ohmigo):** cada guia servido por `ev_rules_portugal` leva a linha de crédito do Voltaria, como pede a licença ([decisoes.md](decisoes.md), "Licença").
