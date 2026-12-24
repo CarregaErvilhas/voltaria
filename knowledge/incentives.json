@@ -259,6 +259,246 @@
       "validTo": null
     },
     {
+      "id": "fa-edificios-2021",
+      "kind": "apoio",
+      "series": "fundo-ambiental-edificios",
+      "edition": "2021",
+      "text": {
+        "pt": "Programa de Apoio a Edifícios Mais Sustentáveis, 2.ª fase (PAE+S II, Despacho n.º 6070-A/2021 e cinco alterações), fechado. Para pessoas singulares com direitos sobre a habitação, em todo o país. Pagava 85 % até ao limite de cada tipologia: painéis fotovoltaicos com ou sem bateria 2 500 €, bombas de calor 2 500 €, solar térmico 2 500 €, janelas eficientes 1 500 €. Máximo de 7 500 € por habitação. Dotação final de 135 000 000 €. Candidaturas até 2-5-2022.",
+        "en": "Sustainable Buildings Support Programme, 2nd phase (PAE+S II, Despacho 6070-A/2021 as amended five times), closed. For individuals with rights over the home, nationwide. It paid 85% up to a cap per measure: solar PV with or without a battery €2,500, heat pumps €2,500, solar thermal €2,500, efficient windows €1,500. Maximum €7,500 per home. Final budget €135,000,000. Applications until 2 May 2022."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/01c13-i01-paes-ii.aspx",
+        "name": "Fundo Ambiental, página do PAE+S II (01/C13-i01), com o regulamento e os aditamentos"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2021-06-22",
+      "validTo": "2022-05-02"
+    },
+    {
+      "id": "fa-edificios-2023",
+      "kind": "apoio",
+      "series": "fundo-ambiental-edificios",
+      "edition": "2023",
+      "text": {
+        "pt": "Programa de Apoio a Edifícios Mais Sustentáveis 2023 (PAE+S 2023, aviso n.º 05/C13-i01/2023), fechado. Para pessoas singulares, em habitações existentes de todo o país. Pagava 85 % até ao limite de cada tipologia: painéis fotovoltaicos 1 000 € sem bateria e 3 000 € com bateria, bombas de calor 2 000 €, solar térmico 2 000 €, janelas eficientes 2 000 €, isolamento de coberturas ou pavimentos 4 000 € e de paredes 4 750 € (65 % com materiais que não sejam de base natural nem incorporem reciclados). Majorações, por exemplo 10 % fora dos distritos de Lisboa e Porto. Máximo de 7 500 € por beneficiário. Dotação inicial de 30 000 000 €, reforçada em 60 000 000 € em janeiro de 2025 só para candidaturas já submetidas. Candidaturas de 18-7 a 31-10-2023. Não houve edição seguinte até à data desta verificação.",
+        "en": "Sustainable Buildings Support Programme 2023 (PAE+S 2023, call 05/C13-i01/2023), closed. For individuals, in existing homes nationwide. It paid 85% up to a cap per measure: solar PV €1,000 without a battery and €3,000 with one, heat pumps €2,000, solar thermal €2,000, efficient windows €2,000, roof or floor insulation €4,000 and wall insulation €4,750 (65% if the material is neither natural-based nor contains recycled content). Top-ups, for example 10% outside the Lisbon and Porto districts. Maximum €7,500 per beneficiary. Initial budget €30,000,000, raised by €60,000,000 in January 2025 only for applications already submitted. Applications from 18 Jul to 31 Oct 2023. No later edition had opened when this was checked."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/05c13-i012023-paes-2023-1-aviso.aspx",
+        "name": "Fundo Ambiental, página do PAE+S 2023 (05/C13-i01/2023), com o aviso e as republicações"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2023-07-18",
+      "validTo": "2023-10-31"
+    },
+    {
+      "id": "fa-vale-eficiencia-2021",
+      "kind": "apoio",
+      "series": "fundo-ambiental-vale-eficiencia",
+      "edition": "2021",
+      "text": {
+        "pt": "Vale Eficiência, 1.ª fase (aviso n.º 02/C13-i01/2021), fechado. Para famílias economicamente vulneráveis do continente: um vale de 1 300 € mais IVA para melhorar o desempenho energético da casa. Dotação de 31 980 000 €. Pedidos de 31-8-2021 a 31-5-2023.",
+        "en": "Vale Eficiência (efficiency voucher), 1st phase (call 02/C13-i01/2021), closed. For economically vulnerable households in mainland Portugal: one voucher of €1,300 plus VAT to improve the home's energy performance. Budget €31,980,000. Applications from 31 Aug 2021 to 31 May 2023."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/02c13-i01-programa-vale-eficiencia.aspx",
+        "name": "Fundo Ambiental, página do Vale Eficiência (02/C13-i01/2021), com o aviso"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2021-08-31",
+      "validTo": "2023-05-31"
+    },
+    {
+      "id": "fa-vale-eficiencia-2023",
+      "kind": "apoio",
+      "series": "fundo-ambiental-vale-eficiencia",
+      "edition": "2023",
+      "text": {
+        "pt": "Vale Eficiência, 2.ª fase (aviso n.º 06/C13-i01/2023), fechado a novos candidatos desde 31-10-2024. Para famílias do continente com tarifa social de eletricidade ou com certas prestações sociais mínimas, na habitação permanente. Até três vales de 1 300 € mais IVA para janelas, bombas de calor, solar térmico, biomassa ou painéis fotovoltaicos com ou sem bateria. Dotação de 104 000 000 €. Quem foi considerado elegível e ficou à espera de facilitador técnico tem um mecanismo próprio (facto fa-vale-eficiencia-2023-simplificado).",
+        "en": "Vale Eficiência (efficiency voucher), 2nd phase (call 06/C13-i01/2023), closed to new applicants since 31 Oct 2024. For mainland households on the social electricity tariff or receiving certain minimum social benefits, for their permanent home. Up to three vouchers of €1,300 plus VAT for windows, heat pumps, solar thermal, biomass or solar PV with or without a battery. Budget €104,000,000. Applicants found eligible who were left waiting for a technical facilitator have a separate mechanism (fact fa-vale-eficiencia-2023-simplificado)."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/06c13-i01-programa-vale-eficiencia-ii.aspx",
+        "name": "Fundo Ambiental, página do Vale Eficiência II (06/C13-i01/2023), com o aviso"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2023-11-20",
+      "validTo": "2024-10-31"
+    },
+    {
+      "id": "fa-vale-eficiencia-2023-simplificado",
+      "kind": "apoio",
+      "series": "fundo-ambiental-vale-eficiencia",
+      "edition": "2023-simplificado",
+      "text": {
+        "pt": "Vale Eficiência, 2.ª fase, mecanismo simplificado: aberto de 23-11-2026 a 25-1-2027, mas NÃO aceita novos candidatos. Só para quem já tinha a candidatura considerada elegível e no estado «Aguardar Atribuição de Facilitador Técnico», sem ter recebido nenhum vale. Tem de submeter a manifestação de interesse na plataforma do Fundo Ambiental até 25-1-2027; quem não o fizer tem a candidatura cancelada. É preciso ter a situação regularizada nas Finanças e na Segurança Social. Um só vale por beneficiário, de 1 300 € mais IVA (até 1 599 €), para uma só tipologia, que não se pode mudar depois de submeter: janelas e proteções solares; bomba de calor, solar térmico ou biomassa; ou painéis fotovoltaicos com ou sem bateria. Não paga obras nem equipamentos já comprados. O vale caduca se não for ativado em três meses, a contar da emissão, junto de um fornecedor da lista do programa, que tem depois seis meses para acabar a intervenção.",
+        "en": "Vale Eficiência (efficiency voucher), 2nd phase, simplified mechanism: open from 23 Nov 2026 to 25 Jan 2027, but it does NOT take new applicants. Only for people whose application had already been found eligible and was waiting for a technical facilitator, and who had received no voucher. They must submit the expression of interest on the Fundo Ambiental platform by 25 Jan 2027; otherwise the application is cancelled. Tax and social security affairs must be in order. One voucher per beneficiary, €1,300 plus VAT (up to €1,599), for a single measure, which cannot be changed after submission: windows and shading; heat pump, solar thermal or biomass; or solar PV with or without a battery. It does not pay for work or equipment already bought. The voucher lapses if it is not activated within three months of issue with a supplier on the programme's list, who then has six months to finish the job."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/ficheiros/20261/programa-vale-e-eficiencia-2-fase-perguntas-frequentes-mecanismo-simplificado-pdf.aspx",
+        "name": "Fundo Ambiental, Vale Eficiência 2.ª fase, mecanismo simplificado, perguntas frequentes"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2026-11-23",
+      "validTo": "2027-01-25"
+    },
+    {
+      "id": "fa-condominios-2023",
+      "kind": "apoio",
+      "series": "fundo-ambiental-condominios",
+      "edition": "2023",
+      "text": {
+        "pt": "Programa de Apoio a Condomínios Residenciais (aviso n.º 04/C13-i01/2023), fechado. Só isolamento térmico de coberturas, paredes e pavimentos de prédios de habitação; não abrangia painéis, baterias nem bombas de calor. Pagava 80 % com materiais de base natural ou com reciclados e 70 % com outros, com limites por fração de 4 000 € (coberturas e pavimentos) e 4 750 € (paredes), até 150 000 € por beneficiário. Dotação de 12 000 000 €. Candidaturas de 4-4 a 28-12-2023. As obras já aprovadas podem acabar até 31-12-2026.",
+        "en": "Residential Condominiums Support Programme (call 04/C13-i01/2023), closed. Only thermal insulation of roofs, walls and floors of apartment buildings; it did not cover solar panels, batteries or heat pumps. It paid 80% with natural-based or recycled-content materials and 70% with others, capped per flat at €4,000 (roofs and floors) and €4,750 (walls), up to €150,000 per beneficiary. Budget €12,000,000. Applications from 4 Apr to 28 Dec 2023. Works already approved may finish until 31 Dec 2026."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/04c13-i012023.aspx",
+        "name": "Fundo Ambiental, página do Programa de Apoio a Condomínios Residenciais (04/C13-i01/2023), com o aviso"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2023-04-04",
+      "validTo": "2023-12-28"
+    },
+    {
+      "id": "fa-comunidades-2022",
+      "kind": "apoio",
+      "series": "fundo-ambiental-comunidades",
+      "edition": "2022",
+      "text": {
+        "pt": "Comunidades de energia renovável e autoconsumo coletivo, 1.º aviso (n.os 03/C13-i01/2022, 02/C13-i02/2022 e 02/C13-i03/2022), fechado. Produção renovável com ou sem armazenamento, no continente. Pagava 70 % em edifícios residenciais, 100 % na Administração Pública Central e 50 % em comércio e serviços, até 200 000 € por UPAC e 500 000 € por projeto. Dotação inicial de 30 000 000 €, hoje de 38 000 000 €. Candidaturas de 14-6-2022 a 17-2-2023. As operações já financiadas podem acabar até 31-12-2026.",
+        "en": "Renewable energy communities and collective self-consumption, 1st call (03/C13-i01/2022, 02/C13-i02/2022 and 02/C13-i03/2022), closed. Renewable generation with or without storage, mainland Portugal. It paid 70% in residential buildings, 100% in central government and 50% in commerce and services, up to €200,000 per self-consumption unit and €500,000 per project. Initial budget €30,000,000, now €38,000,000. Applications from 14 Jun 2022 to 17 Feb 2023. Operations already funded may finish until 31 Dec 2026."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/c13-i01-02-03-apoio-a-concretizacao-de-comunidades-de-energia-renovavel-e-autoconsumo-coletivo.aspx",
+        "name": "Fundo Ambiental, página do apoio a CER e ACC (1.º aviso), com a 5.ª republicação"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2022-06-14",
+      "validTo": "2023-02-17"
+    },
+    {
+      "id": "fa-comunidades-2024",
+      "kind": "apoio",
+      "series": "fundo-ambiental-comunidades",
+      "edition": "2024",
+      "text": {
+        "pt": "Comunidades de energia renovável e autoconsumo coletivo, 2.º aviso (n.os 08/C13-i01/2024, 04/C13-i02/2024 e 03/C13-i03/2024), fechado. Previa 70 % em edifícios residenciais, 100 % na Administração Pública Central e 50 % em comércio e serviços, até 200 000 € por UPAC e 500 000 € por projeto, no continente, com dotação de 75 000 000 €. Candidaturas de 2-8 a 5-11-2024. A página do aviso tem no topo «AVISO CANCELADO», sem explicação, e a lista de avisos do PRR dá-o como encerrado: o prazo acabou e depois o aviso foi marcado como cancelado. Não aceita candidaturas; quem concorreu deve perguntar ao Fundo Ambiental o que aconteceu à sua.",
+        "en": "Renewable energy communities and collective self-consumption, 2nd call (08/C13-i01/2024, 04/C13-i02/2024 and 03/C13-i03/2024), closed. It offered 70% in residential buildings, 100% in central government and 50% in commerce and services, up to €200,000 per self-consumption unit and €500,000 per project, mainland Portugal, with a €75,000,000 budget. Applications from 2 Aug to 5 Nov 2024. The call's page is headed \"AVISO CANCELADO\" (call cancelled), with no explanation, while the list of PRR calls shows it as closed: the deadline passed and the call was later marked as cancelled. It takes no applications; anyone who applied should ask Fundo Ambiental what happened to theirs."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/c13-i01-02-03-apoio-a-concretizacao-de-comunidades-de-energia-renovavel-e-autoconsumo-coletivo2.aspx",
+        "name": "Fundo Ambiental, página do apoio a CER e ACC (2.º aviso), com a 2.ª republicação"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2024-08-02",
+      "validTo": "2024-11-05"
+    },
+    {
+      "id": "fa-e-lar-2025-f1",
+      "kind": "apoio",
+      "series": "fundo-ambiental-e-lar",
+      "edition": "2025-f1",
+      "text": {
+        "pt": "E-LAR, 1.ª fase (aviso n.º 10/C13-i01/2025), fechado: a dotação de 30 000 000 € esgotou em seis dias. Vale para trocar fogões, fornos e esquentadores a gás por aparelhos elétricos, no continente; não apoiava painéis, baterias, bombas de calor nem ar condicionado. Valor máximo por aparelho para o público em geral: placa de indução 300 €, conjunto de placa e forno 600 €, termoacumulador 500 €; com tarifa social, 369 €, 738 € e 615 €, mais transporte e instalação. Abriu a 30-9-2025.",
+        "en": "E-LAR, 1st phase (call 10/C13-i01/2025), closed: the €30,000,000 budget ran out in six days. Voucher to replace gas hobs, ovens and water heaters with electric ones, mainland Portugal; it did not support solar panels, batteries, heat pumps or air conditioning. Maximum per appliance for the general public: induction hob €300, hob and oven set €600, electric storage water heater €500; on the social tariff, €369, €738 and €615, plus transport and installation. Opened on 30 Sep 2025."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/10c13-i012025-programa-e-lar.aspx",
+        "name": "Fundo Ambiental, página do E-LAR (10/C13-i01/2025), com o aviso"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2025-09-30",
+      "validTo": "2025-10-05"
+    },
+    {
+      "id": "fa-e-lar-2025-f2",
+      "kind": "apoio",
+      "series": "fundo-ambiental-e-lar",
+      "edition": "2025-f2",
+      "text": {
+        "pt": "E-LAR, 2.ª fase (aviso n.º 11/C13-i01/2025), fechado a novas candidaturas desde 24-3-2026. Mesmos aparelhos e mesmos valores máximos da 1.ª fase, mais a remoção do aparelho a gás para quem tem tarifa social; continuava a não apoiar painéis, baterias, bombas de calor nem ar condicionado. Dotação de 60 834 518 €. Abriu a 11-12-2025.",
+        "en": "E-LAR, 2nd phase (call 11/C13-i01/2025), closed to new applications since 24 Mar 2026. Same appliances and maximum amounts as the 1st phase, plus removal of the gas appliance for people on the social tariff; it still did not support solar panels, batteries, heat pumps or air conditioning. Budget €60,834,518. Opened on 11 Dec 2025."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/11c13-i012025-programa-e-lar-2-fase.aspx",
+        "name": "Fundo Ambiental, página do E-LAR 2.ª fase (11/C13-i01/2025), com o aviso"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2025-12-11",
+      "validTo": "2026-03-24"
+    },
+    {
+      "id": "fa-autoconsumo-edificios-publicos-2026",
+      "kind": "apoio",
+      "series": "fundo-ambiental-edificios-publicos",
+      "edition": "2026",
+      "text": {
+        "pt": "Autoconsumo em edifícios da Administração Pública Central (OT-Convite n.º 05/C13-i02/2026), aberto de 27-10 a 31-12-2026. Só para as entidades públicas do anexo I da orientação técnica: não serve famílias, empresas, condomínios nem câmaras. Até 100 % das despesas elegíveis com produção renovável, com ou sem armazenamento; dotação máxima de 17 800 000 €.",
+        "en": "Self-consumption in central government buildings (OT-Convite 05/C13-i02/2026), open from 27 Oct to 31 Dec 2026. Only for the public bodies listed in annex I of the technical guidance: not for households, companies, condominiums or town halls. Up to 100% of eligible costs of renewable generation, with or without storage; maximum budget €17,800,000."
+      },
+      "source": {
+        "url": "https://www.fundoambiental.pt/apoios-prr/c13-eficiencia-energetica-em-edificios/05c13-i022026-autoconsumo-em-edificios-publicos.aspx",
+        "name": "Fundo Ambiental, página do OT-Convite n.º 05/C13-i02/2026"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2026-10-27",
+      "validTo": "2026-12-31"
+    },
+    {
+      "id": "ifap-eficiencia-energetica-2026-2",
+      "kind": "apoio",
+      "series": "ifap-eficiencia-energetica",
+      "edition": "2026-2",
+      "text": {
+        "pt": "Agricultura, continente: apoio do Fundo Ambiental, gerido pelo IFAP, a eficiência energética, produção e armazenamento de energia (aviso n.º 04/2026, ao abrigo da Portaria n.º 481/2025/1). Só para produtores de leite em regime intensivo, com efetivo leiteiro registado a 30-4-2026, e para produtores agrícolas e agropecuários com compromissos ativos em 2025 na intervenção «Uso Eficiente da Água». Montantes por unidade, que correspondem a 80 % do valor de referência: painéis 360 €/kW, baterias 280 €/kWh, bomba de calor para água quente 1 720 €, ar condicionado 1 720 €. Só contam despesas feitas depois de submeter a candidatura, e há uma candidatura por beneficiário. Conta para o limite de minimis de 50 000 €. Dotação de 7 300 000 €. Candidaturas desde 8-10-2026, por ordem de entrada, até a dotação esgotar: a página do IFAP não dizia se já esgotou, confirma antes de contar com ele. O aviso anterior (n.º 02/2026, 15 000 000 €) fechou a 30-6-2026.",
+        "en": "Farming, mainland Portugal: Fundo Ambiental support, run by IFAP, for energy efficiency, generation and storage (call 04/2026, under Portaria 481/2025/1). Only for intensive dairy farmers with a dairy herd registered on 30 Apr 2026, and for crop and livestock farmers with active 2025 commitments under the \"Uso Eficiente da Água\" (efficient water use) scheme. Unit amounts, equal to 80% of the reference value: solar panels €360/kW, batteries €280/kWh, heat pump for hot water €1,720, air conditioning €1,720. Only costs incurred after submitting the application count, and there is one application per beneficiary. Counts towards the €50,000 de minimis limit. Budget €7,300,000. Applications since 8 Oct 2026, first come first served, until the budget runs out: the IFAP page did not say whether it already has, so check before relying on it. The previous call (02/2026, €15,000,000) closed on 30 Jun 2026."
+      },
+      "source": {
+        "url": "https://www.ifap.pt/portal/eficiencia-energetica-aviso",
+        "name": "IFAP, Eficiência Energética, avisos de abertura de concurso (AAC n.º 04/2026)"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2026-10-08",
+      "validTo": null
+    },
+    {
+      "id": "psc-habitacao-familias-vulneraveis",
+      "kind": "apoio",
+      "status": "anunciado",
+      "series": "plano-social-clima",
+      "edition": "2026-2032",
+      "text": {
+        "pt": "Anunciado, ainda não aberto. Plano Social para o Clima 2026-2032, entregue à Comissão Europeia a 9-10-2026: apoio à eficiência energética da habitação de cerca de 50 000 famílias vulneráveis, gerido pela Agência para o Clima. Depende da aprovação da Comissão; os primeiros avisos estão previstos para o 2.º semestre de 2027. O comunicado não diz se paga painéis, baterias ou bombas de calor, nem valores, critérios ou datas.",
+        "en": "Announced, not yet open. Social Climate Plan 2026-2032, submitted to the European Commission on 9 Oct 2026: support for energy efficiency in the homes of about 50,000 vulnerable households, managed by the Agência para o Clima. Subject to Commission approval; first calls expected in the second half of 2027. The statement does not say whether it will pay for solar panels, batteries or heat pumps, nor give amounts, criteria or dates."
+      },
+      "source": {
+        "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/portugal-entrega-a-bruxelas-plano-social-para-o-clima-de-16-mil-milhoes-de-euros",
+        "name": "Governo de Portugal, comunicado de 9-10-2026, \"Portugal entrega a Bruxelas Plano Social para o Clima de 1,6 mil milhões de euros\""
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "id": "emprestimo-eficiencia-residencial",
+      "kind": "apoio",
+      "status": "anunciado",
+      "series": "emprestimo-eficiencia-residencial",
+      "edition": "2025",
+      "text": {
+        "pt": "Criado por portaria, mas sem ficha de produto nem candidaturas que tenhamos encontrado. A Portaria n.º 442-A/2025/1, de 12 de dezembro, manda lançar um empréstimo reembolsável, que pode ter bonificação e garantia pública, para eficiência energética em casas de todo o país: janelas, isolamento, bombas de calor, solar térmico e painéis fotovoltaicos com ou sem bateria. É para pagar de volta, não é um subsídio. Gerido pelo Banco Português de Fomento, com pedido nos bancos aderentes. A portaria dava um ano, até 12-12-2026, para ficar disponível; a 24-12-2026 a página inicial do Banco de Fomento não o mostrava. Quem não estiver nos quatro primeiros escalões de rendimento precisa de certificado energético prévio de classe C ou inferior, e casas de classe B ou superior ficam de fora (arts. 5.º e 6.º).",
+        "en": "Created by ordinance, but we found no product sheet and no applications open. Portaria 442-A/2025/1 of 12 December orders the launch of a repayable loan, which may carry an interest subsidy and a public guarantee, for energy efficiency in homes nationwide: windows, insulation, heat pumps, solar thermal and solar PV with or without a battery. It has to be paid back; it is not a grant. Managed by Banco Português de Fomento, with applications at participating banks. The ordinance gave one year, until 12 Dec 2026, to make it available; on 24 Dec 2026 the bank's home page did not show it. People outside the first four income brackets need a prior energy certificate of class C or lower, and homes of class B or above are excluded (arts. 5 and 6)."
+      },
+      "source": {
+        "url": "https://diariodarepublica.pt/dr/detalhe/portaria/442-a-2025-983504221",
+        "name": "Portaria n.º 442-A/2025/1, de 12 de dezembro, Diário da República"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
       "id": "iuc-isencao-eletricos",
       "kind": "fiscal",
       "text": {
@@ -360,6 +600,66 @@
         "name": "Lei n.º 22-A/2007, de 29 de junho, Código do ISV, art. 2.º"
       },
       "checkedAt": "2026-11-06",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "id": "iva-equipamentos-renovaveis",
+      "kind": "fiscal",
+      "text": {
+        "pt": "IVA de painéis solares, baterias, bombas de calor e ar condicionado: taxa normal (23 % no continente, 22 % na Madeira, 16 % nos Açores). A taxa reduzida da verba 2.37 da Lista I do Código do IVA, que abrangia a compra, a instalação, a manutenção e a reparação de painéis, aerogeradores e bombas de calor, incluindo o ar condicionado reversível (Ofício-Circulado n.º 25025/2024), acabou a 30-6-2025 (Lei n.º 12/2022, art. 330.º, n.º 3). A lista em vigor a 24-12-2026 não tem outra verba própria para estes equipamentos. Tem verbas para empreitadas em casas (2.23, 2.27 e 2.42), com condições próprias; não encontrámos posição da AT que as aplique à simples instalação destes equipamentos. O Orçamento do Estado para 2027 foi promulgado a 23-12-2026 e não o encontrámos ainda publicado; a proposta do Governo não mexia na verba 2.37, mas não lemos o texto final. Confirma a partir de 1 de janeiro de 2027.",
+        "en": "VAT on solar panels, batteries, heat pumps and air conditioning: standard rate (23% on the mainland, 22% in Madeira, 16% in the Azores). The reduced rate under item 2.37 of List I of the VAT Code, which covered buying, installing, maintaining and repairing solar panels, wind turbines and heat pumps, including reversible air conditioning (Ofício-Circulado 25025/2024), ended on 30 Jun 2025 (Lei 12/2022, art. 330(3)). The list in force on 24 Dec 2026 has no other item specific to this equipment. It has items for construction contracts on homes (2.23, 2.27 and 2.42), each with its own conditions; we found no Tax Authority position applying them to simply installing this equipment. The 2027 State Budget was signed by the President on 23 Dec 2026 and we did not find it published yet; the Government's bill did not touch item 2.37, but we have not read the final text. Check again from 1 January 2027."
+      },
+      "source": {
+        "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/c-iva-listas.aspx",
+        "name": "Portal das Finanças, Código do IVA, Lista I, verba 2.37"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2025-07-01",
+      "validTo": null
+    },
+    {
+      "id": "irs-venda-excedente-1000",
+      "kind": "fiscal",
+      "text": {
+        "pt": "IRS da venda de eletricidade: estão excluídos de tributação, até 1 000 € por ano, os rendimentos da venda do excedente de uma UPAC renovável até 1 MW, e também os da venda de energia de uma unidade de pequena produção renovável até 1 MW (Código do IRS, art. 12.º, n.º 11). O que passar desse limite não está excluído. É uma regra do IRS: não se aplica ao IRC das empresas nem dispensa das obrigações de IVA.",
+        "en": "Personal income tax (IRS) on selling electricity: income from selling the surplus of a renewable self-consumption unit up to 1 MW, and from selling the output of a renewable small production unit up to 1 MW, is excluded from tax up to €1,000 a year (IRS Code, art. 12(11)). Anything above that is not excluded. It is a personal income tax rule: it does not apply to corporate tax and does not waive VAT obligations."
+      },
+      "source": {
+        "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12.aspx",
+        "name": "Portal das Finanças, Código do IRS, art. 12.º"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "id": "irs-equipamentos-renovaveis-sem-deducao",
+      "kind": "fiscal",
+      "text": {
+        "pt": "IRS: o benefício fiscal pela compra de equipamentos de energias renováveis (Estatuto dos Benefícios Fiscais, art. 73.º) foi revogado pela Lei n.º 64-B/2011, de 30 de dezembro. Não encontrámos outra dedução em vigor pela compra de painéis, baterias ou bombas de calor para casa. Há uma dedução para obras de reabilitação, que não é para a simples compra de equipamento: 30 % dos encargos do proprietário, até 500 €, em imóveis recuperados dentro de uma área de reabilitação urbana ou em certos imóveis arrendados, com certificação prévia (Estatuto dos Benefícios Fiscais, art. 71.º, n.os 4 e 18).",
+        "en": "Personal income tax: the tax benefit for buying renewable energy equipment (Tax Benefits Statute, art. 73) was repealed by Lei 64-B/2011 of 30 December. We found no other deduction in force for buying solar panels, batteries or heat pumps for a home. There is a deduction for rehabilitation works, not for simply buying equipment: 30% of the owner's costs, up to €500, for buildings renovated within an urban rehabilitation area or certain rented properties, with prior certification (Tax Benefits Statute, art. 71(4) and (18))."
+      },
+      "source": {
+        "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/bf73.aspx",
+        "name": "Portal das Finanças, Estatuto dos Benefícios Fiscais, art. 73.º (revogado)"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "id": "imi-eficiencia-energetica",
+      "kind": "fiscal",
+      "text": {
+        "pt": "IMI: cada município pode decidir, em assembleia municipal, baixar a taxa até 25 % para prédios urbanos com eficiência energética, durante cinco anos (Estatuto dos Benefícios Fiscais, art. 44.º-B). Conta ter classe energética A ou superior, ou subir pelo menos duas classes com obras; ter painéis ou bomba de calor, por si só, não dá direito. Só existe onde o município a aprovou. Pede-se no serviço de finanças em 60 dias; se for mais tarde, começa no ano seguinte ao do pedido.",
+        "en": "Property tax (IMI): each municipality may decide, in its municipal assembly, to cut the rate by up to 25% for energy-efficient urban buildings, for five years (Tax Benefits Statute, art. 44-B). What counts is an energy class of A or above, or improving at least two classes through works; having solar panels or a heat pump does not qualify by itself. It exists only where the municipality approved it. Apply at the tax office within 60 days; later requests take effect the following year."
+      },
+      "source": {
+        "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-44-o-b.aspx",
+        "name": "Portal das Finanças, Estatuto dos Benefícios Fiscais, art. 44.º-B"
+      },
+      "checkedAt": "2026-12-24",
       "validFrom": null,
       "validTo": null
     },
