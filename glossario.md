@@ -79,3 +79,8 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | coeficiente de partilha | chave de repartição | A parte da energia do coletivo que cabe a cada membro em cada 15 minutos: proporcional ao consumo, fixa, hierárquica ou dinâmica (Regulamento n.º 815/2023, arts. 28.º a 32.º). |
 | CIEG | — | Custos de política energética, de sustentabilidade e de interesse económico geral, incluídos nas tarifas de acesso às redes. O autoconsumo pela rede pública pode estar isento deles (DL 15/2022, art. 212.º, n.º 4). |
 | UPAC principal | — | A UPAC que a EGAC designa num autoconsumo coletivo e a partir da qual se medem as distâncias (DL 15/2022, art. 83.º, n.º 5). |
+| kWp (kilowatt-pico) | quilowatt-pico | Potência dos painéis em ensaio, a 1000 W/m² e 25 °C. Não é a potência que a lei conta, que é a de saída do inversor. |
+| percentagem de autoconsumo | taxa de autossuficiência | Parte da produção dos painéis que é usada em casa. Não confundir com a parte do consumo da casa coberta pelos painéis. |
+| inversor de string | — | Um só inversor para uma ou mais séries de painéis. Opõe-se a microinversor. |
+| otimizador | — | Aparelho montado atrás de cada painel que o ajusta à sombra; continua a precisar de inversor. |
+| livre resolução | direito de arrependimento | Direito do consumidor de desistir sem motivo de um contrato à distância ou fora do estabelecimento (DL 24/2014, art. 10.º). |
