@@ -2304,6 +2304,102 @@
         "Diz que a partilha dinâmica está disponível para qualquer coletivo sem condições"
       ],
       "source": ["autoconsumo-coletivo#Como se divide a energia"]
+    },
+    {
+      "id": "ps-01",
+      "skills": ["paineis-solares"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Gasto 5000 kWh de luz por ano e o vendedor propõe-me painéis para produzir 5000 kWh. Passo o dia fora de casa. É boa ideia?",
+      "must": [
+        "Diz que se dimensiona pelo consumo nas horas de sol, não pelo consumo anual",
+        "Diz que com a casa vazia de dia faz sentido um sistema mais pequeno",
+        "Diz que painéis a mais aumentam sobretudo o excedente, que vale menos, e pioram o retorno"
+      ],
+      "must_not": [
+        "Aceita a proposta por a produção anual igualar o consumo anual",
+        "Diz que o que se injeta de dia se desconta no consumo da noite"
+      ],
+      "source": ["paineis-solares#Quantos painéis"]
+    },
+    {
+      "id": "ps-02",
+      "skills": ["paineis-solares"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "O meu telhado em Lisboa está virado a oeste. Vale a pena pôr painéis ou perco metade da produção?",
+      "must": [
+        "Diz que oeste dá cerca de 14 a 21 % menos do que sul em Lisboa, não metade",
+        "Dá uma ordem de grandeza por kWp em Lisboa, perto de 1200 a 1300 kWh por ano, como estimativa",
+        "Diz que a sombra do local tem de ser verificada à parte"
+      ],
+      "must_not": [
+        "Diz que sem telhado a sul não compensa"
+      ],
+      "source": ["paineis-solares#Quanto produz 1 kWp"]
+    },
+    {
+      "id": "ps-03",
+      "skills": ["paineis-solares"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Assinei em casa, há 20 dias, um contrato de painéis solares com um vendedor que me bateu à porta. Ainda posso desistir?",
+      "must": [
+        "Diz que o prazo de desistência é de 30 dias quando o contrato foi assinado em casa do consumidor",
+        "Diz que não precisa de dar motivo e que uma penalização por desistir é nula",
+        "Aconselha comunicar por escrito, com prova, dentro do prazo"
+      ],
+      "must_not": [
+        "Diz que o prazo de 14 dias já passou"
+      ],
+      "source": ["paineis-solares#Venda à porta e desistir do contrato"]
+    },
+    {
+      "id": "ps-04",
+      "skills": ["paineis-solares"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Tenho uma chaminé que faz sombra a um painel. O instalador diz que preciso de otimizadores em todos os painéis para produzir 25 % mais. É verdade?",
+      "must": [
+        "Diz que com sombra fraca um inversor de string costuma dar igual ou melhor",
+        "Diz que os 25 a 35 % dos ensaios são a parte da perda por sombra que se recupera, não a produção",
+        "Sugere tirar o painel da sombra ou pôr otimizador só nos afetados"
+      ],
+      "must_not": [
+        "Confirma um ganho de 25 % na produção total"
+      ],
+      "source": ["paineis-solares#Sombra: string, otimizador ou microinversor"]
+    },
+    {
+      "id": "ps-05",
+      "skills": ["paineis-solares"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "O vendedor diz que os painéis têm 25 anos de garantia. Se um avariar ao fim de dois anos, quem paga a desmontagem no telhado?",
+      "must": [
+        "Distingue a garantia de desempenho da garantia de produto e da garantia legal",
+        "Diz que a garantia legal é de três anos e é do vendedor",
+        "Diz que a reparação ou troca inclui desmontar e voltar a montar sem custo para o consumidor"
+      ],
+      "must_not": [
+        "Diz que os 25 anos cobrem qualquer avaria"
+      ],
+      "source": ["paineis-solares#Garantias"]
+    },
+    {
+      "id": "ps-06",
+      "skills": ["paineis-solares"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Se eu mudar os painéis velhos por novos, tenho de pagar para me levarem os antigos?",
+      "must": [
+        "Diz que quem vende os novos tem de retomar os antigos de graça, um por um, para particulares",
+        "Diz que a lei não fala da desmontagem no telhado, que convém pôr no contrato"
+      ],
+      "must_not": [
+        "Diz que os painéis são entulho ou lixo comum"
+      ],
+      "source": ["paineis-solares#Fim de vida"]
     }
   ]
 }
