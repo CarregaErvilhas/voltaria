@@ -90,6 +90,7 @@ No portal da DGEG (https://apps.dgeg.gov.pt/DGEG/) ou, se estiver em baixo, por 
 
 - **Até 1 MW não há licença nem comunicação prévia urbanística** (DL 15/2022, art. 48.º, n.º 3, al. b)).
 - **Mas há aviso:** quem passa por comunicação prévia ou registo na DGEG notifica antes a câmara, só para conhecimento, com a localização, a cércea, a área e um termo de responsabilidade (n.os 6 e 7). O isento de 800 W não o faz.
+- **Início dos trabalhos:** o RJUE manda ainda informar a câmara até cinco dias antes, com a identidade de quem faz a obra, também nas obras isentas (arts. 6.º, n.º 12, e 80.º-A, n.º 1). À letra, abrange os painéis de telhado, que são obra de escassa relevância (art. 6.º-A, n.º 1, al. g)). Não encontrámos posição oficial sobre um kit que não precise de obra: pergunta à câmara.
 - Os planos municipais, o regime do património e as normas de construção continuam a valer (n.º 5).
 - **Monumento, conjunto ou sítio classificado:** nenhuma intervenção, no interior ou exterior, sem autorização da entidade do património (Lei n.º 107/2001, art. 51.º).
 - **Imóvel em vias de classificação ou em zona de proteção** (pelo menos 50 m à volta de um classificado, Lei n.º 107/2001, art. 43.º): o RJUE exclui-o da sua dispensa para painéis de telhado (art. 6.º-A, n.os 1, al. g), e 2), mas a do art. 48.º, até 1 MW, não tem essa exclusão. Qual vale está por confirmar: antes de comprar, pede resposta escrita à câmara.
