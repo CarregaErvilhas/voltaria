@@ -109,7 +109,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 3. o **nível de ruído** produzido;
 4. um termo de responsabilidade em que quem notifica declara conhecer e cumprir as normas.
 
-O RJUE não pede esta notificação para painéis de telhado. Pede ainda, também nas obras isentas, que se **informe a câmara do início dos trabalhos até cinco dias antes**, com a identidade de quem os faz, e que se afixe um aviso no local (arts. 6.º, n.º 12, e 80.º-A, n.os 1 e 5).
+O RJUE não pede esta notificação para painéis de telhado: o aviso deles vem do DL 15/2022 (`licenciamento-de-paineis`). Pede ainda, também nas obras isentas, que se **informe a câmara do início dos trabalhos até cinco dias antes**, com a identidade de quem os faz, e que se afixe um aviso no local (arts. 6.º, n.º 12, e 80.º-A, n.os 1 e 5).
 
 - **Não vale** em imóveis classificados ou em vias disso, nas suas zonas de proteção, nem em conjuntos ou sítios classificados (art. 6.º-A, n.º 2). Planos municipais e servidões aplicam-se sempre (art. 6.º, n.º 8).
 - **O limite de altura choca com o vento.** Casa de 6 m mais 4 m dá 10 m no topo, e a regra prática pede que as pás comecem aos 15 m. A turbina mais fácil na câmara é a que menos produz.
@@ -118,7 +118,7 @@ O RJUE não pede esta notificação para painéis de telhado. Pede ainda, també
 
 ## DGEG, em duas linhas
 
-Contam os mesmos escalões dos painéis, porque o art. 11.º do DL 15/2022 não distingue a fonte. No continente, até 800 W **sem injetar na rede** não há procedimento na DGEG; o resto até 30 kW faz comunicação prévia. **A isenção da DGEG não dispensa a notificação à câmara.** Se já há painéis, Madeira, Açores, condomínio e seguro: `licenciamento-de-paineis`.
+Contam os mesmos escalões dos painéis, porque o art. 11.º do DL 15/2022 não distingue a fonte. No continente, até 800 W **sem injetar na rede** não há procedimento na DGEG; o resto até 30 kW faz comunicação prévia. **A isenção da DGEG não dispensa a notificação à câmara.** **Se já há painéis**, a turbina entra na mesma UPAC (art. 3.º, als. nn) e vvv)): conta com as potências somadas, que podem fazer subir o escalão, e pergunta à DGEG como averbar [leitura nossa]. Madeira, Açores, condomínio e seguro: `licenciamento-de-paineis`.
 
 ## Ruído
 

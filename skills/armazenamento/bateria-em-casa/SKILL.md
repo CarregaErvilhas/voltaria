@@ -53,7 +53,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Com bateria e backup:** alimenta os circuitos ligados à saída EPS enquanto houver carga. De dia pode usar PV e carregar **só se o sistema PV estiver configurado para funcionar em ilha**: um inversor PV AC acoplado do lado da rede desliga-se no apagão e não carrega a bateria. A potência contínua e de pico do EPS e a energia da bateria limitam o que se pode apoiar.
 - **Tempo de comutação:** de milissegundos (inversor com função UPS) a segundos (caixa de backup externa). Para um router ou um computador, 10 a 20 ms pode passar despercebido, mas a compatibilidade depende do equipamento (a reserva da fonte de alimentação varia) e deve ser verificada; para certos equipamentos médicos, não chega. Não compares números de arquiteturas diferentes sem ler o que medem.
 - **Island mode vs. off-grid:** em modo ilha a casa continua ligada à rede e isola-se quando ela falha; off-grid não há ligação. Uma instalação isolada não segue o procedimento de UPAC, mas cumpre as regras elétricas e de segurança. Confirma o enquadramento concreto com a DGEG.
-- Contexto do apagão ibérico de 28-04-2025: o relatório final da ENTSO-E descreve problemas de controlo de tensão e reativa, oscilações e disparos em cascata. O restabelecimento em Portugal continental ficou completo no início da madrugada seguinte (fonte: ERSE Explica e ENTSO-E).
+- Contexto do apagão ibérico de 28-04-2025: o relatório final da ENTSO-E descreve problemas de controlo de tensão e reativa, oscilações e disparos em cascata. Em Portugal continental, a rede de transporte ficou reposta às 23h22 desse dia e a distribuição às 3h00 do dia seguinte (hora de Portugal; o relatório usa a de Espanha, uma a mais).
 
 ## Dimensionamento
 
@@ -92,8 +92,8 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - Os escalões de UPAC no continente (isenção até 800 W sem injeção, comunicação prévia até 30 kW, registo prévio até 1 MW, licença acima), a câmara, o condomínio e os impostos da venda estão em `licenciamento-de-paineis`; o que a bateria acrescenta, em `licenciamento-de-baterias`. Na Madeira a isenção é até 700 W e há inspeção acima de 6,9 kVA.
 - Fora da isenção, a lei exige ao titular **seguro de responsabilidade civil**, mesmo na comunicação prévia (art. 98.º, n.º 1).
 - A potência dos inversores pode fazer subir o escalão. Uma alteração de bateria na UPAC trata-se pelos mecanismos de alteração do título (art. 82.º).
-- O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração. Com armazenamento colocalizado há também o registo prévio da instalação de armazenamento (Despacho n.º 12991-A/2026): a comunicação prévia da produção não é o procedimento completo.
-- Acima de 800 W, a instalação tem de ser feita por entidade instaladora de instalações elétricas de serviço particular ou por técnico responsável, nos termos da Lei n.º 14/2015 e do DL n.º 96/2017. Em baixa tensão até 41,4 kVA, um técnico responsável pode executar a título individual, com seguro de responsabilidade civil.
+- O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração. Com armazenamento colocalizado, o Despacho n.º 12991-A/2026 pede registo prévio até 1 MW, num só procedimento com a produção, o mais exigente dos dois (arts. 1.º, n.os 1, al. b), iii), e 5, e 2.º, n.º 2): a comunicação prévia dos painéis pode não chegar.
+- Acima de 800 W, a instalação tem de ser feita por entidade instaladora de instalações elétricas de serviço particular ou por técnico responsável, nos termos da Lei n.º 14/2015 e do DL n.º 96/2017 (art. 84.º, n.º 1). A exceção é o equipamento certificado que não careça de instalação, abaixo de 1,5 kW (n.º 2). Em baixa tensão até 41,4 kVA, um técnico responsável pode executar a título individual, com seguro de responsabilidade civil.
 
 ## Instalação e segurança (resumo)
 
@@ -118,7 +118,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - **«As baterias pagam IVA a 6 %.»** A taxa reduzida terminou em 30-06-2025, salvo reposição.
 - **«Há um apoio do Fundo Ambiental para baterias.»** Verifica a data: os avisos mudam e muitos estão encerrados.
 - **«A bateria muda o regime da UPAC.»** Segue o procedimento da produção; pode mudar o escalão e o carregamento da rede.
-- **«Até 30 kW não preciso de tratar de nada.»** Até 800 W sem injeção há isenção; acima disso e até 30 kW há comunicação prévia, exceto se a isenção se aplicar; mesmo uma UPAC isenta é inscrita no portal da DGEG. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
+- **«Até 30 kW não preciso de tratar de nada.»** Só até 800 W e sem injeção é que não há procedimento na DGEG (art. 11.º, n.º 5, al. a)). Até 800 W com injeção, e daí até 30 kW, há comunicação prévia. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
 - **«O inversor híbrido é sempre a melhor escolha.»** Num retrofit, uma bateria AC pode ser mais simples e barata.
 - **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
 - **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.
@@ -131,6 +131,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 ### Legislação
 
 - Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional, UPAC e armazenamento): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
+- Despacho n.º 12991-A/2026, publicado a 23 de outubro e em vigor desde 24 (procedimentos de controlo prévio de armazenamento; revoga o Despacho n.º 1859/2025): https://files.diariodarepublica.pt/2s/2026/10/206000002/0000200009.pdf
 - Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao regime do SEN): https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687
 - Código do IRS (art. 12.º, n.º 11, venda de excedente): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cod_download/Documents/cirs.pdf
 - CIVA, Lista I (taxas reduzidas): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/c-iva-listas.aspx

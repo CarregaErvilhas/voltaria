@@ -5,8 +5,9 @@ Só o trabalho em aberto: o que fica feito sai daqui. As decisões estão em [de
 - **Temas novos**, por área:
   - carregamento: escolher e comprar uma wallbox; V2H e V2G numa skill própria (hoje em `carregar-em-casa` e `instalacao-eletrica`);
   - veículos: comprar novo, comprar usado, importar; motas, bicicletas e pesados;
-  - energia: contrato de casa (escolher potência e opção horária, mudar de comercializador);
-  - edifícios: segurança contra incêndio em garagens; certificação energética e isolamento.
+  - solar: painéis no chão do quintal para autoconsumo; casa sem ligação à rede;
+  - energia: contrato de casa (escolher potência e opção horária, mudar de comercializador); a quem reclamar quando a rede, a DGEG ou o comprador do excedente atrasa ou não paga; gerador num apagão;
+  - edifícios: segurança contra incêndio em garagens; certificação energética e isolamento (janelas e bolor).
 - **Especificações de veículos:** mais modelos, e os valores em falta nos primeiros (fichas, bomba de calor, capacidade útil); pedir autorização ao evkx; confirmar os dados da Agência Europeia do Ambiente; servi-las no ohmigo.
 - **Produção solar por kWp (janeiro de 2027):** quando o PVGIS voltar (anunciado para depois de 3 de janeiro), ler os termos da API e fazer com ela, em `paineis-solares`, uma tabela por cidade e orientação. Não usar o Global Solar Atlas por script: os termos proíbem o acesso automático.
 - **Leilões de baterias (depois de 5 de janeiro de 2027):** rever o estado em `bateria-na-rede` e a pergunta `red-05`.

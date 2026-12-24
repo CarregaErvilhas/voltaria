@@ -100,7 +100,7 @@ Antes de dar a resposta:
 Pontos de partida a confirmar com a conta acima [raciocínio nosso]. O resto está no quadro.
 
 - **Inquilino, uma divisão, poucas horas**: aquecedor elétrico com termóstato e temporizador, frestas vedadas. Se são várias horas todos os dias, vale a pena propor ao senhorio um split.
-- **Moradia com radiadores e caldeira velha**: compara bomba ar-água com caldeira nova. Radiadores bem dimensionados trabalham com temperaturas parecidas com as de um piso (Fraunhofer ISE, 2025). Um indício, que não substitui o cálculo do projetista: num dia frio, baixar a água da caldeira para 50 °C e ver se a casa aquece.
+- **Moradia com radiadores e caldeira velha**: compara bomba ar-água com caldeira nova. Radiadores bem dimensionados trabalham com temperaturas parecidas com as de um piso (Fraunhofer ISE, 2025). Um indício, que não substitui o cálculo do projetista: num dia frio, baixar a água da caldeira para 50 a 55 °C e ver se a casa aquece (`bombas-de-calor`).
 - **Obra grande ou casa nova**: ar-água com emissores de baixa temperatura, e arrefecimento já no projeto.
 - **Caldeira a gás boa e recente**: pode não compensar trocar já. Um split na sala tira-lhe horas de uso.
 
