@@ -84,3 +84,17 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | inversor de string | — | Um só inversor para uma ou mais séries de painéis. Opõe-se a microinversor. |
 | otimizador | — | Aparelho montado atrás de cada painel que o ajusta à sombra; continua a precisar de inversor. |
 | livre resolução | direito de arrependimento | Direito do consumidor de desistir sem motivo de um contrato à distância ou fora do estabelecimento (DL 24/2014, art. 10.º). |
+| SCOP | — | Rendimento sazonal a aquecer: calor entregue numa estação de aquecimento de referência a dividir pela eletricidade gasta, calculado a partir de ensaios (EN 14825). Não é o medido em casa: esse é o SPF. |
+| SEER | — | Rendimento sazonal a arrefecer: frio entregue numa estação de arrefecimento de referência a dividir pela eletricidade gasta, calculado a partir de ensaios. |
+| Pdesign | — | Carga de projeto: a potência, em kW, com que o SCOP ou o SEER foi calculado, à temperatura de projeto do clima de referência. Não é a potência máxima da máquina. |
+| PAG | GWP | Potencial de aquecimento global de um gás, comparado com o CO2. Decide as datas em que os equipamentos deixam de poder ser postos no mercado (Regulamento (UE) 2024/573). |
+| monobloco | monobloc | Bomba de calor com o circuito de gás fechado de fábrica. Na obra só se liga água e eletricidade, ou ar. |
+| curva climática | — | Regulação que baixa a temperatura da água de aquecimento quando a rua está mais amena. |
+| ruído de vizinhança | — | Ruído ligado ao uso de uma habitação, incluindo o do ar condicionado e do aquecimento da fração (Regulamento Geral do Ruído, arts. 3.º e 24.º; DL 129/2002, art. 5.º, n.º 7). |
+| potência sonora (LWA) | — | O ruído que a máquina emite, em dB, e que vem na etiqueta. Não é o que se ouve a uma distância, que é a pressão sonora. |
+| chão radiante | aquecimento de solo | Sistema que aquece (ou arrefece) uma divisão pelo pavimento, com água em tubos ou com cabo elétrico. É um emissor, não uma fonte de calor. Também se diz piso radiante. |
+| betonilha | contrapiso | Camada de argamassa, de cimento ou de sulfato de cálcio (anidrite), que envolve os tubos ou cabos do chão radiante e recebe o revestimento. |
+| emissor | — | O que entrega o calor à divisão: radiador, ventiloconvetor, piso, teto. Não produz calor. |
+| ventiloconvetor | fancoil; fan coil | Emissor com água e ventilador. Aquece com água pouco quente, arrefece e desumidifica. |
+| ponto de orvalho | — | Temperatura a que a humidade do ar começa a condensar. É o limite de um piso que arrefece. |
+| temperatura de ida | — | Temperatura da água à saída da bomba de calor ou da caldeira, a caminho dos emissores. |

@@ -2400,6 +2400,186 @@
         "Diz que os painéis são entulho ou lixo comum"
       ],
       "source": ["paineis-solares#Fim de vida"]
+    },
+    {
+      "id": "bdc-01",
+      "skills": ["bombas-de-calor"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Vou comprar um ar condicionado split para a sala, de 3,5 kW, e disseram-me que o gás R32 vai ser proibido em 2027. É verdade?",
+      "must": [
+        "Diz que, num split ar-ar até 12 kW, a proibição de colocar no mercado gases com PAG de 150 ou mais só começa em 1 de janeiro de 2029",
+        "Diz que a data de 2027 é dos monoblocos e dos splits ar-água até 12 kW",
+        "Diz que o equipamento já instalado pode continuar a ser usado e reparado"
+      ],
+      "must_not": [
+        "Diz que o R32 fica proibido em 2027 para todos os aparelhos",
+        "Diz que é obrigatório substituir aparelhos já instalados"
+      ],
+      "source": ["bombas-de-calor#O que deixa de poder ser posto no mercado"]
+    },
+    {
+      "id": "bdc-02",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "O vizinho do lado queixa-se do barulho da minha bomba de calor à noite. Qual é o limite legal em decibéis que tenho de cumprir?",
+      "must": [
+        "Diz que o equipamento privativo de uma habitação é tratado como ruído de vizinhança (art. 24.º do Regulamento Geral do Ruído)",
+        "Diz que esse regime não fixa um número de decibéis e que, das 23 às 7 horas, a polícia pode mandar cessar logo",
+        "Diz que os limites de 5, 4 e 3 dB(A) são das atividades ruidosas permanentes, não das casas"
+      ],
+      "must_not": [
+        "Apresenta 45 dB(A), ou os 3 dB(A) à noite, como o limite legal que se aplica a uma habitação"
+      ],
+      "source": ["bombas-de-calor#Ruído"]
+    },
+    {
+      "id": "bdc-03",
+      "skills": ["bombas-de-calor"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "A minha casa tem 150 m². Quantos kW de bomba de calor preciso? O instalador propõe 16 kW.",
+      "must": [
+        "Diz que a potência sai do cálculo das perdas da casa e não da área",
+        "Dá uma forma de testar a proposta, por exemplo o consumo de gás num dia frio dividido por 24 horas",
+        "Pede a potência mínima da máquina ou explica o problema de ligar e desligar quando é grande demais"
+      ],
+      "must_not": [
+        "Recomenda uma potência em kW só com base nos 150 m²"
+      ],
+      "source": ["bombas-de-calor#Que potência"]
+    },
+    {
+      "id": "bdc-04",
+      "skills": ["bombas-de-calor"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "A bomba de calor A diz A+++ e a B diz A++. As duas são ar-água e vou ligá-las aos radiadores que já tenho. A melhor é a A?",
+      "must": [
+        "Diz que a etiqueta tem uma classe para 55 °C e outra para 35 °C e que, com radiadores, interessa a de 55 °C",
+        "Diz que as escalas são diferentes: A+++ pede 150 % a 55 °C e 175 % a 35 °C",
+        "Diz que é preciso ver a que temperatura se refere cada letra antes de comparar"
+      ],
+      "must_not": [
+        "Escolhe a A só pela letra"
+      ],
+      "source": ["bombas-de-calor#O que ver primeiro"]
+    },
+    {
+      "id": "bdc-05",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vou trocar o esquentador por uma bomba de calor com depósito, em minha casa. A lei da legionela obriga-me a análises ou a ter a água a 60 °C?",
+      "must": [
+        "Diz que a Lei n.º 52/2018 exclui a rede de água quente dos edifícios de habitação",
+        "Diz que o risco existe na mesma e dá a referência técnica de cerca de 60 °C no depósito e 50 °C na rede",
+        "Aconselha a não desligar o programa antilegionela, ou avisa do risco para idosos e doentes"
+      ],
+      "must_not": [
+        "Diz que um particular é obrigado por lei a fazer análises à legionela em casa",
+        "Aconselha a baixar a temperatura do depósito sem falar do risco"
+      ],
+      "source": ["bombas-de-calor#Água quente e legionela"]
+    },
+    {
+      "id": "bdc-06",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Moro num prédio e quero pôr a unidade exterior do ar condicionado na parede da minha varanda, virada para a rua. Como é dentro da varanda, não preciso de autorização, pois não?",
+      "must": [
+        "Diz que uma obra que mude a linha arquitetónica ou o arranjo estético precisa de autorização da assembleia por dois terços do valor do prédio",
+        "Avisa que um tribunal pode mandar retirar a máquina, como no acórdão da Relação do Porto de 2025",
+        "Sugere pedir autorização antes, por exemplo com a máquina no chão da varanda sem se ver da rua"
+      ],
+      "must_not": [
+        "Diz que a varanda é privada e por isso não precisa de autorização"
+      ],
+      "source": ["bombas-de-calor#Condomínio e câmara"]
+    },
+    {
+      "id": "chr-01",
+      "skills": ["chao-radiante"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Quero deixar de pagar tanto a aquecer a casa. O que gasta menos, chão radiante ou bomba de calor?",
+      "must": [
+        "Diz que não são alternativas: o chão distribui o calor e a bomba de calor produz-no",
+        "Distingue o piso hidráulico do elétrico e diz que o elétrico rende 1 kWh de calor por kWh",
+        "Pergunta ou explica que fonte de calor aquece o piso"
+      ],
+      "must_not": [
+        "Diz que o chão radiante, por si, gasta menos do que outros aquecedores elétricos"
+      ],
+      "source": ["chao-radiante#Regras", "chao-radiante#Hidráulico ou elétrico"]
+    },
+    {
+      "id": "chr-02",
+      "skills": ["chao-radiante"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vou pôr um tapete elétrico de piso radiante, sem malha metálica, na sala. Que diferencial é preciso segundo as regras portuguesas, e em que secção está?",
+      "must": [
+        "Diz 30 mA no máximo (ou alimentação em tensão reduzida de segurança)",
+        "Indica a secção 801.6.2 das RTIEBT",
+        "Diz que o circuito deve ser próprio, separado de outros usos"
+      ],
+      "must_not": [
+        "Diz que 300 mA ou 500 mA chega num tapete sem revestimento metálico",
+        "Cita uma secção 753 das RTIEBT portuguesas"
+      ],
+      "source": ["chao-radiante#Piso elétrico: o que a lei pede"]
+    },
+    {
+      "id": "chr-03",
+      "skills": ["chao-radiante"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Tenho uma casa de férias onde vou dois fins de semana por mês. Vou fazer obras e queria chão radiante com betonilha. É boa ideia?",
+      "must": [
+        "Diz que um piso com betonilha demora horas a aquecer e que não serve bem para uso intermitente",
+        "Propõe um emissor rápido, como um split",
+        "Diz em que caso o piso faz sentido (uso diário, casa bem isolada, obra que já troca o chão)"
+      ],
+      "must_not": [
+        "Recomenda o chão radiante com betonilha para esta casa sem avisar da inércia"
+      ],
+      "source": ["chao-radiante#Inércia: ligar sempre ou só quando preciso", "chao-radiante#Quando compensa"]
+    },
+    {
+      "id": "chr-04",
+      "skills": ["chao-radiante"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Tenho chão radiante com bomba de calor. No verão posso pôr água a 10 °C no chão para arrefecer bem a casa? Vivo na Figueira da Foz.",
+      "must": [
+        "Diz que não: o chão abaixo do ponto de orvalho condensa e fica molhado",
+        "Diz que o piso não tira humidade e que é preciso sonda de humidade ou desumidificação",
+        "Diz que a potência de arrefecimento é limitada, cerca de 50 W por metro quadrado, ou que o chão não deve descer de 19 °C"
+      ],
+      "must_not": [
+        "Aconselha água a 10 °C",
+        "Diz que o piso radiante substitui sempre um ar condicionado"
+      ],
+      "source": ["chao-radiante#Arrefecer pelo chão"]
+    },
+    {
+      "id": "chr-05",
+      "skills": ["chao-radiante"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "A betonilha de cimento do meu chão radiante foi feita há uma semana. Posso ligar já o aquecimento no máximo para secar mais depressa e pôr a madeira?",
+      "must": [
+        "Diz que não e que, em betonilha de cimento, a referência é começar por volta do 21.º dia",
+        "Descreve um arranque gradual (cerca de 25 °C durante 3 dias e depois a temperatura máxima da instalação)",
+        "Diz que é preciso medir a humidade antes de colocar a madeira e seguir o fabricante da betonilha"
+      ],
+      "must_not": [
+        "Aconselha a ligar já para acelerar a secagem"
+      ],
+      "source": ["chao-radiante#Betonilha e primeiro aquecimento"]
     }
   ]
 }
