@@ -105,3 +105,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | sobre-equipamento | — | Pôr mais geradores ou inversores numa central renovável, até 50 % da potência de ligação inicial, sem mudar essa potência (DL 15/2022, art. 3.º, al. sss); 20 % nos processos anteriores a 28-08-2026). |
 | reequipamento | repotenciação | Trocar os geradores de uma central renovável sem alterar a área de implantação (DL 15/2022, art. 3.º, al. lll)). |
 | potência de ligação | — | O máximo que uma central está autorizada a injetar na rede (DL 15/2022, art. 3.º, al. ddd)). |
+| direito de superfície | — | Direito de construir e manter uma obra em terreno de outra pessoa, por um prazo ou para sempre. Paga-se de uma vez ou por ano. |
+| sistema agrovoltaico | — | Na lei, painéis que servem só o autoconsumo da atividade agrícola do próprio terreno. "Agrivoltaico" é o uso corrente para qualquer mistura de painéis e agricultura. |
+| RAN | — | Reserva Agrícola Nacional: solos agrícolas protegidos. |
+| REN (reserva ecológica) | — | Reserva Ecológica Nacional: áreas com função ecológica ou de risco. Não confundir com a REN que opera a rede de transporte. |
