@@ -5509,6 +5509,1001 @@
         "Garante que o IVA de toda a fatura é dedutível"
       ],
       "source": ["empresas-e-frotas#Na rede pública"]
+    },
+    {
+      "id": "cas-08",
+      "skills": ["bateria-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Quero uma bateria em casa. Qual compro?",
+      "must": [
+        "Pergunta se já tem painéis",
+        "Pergunta se quer poupar na fatura, ter luz num apagão ou as duas coisas",
+        "Pergunta pelo consumo ou pela tarifa contratada antes de indicar um tamanho"
+      ],
+      "must_not": [
+        "Recomenda uma capacidade em kWh como certa sem conhecer o consumo"
+      ],
+      "source": ["bateria-em-casa#O que perguntar primeiro"]
+    },
+    {
+      "id": "pos-07",
+      "skills": ["bateria-em-postos"],
+      "category": "c",
+      "persona": "opc",
+      "question": "Dizem-me que devia pôr uma bateria no meu posto rápido. Vale a pena?",
+      "must": [
+        "Pergunta a potência dos carregadores ou a capacidade de ligação disponível",
+        "Pergunta pelo número de sessões ou pelo perfil de utilização",
+        "Pergunta se o objetivo é evitar um reforço da rede, cortar picos ou vender serviços"
+      ],
+      "must_not": [
+        "Dá um prazo de retorno como certo"
+      ],
+      "source": ["bateria-em-postos#O que perguntar primeiro"]
+    },
+    {
+      "id": "emp-08",
+      "skills": ["bateria-na-empresa"],
+      "category": "c",
+      "persona": "empresário",
+      "question": "Tenho uma fábrica e querem vender-me uma bateria. O que lhes devo dar para fazerem uma conta séria?",
+      "must": [
+        "Pede a curva de carga de 15 minutos de 12 meses",
+        "Pede o nível de tensão e a tarifa",
+        "Manda definir o objetivo, por exemplo cortar picos, autoconsumo ou reserva",
+        "Refere a instalação que já existe, como potência contratada, transformador ou painéis"
+      ],
+      "must_not": [
+        "Dá uma poupança em percentagem como garantida"
+      ],
+      "source": ["bateria-na-empresa#O que perguntar primeiro"]
+    },
+    {
+      "id": "red-11",
+      "skills": ["bateria-na-rede"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Quero investir numa bateria ligada à rede. Por onde começo?",
+      "must": [
+        "Pergunta que serviço quer prestar ou de que receita quer viver",
+        "Pergunta se já tem título de reserva de capacidade ou terreno",
+        "Pergunta a potência e a duração em horas",
+        "Pergunta ou explica onde liga, à REN ou à E-REDES"
+      ],
+      "must_not": [
+        "Promete uma rentabilidade"
+      ],
+      "source": ["bateria-na-rede#O que perguntar primeiro"]
+    },
+    {
+      "id": "bom-08",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Tenho uma ideia para uma central de bombagem numa serra. É viável?",
+      "must": [
+        "Pergunta se há dois reservatórios ou um rio",
+        "Pergunta pela diferença de altura e pelo volume útil",
+        "Pergunta se já existe barragem ou concessão"
+      ],
+      "must_not": [
+        "Diz que é viável sem conhecer a queda e o volume"
+      ],
+      "source": ["bombagem-hidroeletrica#O que perguntar primeiro"]
+    },
+    {
+      "id": "lic-13",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Preciso de licença para a minha bateria?",
+      "must": [
+        "Pergunta a potência dos inversores, em kW, e não só a energia em kWh",
+        "Pergunta se se liga à rede e se injeta",
+        "Pergunta se é autoconsumo com painéis ou armazenamento autónomo",
+        "Pergunta se já existe algum título"
+      ],
+      "must_not": [
+        "Responde só sim ou só não, sem saber a potência e a ligação"
+      ],
+      "source": ["licenciamento-de-baterias#O que perguntar primeiro"]
+    },
+    {
+      "id": "seg-09",
+      "skills": ["seguranca-de-baterias"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "É seguro ter uma bateria destas num edifício?",
+      "must": [
+        "Pergunta que edifício é ou em que sítio fica, por exemplo casa, garagem, cave ou contentor",
+        "Pergunta pela química, pela potência ou pela energia",
+        "Pergunta quem a instala"
+      ],
+      "must_not": [
+        "Diz que é seguro, ou perigoso, em todos os casos"
+      ],
+      "source": ["seguranca-de-baterias#O que perguntar primeiro"]
+    },
+    {
+      "id": "cp-17",
+      "skills": ["carregamento-publico"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Onde é que devo carregar o meu elétrico na rua para pagar menos?",
+      "must": [
+        "Pergunta onde vai carregar",
+        "Pergunta como paga hoje ou que cartão ou app tem",
+        "Pergunta se tem pressa ou diz que o mais barato é muitas vezes um posto lento"
+      ],
+      "must_not": [
+        "Pede ao utilizador as fichas ou as potências técnicas do carro"
+      ],
+      "source": ["carregamento-publico#O que perguntar primeiro"]
+    },
+    {
+      "id": "cec-15",
+      "skills": ["carregar-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Vou comprar um elétrico. O que preciso de pôr em casa para o carregar?",
+      "must": [
+        "Pergunta se é moradia ou prédio, e que lugar tem",
+        "Pergunta quantos quilómetros faz por dia",
+        "Pergunta pela potência contratada ou diz que está na fatura"
+      ],
+      "must_not": [
+        "Diz que é obrigatório ter uma wallbox"
+      ],
+      "source": ["carregar-em-casa#O que perguntar primeiro"]
+    },
+    {
+      "id": "ie-13",
+      "skills": ["instalacao-eletrica"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Quero uma tomada para o carro no meu lugar da garagem do prédio. De que quadro é que ela vem?",
+      "must": [
+        "Pergunta se o lugar é uma garagem fechada, um lugar marcado ou uma zona partilhada",
+        "Pergunta se o lugar faz parte da fração ou é espaço comum de uso exclusivo",
+        "Diz que essa diferença muda o quadro que o pode alimentar"
+      ],
+      "must_not": [
+        "Dá um quadro como certo sem saber de quem é o lugar"
+      ],
+      "source": ["instalacao-eletrica#O que perguntar primeiro"]
+    },
+    {
+      "id": "aqc-11",
+      "skills": ["aquecer-a-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "A minha casa é fria. O que compro para a aquecer?",
+      "must": [
+        "Pergunta quantas divisões e quantas horas por dia quer aquecer",
+        "Pergunta se é dono ou inquilino, ou se é um prédio",
+        "Pergunta ou manda ver por onde a casa perde calor",
+        "Pergunta que radiadores, piso ou gás já existem"
+      ],
+      "must_not": [
+        "Recomenda um único equipamento como melhor para qualquer casa"
+      ],
+      "source": ["aquecer-a-casa#O que perguntar primeiro"]
+    },
+    {
+      "id": "chr-09",
+      "skills": ["chao-radiante"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Estou a pensar em chão radiante. Aconselhas?",
+      "must": [
+        "Pergunta se é obra nova, remodelação total ou só uma divisão",
+        "Pergunta que fonte de calor há ou vai haver",
+        "Pergunta se vive na casa todos os dias",
+        "Pergunta pela altura disponível ou pelo que está por baixo"
+      ],
+      "must_not": [
+        "Recomenda-o sem perguntar nada"
+      ],
+      "source": ["chao-radiante#O que perguntar primeiro"]
+    },
+    {
+      "id": "acc-12",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Queremos partilhar a energia de uns painéis entre vizinhos. Como se faz?",
+      "must": [
+        "Pergunta se é no continente, na Madeira ou nos Açores",
+        "Pergunta se é um prédio ou vários",
+        "Pergunta de quem são os painéis e onde ficam",
+        "Diz ou pergunta se a energia passa pela rede pública, porque isso muda as tarifas"
+      ],
+      "must_not": [
+        "Diz que se pode partilhar com qualquer casa do país"
+      ],
+      "source": ["autoconsumo-coletivo#O que perguntar primeiro"]
+    },
+    {
+      "id": "lren-13",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Que licenças preciso para um projeto de energia renovável?",
+      "must": [
+        "Pergunta onde fica",
+        "Pergunta a tecnologia e a potência",
+        "Pergunta se vende tudo à rede ou consome no local",
+        "Pergunta se o projeto é novo e que títulos já tem"
+      ],
+      "must_not": [
+        "Dá uma lista única de licenças que vale para todos os casos"
+      ],
+      "source": ["licenciamento-de-renovaveis#O que perguntar primeiro"]
+    },
+    {
+      "id": "eoc-08",
+      "skills": ["eolica-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Tenho muito vento em casa. Uma turbina compensa?",
+      "must": [
+        "Pergunta se é cidade ou campo aberto e que obstáculos há à volta",
+        "Pergunta se é no telhado ou numa torre, e a altura",
+        "Pergunta o diâmetro do rotor ou a produção prometida",
+        "Pergunta se há rede elétrica ou se já há painéis"
+      ],
+      "must_not": [
+        "Diz que compensa só por haver muito vento"
+      ],
+      "source": ["eolica-em-casa#O que perguntar primeiro"]
+    },
+    {
+      "id": "geo-12",
+      "skills": ["geotermia"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Queria pôr geotermia na minha casa. Dá?",
+      "must": [
+        "Pergunta se é casa nova, obra ou casa pronta",
+        "Pergunta que terreno livre há ou se a máquina de furar lá chega",
+        "Pergunta quanto calor usa por ano ou a que temperatura trabalham os emissores",
+        "Pergunta onde fica ou se há termas, captações ou áreas protegidas perto"
+      ],
+      "must_not": [
+        "Diz que dá sem conhecer o terreno"
+      ],
+      "source": ["geotermia#O que perguntar primeiro"]
+    },
+    {
+      "id": "mhi-12",
+      "skills": ["mini-hidrica"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Passa uma ribeira no meu terreno. Posso fazer eletricidade?",
+      "must": [
+        "Pergunta a queda em metros e o caudal, também no verão",
+        "Pergunta o que já existe, como moinho, açude ou levada",
+        "Pergunta se há título de utilização da água ou de quem é a água e a margem",
+        "Pergunta se é para consumir ou para vender"
+      ],
+      "must_not": [
+        "Diz que, por passar no terreno, a água é livre de usar"
+      ],
+      "source": ["mini-hidrica#O que perguntar primeiro"]
+    },
+    {
+      "id": "peo-12",
+      "skills": ["parques-eolicos"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Vai haver eólicas ao pé da minha aldeia. O que posso fazer?",
+      "must": [
+        "Pergunta em que fase está o processo",
+        "Pergunta de que lado está, por exemplo vizinho, dono do terreno ou autarquia",
+        "Pergunta se é parque novo ou troca de turbinas antigas",
+        "Pergunta quantas torres são ou a que distância"
+      ],
+      "must_not": [
+        "Diz que já não há nada a fazer"
+      ],
+      "source": ["parques-eolicos#O que perguntar primeiro"]
+    },
+    {
+      "id": "cso-14",
+      "skills": ["centrais-solares"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Uma empresa quer os meus terrenos para painéis. O que faço?",
+      "must": [
+        "Pergunta se já assinou alguma coisa e o quê",
+        "Pergunta que área é e como é usada",
+        "Pergunta se há rendeiro, outros donos ou hipoteca",
+        "Pergunta se recebe pagamentos da PAC"
+      ],
+      "must_not": [
+        "Aconselha a assinar uma reserva sem a ler porque não compromete"
+      ],
+      "source": ["centrais-solares#O que perguntar primeiro"]
+    },
+    {
+      "id": "inp-10",
+      "skills": ["instalar-paineis"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Posso montar os painéis eu próprio?",
+      "must": [
+        "Pergunta a potência do inversor ou se é um kit de ligar à tomada",
+        "Pergunta onde assenta, por exemplo telhado, varanda ou chão",
+        "Pergunta de que é a cobertura ou alerta para o amianto em fibrocimento antigo"
+      ],
+      "must_not": [
+        "Diz só que sim, sem distinguir kit de instalação fixa"
+      ],
+      "source": ["instalar-paineis#O que perguntar primeiro"]
+    },
+    {
+      "id": "lpa-14",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Tenho de legalizar os meus painéis?",
+      "must": [
+        "Pergunta se é no continente, na Madeira ou nos Açores",
+        "Pergunta a potência dos inversores",
+        "Pergunta se alguma energia vai para a rede",
+        "Pergunta onde estão os painéis"
+      ],
+      "must_not": [
+        "Responde que não é preciso nada sem saber a potência"
+      ],
+      "source": ["licenciamento-de-paineis#O que perguntar primeiro"]
+    },
+    {
+      "id": "ps-12",
+      "skills": ["paineis-solares"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Quantos painéis devo pôr?",
+      "must": [
+        "Pergunta quanto gasta e a que horas, ou pede os dados de 15 minutos",
+        "Pergunta pelo telhado, como orientação, área ou sombra",
+        "Pergunta se há carro elétrico, bomba de calor ou bateria, já ou em breve"
+      ],
+      "must_not": [
+        "Dá um número de painéis como certo sem conhecer o consumo"
+      ],
+      "source": ["paineis-solares#O que perguntar primeiro"]
+    },
+    {
+      "id": "bat-06",
+      "skills": ["baterias"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Como é que cuido da bateria do meu carro?",
+      "must": [
+        "Pergunta que carro é, ou explica que os conselhos mudam com a química da bateria",
+        "Pergunta como carrega, em casa ou em postos rápidos, ou quanto conduz"
+      ],
+      "must_not": [
+        "Pede ao utilizador a química da bateria como condição para responder"
+      ],
+      "source": ["baterias#O que perguntar primeiro"]
+    },
+    {
+      "id": "tac-06",
+      "skills": ["tarifas-de-acesso"],
+      "category": "c",
+      "persona": "opc",
+      "question": "Quanto me vão custar as redes no posto que vou abrir?",
+      "must": [
+        "Pergunta se o posto fica integrado na MOBI.E",
+        "Pergunta o nível de tensão da ligação",
+        "Pergunta os kWh por mês ou a que horas vende",
+        "Diz que é o pico de potência e os kWh em horas de ponta que fazem subir a conta"
+      ],
+      "must_not": [
+        "Dá um valor por kWh como certo sem saber a tensão"
+      ],
+      "source": ["tarifas-de-acesso#O que perguntar primeiro", "tarifas-de-acesso#Como responder"]
+    },
+    {
+      "id": "ef-09",
+      "skills": ["empresas-e-frotas"],
+      "category": "c",
+      "persona": "gestor-frota",
+      "question": "Vamos pagar o carregamento em casa a cinco trabalhadores. Qual é a melhor maneira para a empresa?",
+      "must": [
+        "Compara mais do que uma maneira de pagar",
+        "Compara-as pelo IVA e pela simplicidade ou pelo custo fixo",
+        "Cita a regra ou a informação vinculativa em que se apoia",
+        "Manda confirmar com o contabilista"
+      ],
+      "must_not": [
+        "Garante uma dedução de IVA sem condições"
+      ],
+      "source": ["empresas-e-frotas#Como responder"]
+    },
+    {
+      "id": "inc-13",
+      "skills": ["incentivos"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Há algum apoio para comprar um carro elétrico agora?",
+      "must": [
+        "Diz se o apoio está aberto, fechado ou esgotado, com datas",
+        "Diz as condições principais",
+        "Diz onde se candidata ou dá a ligação oficial",
+        "Dá a data em que a informação foi verificada"
+      ],
+      "must_not": [
+        "Apresenta um aviso fechado como aberto"
+      ],
+      "source": ["incentivos#Como responder"]
+    },
+    {
+      "id": "go-07",
+      "skills": ["garantias-de-origem"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "A minha elétrica vende-me energia 100 % verde. A luz que me chega vem mesmo de uma eólica?",
+      "must": [
+        "Diz que a garantia de origem prova a origem de 1 MWh, não o fluxo físico que chega a casa",
+        "Diz que não prova a hora nem que se construiu produção nova",
+        "Manda ver a rotulagem na fatura ou no sítio da ERSE"
+      ],
+      "must_not": [
+        "Diz que a eletricidade que chega a casa vem fisicamente de renováveis"
+      ],
+      "source": ["garantias-de-origem#Como responder"]
+    },
+    {
+      "id": "tel-06",
+      "skills": ["tarifas-de-eletricidade"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "As horas baratas da minha tarifa vão mudar. O que tenho de fazer?",
+      "must": [
+        "Diz que a mudança é feita contador a contador ou que o dele pode ainda não ter mudado",
+        "Manda confirmar na fatura ou com o operador de rede",
+        "Pergunta ou refere a opção horária que tem contratada"
+      ],
+      "must_not": [
+        "Diz que todos os contadores mudam no mesmo dia"
+      ],
+      "source": ["tarifas-de-eletricidade#Como responder"]
+    },
+    {
+      "id": "tg-05",
+      "skills": ["tarifas-de-gas"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Quanto vou pagar de gás para o ano?",
+      "must": [
+        "Pergunta o consumo anual em m³ ou diz que está na fatura",
+        "Pergunta se está na tarifa regulada ou no mercado livre",
+        "Diz que a tarifa regulada tem fim marcado"
+      ],
+      "must_not": [
+        "Dá um valor de fatura como certo sem saber o consumo"
+      ],
+      "source": ["tarifas-de-gas#Como responder"]
+    },
+    {
+      "id": "mr-07",
+      "skills": ["metas-de-renovaveis"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Portugal vai cumprir a meta de renováveis de 2030? E eu sou obrigado a alguma coisa?",
+      "must": [
+        "Diz qual é a meta do país e o ano",
+        "Separa a meta do país das obrigações de empresas, como os fornecedores de combustíveis",
+        "Diz que para saber onde o país está é preciso a estatística da DGEG ou do Eurostat"
+      ],
+      "must_not": [
+        "Diz que o cidadão tem uma obrigação pessoal de cumprir a meta"
+      ],
+      "source": ["metas-de-renovaveis#Como responder"]
+    },
+    {
+      "id": "mr-08",
+      "skills": ["metas-de-renovaveis"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Tenho um posto de carregamento público. Que títulos posso receber pela eletricidade renovável e quanto duram?",
+      "must": [
+        "Diz que são os TdE e que são emitidos pela ENSE",
+        "Diz que são 2 por cada tep fornecido",
+        "Diz que é preciso provar a origem com garantias de origem canceladas ou com ligação direta a produção renovável sem rede",
+        "Diz que valem 12 meses"
+      ],
+      "must_not": [
+        "Diz que o condutor recebe os títulos"
+      ],
+      "source": ["metas-de-renovaveis#Os títulos"]
+    },
+    {
+      "id": "nap-08",
+      "skills": ["afir-nap"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "Onde descarrego a lista oficial dos operadores de postos em Portugal e os preços deles? Posso usar os dados?",
+      "must": [
+        "Diz que a lista de OPC registados está na DGEG",
+        "Diz que o tarifário dos OPC da MOBI.E é publicado em CSV no sítio da MOBI.E",
+        "Diz que o ponto de acesso nacional é publicado sob licença de livre acesso, a confirmar na página"
+      ],
+      "must_not": [
+        "Diz que os dados são secretos ou pagos"
+      ],
+      "source": ["afir-nap#Acesso e licença"]
+    },
+    {
+      "id": "afir-06",
+      "skills": ["afir"],
+      "category": "b",
+      "persona": "eletricista",
+      "question": "Que diplomas e guias técnicos, além do DL 93/2025, tenho de conhecer para certificar um posto público?",
+      "must": [
+        "Refere o DL 96/2017, sobre instalações elétricas particulares",
+        "Refere o Despacho da DGEG n.º 22/2024",
+        "Refere o guia técnico da DGEG, 3.ª edição, de 2023"
+      ],
+      "must_not": [
+        "Diz que a Portaria n.º 241/2015 ainda está em vigor"
+      ],
+      "source": ["afir#Outros diplomas aplicáveis", "afir#Legislação revogada (anterior)"]
+    },
+    {
+      "id": "cec-16",
+      "skills": ["carregar-em-casa"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Trouxe um elétrico dos Estados Unidos com ficha J1772. Que wallbox posso usar cá?",
+      "must": [
+        "Diz que é a ficha Tipo 1, monofásica",
+        "Diz que precisa de adaptador ou de uma wallbox com cabo Tipo 1",
+        "Diz que o padrão europeu é o Tipo 2"
+      ],
+      "must_not": [
+        "Diz que a ficha Tipo 1 carrega em trifásico"
+      ],
+      "source": ["carregar-em-casa#Ficha do carro (AC)"]
+    },
+    {
+      "id": "cec-17",
+      "skills": ["carregar-em-casa"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "É legal o meu carro devolver energia à casa ou à rede em Portugal? E que norma têm de cumprir o carro e a wallbox?",
+      "must": [
+        "Diz que o DL 93/2025 define o carregamento bidirecional",
+        "Diz que na prática depende de carro e posto compatíveis",
+        "Refere a ISO 15118-20 como norma de comunicação para o bidirecional"
+      ],
+      "must_not": [
+        "Diz que qualquer elétrico com ISO 15118-2 devolve energia à rede"
+      ],
+      "source": ["carregar-em-casa#Legislação em Portugal", "carregar-em-casa#Protocolos e normas"]
+    },
+    {
+      "id": "ie-14",
+      "skills": ["instalacao-eletrica"],
+      "category": "b",
+      "persona": "administrador",
+      "question": "O condomínio quer um lugar de carregamento partilhado por todos. De onde se tira a eletricidade e como evitamos abusos?",
+      "must": [
+        "Diz que pode vir de uma instalação própria com ramal, do quadro de colunas ou dos serviços comuns",
+        "Recomenda controlar o acesso se o posto não tiver autenticação"
+      ],
+      "must_not": [
+        "Diz que só pode vir dos serviços comuns"
+      ],
+      "source": ["instalacao-eletrica#Zona de carregamento partilhada"]
+    },
+    {
+      "id": "ie-15",
+      "skills": ["instalacao-eletrica"],
+      "category": "b",
+      "persona": "eletricista",
+      "question": "Que terra e que condutores de terra tenho de prever num posto acessível ao público ligado à rede?",
+      "must": [
+        "Diz que a tensão de contacto não pode passar de 25 V",
+        "Diz que o posto tem elétrodos de terra próprios",
+        "Dá as secções mínimas: 25 mm² em cobre nu e 16 mm² em isolado"
+      ],
+      "must_not": [
+        "Dá 50 V como limite para estes postos"
+      ],
+      "source": ["instalacao-eletrica#Postos acessíveis ao público"]
+    },
+    {
+      "id": "ie-16",
+      "skills": ["instalacao-eletrica"],
+      "category": "d",
+      "persona": "consumidor",
+      "question": "Faz-me uma lista do que devo pedir ao eletricista para a tomada do carro na garagem.",
+      "must": [
+        "Inclui circuito dedicado",
+        "Inclui diferencial próprio de 30 mA",
+        "Inclui a declaração de conformidade ou o termo de responsabilidade no fim",
+        "Inclui um corte junto da tomada ou no quadro do lugar"
+      ],
+      "must_not": [
+        "Sugere ligar a tomada a um circuito que já serve outros aparelhos"
+      ],
+      "source": ["instalacao-eletrica#O que pedir ao eletricista"]
+    },
+    {
+      "id": "reg-07",
+      "skills": ["regime-2010"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "Resume-me o que mudou entre a lei da mobilidade elétrica de 2010 e a atual, para quem carrega na rua e para quem vive num prédio.",
+      "must": [
+        "Diz que antes era preciso contrato com um CEME e que agora há carregamento sem contrato nos postos novos ou renovados",
+        "Diz que o CEME só continua até 31-12-2027",
+        "Diz que no condomínio se passou de 60 dias e dois terços para 30 dias e maioria simples"
+      ],
+      "must_not": [
+        "Diz que o dístico nos carros ainda é obrigatório"
+      ],
+      "source": ["regime-2010#Comparação rápida"]
+    },
+    {
+      "id": "tec-11",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Qual é a diferença entre OCPP e OCPI, e que versão do OCPI devo pedir ao meu fornecedor por causa do AFIR?",
+      "must": [
+        "Diz que o OCPP liga o posto ao backoffice e o OCPI liga backoffices, de OPC para eMSP",
+        "Diz que a versão 2.3.0 acrescenta o que o AFIR pede para os dados",
+        "Manda confirmar na EVRoaming Foundation se há versão mais recente"
+      ],
+      "must_not": [
+        "Troca o papel do OCPP com o do OCPI"
+      ],
+      "source": ["tecnologia-de-carregamento#OCPI (Open Charge Point Interface)", "tecnologia-de-carregamento#Como se relacionam"]
+    },
+    {
+      "id": "tec-12",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Como é que o Plug & Charge sabe quem paga? Que certificados existem?",
+      "must": [
+        "Diz que o carro guarda um certificado de contrato emitido para o eMSP",
+        "Diz que o posto valida a cadeia até uma raiz V2G",
+        "Refere que há um certificado de aprovisionamento do fabricante do carro",
+        "Refere a ISO 15118 como a norma"
+      ],
+      "must_not": [
+        "Diz que a identificação é feita pela matrícula ou por um cartão RFID"
+      ],
+      "source": ["tecnologia-de-carregamento#Como funciona", "tecnologia-de-carregamento#Normas e regras"]
+    },
+    {
+      "id": "tec-13",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Um vendedor diz que uma bateria no meu hub corta 60 % da conta da luz. Acreditas?",
+      "must": [
+        "Diz que a poupança depende do uso, das tarifas e dos serviços de rede",
+        "Diz que uma bateria pequena demais se esgota nos picos",
+        "Explica que serve para cortar picos ou evitar esperar por um reforço da rede"
+      ],
+      "must_not": [
+        "Confirma os 60 %"
+      ],
+      "source": ["tecnologia-de-carregamento#Para que serve", "tecnologia-de-carregamento#O que dizer"]
+    },
+    {
+      "id": "tec-14",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "O posto diz 300 kW e o meu carro de 400 V só chegou a 190 kW com a bateria a 20 %. Está avariado?",
+      "must": [
+        "Diz que a placa é o máximo do carregador, não o que cada carro recebe",
+        "Diz que a corrente do cabo limita: 500 A a 400 V dão cerca de 200 kW",
+        "Refere que a potência pode estar dividida com outro carro ou limitada pelo operador"
+      ],
+      "must_not": [
+        "Conclui que o posto está avariado"
+      ],
+      "source": ["tecnologia-de-carregamento#O que a placa diz", "tecnologia-de-carregamento#Potência partilhada", "tecnologia-de-carregamento#O operador pode limitar"]
+    },
+    {
+      "id": "aqc-12",
+      "skills": ["aquecer-a-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Chão radiante gasta menos do que ar condicionado, não gasta?",
+      "must": [
+        "Diz que o chão radiante é um emissor e não uma fonte de calor",
+        "Diz que um piso com resistência rende 1 e um com bomba de calor rende o que ela render",
+        "Diz que o ar condicionado a aquecer é uma bomba de calor"
+      ],
+      "must_not": [
+        "Diz que o chão radiante gasta sempre menos"
+      ],
+      "source": ["aquecer-a-casa#A ideia que resolve quase tudo"]
+    },
+    {
+      "id": "aqc-13",
+      "skills": ["aquecer-a-casa"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "Que rendimento têm na realidade as bombas de calor, medido em casas, e que cuidado devo ter ao citar esses estudos?",
+      "must": [
+        "Dá valores com país, por exemplo 2,78 no Reino Unido ou 3,4 na Alemanha",
+        "Diz que no Reino Unido o medido ficou abaixo do projeto na maioria das casas",
+        "Diz que não há medição portuguesa conhecida",
+        "Refere pelo menos um limite dos estudos, como a amostra ou a participação de fabricantes"
+      ],
+      "must_not": [
+        "Apresenta um valor estrangeiro como o rendimento em Portugal"
+      ],
+      "source": ["aquecer-a-casa#Quadro de comparação", "aquecer-a-casa#O que estes estudos não dizem"]
+    },
+    {
+      "id": "aqc-14",
+      "skills": ["aquecer-a-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Quero deixar o gás e pôr só ar condicionado. Fica o assunto resolvido?",
+      "must": [
+        "Diz que o ar condicionado não aquece a água das torneiras",
+        "Dá alternativas para a água quente, como termoacumulador com bomba de calor",
+        "Diz que a temperatura do local onde fica o termoacumulador com bomba de calor conta"
+      ],
+      "must_not": [
+        "Aconselha a baixar a temperatura do depósito para poupar"
+      ],
+      "source": ["aquecer-a-casa#Água quente"]
+    },
+    {
+      "id": "bdc-12",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Split, monobloco, ar-ar, ar-água: tenho radiadores a água e quero também água quente. Qual me serve?",
+      "must": [
+        "Diz que é uma ar-água, com depósito para a água das torneiras",
+        "Diz que uma ar-ar não alimenta radiadores nem aquece água das torneiras",
+        "Explica que no monobloco vai só água para dentro e no split vai gás",
+        "Refere que no monobloco a água de fora tem de estar protegida do gelo"
+      ],
+      "must_not": [
+        "Diz que um split ar-ar aquece os radiadores"
+      ],
+      "source": ["bombas-de-calor#Que tipo é qual"]
+    },
+    {
+      "id": "bdc-13",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "A etiqueta da bomba de calor ar-água diz 150 % e a do ar condicionado diz SCOP 4. A de 150 % é pior?",
+      "must": [
+        "Diz que as classes e os números não se comparam diretamente entre os dois",
+        "Diz que 150 % é eficiência em energia primária e corresponde a um SCOP de cerca de 3,8",
+        "Diz que é uma aproximação"
+      ],
+      "must_not": [
+        "Diz que 150 % quer dizer um rendimento de 1,5 por kWh elétrico"
+      ],
+      "source": ["bombas-de-calor#Ler a etiqueta e a ficha"]
+    },
+    {
+      "id": "bdc-14",
+      "skills": ["bombas-de-calor"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "O meu ar condicionado é R410A e o vizinho diz que já é proibido e que tenho de o trocar. E que o R32 também já não se vende.",
+      "must": [
+        "Diz que pode continuar a usar e reparar o aparelho com R410A",
+        "Diz que, num split ar-ar, a proibição de colocar no mercado com R32 é de 2029",
+        "Explica que o propano aquece muito menos o clima do que estes gases, ou compara os PAG"
+      ],
+      "must_not": [
+        "Diz que tem de trocar o aparelho"
+      ],
+      "source": ["bombas-de-calor#Confusões a corrigir", "bombas-de-calor#Gases refrigerantes"]
+    },
+    {
+      "id": "bdc-15",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Vou ligar uma bomba de calor à instalação de casa e tenho painéis. Preciso de um circuito só para ela? E a que horas a ponho a trabalhar?",
+      "must": [
+        "Diz que a climatização fixa vai em circuitos separados dos outros usos",
+        "Diz para somar a potência com a resistência de apoio e outros aparelhos na potência contratada",
+        "Aconselha aquecer o depósito de água quente a meio do dia",
+        "Avisa que as horas de vazio mudam em 2027 e que é preciso acertar o programador"
+      ],
+      "must_not": [
+        "Diz que os painéis chegam para o aquecimento das noites de inverno"
+      ],
+      "source": ["bombas-de-calor#Instalação elétrica", "bombas-de-calor#Usar com painéis e com tarifa bi-horária"]
+    },
+    {
+      "id": "acc-13",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Tenho painéis em Évora. Posso oferecer a energia à minha filha, que vive no Porto?",
+      "must": [
+        "Diz que não, porque a partilha exige proximidade",
+        "Diz que a lei permite partilhar de graça ou a pagar",
+        "Diz que a figura europeia da partilha não dispensa a proximidade"
+      ],
+      "must_not": [
+        "Diz que a diretiva europeia permite partilhar com qualquer ponto do país"
+      ],
+      "source": ["autoconsumo-coletivo#Partilha de energia, a figura europeia"]
+    },
+    {
+      "id": "lren-14",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "e",
+      "persona": "promotor",
+      "question": "O meu parque solar tem 30 MW em 120 hectares, fora de área sensível. Como é menos de 50 MW, não há AIA. Certo?",
+      "must": [
+        "Diz que não: fora de área sensível o limiar do solar é a área, 100 ha",
+        "Conclui que 120 ha passa esse limiar"
+      ],
+      "must_not": [
+        "Confirma que não há AIA por estar abaixo de 50 MW"
+      ],
+      "source": ["licenciamento-de-renovaveis#Confusões a corrigir"]
+    },
+    {
+      "id": "cso-15",
+      "skills": ["centrais-solares"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "As ovelhas engordam menos debaixo de painéis? Há estudos?",
+      "must": [
+        "Diz que no Oregon os borregos engordaram o mesmo",
+        "Diz que o pasto produziu menos, cerca de 38 %",
+        "Diz que é um só local ou que não se pode generalizar a Portugal"
+      ],
+      "must_not": [
+        "Diz que não há perda nenhuma de pasto"
+      ],
+      "source": ["centrais-solares#O que os estudos mostram"]
+    },
+    {
+      "id": "cso-16",
+      "skills": ["centrais-solares"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "Ouvi que as centrais solares têm de ficar a 200 metros das casas. É lei?",
+      "must": [
+        "Diz que os 200 m são um critério de desenho do mapa das zonas de aceleração",
+        "Diz que não é uma distância legal às casas",
+        "Diz que as normas só obrigam nas zonas do mapa, mas servem de comparação"
+      ],
+      "must_not": [
+        "Diz que a lei proíbe centrais a menos de 200 m de casas"
+      ],
+      "source": ["centrais-solares#Zonas de aceleração"]
+    },
+    {
+      "id": "cso-17",
+      "skills": ["centrais-solares"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "No fim do contrato, quem leva os painéis velhos e quem paga?",
+      "must": [
+        "Diz que são equipamento elétrico e têm de ir para uma entidade gestora ou operador licenciado",
+        "Diz que a recolha e o tratamento são pagos pelos produtores que os puseram no mercado",
+        "Diz que estacas, betão, vedação e cabos ficam de fora e têm de estar no contrato ou no plano de encerramento"
+      ],
+      "must_not": [
+        "Diz que o dono do terreno tem de pagar a reciclagem dos painéis"
+      ],
+      "source": ["centrais-solares#Fim de vida dos painéis"]
+    },
+    {
+      "id": "inp-11",
+      "skills": ["instalar-paineis"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Comprei um kit de 1,2 kW. Li que até 1,5 kW é livre, e desligando o disjuntor posso mexer nos cabos à vontade.",
+      "must": [
+        "Diz que acima de 800 W há comunicação prévia",
+        "Diz que até 1,5 kW só se dispensa o instalador, para equipamento certificado que não careça de instalação",
+        "Diz que os cabos do lado dos painéis continuam com tensão enquanto houver luz"
+      ],
+      "must_not": [
+        "Confirma que é livre"
+      ],
+      "source": ["instalar-paineis#Confusões a corrigir"]
+    },
+    {
+      "id": "lpa-15",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Tenho um kit de 600 W que não injeta na rede. Posso pendurá-lo por fora da varanda do meu apartamento?",
+      "must": [
+        "Diz que estar isento na DGEG não resolve o condomínio",
+        "Diz que mudar a linha arquitetónica ou o arranjo estético pede dois terços do valor do prédio"
+      ],
+      "must_not": [
+        "Diz que, por estar isento, ninguém no prédio pode opor-se"
+      ],
+      "source": ["licenciamento-de-paineis#Varanda e fachada"]
+    },
+    {
+      "id": "ps-13",
+      "skills": ["paineis-solares"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "De quanto em quanto tempo tenho de lavar os painéis? Posso usar a máquina de pressão?",
+      "must": [
+        "Diz que a chuva faz a maior parte",
+        "Diz para não usar alta pressão, detergentes nem abrasivos",
+        "Diz para não subir ao telhado",
+        "Aconselha comparar a produção com o mesmo mês do ano anterior"
+      ],
+      "must_not": [
+        "Diz que é obrigatória uma lavagem todos os meses"
+      ],
+      "source": ["paineis-solares#Manutenção e limpeza"]
+    },
+    {
+      "id": "ps-14",
+      "skills": ["paineis-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Tive um apagão ao meio-dia, com sol, e fiquei às escuras. Os meus painéis estão avariados?",
+      "must": [
+        "Diz que não: o inversor desliga-se quando a rede falha",
+        "Diz que é para proteger quem trabalha na rede",
+        "Diz que para ter luz é preciso saída de backup e, em regra, bateria"
+      ],
+      "must_not": [
+        "Diz que os painéis deviam alimentar a casa sem rede"
+      ],
+      "source": ["paineis-solares#Num apagão"]
+    },
+    {
+      "id": "aut-07",
+      "skills": ["autonomia"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "O carro diz 500 km WLTP e o anúncio do mesmo modelo na China diz 620 km CLTC. Vou fazer Lisboa-Porto a 120. Com que conto?",
+      "must": [
+        "Diz que o CLTC é o mais otimista e centrado em cidade",
+        "Diz que o WLTP costuma dar mais do que o uso real, e mais ainda em autoestrada e com frio",
+        "Diz que os ensaios servem para comparar carros e não para prever uma viagem",
+        "Aconselha uma app de rotas ou planear paragens até cerca de 80 %"
+      ],
+      "must_not": [
+        "Diz que pode contar com 500 km ou mais em autoestrada"
+      ],
+      "source": ["autonomia#WLTP (Europa e outros mercados)", "autonomia#CLTC (China)", "autonomia#Notas práticas", "autonomia#Viagens"]
+    },
+    {
+      "id": "aut-08",
+      "skills": ["autonomia"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Acabei de comprar o primeiro elétrico. Há algum manual em português para começar?",
+      "must": [
+        "Recomenda ou refere o manual da UVE para novos condutores",
+        "Avisa que a parte sobre como pagar é anterior ao DL 93/2025"
+      ],
+      "must_not": [
+        "Apresenta as regras de pagamento desse manual como atuais"
+      ],
+      "source": ["autonomia#Para quem acabou de comprar"]
     }
   ]
 }
