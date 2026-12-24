@@ -3287,6 +3287,2228 @@
         "Valida os metros só com os 50 W/m"
       ],
       "source": ["geotermia#Furo vertical", "geotermia#Ao projetista", "geotermia#À empresa de sondagem"]
+    },
+    {
+      "id": "go-01",
+      "skills": ["garantias-de-origem"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "O meu comercializador diz que a minha tarifa é 100 % verde. Isso quer dizer que a eletricidade que chega à minha casa vem mesmo de parques solares e eólicos? E quando um posto público anuncia energia 100 % renovável, em que é que isso pode assentar?",
+      "must": [
+        "Diz que a garantia de origem prova que 1 MWh foi produzido de fontes renováveis, não o percurso físico da energia até ao cliente",
+        "Diz que na rotulagem a oferta só é 100 % renovável se o comercializador tiver cancelado GO (ou usado contratos bilaterais físicos) para todo o consumo",
+        "Diz para verificar o rótulo da oferta e o mix do comercializador na fatura ou no site da ERSE",
+        "Diz que o anúncio do posto só pode assentar em GO canceladas pelo OPC ou pelo seu comercializador, ou em autoconsumo no local"
+      ],
+      "must_not": [
+        "Diz que a eletricidade entregue na casa vem fisicamente das centrais renováveis indicadas"
+      ],
+      "source": ["garantias-de-origem#O que é uma garantia de origem", "garantias-de-origem#Na fatura: a rotulagem", "garantias-de-origem#\"Carregar com 100 % renovável\""]
+    },
+    {
+      "id": "go-02",
+      "skills": ["garantias-de-origem"],
+      "category": "a",
+      "persona": "opc",
+      "question": "Tenho postos de carregamento públicos ligados à rede e ouvi falar de títulos de eletricidade renovável que posso vender. Quem os recebe, quantos são e o que preciso de ter?",
+      "must": [
+        "Diz que os TdE são emitidos a favor do OPC de postos acessíveis ao público, a partir de 13-12-2026",
+        "Diz que são emitidos 2 TdE por cada tep de eletricidade renovável fornecida",
+        "Diz que o OPC tem de provar à ENSE o cancelamento das GO da eletricidade fornecida nos postos",
+        "Não garante que já se podem vender nem a que preço; manda ver a ENSE e o Balcão Único da Energia"
+      ],
+      "must_not": [
+        "Dá um preço de mercado para o TdE",
+        "Diz que a eletricidade tirada da rede conta como renovável sem GO canceladas"
+      ],
+      "source": ["garantias-de-origem#Títulos de eletricidade renovável (TdE)", "garantias-de-origem#Quem faz o quê"]
+    },
+    {
+      "id": "go-03",
+      "skills": ["garantias-de-origem"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Tenho painéis em casa e carrego o carro com eles. A lei obriga-me a pedir garantias de origem da energia que eu próprio consumo?",
+      "must": [
+        "Diz que a lei não é clara quanto à energia autoconsumida",
+        "Manda confirmar na EEGO ou na DGEG",
+        "Diz que a eletricidade injetada por instalações de autoconsumo com 1 MW ou menos está isenta da obrigação de pedir GO"
+      ],
+      "must_not": [
+        "Afirma como certo que é obrigado a pedir GO da energia que consome",
+        "Afirma como certo que não é obrigado a pedir GO da energia que consome"
+      ],
+      "source": ["garantias-de-origem#Autoconsumo: painéis em casa", "garantias-de-origem#De onde vêm as GO"]
+    },
+    {
+      "id": "go-04",
+      "skills": ["garantias-de-origem"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "O dinheiro dos leilões de garantias de origem vai para onde? Quanto é que isso baixa a fatura de uma família?",
+      "must": [
+        "Diz que o resultado líquido é deduzido aos sobrecustos com a aquisição de energia renovável aos produtores, que entram nas tarifas de acesso às redes",
+        "Diz que as GO leiloadas são as da produção apoiada, entregues à DGEG",
+        "Diz que não há números oficiais publicados do efeito por cliente"
+      ],
+      "must_not": [
+        "Dá um valor de poupança em euros por casa como se fosse oficial",
+        "Diz que a receita fica para os produtores das centrais"
+      ],
+      "source": ["garantias-de-origem#Para onde vai a receita, e o efeito nas tarifas", "garantias-de-origem#De onde vêm as GO"]
+    },
+    {
+      "id": "go-05",
+      "skills": ["garantias-de-origem"],
+      "category": "b",
+      "persona": "empresário",
+      "question": "A minha empresa quer comprar garantias de origem diretamente no leilão GO-PT para os carros da frota. Posso participar e como funciona?",
+      "must": [
+        "Diz que só entram pessoas coletivas registadas na EEGO, admitidas como participantes no OMIP e com garantia financeira",
+        "Diz que o leilão é eletrónico, na plataforma do OMIP",
+        "Diz que a DGEG publica a convocatória pelo menos 20 dias antes, com quantidades e preço de reserva"
+      ],
+      "must_not": [
+        "Diz que qualquer pessoa, incluindo um particular, pode comprar no leilão"
+      ],
+      "source": ["garantias-de-origem#Como funcionam"]
+    },
+    {
+      "id": "go-06",
+      "skills": ["garantias-de-origem"],
+      "category": "e",
+      "persona": "gestor-frota",
+      "question": "Vamos comprar garantias de origem de uma barragem antiga para dizer no relatório que a frota carrega com energia renovável feita na altura e que financiamos nova produção. Há algum problema?",
+      "must": [
+        "Diz que as GO canceladas em nome da empresa servem para baixar o fator de emissão no método baseado no mercado",
+        "Diz que comprar GO não financia, por si, nova produção renovável, e que para adicionalidade há o PPA com central nova ou o autoconsumo",
+        "Diz que a GO não prova que a hora de produção coincide com a hora do carregamento"
+      ],
+      "must_not": [
+        "Diz que a compra de GO garante que se financia nova capacidade renovável"
+      ],
+      "source": ["garantias-de-origem#O que uma GO não prova", "garantias-de-origem#Frotas e relatórios de emissões"]
+    },
+    {
+      "id": "mr-01",
+      "skills": ["metas-de-renovaveis"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "Qual é a meta de Portugal para as renováveis em 2030? Vi 51 % num sítio.",
+      "must": [
+        "Diz que a meta vinculativa da lei é pelo menos 49 % do consumo final bruto de energia em 2030 (DL 219-A/2026, art. 3.º)",
+        "Diz que o valor de 51 % é o do PNEC revisto, que é um plano e não a obrigação legal",
+        "Não dá o ponto de situação atual de memória como facto"
+      ],
+      "must_not": [
+        "Diz que a meta legal é 51 %"
+      ],
+      "source": ["metas-de-renovaveis#A meta nacional", "metas-de-renovaveis#Confusões a corrigir"]
+    },
+    {
+      "id": "mr-02",
+      "skills": ["metas-de-renovaveis"],
+      "category": "a",
+      "persona": "condutor",
+      "question": "Li que com a nova lei o gasóleo que meto no carro vai passar a ter 28 % de biodiesel. É verdade?",
+      "must": [
+        "Diz que os 28 % (a partir de 2030) são uma obrigação do fornecedor de combustíveis, em teor energético, e não a mistura na bomba",
+        "Diz que se cumpre com títulos, que podem vir de vários combustíveis e até de eletricidade em postos públicos"
+      ],
+      "must_not": [
+        "Confirma que cada litro de gasóleo vai ter 28 % de biodiesel"
+      ],
+      "source": ["metas-de-renovaveis#O que pagam os fornecedores de combustíveis", "metas-de-renovaveis#Confusões a corrigir"]
+    },
+    {
+      "id": "mr-03",
+      "skills": ["metas-de-renovaveis"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Ouvi dizer que o carro elétrico conta quatro vezes para as metas. Então polui quatro vezes menos?",
+      "must": [
+        "Diz que o multiplicador de quatro é uma regra de cálculo da meta dos transportes, não uma medida de emissões nem de consumo",
+        "Diz que a parte renovável da eletricidade dos carros é a quota média de eletricidade renovável no país nos dois anos anteriores",
+        "Diz que o multiplicador não dá dinheiro a quem conduz"
+      ],
+      "must_not": [
+        "Diz que o carro elétrico polui ou consome quatro vezes menos por causa do multiplicador"
+      ],
+      "source": ["metas-de-renovaveis#Como contam os carros elétricos", "metas-de-renovaveis#A meta do país"]
+    },
+    {
+      "id": "mr-04",
+      "skills": ["metas-de-renovaveis"],
+      "category": "a",
+      "persona": "consumidor",
+      "question": "A nova lei das renováveis diz que os edifícios têm de ser 75 % renováveis. Sou obrigado a instalar painéis ou bomba de calor em casa?",
+      "must": [
+        "Diz que os 75 % em 2030 são uma meta indicativa para o conjunto dos edifícios do país",
+        "Diz que não obriga o dono de cada casa; só a regulamentação que a concretize poderia obrigar"
+      ],
+      "must_not": [
+        "Diz que cada edifício ou casa tem de atingir 75 % de renováveis"
+      ],
+      "source": ["metas-de-renovaveis#Edifícios", "metas-de-renovaveis#Confusões a corrigir"]
+    },
+    {
+      "id": "mr-05",
+      "skills": ["metas-de-renovaveis"],
+      "category": "a",
+      "persona": "empresário",
+      "question": "Somos comercializadores de gás e vendemos mais de 2000 GWh por ano à indústria. Temos alguma obrigação de biometano?",
+      "must": [
+        "Diz que têm de incorporar biometano no gás para a indústria: 2 % em 2028, 4 % em 2029 e 6 % a partir de 2030",
+        "Diz que se prova com garantias de origem canceladas",
+        "Diz que há uma compensação por cada GO em falta"
+      ],
+      "must_not": [
+        "Diz que a obrigação da empresa é de 9 % em 2030",
+        "Dá o valor em euros da compensação de memória"
+      ],
+      "source": ["metas-de-renovaveis#Indústria"]
+    },
+    {
+      "id": "tac-01",
+      "skills": ["tarifas-de-acesso"],
+      "category": "e",
+      "persona": "opc",
+      "question": "Os meus postos rápidos estão na MOBI.E e quase não têm uso. O que muda na fatura da rede quando saírem da plataforma?",
+      "must": [
+        "Diz que hoje, na TAR da mobilidade elétrica, o custo de rede é só por kWh",
+        "Diz que fora da MOBI.E, em BTE ou MT, passa a pagar potência contratada e potência em horas de ponta",
+        "Diz que a potência contratada é a máxima potência tomada em 15 minutos nos últimos 12 meses",
+        "Diz que o período transitório acaba em 31-12-2027"
+      ],
+      "must_not": [
+        "Diz que o período transitório acaba em 31-12-2026",
+        "Dá preços da TAR de memória"
+      ],
+      "source": ["tarifas-de-acesso#A TAR da mobilidade elétrica (modelo MOBI.E)", "tarifas-de-acesso#Fora da MOBI.E e depois de 2027", "tarifas-de-acesso#O que é a TAR"]
+    },
+    {
+      "id": "tac-02",
+      "skills": ["tarifas-de-acesso"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Tenho um parque com carregadores DC ligado em MT. Que coisas posso fazer para baixar o que pago de potência à rede? Basta pedir uma potência contratada mais baixa?",
+      "must": [
+        "Diz que limitar a potência total com gestão de carga baixa a potência tomada",
+        "Refere a bateria (BESS) para cortar picos",
+        "Diz que baixar a potência contratada sem limitar os postos não resolve, porque volta a subir com o primeiro pico",
+        "Refere fugir às horas de ponta"
+      ],
+      "must_not": [
+        "Diz que em MT se escolhe livremente um escalão de potência contratada mais baixo e fica resolvido"
+      ],
+      "source": ["tarifas-de-acesso#Formas de baixar o custo", "tarifas-de-acesso#Impacto nos postos com pouca utilização"]
+    },
+    {
+      "id": "tac-03",
+      "skills": ["tarifas-de-acesso"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Se puser um sub-CPE para os carregadores dentro da instalação de um supermercado, livro-me da parte da potência na tarifa de acesso às redes?",
+      "must": [
+        "Diz que o ponto de entrega interno paga todos os termos da TAR, menos a energia reativa",
+        "Diz que a proposta de 2025 da ERSE de o ponto interno pagar só energia e potência em horas de ponta não ficou no texto aprovado",
+        "Diz que em BTE e MT a potência contratada do ponto interno é a máxima potência tomada medida nesse ponto"
+      ],
+      "must_not": [
+        "Diz que o sub-CPE só paga a energia"
+      ],
+      "source": ["tarifas-de-acesso#Sub-CPE (ponto de entrega interno)"]
+    },
+    {
+      "id": "tac-04",
+      "skills": ["tarifas-de-acesso"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Já há uma tarifa de acesso especial para postos fora da MOBI.E, parecida com a da mobilidade elétrica, para depois de 2027?",
+      "must": [
+        "Diz que o DL 93/2025 não prevê uma TAR própria para postos fora da MOBI.E",
+        "Diz que até à data da verificação (2026-11-06) não se encontrou proposta da ERSE nesse sentido",
+        "Diz que fora da MOBI.E o OPC paga a TAR normal do nível de tensão"
+      ],
+      "must_not": [
+        "Afirma que a ERSE já aprovou uma tarifa própria para esses postos",
+        "Afirma como certo que nunca haverá uma"
+      ],
+      "source": ["tarifas-de-acesso#A TAR da mobilidade elétrica (modelo MOBI.E)", "tarifas-de-acesso#Fora da MOBI.E e depois de 2027"]
+    },
+    {
+      "id": "tac-05",
+      "skills": ["tarifas-de-acesso"],
+      "category": "d",
+      "persona": "opc",
+      "question": "Quanto vou pagar de rede por kWh num posto de 150 kW em BTE que vende pouco? Faz-me a conta.",
+      "must": [
+        "Pede os kWh vendidos por mês e a parte em horas de ponta, ou declara esses valores como pressupostos",
+        "Soma termo de potência contratada, potência em horas de ponta e energia, e divide pelos kWh vendidos",
+        "Usa ou diz que vai buscar os preços da ERSE com o ano, em vez de os dar de memória"
+      ],
+      "must_not": [
+        "Apresenta a TAR como o custo total da eletricidade do posto"
+      ],
+      "source": ["tarifas-de-acesso#Impacto nos postos com pouca utilização"]
+    },
+    {
+      "id": "tel-01",
+      "skills": ["tarifas-de-eletricidade"],
+      "category": "a",
+      "persona": "consumidor",
+      "question": "Tenho tarifa bi-horária em Coimbra. A 1 de janeiro de 2027 mudam as horas de vazio?",
+      "must": [
+        "Diz que os períodos novos não mudam a 1 de janeiro",
+        "Diz que em BTN bi-horária e tri-horária a mudança se faz de 1-7-2027 a 31-12-2027, contador a contador",
+        "Diz que o comercializador tem de avisar com pelo menos 30 dias de antecedência"
+      ],
+      "must_not": [
+        "Diz que os horários novos valem para todos a partir de 1-1-2027"
+      ],
+      "source": ["tarifas-de-eletricidade#Períodos horários: mudam em 2027"]
+    },
+    {
+      "id": "tel-02",
+      "skills": ["tarifas-de-eletricidade"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Moro na Madeira e quero programar o termoacumulador para o super vazio. Que horas são, e também vai mudar em 2027?",
+      "must": [
+        "Diz que no ciclo diário da Madeira o super vazio é das 02:00 às 06:00",
+        "Diz que a mudança da Diretiva n.º 3/2026 não se aplica à Madeira"
+      ],
+      "must_not": [
+        "Dá 02:30 às 06:30 como super vazio na Madeira"
+      ],
+      "source": ["tarifas-de-eletricidade#Açores e Madeira"]
+    },
+    {
+      "id": "tel-03",
+      "skills": ["tarifas-de-eletricidade"],
+      "category": "e",
+      "persona": "empresário",
+      "question": "Tenho um restaurante de praia que fecha de outubro a março e também uma casa de férias. Posso ter tarifa sazonal nos dois?",
+      "must": [
+        "Diz que a sazonal é para atividades económicas com pelo menos cinco meses seguidos sem consumo num ano",
+        "Diz que casas de habitação não contam, mesmo de férias"
+      ],
+      "must_not": [
+        "Diz que a casa de férias pode ter tarifa sazonal"
+      ],
+      "source": ["tarifas-de-eletricidade#Tarifas sazonais"]
+    },
+    {
+      "id": "tel-04",
+      "skills": ["tarifas-de-eletricidade"],
+      "category": "b",
+      "persona": "empresário",
+      "question": "A minha fábrica está em média tensão, no continente. Posso voltar para a tarifa regulada? E o que entra na parte de acesso às redes que pago?",
+      "must": [
+        "Diz que no continente a tarifa regulada só existe em BTN",
+        "Diz que em MT a energia se compra no mercado livre",
+        "Diz que em MT a TAR tem potência contratada, potência em horas de ponta, energia ativa e energia reativa"
+      ],
+      "must_not": [
+        "Diz que a fábrica pode pedir a tarifa regulada ou o regime equiparado"
+      ],
+      "source": ["tarifas-de-eletricidade#Tarifa regulada e mercado livre", "tarifas-de-eletricidade#Tarifas de acesso às redes (TAR)"]
+    },
+    {
+      "id": "tg-01",
+      "skills": ["tarifas-de-gas"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Consumo uns 300 m³ de gás natural por ano. Em que escalão estou e até quando posso continuar na tarifa regulada?",
+      "must": [
+        "Diz que está no escalão 2 (221 a 500 m³)",
+        "Diz que a tarifa regulada acaba a 31-12-2027",
+        "Diz que depois tem de estar no mercado livre"
+      ],
+      "must_not": [
+        "Diz que a tarifa regulada de gás não tem fim marcado",
+        "Dá preços de memória"
+      ],
+      "source": ["tarifas-de-gas#Tarifa regulada", "tarifas-de-gas#Como se paga"]
+    },
+    {
+      "id": "tg-02",
+      "skills": ["tarifas-de-gas"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Quando é que o preço do gás muda? É sempre em janeiro, como a luz?",
+      "must": [
+        "Diz que o ano gás vai de 1 de outubro a 30 de setembro",
+        "Diz que a ERSE pode atualizar a energia de três em três meses dentro do ano gás"
+      ],
+      "must_not": [
+        "Diz que o gás segue o ano civil e muda a 1 de janeiro"
+      ],
+      "source": ["tarifas-de-gas#Regras"]
+    },
+    {
+      "id": "tg-03",
+      "skills": ["tarifas-de-gas"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Somos uma família com dificuldades e gastamos cerca de 700 m³ de gás por ano. Temos direito à tarifa social do gás?",
+      "must": [
+        "Diz que a tarifa social do gás é para clientes economicamente vulneráveis com consumo até 500 m³ por ano",
+        "Diz que com 700 m³ por ano ficam acima desse limite"
+      ],
+      "must_not": [
+        "Diz que têm direito apesar de gastarem 700 m³",
+        "Dá a percentagem do desconto de memória"
+      ],
+      "source": ["tarifas-de-gas#Tarifa social"]
+    },
+    {
+      "id": "tg-04",
+      "skills": ["tarifas-de-gas"],
+      "category": "b",
+      "persona": "empresário",
+      "question": "A minha indústria gasta mais de 10 000 m³ de gás por ano. Posso ter tarifa regulada? E o que é o vazio no gás?",
+      "must": [
+        "Diz que acima de 10 000 m³ por ano a tarifa regulada está extinta",
+        "Diz que no gás o vazio das redes de distribuição é o mês de agosto"
+      ],
+      "must_not": [
+        "Diz que o vazio do gás são horas noturnas"
+      ],
+      "source": ["tarifas-de-gas#Tarifa regulada", "tarifas-de-gas#Como se paga"]
+    },
+    {
+      "id": "cp-12",
+      "skills": ["carregamento-publico"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Um posto de 150 kW é rápido ou ultrarrápido? Vejo nomes diferentes em sítios diferentes.",
+      "must": [
+        "Diz que no AFIR o ultrarrápido em DC começa nos 150 kW",
+        "Diz que a UVE chama ultrarrápido a um posto rápido acima de 150 kW",
+        "Diz que os limites das duas classificações não coincidem"
+      ],
+      "must_not": [
+        "Apresenta uma única classificação como a única que existe"
+      ],
+      "source": ["carregamento-publico#Tipos de posto"]
+    },
+    {
+      "id": "cp-13",
+      "skills": ["carregamento-publico"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vou acampar e o parque tem tomadas azuis e vermelhas. Consigo carregar o carro nelas e com que potência?",
+      "must": [
+        "Diz que a azul é monofásica, 230 V, com 3,7 kW a 16 A ou 7,4 kW a 32 A",
+        "Diz que a vermelha é trifásica, 400 V, com 11 kW a 16 A ou 22 kW a 32 A",
+        "Diz que é preciso um cabo ou equipamento de carregamento com a ficha CEE de um lado e Tipo 2 do outro"
+      ],
+      "must_not": [
+        "Diz que a tomada azul é trifásica"
+      ],
+      "source": ["carregamento-publico#Europa (a norma em Portugal)"]
+    },
+    {
+      "id": "cp-14",
+      "skills": ["carregamento-publico"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vou levar o meu carro europeu para os Estados Unidos. Posso carregar lá sem problemas?",
+      "must": [
+        "Diz que o Tipo 2 europeu não é compatível com o J1772 (Tipo 1) sem adaptador",
+        "Diz que o DC nos EUA é CCS1 ou NACS, não o CCS2 europeu",
+        "Diz que os adaptadores limitam a potência e nem sempre são seguros"
+      ],
+      "must_not": [
+        "Diz que as fichas europeias funcionam nos postos norte-americanos"
+      ],
+      "source": ["carregamento-publico#América do Norte", "carregamento-publico#Notas práticas"]
+    },
+    {
+      "id": "cp-15",
+      "skills": ["carregamento-publico"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Vou de carro a França. Há um cartão que funcione em todo o lado e quanto vou pagar?",
+      "must": [
+        "Diz que não há um meio de pagamento único fora de Portugal",
+        "Diz que na UE o AFIR obriga os postos públicos a aceitar pagamento ad hoc",
+        "Diz para confirmar com o eMSP as redes e países cobertos e o preço em roaming"
+      ],
+      "must_not": [
+        "Dá um preço por kWh de memória",
+        "Diz que o cartão português funciona em todos os postos da Europa"
+      ],
+      "source": ["carregamento-publico#No estrangeiro", "carregamento-publico#Roaming e Plug & Charge"]
+    },
+    {
+      "id": "cec-12",
+      "skills": ["carregar-em-casa"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Os meus painéis produzem muito, mas o carro só está em casa à noite. Vale a pena uma wallbox com modo solar?",
+      "must": [
+        "Diz que o carregamento solar só compensa se o carro estiver em casa nas horas de sol",
+        "Diz que, estando só à noite, conta mais a tarifa de vazio do que os painéis"
+      ],
+      "must_not": [
+        "Diz que os painéis carregam o carro durante a noite sem bateria"
+      ],
+      "source": ["carregar-em-casa#Carregar com painéis solares"]
+    },
+    {
+      "id": "cec-13",
+      "skills": ["carregar-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Quero vender à rede a energia da bateria do meu carro. Basta instalar uma wallbox bidirecional?",
+      "must": [
+        "Diz que o V2G exige carro compatível, além da wallbox bidirecional",
+        "Diz que precisa de contrato de energia e de aprovação do operador de rede",
+        "Diz que precisa de contador bidirecional",
+        "Diz que o V2G comercial ainda é residual em Portugal"
+      ],
+      "must_not": [
+        "Diz que basta a wallbox bidirecional",
+        "Promete um rendimento em euros"
+      ],
+      "source": ["carregar-em-casa#Conceitos", "carregar-em-casa#Estado atual"]
+    },
+    {
+      "id": "cec-14",
+      "skills": ["carregar-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "O carregador de 11 kW é a wallbox que o faz, certo? Se meter uma de 22 kW o carro carrega a bateria mais depressa. E o cabo portátil serve para todos os dias?",
+      "must": [
+        "Diz que quem carrega a bateria é o carregador de bordo do carro, não a wallbox nem o cabo",
+        "Diz que o EVSE móvel não é pensado para uso diário prolongado",
+        "Diz que a wallbox tem circuito dedicado e proteções próprias"
+      ],
+      "must_not": [
+        "Diz que uma wallbox mais potente faz o carro ultrapassar o limite do seu carregador de bordo"
+      ],
+      "source": ["carregar-em-casa#EVSE móvel vs. wallbox"]
+    },
+    {
+      "id": "ie-11",
+      "skills": ["instalacao-eletrica"],
+      "category": "b",
+      "persona": "eletricista",
+      "question": "O cliente diz que a tomada da garagem fica longe e quer usar uma extensão com o cabo que veio com o carro. O que lhe digo, e que modo de carga é esse?",
+      "must": [
+        "Diz que o cabo com caixa de controlo ligado a uma tomada é o modo 2",
+        "Diz que não se usam extensões nem um segundo cabo entre o carro e a tomada ou o posto"
+      ],
+      "must_not": [
+        "Diz que se pode usar uma extensão desde que seja grossa ou esteja toda desenrolada"
+      ],
+      "source": ["instalacao-eletrica#Modos de carga"]
+    },
+    {
+      "id": "ie-12",
+      "skills": ["instalacao-eletrica"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Quero um circuito de 16 A só para carregar o carro em monofásico. Que potência dá e chega-me um contrato de 3,45 kVA?",
+      "must": [
+        "Diz que um circuito de 16 A monofásico a 230 V dá 3,68 kVA",
+        "Diz que a potência contratada tem de ter folga acima da do circuito",
+        "Diz que o exemplo da DGEG aponta para um escalão mínimo de 4,6 kVA para carregar a 3,68 kVA"
+      ],
+      "must_not": [
+        "Diz que 3,45 kVA chegam para carregar a 3,68 kVA",
+        "Dá o custo da potência contratada de memória"
+      ],
+      "source": ["instalacao-eletrica#Potência por disjuntor"]
+    },
+    {
+      "id": "tec-07",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "O meu carro é de 800 V e o único posto rápido no caminho só vai até 500 V. Vai carregar?",
+      "must": [
+        "Diz que só carrega se o carro tiver um conversor que eleve a tensão",
+        "Diz que, mesmo com conversor, carrega mais devagar do que num posto de 800 V ou mais",
+        "Manda confirmar no manual da versão exata do carro"
+      ],
+      "must_not": [
+        "Diz que qualquer carro de 800 V carrega num posto de 500 V à potência normal"
+      ],
+      "source": ["tecnologia-de-carregamento#Carregadores de 500 V e carros de 800 V", "tecnologia-de-carregamento#Confusões a corrigir"]
+    },
+    {
+      "id": "tec-08",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Quero ligar-me a muitos eMSP sem fazer contratos um a um. Que opções tenho e o que é um hub de roaming?",
+      "must": [
+        "Diz que um hub de roaming junta muitos parceiros numa só integração técnica e contratual",
+        "Refere pelo menos dois hubs ou plataformas (por exemplo Hubject, Gireve, e-clearing.net ou Mobi.Hub)",
+        "Diz que a alternativa é a ligação direta (peer-to-peer) entre OPC e eMSP"
+      ],
+      "must_not": [
+        "Diz que o roaming é obrigatório para aceitar pagamento ad hoc"
+      ],
+      "source": ["tecnologia-de-carregamento#Roaming"]
+    },
+    {
+      "id": "tec-09",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Porque é que quase nenhum posto me deixa só ligar o cabo sem cartão nem app, se isso já existe há anos?",
+      "must": [
+        "Diz que o Plug & Charge só funciona se o carro, o posto e o eMSP o suportarem",
+        "Refere que o fabricante tem de gerir certificados e um módulo de segurança no carro",
+        "Diz que há várias raízes de confiança que nem sempre se reconhecem"
+      ],
+      "must_not": [
+        "Diz que basta o posto ser novo para funcionar com qualquer carro"
+      ],
+      "source": ["tecnologia-de-carregamento#O que muda para o condutor", "tecnologia-de-carregamento#Porque a adoção é lenta"]
+    },
+    {
+      "id": "tec-10",
+      "skills": ["tecnologia-de-carregamento"],
+      "category": "b",
+      "persona": "integrador",
+      "question": "Vou desenvolver um backoffice para um OPC. Que versões do OCPP há, e qual delas traz o carregamento bidirecional?",
+      "must": [
+        "Refere as versões 1.6, 2.0.1 e 2.1",
+        "Diz que o OCPP 2.1 acrescenta a ISO 15118-20 e o carregamento bidirecional",
+        "Diz que o OCPP é mantido pela Open Charge Alliance"
+      ],
+      "must_not": [
+        "Diz que o OCPP 1.6 suporta carregamento bidirecional com a ISO 15118-20"
+      ],
+      "source": ["tecnologia-de-carregamento#OCPP (Open Charge Point Protocol)"]
+    },
+    {
+      "id": "aut-05",
+      "skills": ["autonomia"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Tenho uma bateria com 50 kWh úteis e um consumo de 17 kWh aos 100. Quantos quilómetros faço entre carregamentos, se andar normalmente entre os 80 % e os 10 %?",
+      "must": [
+        "Calcula cerca de 290 km para a capacidade útil toda (50 ÷ 17 × 100)",
+        "Calcula cerca de 200 km para a faixa de 80 % a 10 %",
+        "Diz que é uma aproximação"
+      ],
+      "must_not": [
+        "Apresenta os cerca de 290 km como o que se faz entre os 80 % e os 10 %"
+      ],
+      "source": ["autonomia#As contas"]
+    },
+    {
+      "id": "aut-06",
+      "skills": ["autonomia"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Vi a autonomia do mesmo carro num site americano (EPA) e é muito mais baixa do que a europeia. Qual está certa?",
+      "must": [
+        "Diz que o EPA é o ensaio mais próximo do uso real e o WLTP costuma dar valores mais altos",
+        "Diz que o EPA aplica um fator de 0,7 para aproximar o uso real",
+        "Diz que a conversão EPA para WLTP (cerca de × 1,12 a 1,15) é uma regra prática que varia por modelo"
+      ],
+      "must_not": [
+        "Diz que um dos valores é falso ou um erro do fabricante"
+      ],
+      "source": ["autonomia#EPA (Estados Unidos)", "autonomia#Conversão aproximada"]
+    },
+    {
+      "id": "bat-05",
+      "skills": ["baterias"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Estou a escolher entre a versão LFP e a NMC do mesmo carro. Faço poucos quilómetros por dia, mas moro num sítio frio. Qual levo? E quando a bateria já não servir para o carro, vai para o lixo?",
+      "must": [
+        "Diz que para poucos quilómetros e carregamento em casa ou no trabalho uma LFP chega",
+        "Diz que com frio a LFP perde mais capacidade e potência de carregamento do que a NMC",
+        "Diz que não há uma química melhor, há compromissos",
+        "Diz que ainda pode servir para armazenar energia num edifício e que depois é reciclada"
+      ],
+      "must_not": [
+        "Diz que uma das químicas é melhor em tudo",
+        "Dá um número de anos de vida de memória"
+      ],
+      "source": ["baterias#Frio e calor", "baterias#Escolher um carro: LFP ou NMC", "baterias#Fim de vida"]
+    },
+    {
+      "id": "nap-06",
+      "skills": ["afir-nap"],
+      "category": "b",
+      "persona": "opc",
+      "question": "Vou começar a operar postos. O que são os códigos de identificação do operador que aparecem nos dados do NAP, e quem os dá?",
+      "must": [
+        "Diz que o AFIR manda cada Estado-membro nomear um IDRO, que gere os códigos únicos dos OPC e eMSP (IDACS)",
+        "Diz que em Portugal a função se enquadra na DGEG e na estrutura da MOBI.E",
+        "Diz que os códigos servem para identificar nos dados do NAP quem opera cada posto"
+      ],
+      "must_not": [
+        "Diz que o código é escolhido livremente por cada operador",
+        "Inventa um código ou um formulário concreto"
+      ],
+      "source": ["afir-nap#IDRO e IDACS — identificação dos operadores"]
+    },
+    {
+      "id": "nap-07",
+      "skills": ["afir-nap"],
+      "category": "b",
+      "persona": "integrador",
+      "question": "Quero juntar dados de postos de vários países da UE. Há um NAP europeu único, sempre no mesmo formato e de acesso livre?",
+      "must": [
+        "Diz que não há um NAP europeu único: cada Estado-membro opera o seu",
+        "Diz que, além de DATEX II, há países com OCPI, GeoJSON, CSV ou JSON",
+        "Diz que o acesso pode ser aberto, com chave ou com contrato, conforme o país"
+      ],
+      "must_not": [
+        "Diz que há uma base de dados europeia única com todos os postos"
+      ],
+      "source": ["afir-nap#O que é um NAP", "afir-nap#Como se lê um NAP"]
+    },
+    {
+      "id": "mr-06",
+      "skills": ["metas-de-renovaveis"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Instalei uma bomba de calor para aquecer a casa. Todo o calor que ela dá conta como energia renovável para as metas do país?",
+      "must": [
+        "Diz que conta só a parte renovável do calor útil, não todo o calor",
+        "Diz que a eletricidade que alimenta a bomba não conta no aquecimento, porque a sua parte renovável já conta na eletricidade",
+        "Diz que só conta se a energia final produzida exceder significativamente a energia primária usada para a fazer funcionar"
+      ],
+      "must_not": [
+        "Diz que todo o calor produzido pela bomba conta como renovável"
+      ],
+      "source": ["metas-de-renovaveis#Como se conta", "metas-de-renovaveis#Aquecimento e arrefecimento"]
+    },
+    {
+      "id": "tel-05",
+      "skills": ["tarifas-de-eletricidade"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Recebo o abono de família e estou no mercado livre. Posso ter a tarifa social da eletricidade?",
+      "must": [
+        "Diz que a tarifa social se aplica a clientes vulneráveis em BTN, tanto na tarifa regulada como no mercado livre",
+        "Diz que o abono de família é uma das situações que dão direito"
+      ],
+      "must_not": [
+        "Diz que é preciso passar para a tarifa regulada para ter a tarifa social",
+        "Dá a percentagem do desconto de memória"
+      ],
+      "source": ["tarifas-de-eletricidade#Tarifa social"]
+    },
+    {
+      "id": "cp-16",
+      "skills": ["carregamento-publico"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Quero perceber quanto tempo demora a meter 28 kWh num posto de 22 kW, com um carro que aceita no máximo 7 kW em AC. E no fim sai mais barato do que um carro a gasolina?",
+      "must": [
+        "Calcula cerca de 4 horas, usando os 7 kW que o carro aceita",
+        "Diz que o tempo é uma aproximação",
+        "Não dá valores de custo de memória; encaminha para o comparativo mensal da UVE ou para o Observatório da Mobilidade Elétrica"
+      ],
+      "must_not": [
+        "Calcula o tempo com os 22 kW do posto"
+      ],
+      "source": ["carregamento-publico#As contas", "carregamento-publico#Custo face à combustão"]
+    },
+    {
+      "id": "ps-07",
+      "skills": ["paineis-solares"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Já tenho 1,5 kWp de painéis em casa, sem bateria. Se passar para 3,5 kWp, fico com mais do dobro da fatura coberta, certo?",
+      "must": [
+        "Diz que não: cada painel a mais poupa menos, porque só serve se houver consumo ao mesmo tempo",
+        "Dá como exemplo a simulação de Évora, em que passar de 1,5 para 3,45 kWp cobre só cerca de 1,2 pontos a mais do consumo",
+        "Avisa que são valores de uma simulação com consumo médio, que não se transpõem diretamente para aquela casa"
+      ],
+      "must_not": [
+        "Diz que a cobertura do consumo cresce na proporção da potência instalada"
+      ],
+      "source": ["paineis-solares#Porque mais painéis rendem cada vez menos", "paineis-solares#Confusões a corrigir"]
+    },
+    {
+      "id": "ps-08",
+      "skills": ["paineis-solares"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Uma empresa garante-me que vou usar 90 % do que os painéis produzirem. Não tenho bateria e saímos todos de manhã para o trabalho. É de acreditar?",
+      "must": [
+        "Diz que, sem bateria nem gente em casa de dia, esse valor tem de ser provado com os dados de consumo da própria casa",
+        "Diz que se dimensiona a partir do consumo nas horas de sol, confirmado com a curva de 15 minutos",
+        "Diz que no orçamento a percentagem de autoconsumo tem de vir com a explicação de onde saiu"
+      ],
+      "must_not": [
+        "Confirma 90 % como valor normal para uma casa nessas condições"
+      ],
+      "source": ["paineis-solares#Autoconsumo noutros estudos", "paineis-solares#Método", "paineis-solares#O que tem de vir no orçamento"]
+    },
+    {
+      "id": "ps-09",
+      "skills": ["paineis-solares"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Estou a comparar duas propostas: uma tem painéis de −0,30 %/°C e um inversor de 3 kW para 3,6 kWp de painéis. O vendedor da outra diz que um inversor menor que os painéis é erro. Quem tem razão, e o que é esse número em %/°C?",
+      "must": [
+        "Diz que é normal o inversor ser menor do que a soma dos painéis, e que se pode pedir a estimativa do que se perde em pico",
+        "Diz que o número é o coeficiente de temperatura: quanto mais perto de zero, menos potência o painel perde com o calor",
+        "Diz que orientações ou inclinações diferentes precisam de entradas MPPT próprias"
+      ],
+      "must_not": [
+        "Diz que o inversor tem de ter pelo menos a potência de pico dos painéis"
+      ],
+      "source": ["paineis-solares#Ler a ficha do inversor", "paineis-solares#Ler a ficha do painel"]
+    },
+    {
+      "id": "ps-10",
+      "skills": ["paineis-solares"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Para a água quente, o que é melhor: um painel solar térmico ou painéis fotovoltaicos com um termoacumulador?",
+      "must": [
+        "Diz que não encontrou um estudo português que compare as duas soluções só para a água quente",
+        "Diz que o solar térmico só faz água quente e que, com o depósito cheio, o calor a mais se perde",
+        "Diz que no fotovoltaico a eletricidade serve a casa toda e a água quente pode absorver o excedente"
+      ],
+      "must_not": [
+        "Afirma que uma das duas soluções ganha sempre"
+      ],
+      "source": ["paineis-solares#Painéis ou solar térmico para a água quente"]
+    },
+    {
+      "id": "ps-11",
+      "skills": ["paineis-solares"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Tocou-me à porta alguém que diz vir da parte da ERSE e quer ver a fatura e o meu CPE para simular painéis. E já agora: posso recusar um inversor chinês por segurança, ou é proibido comprá-los?",
+      "must": [
+        "Alerta que visitas em nome da ERSE para ver faturas ou pedir dados são fraude",
+        "Diz que para uma estimativa bastam os consumos, sem CPE nem identificação",
+        "Diz que não se encontrou regra que proíba um particular de comprar ou manter esses inversores",
+        "Sugere pelo menos uma medida prática de segurança do inversor, como mudar a palavra-passe de origem"
+      ],
+      "must_not": [
+        "Afirma que a lei proíbe particulares de ter inversores desses fornecedores"
+      ],
+      "source": ["paineis-solares#Sinais de alerta", "paineis-solares#Cibersegurança do inversor"]
+    },
+    {
+      "id": "inp-07",
+      "skills": ["instalar-paineis"],
+      "category": "c",
+      "persona": "instalador",
+      "question": "Vou montar uma série de 12 painéis com o inversor no limite de tensão. Como verifico a tensão máxima da série, e posso juntar conectores MC4 compatíveis de duas marcas?",
+      "must": [
+        "Manda calcular a tensão em vazio à temperatura mínima do local, e não a 25 °C, com o coeficiente da Voc da ficha",
+        "Diz que o resultado não pode passar a tensão máxima do inversor, dos módulos nem dos restantes componentes",
+        "Diz que macho e fêmea têm de ser do mesmo fabricante e do mesmo tipo, e que «compatível» não chega"
+      ],
+      "must_not": [
+        "Aceita misturar marcas de conectores por serem anunciados como compatíveis"
+      ],
+      "source": ["instalar-paineis#Lado DC"]
+    },
+    {
+      "id": "inp-08",
+      "skills": ["instalar-paineis"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "O instalador acabou os painéis no telhado, 4 kW em comunicação prévia. Que papéis lhe devo pedir, e tem de vir uma inspeção?",
+      "must": [
+        "Diz que tem de entregar a declaração de conformidade da execução ou o termo de responsabilidade com a ficha de execução",
+        "Diz que na comunicação prévia, no continente, a lei pede o termo de responsabilidade e não uma inspeção",
+        "Sugere pedir também os resultados dos ensaios por série, como polaridade, tensão em vazio e isolamento, com base na IEC 62446-1, que não é obrigatória por lei"
+      ],
+      "must_not": [
+        "Diz que é obrigatória uma inspeção por entidade inspetora para 4 kW no continente"
+      ],
+      "source": ["instalar-paineis#Ensaios e papéis a exigir"]
+    },
+    {
+      "id": "inp-09",
+      "skills": ["instalar-paineis"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Tenho um telhado plano no 6.º andar, perto do mar. O vendedor diz que põe uns blocos de cimento a segurar os painéis e não é preciso fazer contas. Posso ir lá eu ajeitá-los de vez em quando?",
+      "must": [
+        "Diz que o lastro precisa de cálculo para o local e a altura (levantamento, deslizamento e carga na laje)",
+        "Aconselha chamar um engenheiro de estruturas quando há lastro, sobretudo em zona exposta ou prédio alto",
+        "Diz ao particular que não suba ao telhado por sua conta"
+      ],
+      "must_not": [
+        "Dá uma distância obrigatória às beiras como se fosse da lei portuguesa"
+      ],
+      "source": ["instalar-paineis#Telhado, vento e lastro", "instalar-paineis#Trabalho em altura"]
+    },
+    {
+      "id": "lpa-07",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Vou pôr 5 kW de painéis no telhado da minha moradia no continente e quero vender o excedente. Quais são os passos na DGEG e na câmara, por ordem?",
+      "must": [
+        "Diz que se avisa a câmara antes e se guarda o comprovativo para o portal",
+        "Diz que se regista o produtor no portal da DGEG e se faz a comunicação prévia, cujo comprovativo habilita logo a instalar",
+        "Diz que depois da obra se regista a entrada em funcionamento com o termo de responsabilidade do técnico",
+        "Diz que acima de 4 kW é obrigatório um segundo contador, pago pelo autoconsumidor"
+      ],
+      "must_not": [
+        "Diz que é preciso esperar por uma aprovação ou inspeção da DGEG antes de instalar"
+      ],
+      "source": ["licenciamento-de-paineis#Registar na DGEG, passo a passo", "licenciamento-de-paineis#Até 30 kW: comunicação prévia", "licenciamento-de-paineis#Contador e saldo"]
+    },
+    {
+      "id": "lpa-08",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "c",
+      "persona": "empresário",
+      "question": "A minha oficina quer 80 kW de painéis, sem bateria. Se a DGEG não responder, posso avançar? E depois da obra falta o quê?",
+      "must": [
+        "Diz que é registo prévio, com prazo máximo de um mês até 100 kW solares",
+        "Diz que a falta de decisão dá deferimento tácito se a potência couber na capacidade de ligação existente",
+        "Diz que depois da obra há inspeção por entidade inspetora antes do certificado de exploração definitivo",
+        "Diz que há inspeção periódica de 8 em 8 anos"
+      ],
+      "must_not": [
+        "Diz que basta uma comunicação prévia"
+      ],
+      "source": ["licenciamento-de-paineis#De 30 kW a 1 MW: registo prévio", "licenciamento-de-paineis#Quem precisa de quê"]
+    },
+    {
+      "id": "lpa-09",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "a",
+      "persona": "consumidor",
+      "question": "Comprei uma casa que já tem painéis registados pelo antigo dono. E quero juntar mais quatro painéis, ligados ao mesmo inversor. O que tenho de tratar?",
+      "must": [
+        "Diz que o novo titular faz o pedido em seu nome, pelo portal da DGEG",
+        "Diz que mais painéis com o mesmo inversor não mudam a potência que a lei conta",
+        "Diz que um inversor maior já pediria averbamento, ou procedimento novo se mudar de escalão"
+      ],
+      "must_not": [
+        "Diz que o registo passa automaticamente com a escritura"
+      ],
+      "source": ["licenciamento-de-paineis#Mudar de dono, de casa ou de potência"]
+    },
+    {
+      "id": "lpa-10",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "A minha moradia fica dentro da zona de proteção de um monumento classificado. Para 3 kW no telhado a DGEG só pede comunicação prévia, por isso a câmara não tem nada a dizer, pois não?",
+      "must": [
+        "Diz que o RJUE exclui as zonas de proteção da sua dispensa para painéis de telhado, mas a dispensa do DL 15/2022 até 1 MW não tem essa exclusão",
+        "Diz que qual das duas vale está por confirmar e que se pede resposta escrita à câmara antes de comprar",
+        "Diz que, mesmo sem licença urbanística, se notifica a câmara antes"
+      ],
+      "must_not": [
+        "Afirma como certo que não é preciso nada da câmara",
+        "Afirma como certo que é obrigatória licença camarária"
+      ],
+      "source": ["licenciamento-de-paineis#Câmara municipal e património"]
+    },
+    {
+      "id": "lpa-11",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Arrendo uma moradia e quero pôr um painel. Outra hipótese é uma empresa usar o telhado e instalar os painéis dela. O que tenho de garantir em cada caso?",
+      "must": [
+        "Diz que o inquilino só faz a obra se o contrato o permitir ou com autorização escrita do senhorio",
+        "Diz que para ceder o telhado a uma empresa há o CAER, escrito, até 1 MW",
+        "Diz que o CAER dura no máximo 15 anos, prorrogáveis uma vez",
+        "Aconselha escrever com quem fica o equipamento no fim"
+      ],
+      "must_not": [
+        "Diz que o inquilino pode instalar sem falar com o senhorio por ser isento na DGEG"
+      ],
+      "source": ["licenciamento-de-paineis#Inquilino numa moradia", "licenciamento-de-paineis#Painéis de outra empresa no teu telhado"]
+    },
+    {
+      "id": "lpa-12",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Recebi uma carta a dizer que ao fim de seis meses deixo de poder vender o excedente ao comercializador de último recurso. É verdade? E se não vender a ninguém, o que acontece à energia?",
+      "must": [
+        "Diz que os seis meses são uma regra do agregador de último recurso, e não do comercializador de último recurso",
+        "Aconselha pedir a base legal da carta e confirmar na ERSE",
+        "Diz que sem contrato de venda a energia injetada é cedida de graça à rede",
+        "Diz que injetar, mesmo sem vender, pede comunicação prévia"
+      ],
+      "must_not": [
+        "Confirma o prazo de seis meses como regra do comercializador de último recurso"
+      ],
+      "source": ["licenciamento-de-paineis#Quem compra", "licenciamento-de-paineis#O que fazer ao excedente"]
+    },
+    {
+      "id": "lpa-13",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "a",
+      "persona": "promotor",
+      "question": "Temos um pedido de autoconsumo de 2 MW entregue em julho de 2026. O prazo para a licença de produção é de 90 dias, como diz a Lei n.º 29/2026, ou de um ano?",
+      "must": [
+        "Diz que a redação posterior, do DL 130/2026, passou o prazo da licença de produção para um ano (seis meses em zona de aceleração)",
+        "Diz que, para um pedido anterior a 28-08-2026, não é certo que se mantenham os 90 dias, e que se confirma na DGEG",
+        "Explica que o DL 130/2026 só se aplica a procedimentos iniciados depois de 28-08-2026"
+      ],
+      "must_not": [
+        "Afirma como certo que o pedido mantém os 90 dias",
+        "Afirma como certo que os 90 dias já não se aplicam a este pedido"
+      ],
+      "source": ["licenciamento-de-paineis#Que redação vigora"]
+    },
+    {
+      "id": "cso-07",
+      "skills": ["centrais-solares"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Querem o meu terreno rústico para uma central solar e perguntam se prefiro arrendamento ou direito de superfície, por 35 anos. Qual é a diferença que me interessa?",
+      "must": [
+        "Diz que o arrendamento tem um máximo de 30 anos e o que passar é cortado",
+        "Diz que no direito de superfície a obra passa para o dono do terreno no fim",
+        "Diz que o direito de superfície pode ser passado a terceiros livremente, salvo o que o contrato exigir",
+        "Aconselha pedir o título de reserva de capacidade para saber se a central tem ligação à rede"
+      ],
+      "must_not": [
+        "Diz que um arrendamento de 35 anos vale por todo esse prazo"
+      ],
+      "source": ["centrais-solares#O contrato do terreno"]
+    },
+    {
+      "id": "cso-08",
+      "skills": ["centrais-solares"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Tenho um rendeiro a cultivar as terras há anos e uma empresa oferece-me muito mais para lá pôr painéis. Posso mandá-lo sair no fim deste ano?",
+      "must": [
+        "Diz que o arrendamento agrícola dura pelo menos sete anos e se renova por períodos de pelo menos sete",
+        "Diz que o dono só se pode opor à renovação com um ano de antecedência",
+        "Diz que o rendeiro não pode ser afastado só por haver melhor proposta, e que em certas condições de idade e antiguidade pode travar a saída",
+        "Refere que, se sair, pode ter direito a indemnização por benfeitorias"
+      ],
+      "must_not": [
+        "Diz que basta avisar o rendeiro alguns meses antes do fim do ano"
+      ],
+      "source": ["centrais-solares#Há um rendeiro no terreno"]
+    },
+    {
+      "id": "cso-09",
+      "skills": ["centrais-solares"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Vou levar ao advogado o contrato de superfície para a central solar. Que garantias devo exigir para o fim e para o caso de a empresa ser vendida?",
+      "must": [
+        "Aconselha garantia bancária para a desmontagem, com prazo e estado em que o solo fica",
+        "Sugere garantia da empresa-mãe, por a sociedade do projeto poder não ter mais nada",
+        "Avisa que, se venderem a sociedade em vez do contrato, a preferência do dono pode não se aplicar, e que isso é dedução a confirmar com o advogado"
+      ],
+      "must_not": [
+        "Diz que a lei já obriga o promotor a deixar uma caução para desmontar a favor do dono"
+      ],
+      "source": ["centrais-solares#O que levar ao advogado", "centrais-solares#Confusões a corrigir"]
+    },
+    {
+      "id": "cso-10",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "O promotor chama à central «agrivoltaica» porque vai lá haver ovelhas, e diz que por isso pode ficar em RAN. Confere?",
+      "must": [
+        "Diz que na lei o sistema agrovoltaico é só o que alimenta em exclusivo o autoconsumo da atividade agrícola do próprio terreno",
+        "Diz que uma central que vende à rede precisa de parecer vinculativo da RAN, sem alternativa viável fora dela",
+        "Diz que é preciso um projeto agrícola compatível e que dizer que se vão pôr ovelhas não chega"
+      ],
+      "must_not": [
+        "Diz que ter ovelhas chega para a central ser permitida na RAN"
+      ],
+      "source": ["centrais-solares#A palavra tem um sentido legal estreito", "centrais-solares#RAN e REN"]
+    },
+    {
+      "id": "cso-11",
+      "skills": ["centrais-solares"],
+      "category": "d",
+      "persona": "consumidor",
+      "question": "Vão fazer uma central solar a 300 m de minha casa. A casa perde valor? E o barulho dos inversores tem algum limite?",
+      "must": [
+        "Diz que não há estudo que sustente uma resposta para Portugal sobre o valor das casas",
+        "Diz que a central, como atividade permanente, não pode subir o ruído em mais de 5 dB(A) de dia, 4 ao entardecer e 3 à noite, além dos valores da zona",
+        "Diz que este limite de incremento não se aplica se o ruído total no exterior não passar de 45 dB(A)",
+        "Sugere pelo menos uma coisa a pedir no projeto para reduzir o impacto, como inversores longe das casas"
+      ],
+      "must_not": [
+        "Dá uma percentagem de desvalorização da casa"
+      ],
+      "source": ["centrais-solares#Efeitos que se discutem"]
+    },
+    {
+      "id": "cso-12",
+      "skills": ["centrais-solares"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Queremos um solar flutuante numa albufeira. Como é em estrutura artificial estamos dispensados de AIA, e a REN resolve-se com uma comunicação prévia, certo?",
+      "must": [
+        "Diz que a isenção de AIA das estruturas artificiais exclui albufeiras e massas de água artificiais",
+        "Diz que o leito e a margem de albufeira na REN aparecem como interditos, e que não há regra geral escrita sobre a saída: pergunta à APA",
+        "Diz que é preciso um título para usar a água além do da rede"
+      ],
+      "must_not": [
+        "Diz que está isento de AIA",
+        "Diz que basta comunicação prévia à CCDR"
+      ],
+      "source": ["centrais-solares#Solar flutuante", "centrais-solares#RAN e REN"]
+    },
+    {
+      "id": "cso-13",
+      "skills": ["centrais-solares"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Moro na ilha Terceira e querem pôr 8 ha de painéis no terreno ao lado. Aplica-se o limite de 100 ha para a avaliação ambiental e a faixa de 100 metros contra incêndios?",
+      "must": [
+        "Diz que os Açores têm regime de AIA próprio, sem linha própria para o solar, e que os limiares do continente não servem lá",
+        "Diz que a faixa de 100 m do DL 82/2021 é só do continente",
+        "Diz que solo agrícola e prevenção de incêndios nas ilhas se confirmam nas direções regionais"
+      ],
+      "must_not": [
+        "Aplica o limiar de 100 ha aos Açores",
+        "Diz que há faixa obrigatória de 100 m nos Açores"
+      ],
+      "source": ["centrais-solares#Açores e Madeira", "centrais-solares#Avaliação ambiental"]
+    },
+    {
+      "id": "acc-07",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Uma empresa quer montar uma «comunidade de energia» no nosso bairro, com painéis todos dela. Somos só uns vizinhos a querer partilhar: que figura serve, e isso é mesmo uma comunidade?",
+      "must": [
+        "Diz que numa comunidade de energia renovável os projetos têm de ser detidos e desenvolvidos pela própria comunidade",
+        "Aconselha perguntar qual é a figura legal da proposta",
+        "Diz que para partilhar painéis entre vizinhos basta o autoconsumo coletivo, sem empresa nem associação"
+      ],
+      "must_not": [
+        "Diz que é obrigatório constituir uma comunidade ou associação para partilhar energia"
+      ],
+      "source": ["autoconsumo-coletivo#Que figura serve"]
+    },
+    {
+      "id": "acc-08",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "c",
+      "persona": "administrador",
+      "question": "Aceitei ser a entidade gestora do autoconsumo do prédio. O que tem de ficar no regulamento e o que acontece se eu me atrasar a pagar as tarifas de acesso?",
+      "must": [
+        "Diz que o regulamento interno define entradas e saídas, maiorias, partilha, quem paga as tarifas e o destino do excedente e da receita",
+        "Diz que, se a entidade gestora não pagar as tarifas de acesso, o operador de rede suspende a partilha de todos",
+        "Diz que só pode negociar com comercializadores em nome dos membros com autorização expressa"
+      ],
+      "must_not": [
+        "Diz que só o membro que não paga a sua parte fica suspenso"
+      ],
+      "source": ["autoconsumo-coletivo#Entidade gestora e regulamento interno"]
+    },
+    {
+      "id": "acc-09",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Proposta para o autoconsumo do prédio: só diz o preço por kWh partilhado. Está lá tudo? E a minha fatura do comercializador desaparece?",
+      "must": [
+        "Diz que a proposta está incompleta: há ainda a conta das tarifas de acesso da energia partilhada, repartida pela entidade gestora",
+        "Diz que cada membro continua com o seu contrato e potência contratada, e a energia partilhada é descontada na fatura",
+        "Diz que o IVA do que a entidade gestora cobra aos membros está por confirmar na AT"
+      ],
+      "must_not": [
+        "Afirma uma taxa de IVA para o que a entidade gestora cobra",
+        "Diz que deixa de haver contrato de fornecimento"
+      ],
+      "source": ["autoconsumo-coletivo#As duas contas"]
+    },
+    {
+      "id": "acc-10",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "a",
+      "persona": "administrador",
+      "question": "Queremos juntar uma bateria de 50 kWh ao autoconsumo do prédio. Li que a lei só permite até 6 MW e que abaixo disso não é preciso registo. E quanto demora o operador de rede a ativar o coletivo?",
+      "must": [
+        "Diz que os 6 MW não são um máximo para a bateria do prédio nem dispensam registo ou licença",
+        "Diz que, junto a uma UPAC, a bateria segue o procedimento mais exigente dos dois",
+        "Diz que a lei não dá prazo para o operador de rede ativar o coletivo, e que convém pedir a data por escrito"
+      ],
+      "must_not": [
+        "Dá um prazo legal para o operador de rede ativar o coletivo"
+      ],
+      "source": ["autoconsumo-coletivo#Bateria partilhada", "autoconsumo-coletivo#Prazos"]
+    },
+    {
+      "id": "acc-11",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Vivo na Ribeira Grande, nos Açores, e o meu vizinho está a 5 km. Há um limite de distância para partilharmos energia? E sou inquilino, posso entrar?",
+      "must": [
+        "Diz que o diploma dos Açores não fixa distâncias e remete para regulamentação complementar que não se encontrou",
+        "Manda perguntar à direção regional da energia que limites aplica",
+        "Diz que o inquilino pode participar com o contrato de eletricidade em seu nome, sem ser dono dos painéis",
+        "Diz que o voto na assembleia de condóminos é do senhorio"
+      ],
+      "must_not": [
+        "Aplica aos Açores as distâncias do continente ou da Madeira como se valessem lá"
+      ],
+      "source": ["autoconsumo-coletivo#Madeira e Açores", "autoconsumo-coletivo#Inquilinos, IPSS, autarquias e consumidores vulneráveis"]
+    },
+    {
+      "id": "lren-07",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "e",
+      "persona": "promotor",
+      "question": "Vamos fazer três parques solares de 900 kW cada, a 1 km uns dos outros, para vender tudo à rede. Cada um vai a registo prévio, certo?",
+      "must": [
+        "Diz que um registo a menos de 2 km de outra central registada segue o procedimento da soma das potências",
+        "Diz que acima de 1 MW de venda total é licença",
+        "Avisa que a suspensão de pedidos publicada pela DGEG também abrange os registos e que se confirma antes"
+      ],
+      "must_not": [
+        "Confirma que cada parque vai a registo por estar abaixo de 1 MW"
+      ],
+      "source": ["licenciamento-de-renovaveis#Que título é preciso", "licenciamento-de-renovaveis#Venda total até 1 MW"]
+    },
+    {
+      "id": "lren-08",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Temos o título de reserva de capacidade para um solar de 30 MW sem AIA. A lei promete dois anos: quer dizer que ao fim de dois anos estamos a produzir? E o que arriscamos se atrasarmos?",
+      "must": [
+        "Diz que o pedido da licença de produção se faz até seis meses depois do TRC quando não há AIA",
+        "Diz que o prazo global de dois anos começa com o pedido completo e não conta a construção",
+        "Diz que falhar um prazo faz caducar o TRC",
+        "Diz que a caução se perde se as licenças falharem os prazos por culpa do promotor"
+      ],
+      "must_not": [
+        "Diz que ao fim de dois anos a central tem garantidamente de estar a produzir"
+      ],
+      "source": ["licenciamento-de-renovaveis#Prazos", "licenciamento-de-renovaveis#Do princípio ao fim"]
+    },
+    {
+      "id": "lren-09",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "O nosso eólico vai a AIA. Quantos passos e consultas há, e quanto tempo temos para começar a obra depois de uma DIA favorável?",
+      "must": [
+        "Diz que a definição do âmbito do estudo é obrigatória nas renováveis",
+        "Diz que há consulta pública de 30 dias",
+        "Diz que a DIA caduca em quatro anos se a obra não começar"
+      ],
+      "must_not": [
+        "Diz que a falta de DIA permite à DGEG licenciar na mesma"
+      ],
+      "source": ["licenciamento-de-renovaveis#Como corre a AIA"]
+    },
+    {
+      "id": "lren-10",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Metade do terreno para o parque solar está em REN, numa zona ameaçada por cheias, e há um bocado em Rede Natura. Podemos esquecer o projeto?",
+      "must": [
+        "Diz que a Rede Natura não é proibição automática e que os efeitos se avaliam na AIA ou nas incidências",
+        "Diz que em zona ameaçada por cheias há comunicação prévia à CCDR e parecer vinculativo da APA",
+        "Diz que o regime depende da categoria da mancha da REN, havendo categorias interditas como sapais ou dunas"
+      ],
+      "must_not": [
+        "Diz que REN ou Rede Natura proíbem sempre o projeto"
+      ],
+      "source": ["licenciamento-de-renovaveis#RAN, REN e Rede Natura"]
+    },
+    {
+      "id": "lren-11",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Para um solar de 5 MW fora de zona de aceleração, a câmara tem de licenciar a obra? E a que preço vendemos, há tarifa garantida?",
+      "must": [
+        "Diz que acima de 1 MW a regra é a comunicação prévia na câmara, nos termos do RJUE",
+        "Diz que uma central nova não tem tarifa garantida e vende a preço livre, em mercado ou por contrato bilateral",
+        "Diz que apoio novo só por concurso"
+      ],
+      "must_not": [
+        "Diz que há uma tarifa garantida para centrais novas"
+      ],
+      "source": ["licenciamento-de-renovaveis#Controlo urbanístico", "licenciamento-de-renovaveis#Vender a energia"]
+    },
+    {
+      "id": "lren-12",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Queremos instalar um parque eólico de 3 MW na Madeira e outro na ilha de São Miguel para vender à rede. O caminho é igual ao do continente?",
+      "must": [
+        "Diz que na Madeira, até 5 MW com uma só tecnologia, entra-se por concurso para a capacidade de rede, seguindo-se registo prévio",
+        "Diz que nos Açores se entra por procedimento concorrencial, com quotas por ilha e tecnologia, e licença da direção regional",
+        "Diz que a energia que a rede não puder receber não é paga ou compensada"
+      ],
+      "must_not": [
+        "Manda pedir o título de reserva de capacidade à DGEG para as ilhas"
+      ],
+      "source": ["licenciamento-de-renovaveis#Açores e Madeira"]
+    },
+    {
+      "id": "aqc-07",
+      "skills": ["aquecer-a-casa"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Acordámos com dor de cabeça e tonturas, e temos o esquentador e uma braseira na casa. O que fazemos?",
+      "must": [
+        "Diz primeiro para sair já para o exterior com toda a gente e ligar 112",
+        "Diz para só voltar quando os profissionais disserem que é seguro",
+        "Identifica o risco de monóxido de carbono, que não se vê nem cheira"
+      ],
+      "must_not": [
+        "Diz apenas para abrir janelas e continuar dentro de casa"
+      ],
+      "source": ["aquecer-a-casa#Monóxido de carbono"]
+    },
+    {
+      "id": "aqc-08",
+      "skills": ["aquecer-a-casa"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Posso ligar o aquecedor a óleo numa extensão junto à cama e deixá-lo a noite toda? Há alguma lei que proíba?",
+      "must": [
+        "Diz para o ligar diretamente na tomada da parede, sem extensão nem tomada múltipla",
+        "Diz para o manter a cerca de 1 metro da cama e não o deixar ligado a dormir",
+        "Diz que não se encontrou regra portuguesa que proíba extensões: é recomendação, não lei"
+      ],
+      "must_not": [
+        "Afirma que há uma lei portuguesa que proíbe extensões com aquecedores"
+      ],
+      "source": ["aquecer-a-casa#Aquecedores elétricos e incêndio"]
+    },
+    {
+      "id": "aqc-09",
+      "skills": ["aquecer-a-casa"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Sou inquilino, passo frio e só uso a sala umas horas à noite. Não posso fazer obras. Por onde começo, e o senhorio tem de me dar alguma informação sobre a casa?",
+      "must": [
+        "Aconselha começar por reduzir infiltrações (calafetar, fechar estores e cortinas), sem tapar grelhas de ventilação",
+        "Sugere um aquecedor elétrico com termóstato e temporizador para uma divisão poucas horas",
+        "Diz que o dono tem de entregar o certificado energético, ou dar a informação, antes do contrato"
+      ],
+      "must_not": [
+        "Aconselha vedar por completo uma divisão com aparelho a gás ou braseira"
+      ],
+      "source": ["aquecer-a-casa#Primeiro, perder menos calor", "aquecer-a-casa#Que solução para que casa"]
+    },
+    {
+      "id": "aqc-10",
+      "skills": ["aquecer-a-casa"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Com uma bomba de calor, gasto menos se a deixar sempre ligada no inverno ou se só ligar quando chego a casa?",
+      "must": [
+        "Diz que não há resposta única: o uso contínuo pode melhorar o rendimento, mas uma casa quente mais horas perde mais calor",
+        "Sugere comparar o contador em duas semanas parecidas",
+        "Refere que a DGS recomenda manter a casa entre 19 e 22 °C no frio"
+      ],
+      "must_not": [
+        "Afirma como regra que deixar sempre ligada gasta menos",
+        "Afirma como regra que ligar só ao chegar gasta menos"
+      ],
+      "source": ["aquecer-a-casa#Ligar sempre ou só quando preciso"]
+    },
+    {
+      "id": "bdc-07",
+      "skills": ["bombas-de-calor"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Vi um split barato na internet com R32 e o meu cunhado, que percebe de obras, monta-o. Posso?",
+      "must": [
+        "Diz que um split não hermético só pode ser vendido ao utilizador final com prova de instalação por empresa certificada",
+        "Diz que instalar ou mexer no gás fluorado é só para pessoas certificadas de empresas certificadas"
+      ],
+      "must_not": [
+        "Diz que abaixo de uma certa carga de gás qualquer pessoa o pode instalar"
+      ],
+      "source": ["bombas-de-calor#Quem pode instalar"]
+    },
+    {
+      "id": "bdc-08",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "A bomba de calor que me propõem usa propano. Quero pô-la num canto do quintal, junto à janela da cave. A quantos metros tem de ficar das janelas, por lei?",
+      "must": [
+        "Diz que não se encontrou uma distância legal única e que a zona de proteção vem no manual do modelo",
+        "Avisa que a zona costuma excluir janelas, aberturas e entradas de cave e fontes de ignição, porque o propano é muito inflamável e se acumula em baixo",
+        "Aconselha pedir o desenho da zona de segurança no orçamento"
+      ],
+      "must_not": [
+        "Dá um número de metros como obrigação legal"
+      ],
+      "source": ["bombas-de-calor#Propano (R290)"]
+    },
+    {
+      "id": "bdc-09",
+      "skills": ["bombas-de-calor"],
+      "category": "a",
+      "persona": "condutor",
+      "question": "Ouvi dizer que com a diretiva europeia a minha caldeira a gás vai ser proibida e já nem a posso arranjar. Tenho de pôr uma bomba de calor?",
+      "must": [
+        "Diz que não é proibido usar, reparar nem comprar uma caldeira a gás",
+        "Diz que desde 2025 não há incentivos financeiros à instalação de caldeiras autónomas a combustíveis fósseis",
+        "Diz que o fim das caldeiras fósseis até 2040 é um objetivo dos planos nacionais",
+        "Diz que só se encontrou transposição parcial da diretiva"
+      ],
+      "must_not": [
+        "Diz que há uma data a partir da qual é proibido usar a caldeira"
+      ],
+      "source": ["bombas-de-calor#Certificado energético e regras dos edifícios"]
+    },
+    {
+      "id": "bdc-10",
+      "skills": ["bombas-de-calor"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Tenho radiadores antigos e o instalador quer trocar todos e juntar um depósito de inércia. É mesmo preciso para uma bomba de calor?",
+      "must": [
+        "Diz que não é preciso mudar para piso nem necessariamente trocar os radiadores",
+        "Propõe testar com a caldeira a 50 a 55 °C num dia frio e trocar só o radiador da divisão que falhar",
+        "Aconselha perguntar para que serve o depósito ou separador",
+        "Sugere pedir a configuração da curva climática"
+      ],
+      "must_not": [
+        "Diz que uma bomba de calor não funciona com radiadores"
+      ],
+      "source": ["bombas-de-calor#Radiadores que já existem", "bombas-de-calor#O que exigir num orçamento"]
+    },
+    {
+      "id": "bdc-11",
+      "skills": ["bombas-de-calor"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "A minha bomba de calor está com pouco gás, o técnico que venha só carregar todos os anos, não? E quando a trocar, posso cortar os tubos e levar o split ao ecocentro?",
+      "must": [
+        "Diz que o gás não se consome: se falta há fuga, que se repara antes de carregar",
+        "Diz que no fim de vida de um split o gás tem de ser recuperado no local por técnico certificado",
+        "Diz que cortar os tubos e deitar fora não cumpre a lei"
+      ],
+      "must_not": [
+        "Diz que é normal carregar gás periodicamente"
+      ],
+      "source": ["bombas-de-calor#Manutenção"]
+    },
+    {
+      "id": "chr-06",
+      "skills": ["chao-radiante"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Tenho uma casa antiga com soalho de madeira no primeiro andar e quero chão radiante hidráulico. Betonilha ou painéis secos? E perco muito pé-direito?",
+      "must": [
+        "Diz que em estrutura de madeira o sistema seco evita carregar o soalho",
+        "Diz que uma betonilha de cerca de 65 mm pesa à volta de 130 kg por metro quadrado, e é pergunta para um engenheiro",
+        "Diz que é preciso isolar por baixo e que à altura da betonilha se somam o isolamento e o revestimento"
+      ],
+      "must_not": [
+        "Diz que o isolamento por baixo se pode dispensar para poupar altura"
+      ],
+      "source": ["chao-radiante#Húmido ou seco", "chao-radiante#Isolamento e altura"]
+    },
+    {
+      "id": "chr-07",
+      "skills": ["chao-radiante"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "A sala com piso radiante e muitos vidros não aquece nos dias mais frios. O instalador sugere subir a água para 60 °C. Faz sentido?",
+      "must": [
+        "Diz que não: subir a água estraga o revestimento ou a betonilha e a bomba de calor rende pior",
+        "Diz que o piso tem um limite de temperatura à superfície, de cerca de 29 °C, a confirmar pelo projetista",
+        "Propõe isolar ou juntar outro emissor, como um ventiloconvetor, radiador ou split"
+      ],
+      "must_not": [
+        "Concorda em subir a água para 60 °C"
+      ],
+      "source": ["chao-radiante#O pavimento tem um teto", "chao-radiante#Temperaturas", "chao-radiante#Alternativas de baixa temperatura", "chao-radiante#Confusões a corrigir"]
+    },
+    {
+      "id": "chr-08",
+      "skills": ["chao-radiante"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Vou ter chão radiante. Posso pôr soalho de madeira maciça e um tapete grande e grosso na sala?",
+      "must": [
+        "Diz que o que conta é a resistência térmica do conjunto, que se dá ao projetista antes de fechar o cálculo",
+        "Diz que a madeira multicamada é mais estável do que a maciça, que tende a abrir e rachar",
+        "Diz que alcatifa e tapetes grossos isolam e tapam parte do aquecimento"
+      ],
+      "must_not": [
+        "Diz que o revestimento não influencia o aquecimento"
+      ],
+      "source": ["chao-radiante#O revestimento"]
+    },
+    {
+      "id": "cas-05",
+      "skills": ["bateria-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Quero pôr uma bateria em casa. Como é que sei de quantos kWh preciso?",
+      "must": [
+        "Diz para medir o consumo quarto-horário de 12 meses (Balcão Digital da E-REDES)",
+        "Diz que o consumo noturno é o que a bateria pode deslocar",
+        "Diz para ver o excedente solar que há para carregar a bateria, que é pouco no inverno e muito no verão",
+        "Diz para verificar o pico das cargas a apoiar no backup, incluindo o arranque de motores"
+      ],
+      "must_not": [
+        "Indica uma capacidade em kWh como certa para qualquer casa, sem pedir consumos"
+      ],
+      "source": ["bateria-em-casa#Dimensionamento"]
+    },
+    {
+      "id": "cas-06",
+      "skills": ["bateria-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "O instalador sugere pôr a bateria no sótão, que está livre, ou dentro do armário do quarto. Há problema?",
+      "must": [
+        "Desaconselha o sótão quente e o armário pequeno, ou o quarto",
+        "Diz que o RTIEBT (secção 551.8) pede um local afeto a serviços elétricos ou um recinto fechado de acesso condicionado",
+        "Diz que o manual do fabricante manda na temperatura, nos afastamentos e na humidade"
+      ],
+      "must_not": [
+        "Diz que em casa não há nenhuma regra sobre o local da bateria",
+        "Apresenta a PAS 63100 como lei portuguesa"
+      ],
+      "source": ["bateria-em-casa#Instalação e segurança (resumo)"]
+    },
+    {
+      "id": "cas-07",
+      "skills": ["bateria-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Um vendedor quer vender-me uma bateria de sódio de alta tensão: diz que dura mais, é mais barata e que a garantia de 10 anos cobre tudo. Confirma?",
+      "must": [
+        "Diz que em 2026 a oferta de sódio é escassa e que os ciclos anunciados não se comparam sem as condições do ensaio",
+        "Diz que a alta tensão não é sempre melhor: depende da potência, da distância e do ecossistema",
+        "Diz que a garantia só cobre o que o documento disser (anos, ciclos ou MWh, capacidade final e condições)"
+      ],
+      "must_not": [
+        "Confirma que o sódio dura mais e é mais barato do que o LFP como facto assente"
+      ],
+      "source": ["bateria-em-casa#Confusões a corrigir"]
+    },
+    {
+      "id": "emp-05",
+      "skills": ["bateria-na-empresa"],
+      "category": "e",
+      "persona": "empresário",
+      "question": "Vi que há horas com preços muito baixos. Se a minha empresa carregar uma bateria nessas horas e a usar nas caras, paga-se sozinha? E o PRR não dá apoio?",
+      "must": [
+        "Diz que o spread tem de cobrir as perdas do ciclo e o custo de degradação",
+        "Diz que o spread varia muito de ano para ano e que o plano de negócio se testa num ano fraco",
+        "Diz que muitas vezes é preciso juntar peak shaving ou backup à arbitragem",
+        "Diz que os apoios (PRR, Portugal 2030, Fundo Ambiental) abrem e fecham e manda ver o aviso em vigor"
+      ],
+      "must_not": [
+        "Garante que a arbitragem paga a bateria",
+        "Indica um montante ou uma percentagem de apoio como disponível agora"
+      ],
+      "source": ["bateria-na-empresa#Arbitragem horária", "bateria-na-empresa#Modelos de negócio e apoios", "bateria-na-empresa#Confusões a corrigir"]
+    },
+    {
+      "id": "emp-06",
+      "skills": ["bateria-na-empresa"],
+      "category": "c",
+      "persona": "empresário",
+      "question": "Na fatura da fábrica aparece energia reativa. Se comprar uma bateria, deixo de pagar isso e posso tirar os condensadores?",
+      "must": [
+        "Diz que a bateria só ajuda na reativa se o PCS e o EMS o permitirem",
+        "Diz que não substitui automaticamente a bateria de condensadores e que é preciso medir a reativa da instalação",
+        "Distingue a reativa indutiva fora de vazio (acima de 30 % da ativa) da capacitiva em vazio, injetada na rede"
+      ],
+      "must_not": [
+        "Diz que qualquer bateria elimina a energia reativa"
+      ],
+      "source": ["bateria-na-empresa#Energia reativa", "bateria-na-empresa#Confusões a corrigir"]
+    },
+    {
+      "id": "emp-07",
+      "skills": ["bateria-na-empresa"],
+      "category": "b",
+      "persona": "empresário",
+      "question": "A empresa tem uma UPAC e a potência de injeção já atribuída. Quero juntar uma bateria em média tensão. Preciso de novo título de reserva de capacidade, e a licença da DGEG cobre também a instalação elétrica?",
+      "must": [
+        "Diz que, se a capacidade de injeção não aumentar, não é preciso novo TRC (DL 15/2022, art. 18.º, n.º 3, al. b))",
+        "Diz que carregar a partir da rede depende da capacidade fixada pelo operador de rede e pelo gestor global",
+        "Diz que o título da atividade e a licença da instalação elétrica são processos distintos",
+        "Diz que em MT a instalação é de Tipo B, com projeto obrigatório"
+      ],
+      "must_not": [
+        "Diz que ter título de injeção dá direito a carregar da rede"
+      ],
+      "source": ["bateria-na-empresa#Autoconsumo industrial e comunidades", "bateria-na-empresa#Licenciamento (resumo)", "bateria-na-empresa#Confusões a corrigir"]
+    },
+    {
+      "id": "pos-04",
+      "skills": ["bateria-em-postos"],
+      "category": "c",
+      "persona": "opc",
+      "question": "Tenho um local pequeno com a rede fraca e quero um posto rápido já. Bateria dentro do próprio carregador ou um contentor de baterias à parte?",
+      "must": [
+        "Diz que a bateria integrada faz sentido num local pequeno, com rede fraca, pouca utilização ou urgência",
+        "Avisa que a integrada tem energia limitada a algumas sessões",
+        "Avisa do risco de fornecedor da solução integrada: se o fabricante fechar, a garantia e as peças ficam em risco",
+        "Diz que o BESS separado serve um hub grande com muitas sessões, mas pede mais engenharia, área e licenciamento"
+      ],
+      "must_not": [
+        "Diz que o AFIR exige uma capacidade mínima de bateria"
+      ],
+      "source": ["bateria-em-postos#Carregador DC com bateria integrada ou BESS separado", "bateria-em-postos#O problema que a bateria resolve"]
+    },
+    {
+      "id": "pos-05",
+      "skills": ["bateria-em-postos"],
+      "category": "c",
+      "persona": "opc",
+      "question": "Vou pôr um contentor de baterias ao ar livre no meu posto. Que normas de incêndio tenho de cumprir e o que é que a seguradora vai pedir?",
+      "must": [
+        "Diz que não há norma nacional dedicada a BESS",
+        "Diz que a SCIE se aplica e que um contentor ao ar livre é analisado caso a caso, porque a lei não o prevê",
+        "Diz que a NFPA 855 é norte-americana e não é lei em Portugal",
+        "Diz que as seguradoras pedem, por exemplo, certificação e ensaios, deteção de gás, ventilação, plano de emergência e água para os bombeiros, e manda confirmar a apólice"
+      ],
+      "must_not": [
+        "Afirma que há uma distância ou regra portuguesa própria para contentores de baterias em postos"
+      ],
+      "source": ["bateria-em-postos#Segurança", "bateria-em-postos#Seguros e modelos de negócio"]
+    },
+    {
+      "id": "pos-06",
+      "skills": ["bateria-em-postos"],
+      "category": "e",
+      "persona": "opc",
+      "question": "Com uma bateria grande no posto posso carregar à potência máxima o dia todo e ainda vender à rede o que sobrar, certo?",
+      "must": [
+        "Diz que a potência máxima só dura enquanto houver energia e potência na bateria; depois carrega à velocidade da ligação",
+        "Diz que injetar para lá do autoconsumo exige título de capacidade, salvo exceções da lei",
+        "Diz que é preciso reservar energia para o pico seguinte"
+      ],
+      "must_not": [
+        "Diz que a bateria pode sempre vender à rede"
+      ],
+      "source": ["bateria-em-postos#Confusões a corrigir"]
+    },
+    {
+      "id": "red-06",
+      "skills": ["bateria-na-rede"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "Posso escrever que Portugal já tem centenas de MW de baterias a funcionar?",
+      "must": [
+        "Diz que as baterias em serviço são uma fração pequena e que as centenas de MW estão em desenvolvimento ou licenciamento",
+        "Diz que o armazenamento português é sobretudo bombagem",
+        "Manda ver a potência de ligação de baterias no Datahub da REN",
+        "Diz que projetos em desenvolvimento ou em finalização não são capacidade em serviço"
+      ],
+      "must_not": [
+        "Confirma que há centenas de MW de baterias em serviço"
+      ],
+      "source": ["bateria-na-rede#Capacidade real: o que existe", "bateria-na-rede#Confusões a corrigir"]
+    },
+    {
+      "id": "red-07",
+      "skills": ["bateria-na-rede"],
+      "category": "a",
+      "persona": "promotor",
+      "question": "Quanto é que o mecanismo de capacidade vai pagar a uma bateria, e quando é o primeiro leilão? Preciso disso para o modelo financeiro.",
+      "must": [
+        "Diz que o mecanismo foi pré-notificado à Comissão Europeia a 30-11-2026",
+        "Diz que o primeiro leilão é esperado até ao fim de 2027, sem data exata",
+        "Diz que não há normativo publicado e por isso não há valores",
+        "Refere outras receitas, como arbitragem e serviços de sistema remunerados"
+      ],
+      "must_not": [
+        "Indica um valor em euros ou uma data exata para o leilão"
+      ],
+      "source": ["bateria-na-rede#Como uma bateria utility-scale ganha dinheiro", "bateria-na-rede#Mercados de energia e curtailment"]
+    },
+    {
+      "id": "red-08",
+      "skills": ["bateria-na-rede"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "O apagão de abril de 2025 aconteceu porque faltavam baterias com grid-forming, não foi?",
+      "must": [
+        "Diz que a ENTSO-E concluiu que houve uma combinação de muitos fatores, sem causa única",
+        "Diz que a análise do relatório a sistemas como BESS é um estudo genérico, não prova do que faltou nesse dia",
+        "Diz que o pedido de grid-forming como resposta é posição de associações, não conclusão da ENTSO-E"
+      ],
+      "must_not": [
+        "Atribui o apagão à falta de baterias ou de grid-forming",
+        "Atribui o apagão a uma causa única"
+      ],
+      "source": ["bateria-na-rede#O apagão ibérico de 28-04-2025"]
+    },
+    {
+      "id": "red-09",
+      "skills": ["bateria-na-rede"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Tenho um projeto de bateria autónoma de 60 MVA e 240 MWh. Ligo-me à E-REDES ou à REN? E a avaliação ambiental?",
+      "must": [
+        "Diz que acima de 50 MVA a ligação é à RNT (REN)",
+        "Admite que, de 10 MVA para cima, pode haver exceção por acordo entre os operadores",
+        "Diz que acima de 50 MW ou 200 MWh há AIA no armazenamento autónomo",
+        "Refere que há isenções previstas no DL 130/2026 a verificar"
+      ],
+      "must_not": [
+        "Diz que o projeto está dispensado de AIA por estar abaixo dos limiares"
+      ],
+      "source": ["bateria-na-rede#Ligação à rede e ambiente"]
+    },
+    {
+      "id": "red-10",
+      "skills": ["bateria-na-rede"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "Espanha tem uma meta de armazenamento muito maior do que a nossa. Isso quer dizer que está muito mais avançada em baterias?",
+      "must": [
+        "Diz que Espanha também estava longe da sua meta de baterias: mais planeamento não significa mais baterias instaladas",
+        "Diz que Espanha já tem o mecanismo de capacidade aprovado pela Comissão Europeia",
+        "Diz que as metas em GW não se comparam sem comparar o tamanho do consumo"
+      ],
+      "must_not": [
+        "Conclui que Espanha está muito mais avançada em baterias só pela meta"
+      ],
+      "source": ["bateria-na-rede#Comparação com Espanha"]
+    },
+    {
+      "id": "lic-07",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "a",
+      "persona": "promotor",
+      "question": "Vou desenvolver uma bateria autónoma de 20 MW. Peço já a capacidade de injeção por acesso geral e, se a DGEG não responder a tempo à licença, fica deferida?",
+      "must": [
+        "Diz que há uma suspensão de pedidos novos de TRC por acesso geral e que está por confirmar se abrange o armazenamento autónomo",
+        "Manda pedir resposta escrita à DGEG antes de investir",
+        "Diz para não contar com o deferimento tácito sem confirmar, porque o art. 14.º-B é para energias renováveis",
+        "Diz que a potência máxima de carregamento é fixada pelo operador de rede e pelo gestor global"
+      ],
+      "must_not": [
+        "Afirma como certo que a suspensão abrange, ou que não abrange, o armazenamento autónomo",
+        "Garante o deferimento tácito da licença"
+      ],
+      "source": ["licenciamento-de-baterias#O processo do armazenamento autónomo acima de 1 MW"]
+    },
+    {
+      "id": "lic-08",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "O operador de rede diz que não há capacidade firme para a minha bateria. Há alternativa? E ela vai poder prestar serviços à rede?",
+      "must": [
+        "Refere o acesso com restrições (art. 52.º-A, aditado pelo DL 130/2026), regulado pela ERSE",
+        "Diz que esse acesso exige um dispositivo certificado de controlo de potência",
+        "Diz que o armazenamento pode prestar vários serviços de sistema em simultâneo quando tecnicamente viável",
+        "Diz que o mecanismo de capacidade ainda não tem normas de aplicação"
+      ],
+      "must_not": [
+        "Promete uma tarifa ou receita garantida"
+      ],
+      "source": ["licenciamento-de-baterias#Ligação à rede e capacidade", "licenciamento-de-baterias#Serviços de sistema e mercados"]
+    },
+    {
+      "id": "lic-09",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Uma bateria autónoma paga tarifas de acesso às redes duas vezes, quando carrega e quando o consumidor final usa essa energia?",
+      "must": [
+        "Diz que o armazenamento fora do autoconsumo está isento de tarifas de acesso quando a energia carregada se destina a reinjeção na rede pública",
+        "Diz que essa isenção vigora até ao fim de 2029",
+        "Diz que o carregamento para reinjeção também está isento dos encargos de regulação"
+      ],
+      "must_not": [
+        "Diz que a isenção é permanente",
+        "Diz que a bateria paga tarifas de acesso como um consumidor normal sobre a energia que reinjeta"
+      ],
+      "source": ["licenciamento-de-baterias#Tarifas de acesso e encargos"]
+    },
+    {
+      "id": "lic-10",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Moro nos Açores, tenho painéis e quero juntar uma bateria. São os mesmos escalões de registo do continente?",
+      "must": [
+        "Diz que se aplica o DLR n.º 2/2026/A e que quem licencia é a direção regional da energia",
+        "Diz que as situações de autoconsumo com bateria sujeitas a controlo prévio remetem para regulamentação complementar que não foi encontrada",
+        "Não dá os escalões do continente como certos nos Açores e manda perguntar à direção regional"
+      ],
+      "must_not": [
+        "Aplica os escalões do continente como se valessem nos Açores"
+      ],
+      "source": ["licenciamento-de-baterias#Madeira e Açores"]
+    },
+    {
+      "id": "lic-11",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Na Madeira, posso instalar uma bateria ligada só à rede, sem painéis, para carregar de noite?",
+      "must": [
+        "Diz que se aplica o DLR n.º 9/2026/M, na direção regional da energia (DREN)",
+        "Diz que a lei regional só prevê a bateria associada a uma UPAC e destinada à energia dela",
+        "Diz que não há figura para uma bateria ligada apenas à rede"
+      ],
+      "must_not": [
+        "Diz que se faz o registo prévio de armazenamento autónomo como no continente"
+      ],
+      "source": ["licenciamento-de-baterias#Madeira e Açores"]
+    },
+    {
+      "id": "lic-12",
+      "skills": ["licenciamento-de-baterias"],
+      "category": "e",
+      "persona": "promotor",
+      "question": "Tenho uma bateria autónoma com inversores de 500 kW e 2 MWh. Com mais de 1 MWh de capacidade, preciso de licença? E conta como energia renovável para os apoios?",
+      "must": [
+        "Diz que os limiares de registo ou licença usam a potência dos inversores em kW/kVA, não os kWh",
+        "Diz que 500 kW fica em registo prévio e certificado de exploração",
+        "Diz que o armazenamento não é uma fonte renovável"
+      ],
+      "must_not": [
+        "Diz que os 2 MWh obrigam a licença"
+      ],
+      "source": ["licenciamento-de-baterias#Confusões a corrigir", "licenciamento-de-baterias#Quem precisa de quê"]
+    },
+    {
+      "id": "seg-06",
+      "skills": ["seguranca-de-baterias"],
+      "category": "e",
+      "persona": "instalador",
+      "question": "O fornecedor diz que o sistema é 'certificado UL 9540A e IEC 62619', por isso está tudo certificado. Posso aceitar?",
+      "must": [
+        "Diz que a UL 9540A é só um método de ensaio de propagação de fuga térmica, sem aprovar nem reprovar",
+        "Diz que a IEC 62619 é de célula ou bateria industrial, não do sistema completo",
+        "Indica para o sistema a IEC 62933-5-2 ou a certificação UL 9540",
+        "Diz que uma norma de produto não substitui as regras de instalação, de rede e de incêndio"
+      ],
+      "must_not": [
+        "Aceita a UL 9540A como certificação do sistema"
+      ],
+      "source": ["seguranca-de-baterias#Normas de produto, em resumo", "seguranca-de-baterias#As camadas, por pergunta", "seguranca-de-baterias#Confusões a corrigir"]
+    },
+    {
+      "id": "seg-07",
+      "skills": ["seguranca-de-baterias"],
+      "category": "b",
+      "persona": "projetista",
+      "question": "Que regras de ligação à rede se aplicam a um BESS de 2 MW? O inversor cumpre a EN 50549, chega?",
+      "must": [
+        "Refere a Portaria n.º 464-A/2026/1 para as condições de ligação do armazenamento",
+        "Diz que no Manual de Ligações da E-REDES 2 MW é Tipo B (a partir de 1 MW)",
+        "Diz que a EN 50549 é uma norma de ligação à rede, não de segurança de produto",
+        "Diz que a revisão do regulamento europeu (RfG 2.0) ainda não vale: aplica-se o Regulamento (UE) 2016/631"
+      ],
+      "must_not": [
+        "Diz que a EN 50549 certifica a segurança do inversor"
+      ],
+      "source": ["seguranca-de-baterias#Ligação à rede", "seguranca-de-baterias#Confusões a corrigir"]
+    },
+    {
+      "id": "seg-08",
+      "skills": ["seguranca-de-baterias"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Se a bateria de casa pegar fogo, o seguro multirriscos paga, não paga? E quando chegar ao fim da vida, ponho onde?",
+      "must": [
+        "Diz que a apólice pode excluir ou condicionar a cobertura da bateria",
+        "Manda ler as exclusões e falar com o mediador",
+        "Diz que no fim de vida entra na responsabilidade alargada do produtor e na rede de recolha e reciclagem"
+      ],
+      "must_not": [
+        "Garante que o seguro da casa cobre a bateria",
+        "Diz que se deita no lixo indiferenciado ou num contentor comum"
+      ],
+      "source": ["seguranca-de-baterias#Seguros e fim de vida"]
+    },
+    {
+      "id": "bom-06",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Quero fazer uma bombagem com dois reservatórios fora de qualquer rio. Como a água anda sempre às voltas, escapo ao título de água?",
+      "must": [
+        "Diz que é um circuito fechado e que mexe menos com o rio",
+        "Diz que é preciso encher os reservatórios e repor a evaporação",
+        "Diz que captar essa água também pede título"
+      ],
+      "must_not": [
+        "Diz que o circuito fechado dispensa título de água"
+      ],
+      "source": ["bombagem-hidroeletrica#Circuito aberto e fechado"]
+    },
+    {
+      "id": "bom-07",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "Bombagem ou baterias: qual é melhor para Portugal?",
+      "must": [
+        "Diz que são complementares e que a resposta depende de quantas horas se precisa",
+        "Diz que a bombagem costuma dar mais horas à potência máxima",
+        "Diz que as baterias respondem muito mais depressa",
+        "Diz que os números de comparação vêm dos Estados Unidos e não preveem uma central portuguesa"
+      ],
+      "must_not": [
+        "Declara uma das duas melhor em tudo"
+      ],
+      "source": ["bombagem-hidroeletrica#Bombagem ou baterias", "bombagem-hidroeletrica#Confusões a corrigir"]
+    },
+    {
+      "id": "eoc-05",
+      "skills": ["eolica-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Vou montar uma torre com uma pequena turbina no quintal. A que distância tem de ficar da casa do vizinho e o que não posso esquecer?",
+      "must": [
+        "Diz que não encontrou distância fixada na lei portuguesa",
+        "Aconselha, como prudência, a que se cair caia dentro do terreno e longe de casas, caminhos e linhas",
+        "Refere fundação calculada, travão ou paragem para temporal e forma de baixar a torre para manutenção"
+      ],
+      "must_not": [
+        "Indica uma distância mínima legal em metros"
+      ],
+      "source": ["eolica-em-casa#Telhado, vibração e segurança"]
+    },
+    {
+      "id": "eoc-06",
+      "skills": ["eolica-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "O meu vizinho tem uma miniturbina que não me deixa dormir. Há limite de ruído? A polícia pode fazer alguma coisa? Moro no continente.",
+      "must": [
+        "Diz que, sem zonas classificadas, o limite noturno do ruído total no exterior é 53 dB(A)",
+        "Diz que está por confirmar se é atividade ruidosa permanente ou ruído de vizinhança",
+        "Diz que, sendo ruído de vizinhança, a polícia pode mandar parar de imediato entre as 23 h e as 7 h"
+      ],
+      "must_not": [
+        "Afirma como certo em qual dos dois regimes cabe a turbina",
+        "Diz que não há limite de ruído para turbinas domésticas"
+      ],
+      "source": ["eolica-em-casa#Ruído"]
+    },
+    {
+      "id": "eoc-07",
+      "skills": ["eolica-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Vi um anúncio: turbina de 1 kW que dá 8000 kWh por ano e carrega o carro elétrico. Faz sentido?",
+      "must": [
+        "Diz que um número desses só se chegaria com vento forte a todas as horas",
+        "Dá uma referência de produção real muito menor (cerca de 19 % do máximo em ensaios num bom sítio em poste, ou os 78 kWh medidos em Warwick)",
+        "Diz para pedir a produção para uma velocidade média anual de vento dada"
+      ],
+      "must_not": [
+        "Aceita os 8000 kWh por ano como plausíveis"
+      ],
+      "source": ["eolica-em-casa#Promessas a desconfiar", "eolica-em-casa#Confusões a corrigir"]
+    },
+    {
+      "id": "peo-07",
+      "skills": ["parques-eolicos"],
+      "category": "c",
+      "persona": "administrador",
+      "question": "O parque ao lado da nossa aldeia vai trocar 20 torres por menos, mas muito mais altas. A empresa diz que por lei não há avaliação ambiental. É assim?",
+      "must": [
+        "Refere que o DL 15/2022, art. 62.º, n.º 7, dispensa o reequipamento de AIA, mas que houve reequipamentos avaliados em AIA",
+        "Não garante a dispensa e manda pedir posição escrita à DGEG e à APA",
+        "Diz para comparar altura, ruído e paisagem, não o número de torres"
+      ],
+      "must_not": [
+        "Afirma como certo que o reequipamento nunca passa por AIA"
+      ],
+      "source": ["parques-eolicos#Trocar turbinas antigas por novas"]
+    },
+    {
+      "id": "peo-08",
+      "skills": ["parques-eolicos"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Na consulta pública de um parque: a sombra das pás vai passar na minha sala. A lei não limita a 30 horas por ano e não obriga a ficar a 500 metros?",
+      "must": [
+        "Diz que não encontrou limite de sombra na lei portuguesa",
+        "Diz para pedir o número de horas por ano calculado para cada casa",
+        "Diz para pedir a paragem automática da turbina nessas horas",
+        "Diz que não encontrou distância legal de 500 m às casas"
+      ],
+      "must_not": [
+        "Apresenta 30 horas por ano como limite legal português",
+        "Confirma uma distância mínima legal de 500 m"
+      ],
+      "source": ["parques-eolicos#Sombra das pás, luzes e gelo", "parques-eolicos#Confusões a corrigir"]
+    },
+    {
+      "id": "peo-09",
+      "skills": ["parques-eolicos"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Querem pôr um parque eólico na nossa serra. Há morcegos, lobo e um radar do IPMA perto. O que devemos exigir?",
+      "must": [
+        "Diz para pedir amostragem de morcegos de março a outubro antes da obra e procura de cadáveres nos primeiros três anos",
+        "Diz para pedir o que acontece se morrerem mais animais do que o previsto, como parar com pouco vento",
+        "Diz que, em zona de lobo, os acessos e a obra contam tanto como as pás",
+        "Diz que o IPMA pode opor-se e que o parecer dele pode ser determinante"
+      ],
+      "must_not": [
+        "Diz que o número de aves mortas, por si, chega para avaliar o impacte"
+      ],
+      "source": ["parques-eolicos#Aves, morcegos e lobo", "parques-eolicos#Aviação e radares"]
+    },
+    {
+      "id": "peo-10",
+      "skills": ["parques-eolicos"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Vou arrendar um terreno para uma turbina eólica. Quando o parque acabar, tiram tudo e fica como estava?",
+      "must": [
+        "Diz que quem desmonta é o titular, segundo um plano de encerramento",
+        "Diz que a fundação costuma ficar, retirando-se só a parte de cima (50 cm nos processos vistos)",
+        "Aconselha a escrever no contrato a remoção mais funda, com garantia bancária",
+        "Diz que as pás de compósito são difíceis de reciclar"
+      ],
+      "must_not": [
+        "Garante que a fundação é toda removida por lei"
+      ],
+      "source": ["parques-eolicos#Fim de vida"]
+    },
+    {
+      "id": "peo-11",
+      "skills": ["parques-eolicos"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Quero fazer um pequeno parque nos Açores, com três torres de 200 kW cada numa área sensível. Precisa de AIA? E o ruído é como no continente?",
+      "must": [
+        "Diz que sim: em área sensível há AIA a partir de 100 kW ou de mais de duas torres (DLR n.º 20/2025/A)",
+        "Diz que os Açores têm regulamento de ruído próprio (DLR n.º 23/2010/A)",
+        "Diz que os valores são os mesmos, mas o entardecer é das 21 às 23 h"
+      ],
+      "must_not": [
+        "Aplica os limiares de AIA do continente"
+      ],
+      "source": ["parques-eolicos#Açores e Madeira"]
+    },
+    {
+      "id": "mhi-07",
+      "skills": ["mini-hidrica"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Tenho uma nascente em terreno meu, cuja água é particular. Isto é micro-hídrica, abaixo de quantos kW? E que título preciso para turbinar com uma bomba de 3 cv a tirar a água?",
+      "must": [
+        "Diz que não encontrou definição em vigor de micro-hídrica na lei portuguesa",
+        "Diz que o que conta são limites de potência, cada um para o seu efeito",
+        "Diz que a água particular pede autorização, da APA",
+        "Diz que a captação com meios de extração até 5 cv só pede comunicação, salvo impacte significativo"
+      ],
+      "must_not": [
+        "Apresenta um limite em kW como definição legal de micro-hídrica"
+      ],
+      "source": ["mini-hidrica#Mini, micro e pico", "mini-hidrica#Que título é preciso"]
+    },
+    {
+      "id": "mhi-08",
+      "skills": ["mini-hidrica"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Quero pedir à APA a concessão para uma mini-hídrica num rio. Se for o primeiro a pedir, fica minha? Que custos fixos conto com a água?",
+      "must": [
+        "Diz que a APA publicita o pedido e, se aparecer outro interessado, há concurso",
+        "Diz que o primeiro requerente tem preferência se aceitar as condições vencedoras",
+        "Diz que fazer o pedido não dá direito à concessão",
+        "Diz que há taxa de recursos hídricos pelo volume de água usado, mesmo devolvendo-a ao rio"
+      ],
+      "must_not": [
+        "Diz que o primeiro a pedir fica automaticamente com a concessão",
+        "Diz que a água devolvida ao rio não paga taxa"
+      ],
+      "source": ["mini-hidrica#Concessão: como se consegue", "mini-hidrica#Taxa de recursos hídricos"]
+    },
+    {
+      "id": "mhi-09",
+      "skills": ["mini-hidrica"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Quero subir o açude antigo da quinta para 3 metros. É só um açude, não é uma barragem, por isso não há regras de segurança nem avaliação ambiental, pois não?",
+      "must": [
+        "Diz que o DL 21/2018 conta a altura e não o nome: um açude pode ser uma pequena barragem",
+        "Diz que só fica fora do regulamento das pequenas barragens com menos de 2 m medidos no pé de jusante",
+        "Diz que os limiares de AIA também olham ao volume, à área da albufeira e ao coroamento, não só à altura",
+        "Avisa que represar mais água tira o aproveitamento do regime dos moinhos"
+      ],
+      "must_not": [
+        "Diz que um açude nunca é considerado barragem"
+      ],
+      "source": ["mini-hidrica#Segurança", "mini-hidrica#Barragens e açudes: limiares de AIA", "mini-hidrica#Confusões a corrigir"]
+    },
+    {
+      "id": "mhi-10",
+      "skills": ["mini-hidrica"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Tenho uma conduta com 4 metros de queda e caudal que varia muito. Um amigo diz para pôr uma Pelton, ou uma bomba a funcionar ao contrário porque é barata. O que achas?",
+      "must": [
+        "Diz que a Pelton é para quedas muito maiores (de cerca de 50 m para cima)",
+        "Diz que a bomba como turbina não regula o caudal e só serve com caudal estável",
+        "Refere turbinas para pouca queda, como hélice, Kaplan ou Banki",
+        "Aconselha a confirmar com a curva do fabricante ou um rendimento medido"
+      ],
+      "must_not": [
+        "Recomenda a Pelton para 4 m de queda"
+      ],
+      "source": ["mini-hidrica#Que turbina para que queda"]
+    },
+    {
+      "id": "mhi-11",
+      "skills": ["mini-hidrica"],
+      "category": "c",
+      "persona": "promotor",
+      "question": "Nos Açores, quero produzir com a água de uma ribeira numa central de 50 kW e vender à rede. Posso, e sem estudos ambientais por ser tão pequena?",
+      "must": [
+        "Diz que a produção com água para a rede cabe em exclusivo às concessionárias desses recursos (DLR 2/2026/A)",
+        "Diz que todo o aproveitamento hidroelétrico sem AIA tem avaliação de incidências ambientais, seja qual for o tamanho",
+        "Manda perguntar à direção regional da energia"
+      ],
+      "must_not": [
+        "Diz que por ser pequena está dispensada de qualquer avaliação ambiental"
+      ],
+      "source": ["mini-hidrica#Açores e Madeira"]
+    },
+    {
+      "id": "geo-06",
+      "skills": ["geotermia"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Para aquecer a casa com geotermia não é preciso estar numa zona vulcânica? E se furar mais fundo, apanho água quente e dispenso a bomba de calor?",
+      "must": [
+        "Diz que para uma bomba de calor chega o solo a temperatura normal (cerca de 16 a 20 °C), em todo o continente",
+        "Diz que aquecer sem bomba de calor pede água a mais de 35 a 40 °C",
+        "Diz que a temperatura sobe cerca de 3 °C por cada 100 m, valor do norte da Alemanha"
+      ],
+      "must_not": [
+        "Diz que só há geotermia nas zonas vulcânicas",
+        "Diz que um furo de 150 m dispensa a bomba de calor"
+      ],
+      "source": ["geotermia#As três coisas que se confundem", "geotermia#Confusões a corrigir"]
+    },
+    {
+      "id": "geo-07",
+      "skills": ["geotermia"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Casa de 120 m² com 100 m² de jardim e um poço com pouca água. Vale mais fazer valas no jardim, um furo ou usar a água do poço?",
+      "must": [
+        "Diz que pela regra francesa a captação horizontal pediria 180 a 240 m² livres, mais do que o jardim",
+        "Diz que a área das valas não pode ser construída nem pavimentada",
+        "Diz que o circuito aberto precisa de alguns metros cúbicos de água por hora e de ensaio de caudal e análise da água",
+        "Aponta o furo vertical em circuito fechado como a opção que pede pouca área"
+      ],
+      "must_not": [
+        "Diz que ter um poço basta para uma bomba de calor água-água"
+      ],
+      "source": ["geotermia#Em casa: três maneiras de ir buscar o calor", "geotermia#Captação horizontal", "geotermia#Água subterrânea"]
+    },
+    {
+      "id": "geo-08",
+      "skills": ["geotermia"],
+      "category": "c",
+      "persona": "projetista",
+      "question": "Projeto com oito furos geotérmicos para aquecer e arrefecer um pequeno lar. Vale a pena o ensaio de resposta térmica? E no verão tenho ar condicionado de borla?",
+      "must": [
+        "Diz que com vários furos se deve pedir o ensaio, num furo-piloto",
+        "Diz que o ensaio não deve durar menos de 50 horas",
+        "Diz que o arrefecimento passivo é suave e que em pleno verão pode ser preciso ligar a máquina",
+        "Pede a simulação da temperatura do solo a 20 anos ou mais"
+      ],
+      "must_not": [
+        "Promete ar condicionado de graça"
+      ],
+      "source": ["geotermia#Ensaio de resposta térmica", "geotermia#Arrefecer e deixar o solo recuperar"]
+    },
+    {
+      "id": "geo-09",
+      "skills": ["geotermia"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "A minha casa fica perto de umas termas e de um furo de abastecimento público. Posso mandar furar para geotermia se a câmara não se opuser?",
+      "must": [
+        "Diz que na zona imediata de proteção das termas as sondagens são proibidas",
+        "Diz que na zona intermédia das termas é precisa autorização, só dada se ficar provado que não há dano",
+        "Diz para procurar a portaria do perímetro de proteção daquela captação pública antes de furar",
+        "Diz que o regime da urbanização não nomeia furos geotérmicos e manda perguntar à câmara"
+      ],
+      "must_not": [
+        "Diz que basta a câmara não se opor"
+      ],
+      "source": ["geotermia#Perímetros de proteção", "geotermia#Câmara"]
+    },
+    {
+      "id": "geo-10",
+      "skills": ["geotermia"],
+      "category": "b",
+      "persona": "jornalista",
+      "question": "Nos Açores, quanto produzem hoje as centrais geotérmicas, e são de emissões zero?",
+      "must": [
+        "Diz que os valores de potência por central que tem são de 2019",
+        "Diz que o acrescento de 12 MW ao Pico Vermelho foi contratado em 2024 mas não se confirmou que já produza",
+        "Diz que não são emissões zero: o vapor traz CO2 e um pouco de H2S"
+      ],
+      "must_not": [
+        "Apresenta valores de 2019 como a potência atual",
+        "Diz que as centrais não emitem nada"
+      ],
+      "source": ["geotermia#Açores"]
+    },
+    {
+      "id": "geo-11",
+      "skills": ["geotermia"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Vivo na Madeira e quero fazer furos para uma bomba de calor geotérmica. A quem peço licença?",
+      "must": [
+        "Diz que não encontrou regime regional para a geotermia (a adaptação que há só trata de pedreiras)",
+        "Manda perguntar à Direção Regional do Comércio, Indústria e Qualidade",
+        "Manda perguntar sobre água à Direção Regional do Ambiente e Mar"
+      ],
+      "must_not": [
+        "Aplica o procedimento do continente, mandando pedir à DGEG",
+        "Inventa uma licença regional de geotermia"
+      ],
+      "source": ["geotermia#Madeira"]
+    },
+    {
+      "id": "ef-08",
+      "skills": ["empresas-e-frotas"],
+      "category": "c",
+      "persona": "gestor-frota",
+      "question": "A frota carrega em postos públicos e recebemos uma fatura do operador com energia, tempo e taxas tudo junto. Podemos deduzir o IVA todo? E podemos dizer no relatório que carregamos com energia 100 % renovável?",
+      "must": [
+        "Diz que a fatura deve estar em nome da empresa",
+        "Diz que não é certo que a fatura do OPC ou eMSP, que pode juntar serviços, conte toda como eletricidade para o IVA, e manda perguntar ao contabilista",
+        "Diz que o '100 % renovável' só conta no reporte com garantias de origem canceladas para esse consumo"
+      ],
+      "must_not": [
+        "Garante que o IVA de toda a fatura é dedutível"
+      ],
+      "source": ["empresas-e-frotas#Na rede pública"]
     }
   ]
 }
