@@ -23,12 +23,10 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Quem pode instalar
 
-São duas perguntas diferentes (DL 15/2022, na redação do DL 130/2026, em vigor desde 28-08-2026). O quadro é do continente; a Madeira tem limiares próprios e não tem a exceção dos 1,5 kW (ver `licenciamento-de-paineis`).
+São duas perguntas diferentes (DL 15/2022, na redação do DL 130/2026, em vigor desde 28-08-2026). O quadro é do continente; a Madeira tem limiares próprios e não tem a exceção dos 1,5 kW, e nos Açores os escalões estão por confirmar (ver `licenciamento-de-paineis`).
 
 - **Controlo prévio** (art. 11.º): tenho de comunicar ou registar?
 - **Quem executa** (art. 84.º): preciso de um técnico habilitado?
-
-Estes escalões são os do continente. Na Madeira a isenção vai até 700 W e nos Açores ainda não há escalões confirmados: vê `licenciamento-de-paineis`.
 
 | Potência do inversor | Controlo prévio (art. 11.º) | Quem instala (art. 84.º) |
 |---|---|---|
