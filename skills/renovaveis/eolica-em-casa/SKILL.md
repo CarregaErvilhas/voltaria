@@ -164,6 +164,6 @@ Contam os mesmos escalões dos painéis, porque o art. 11.º do DL 15/2022 não 
 - Energy Saving Trust, «Location, location, location» (Reino Unido, 2009). A ligação é uma cópia alojada por terceiros, não o sítio da organização: https://www.klein-windkraftanlagen.com/wp-content/uploads/2024/11/Energie-Saving-Trust-Location-location-location.pdf
 - Encraft, Warwick Wind Trials, relatório final (Reino Unido, 2009). A ligação é uma cópia alojada por terceiros, não o sítio do autor: https://s1.solacity.com/docs/Warwick%20Wind%20Trials%20Report.pdf
 - [Departamento de Energia dos EUA, guia] Small Wind Guidebook: https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook
-- [laboratório de energia renovável dos EUA, 2016] Turbinas em ambiente construído, riscos e lições: https://docs.nlr.gov/docs/fy16osti/65622.pdf
+- [laboratório de energia renovável dos EUA, 2016] Turbinas em ambiente construído, riscos e lições: https://www.osti.gov/biblio/1260340
 - [Universidade Estadual do Dakota do Norte] Eixo horizontal e vertical: https://www.ag.ndsu.edu/energy/energy-economics/faqs-1/what-are-the-advantages-and-disadvantages-of-horizontal-axis-vs-vertical-axis-wind-turbines
 - Global Wind Atlas, para consultar à mão: https://globalwindatlas.info
