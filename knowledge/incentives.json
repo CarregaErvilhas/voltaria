@@ -1411,6 +1411,23 @@
       "checkedAt": "2026-12-23",
       "validFrom": "2027-01-01",
       "validTo": "2027-09-30"
+    },
+    {
+      "id": "dgeg-mapg-2026",
+      "kind": "apoio",
+      "series": "dgeg-mapg",
+      "edition": "2026",
+      "text": {
+        "pt": "MAPG, apoio da DGEG ao potencial geotérmico (Fundo de Modernização): candidaturas abertas até 31-12-2028 ou até se esgotar a verba. NÃO é para casas nem para bombas de calor de particulares: só se podem candidatar concessionários de recursos geotérmicos ou de águas minerais naturais a 25 °C ou mais, como as termas. Apoia projetos que troquem combustíveis fósseis por calor geotérmico, nos balneários termais ou, em certos casos, para fornecer a terceiros: centrais e redes de calor, equipamentos, monitorização. A fundo perdido, pode cobrir a totalidade do investimento elegível, que tem de ser de pelo menos 20 000 €, com execução em 24 meses no máximo, salvo exceção autorizada. O pedido faz-se à DGEG antes de começar a obra. Não paga IVA, equipamento usado nem a pesquisa de novas captações.",
+        "en": "MAPG, the DGEG's support for geothermal potential (Modernisation Fund): applications open until 31 Dec 2028 or until the money runs out. It is NOT for homes or private heat pumps: only holders of concessions for geothermal resources or for natural mineral water at 25 °C or more, such as thermal spas, can apply. It supports projects that replace fossil fuels with geothermal heat, in the spas themselves or, in some cases, to supply others: heat plants and networks, equipment, monitoring. A grant that can cover all of the eligible investment, which must be at least €20,000; the work must take no more than 24 months, unless an exception is authorised. Apply to the DGEG before work starts. It does not pay VAT, used equipment or exploration for new boreholes."
+      },
+      "source": {
+        "url": "https://diariodarepublica.pt/dr/detalhe/aviso/6265-2026-1074756656",
+        "name": "Aviso n.º 6265/2026/2, de 20 de março (Diário da República)"
+      },
+      "checkedAt": "2026-12-24",
+      "validFrom": "2026-04-06",
+      "validTo": "2028-12-31"
     }
   ]
 }

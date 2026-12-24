@@ -116,7 +116,7 @@ Critério nosso, não de uma fonte [raciocínio nosso]:
 
 ### À empresa de sondagem
 
-- **Licença para pesquisa e captação de água subterrânea**, válida (cinco anos), com técnico responsável (Decreto-Lei n.º 133/2005, arts. 2.º, 4.º e 7.º). É obrigatória quando se procura ou capta água. A lei não nomeia as sondas fechadas, mas pede-a na mesma: o furo atravessa aquíferos. Ainda não há qualificação portuguesa própria para furos geotérmicos: a DGEG aponta-a como medida por criar [DGEG, 2025].
+- **Licença para pesquisa e captação de água subterrânea**, válida (cinco anos), com técnico responsável (Decreto-Lei n.º 133/2005, arts. 2.º, 4.º e 7.º). Se não houve decisão em 60 dias, o comprovativo do pedido vale como licença (art. 6.º). É obrigatória quando se procura ou capta água. A lei não nomeia as sondas fechadas; exige-a tu na mesma, porque o furo pode atravessar aquíferos [raciocínio nosso]. Ainda não há qualificação portuguesa própria para furos geotérmicos: a DGEG aponta-a como medida por criar [DGEG, 2025].
 - **Preço por metro** e quem paga se aparecer rocha dura, água sob pressão ou uma cavidade.
 - **Argamassa injetada de baixo para cima**, a encher o furo todo: conduz o calor e impede que águas de camadas diferentes se misturem.
 - **Ensaio de pressão** de cada sonda, com registo, antes de tapar.
@@ -134,7 +134,7 @@ Critério nosso, não de uma fonte [raciocínio nosso]:
 | Tirar água do próprio terreno | Autorização prévia; basta comunicação se o meio de extração não passar de 5 cv, salvo impacte significativo (Lei n.º 58/2005, art. 62.º, n.os 1, al. c), e 4) |
 | Devolver a água ao aquífero | **Licença** (art. 62.º, n.º 2, al. c)), com a dúvida explicada abaixo |
 | Furo de 1000 m ou mais | Avaliação de impacte ambiental (AIA) (Decreto-Lei n.º 151-B/2013, anexo II, n.º 2, al. d)) |
-| Área protegida, Rede Natura ou zona de proteção de imóvel classificado | Todos os outros furos geotérmicos têm análise caso a caso (mesma alínea) |
+| Área protegida, Rede Natura ou zona de proteção de imóvel classificado | Todos os outros furos geotérmicos têm análise caso a caso (mesma alínea). Fora destas áreas, abaixo de 1000 m, só há AIA se a entidade licenciadora vir impacte significativo (art. 1.º, n.º 3, al. b), iii)) |
 
 - **Prazo:** a autorização tem-se por deferida ao fim de 45 dias sem resposta, exceto para consumo humano ou em seca severa ou extrema (Decreto-Lei n.º 226-A/2007, art. 17.º). **Isto é a autorização para captar, não a licença para devolver.**
 - **Furo novo:** 100 m entre captações de utilizadores diferentes na mesma massa de água, salvo outro limite da APA, e relatório em 60 dias (art. 41.º, n.os 2, al. d), e 3).
@@ -143,14 +143,22 @@ Critério nosso, não de uma fonte [raciocínio nosso]:
 
 ### A dúvida da reinjeção
 
-- Além da licença, o Decreto-Lei n.º 226-A/2007 **só permite a injeção artificial nas situações do art. 30.º, n.º 4, da Lei da Água** (art. 59.º). Essa lista fala de minas, construção civil, gás, estudos científicos e CO2. **Não fala de água usada numa bomba de calor.**
-- A diretiva europeia deixa os países autorizar a reinjeção, no mesmo aquífero, de água usada para fins geotérmicos (Diretiva 2000/60/CE, art. 11.º, n.º 3, al. j)). Não encontrámos essa opção escrita na lei portuguesa.
-- Há projetistas que contam com essa licença [DGEG, seminário]. **Diz as duas coisas** e manda perguntar à APA, por escrito e antes de furar, se licencia aquele caso e com que base. Sem resposta, projeta em circuito fechado.
+Vale para uma bomba de calor água-água que devolve água comum ao aquífero, no continente.
+
+- **Obrigatório:** licença prévia. A comunicação e a autorização só cobrem a captação (Lei n.º 58/2005, art. 62.º, n.º 2, al. c); em águas públicas, art. 60.º, n.º 1, al. h)).
+- **Pela letra da lei, não é permitido:** a injeção artificial só pode fazer-se nas situações do art. 30.º, n.º 4, da Lei da Água, e se não comprometer os objetivos ambientais do aquífero (Decreto-Lei n.º 226-A/2007, art. 59.º). Essa lista tem extração de hidrocarbonetos e minas, água bombeada de minas, pedreiras e obras, obras em contacto com o aquífero, armazenamento de gás e de CO2 e ensaios científicos. **Não tem água usada numa bomba de calor.**
+- **A diretiva europeia não resolve:** diz que os Estados **podem** autorizar a reinjeção, no mesmo aquífero, de água usada para fins geotérmicos (Diretiva 2000/60/CE, art. 11.º, n.º 3, al. j)). A lista portuguesa tem as outras exceções da diretiva e não tem esta.
+- **O que fica em dúvida** [raciocínio nosso]:
+  - A lista do art. 30.º, n.º 4, trata de descargas de poluentes. Água que só mudou de temperatura pode não ser um poluente, embora a lei conte o calor como poluição quando é prejudicial (art. 4.º, al. tt)).
+  - A `recarga artificial` do aquífero é permitida sem lista fechada, também com licença (art. 58.º). A lei não diz se devolver a mesma água é `recarga` ou injeção.
+- **Na prática:** o seminário da DGEG mostrou moradias portuguesas em circuito aberto, sem dizer com que título, e pôs a licença para captar e reinjetar como primeira pergunta do projeto [DGEG, seminário]. Não encontrámos posição pública da APA.
+- **O que responder:** não digas que é livre, nem que a licença é certa, nem que é impossível. Pergunta-se à APA, por escrito e antes de furar, se licencia aquele caso e com que base. Sem resposta, projeta em circuito fechado.
+- **Recurso geotérmico qualificado** é outro caso: o Decreto-Lei n.º 226-A/2007 não se lhe aplica (art. 86.º, n.º 1). Pergunta à DGEG.
 
 ### Perímetros de proteção
 
 - **Termas e águas de nascente:** na zona imediata são proibidas sondagens e trabalhos subterrâneos; na intermédia precisam de autorização, que só é dada se ficar provado que não há dano; na alargada podem ser proibidas (Lei n.º 54/2015, arts. 47.º a 49.º).
-- **Captações públicas:** na zona imediata nada se faz; na intermédia, escavações e outras atividades podem ser proibidas ou condicionadas (Decreto-Lei n.º 382/99, art. 6.º).
+- **Captações públicas:** na zona imediata nada se faz; na intermédia, escavações e outras atividades podem ser proibidas ou condicionadas (Decreto-Lei n.º 382/99, art. 6.º). O que vale em cada sítio está na portaria daquela captação (art. 4.º, n.º 1): procura-a antes de furar.
 
 ### Câmara
 
@@ -167,19 +175,23 @@ O regime da urbanização (Decreto-Lei n.º 555/99) não nomeia furos geotérmic
   2. **Concessão de exploração**, para quem revelou o recurso (art. 16.º) ou a pedido direto sobre um recurso já conhecido (art. 17.º).
 - **A quem:** à DGEG, que está a ser integrada na **Agência de Geologia e Energia (AGE, I. P.)**, criada pelo Decreto-Lei n.º 58/2026. A transição deve estar concluída até 30-06-2027 (anexo III, art. 4.º, n.º 2), e as referências legais à DGEG passam a ler-se como feitas à AGE (art. 16.º). Confirma o contacto antes de enviar.
 - **Produzir eletricidade** precisa também do licenciamento elétrico: `licenciamento-de-renovaveis`.
+- **O apoio MAPG da DGEG não é para casas.** Só podem candidatar-se concessionários de recursos geotérmicos ou de águas minerais naturais a 25 °C ou mais, como as termas (Aviso n.º 6265/2026/2, ponto 3). Prazo e estado: página da DGEG, nas Fontes.
 
 ## Açores
 
 - **Lei própria:** Decreto Legislativo Regional n.º 21/2012/A. O recurso geotérmico é aí o de **temperatura elevada** (art. 2.º, al. o)), ao contrário do continente. Aplica-se o DL 87/90 com órgãos regionais, e quem qualifica o recurso é o Conselho do Governo Regional (art. 19.º, n.º 4). Pede-se à Região, não à DGEG.
-- **Centrais:** Ribeira Grande e Pico Vermelho, em São Miguel; Pico Alto, na Terceira. São centrais binárias: a água quente aquece outro fluido, que move a turbina [EDA Renováveis, 2019].
+- **Centrais:** Ribeira Grande e Pico Vermelho, em São Miguel; Pico Alto, na Terceira. Em 2019 tinham 13, 10 e 3,5 MW, todas binárias: a água quente aquece outro fluido, que move a turbina [EDA Renováveis, 2019]. Em 2024 foi assinado o contrato para acrescentar 12 MW ao Pico Vermelho [Recuperar Portugal]. **Não confirmámos se já produzem**: não apresentes os valores de 2019 como atuais.
+- **Só a concessionária do recurso pode produzir eletricidade geotérmica** (Decreto Legislativo Regional n.º 2/2026/A, art. 52.º, n.º 3).
+- **AIA própria** (Decreto Legislativo Regional n.º 20/2025/A, anexo II, n.º 7). Furos de alta entalpia (mais de 150 °C) em campos novos: todos. Furos geotérmicos de baixa entalpia: a partir de 40 l/s, e **todos em área sensível**. Os 1000 m do continente não contam aqui.
 - **Gases:** o vapor traz sobretudo CO2 e um pouco de sulfureto de hidrogénio (H2S), que as centrais libertam. A empresa que as explora calcula um quarto a um terço das emissões das centrais a fuelóleo por kWh. **Não são emissões zero**, e o número é de parte interessada.
-- **Sismos:** as ilhas têm sismicidade natural. Não encontrámos fonte que atribua sismos às centrais açorianas, nem uma avaliação pública que o exclua. Lá fora, a estimulação de reservatórios profundos provocou sismos de magnitude 3,4 em Basileia (2006) e 3,5 em São Galo (2013), na Suíça [Serviço Sismológico Suíço]. **Isso não se transfere para um furo doméstico de 100 m**, que não injeta água sob pressão na rocha.
+- **Sismos:** as ilhas têm sismicidade natural. Não encontrámos fonte que atribua sismos às centrais açorianas, nem uma avaliação pública que o exclua. Lá fora, projetos geotérmicos profundos provocaram sismos de magnitude 3,4 em Basileia (2006) e 3,5 em São Galo (2013), na Suíça [Serviço Sismológico Suíço]. **Isso não se transfere para um furo doméstico de 100 m**, que não injeta água sob pressão na rocha.
 - **Em casa:** o clima ameno pede pouco aquecimento [EDA Renováveis, 2019]. Perto de fumarolas o solo liberta CO2: pede parecer local antes de furar [raciocínio nosso].
 
 ## Madeira
 
-- Cabe à Região atribuir direitos sobre os recursos geológicos (Lei n.º 54/2015, art. 65.º, n.º 2). Não encontrámos regime regional próprio nem central geotérmica: confirma com a direção regional da energia.
-- Um relatório de 2015 para o Governo Regional pôs de parte a geotermia profunda, por falta de locais e recurso favoráveis.
+- Cabe à Região atribuir direitos sobre os recursos geológicos (Lei n.º 54/2015, art. 65.º, n.º 2). Não encontrámos regime regional para a geotermia: a adaptação que encontrámos (Decreto Legislativo Regional n.º 14/98/M) só trata de pedreiras.
+- **A quem perguntar:** à Direção Regional do Comércio, Indústria e Qualidade, que licencia atividades ligadas aos recursos geológicos (Decreto Regulamentar Regional n.º 24/2025/M, art. 3.º, al. g)). Sobre água, à Direção Regional do Ambiente e Mar.
+- Não encontrámos central geotérmica. O relatório da energia do CLIMA-Madeira (2015) deixou a geotermia profunda de fora, por falta de locais e recurso favoráveis. Isso não diz nada sobre bombas de calor.
 
 ## Confusões a corrigir
 
@@ -199,13 +211,18 @@ Verificadas a 2026-12-24.
 - Decreto-Lei n.º 58/2026, de 20 de fevereiro, cria a AGE, I. P.: https://files.diariodarepublica.pt/1s/2026/02/03600/0000500040.pdf
 - Lei n.º 58/2005, de 29 de dezembro (Lei da Água), consolidada: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2005-34506275
 - Decreto-Lei n.º 226-A/2007, de 31 de maio, utilização dos recursos hídricos, consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34479475
-- Decreto-Lei n.º 133/2005, de 16 de agosto, empresas de pesquisa e captação de água subterrânea: https://data.dre.pt/eli/dec-lei/133/2005/08/16/p/dre/pt/html
-- Decreto-Lei n.º 382/99, de 22 de setembro, perímetros de captações públicas: https://data.dre.pt/eli/dec-lei/382/1999/09/22/p/dre/pt/html
-- Decreto-Lei n.º 151-B/2013 (AIA), anexo II na redação do Decreto-Lei n.º 11/2023: https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
+- Decreto-Lei n.º 133/2005, de 16 de agosto, empresas de pesquisa e captação de água subterrânea, consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-867159098
+- Decreto-Lei n.º 382/99, de 22 de setembro, perímetros de captações públicas, consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-920456200
+- Decreto-Lei n.º 151-B/2013 (AIA), anexo II republicado pelo Decreto-Lei n.º 11/2023 (as alterações seguintes não mexem nele): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
 - Decreto-Lei n.º 555/99 (RJUE), consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34567875
 - Código Civil (Decreto-Lei n.º 47344), consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075
 - Decreto Legislativo Regional n.º 21/2012/A, de 9 de maio, recursos geológicos dos Açores: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2012-552069
-- Diretiva 2000/60/CE (Diretiva-Quadro da Água): https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32000L0060
+- Decreto Legislativo Regional n.º 2/2026/A, de 21 de janeiro, Sistema Elétrico dos Açores: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036
+- Decreto Legislativo Regional n.º 20/2025/A, de 29 de julho, avaliação ambiental nos Açores: https://data.dre.pt/eli/declegreg/20/2025/07/29/a/dre/pt/html
+- Decreto Legislativo Regional n.º 14/98/M, de 23 de julho, pedreiras na Madeira: https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-1998-425523
+- Decreto Regulamentar Regional n.º 24/2025/M, de 19 de dezembro, direção regional competente na Madeira: https://files.diariodarepublica.pt/1s/2025/12/24400/0002700031.pdf
+- Aviso n.º 6265/2026/2, de 20 de março, apoio MAPG: https://diariodarepublica.pt/dr/detalhe/aviso/6265-2026-1074756656
+- Diretiva 2000/60/CE (Diretiva-Quadro da Água; a Diretiva (UE) 2026/805 não mudou a alínea citada): https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32000L0060
 - Decisão 2013/114/UE, energia renovável das bombas de calor: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32013D0114
 
 ### Normas e standards
@@ -223,6 +240,7 @@ Só o âmbito foi lido.
 - [DGEG, seminário] Bombas de calor geotérmicas (Instituto Politécnico de Setúbal): https://www.dgeg.gov.pt/media/rq4hbd2l/03_bombas-de-calor-geot%C3%A9rmicas-uma-solu%C3%A7%C3%A3o-eficiente.pdf
 - [DGEG, seminário] Dimensionamento e exemplos de obras: https://www.dgeg.gov.pt/media/52ulsz1p/04_sistemas-geot%C3%A9rmicos-aplica%C3%A7%C3%B5es-em-edif%C3%ADcios-e-na-ind%C3%BAstria-e-crit%C3%A9rios-de-dimensionamento.pdf
 - [DGEG] Recursos geotérmicos: https://www.dgeg.gov.pt/pt/areas-setoriais/geologia/recursos-geotermicos/
+- [DGEG] Apoio MAPG, regulamento e formulário: https://www.dgeg.gov.pt/pt/areas-setoriais/geologia/recursos-geotermicos/medida-de-apoio-ao-aproveitamento-do-potencial-geotermico-mapg/
 - [Geotecnia, 2025] Figueira e outros, geotermia superficial em Portugal, revista Geotecnia n.º 164 (alguns autores trabalham no setor): https://impactum-journals.uc.pt/geotecnia/article/view/14649
 - [Ground-Med, 2016] Resultados de oito edifícios no sul da Europa, com o caso de Coimbra (em inglês): https://zenodo.org/records/1459666/files/GroundMed-EGC2016%20paper%20revised.pdf
 - Universidade de Coimbra, dissertação sobre uma moradia na Figueira da Foz (2016, só o resumo foi lido): https://estudogeral.uc.pt/handle/10316/37005
@@ -231,5 +249,6 @@ Só o âmbito foi lido.
 - [Berlim, atlas ambiental] Potencial geotérmico, W/m por profundidade e horas (em inglês): https://www.berlin.de/umweltatlas/en/water/geothermal-potential/continually-updated/map-description/
 - IDAE, guia da bomba de calor na reabilitação, com os pontos B0/W35 e A7/W35 (Espanha): https://libreria.miteco.gob.es/ebook/721/free_download
 - [EDA Renováveis, 2019] Franco e Ponte, a geotermia nos Açores, European Geologist 47 (em inglês): https://eurogeologists.eu/franco-the-role-of-geothermal-in-the-energy-transition-in-the-azores-portugal/
+- [Recuperar Portugal] Contrato de ampliação do Pico Vermelho (agosto de 2024): https://recuperarportugal.gov.pt/2024/08/29/assinatura-contrato-central-geotermica-pico-vermelho/
 - [Serviço Sismológico Suíço] Sismos induzidos em São Galo e Basileia (resumo de 2014, em inglês): https://meetingorganizer.copernicus.org/EGU2014/EGU2014-12541-1.pdf
 - CLIMA-Madeira, relatório do setor da energia (2015): https://observatorioclima.madeira.gov.pt/wp-content/uploads/pdfs/clima_madeira_vulnerabilidades_adaptacao_energia.pdf

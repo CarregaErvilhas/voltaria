@@ -127,3 +127,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | grupo reversível | — | Máquina hidroelétrica que trabalha como bomba e como turbina. |
 | rendimento do ciclo | — | A energia que sai a dividir pela que entrou, numa volta completa de carga e descarga. |
 | arranque autónomo | — | Capacidade de uma central arrancar sem ajuda da rede, para a repor depois de um apagão. Também se diz black start (DL 15/2022, art. 101.º). |
+| geotermia superficial | — | Uso do calor do solo ou da água a pouca profundidade, quase sempre com bomba de calor. Funciona em quase todo o país e não precisa de vulcões. |
+| recurso geotérmico | — | Na lei do continente, fluido ou formação do subsolo cuja temperatura permite aproveitamento económico (Lei n.º 54/2015, art. 2.º, al. o)). É do domínio público do Estado. |
+| sonda geotérmica | — | Tubo fechado, em U ou coaxial, metido num furo com argamassa à volta, que troca calor com o terreno. Não tira água. |
+| ensaio de resposta térmica | — | Teste num furo-piloto que mede a condutividade do terreno, a sua temperatura natural e a resistência do furo (EN ISO 17628). |
