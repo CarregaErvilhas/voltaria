@@ -140,7 +140,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - "Um posto de 300 kW carrega o meu carro a 300 kW." Só se o carro aceitar essa potência e a tensão da bateria e a corrente do cabo a permitirem. Um carro de 400 V recebe muitas vezes bem menos.
 - "Dois carros no mesmo carregador carregam ambos à potência máxima." Na maioria dos carregadores rápidos a potência divide-se.
-- "Um carro de 800 V carrega mais depressa em qualquer posto." Num posto de 500 V carrega mais devagar do que um de 400 V, ou não carrega se não tiver conversor.
+- "Um carro de 800 V carrega mais depressa em qualquer posto." Num posto de 500 V pode carregar mais devagar do que um de 400 V, e não carrega se não tiver conversor nem outra solução do fabricante para isso.
 
 ## Fontes
 
