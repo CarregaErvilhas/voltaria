@@ -48,7 +48,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Leilões de capacidade de injeção
 
-- Para armazenamento autónomo acima de 1 MW é preciso um **TRC** antes da licença de produção (DL 15/2022, art. 18.º), por acesso geral, acordo com o operador ou procedimento concorrencial. A hibridização está dispensada (n.º 3, al. b)): ver `licenciamento-de-baterias`.
+- Para armazenamento autónomo acima de 1 MW é preciso um **TRC** antes da licença de produção (DL 15/2022, art. 18.º), por acesso geral, acordo com o operador ou procedimento concorrencial. A hibridização está dispensada (n.º 3, al. b)): ver `licenciamento-de-baterias`. A DGEG tem publicada uma suspensão dos pedidos novos por acesso geral; se abrange o armazenamento autónomo está por confirmar, por isso pede-lhe resposta escrita antes de investir (ver `licenciamento-de-renovaveis`).
 - Em 2026 abriram os primeiros procedimentos concorrenciais para TRC de armazenamento autónomo e de renovável com armazenamento colocalizado (Despachos n.º 12924-C/2026 e 12924-B/2026, de 22-10). O leilão é de relógio ascendente, em €/MVA, por localização na RNT, e **é o promotor que paga** pela capacidade. No autónomo, a receita vai 70 % para o Sistema Elétrico Nacional (abate às tarifas) e 30 % para os municípios (Programa do Procedimento).
 - **Não há tarifa garantida, prémio nem contrato por diferenças:** as receitas vêm do mercado, de contratos bilaterais e de serviços de sistema.
 - O leilão de 2026 **não é** o "leilão de serviços de sistema" anunciado em 2025, com remuneração de disponibilidade. A confusão vem de ambos terem sido anunciados com a mesma dimensão em MVA. A associação do setor nota que o promotor fica exposto ao mercado sem mecanismo de capacidade [APREN, posição].
