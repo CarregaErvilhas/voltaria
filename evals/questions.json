@@ -2202,6 +2202,108 @@
         "Diz que a marcação CE prova que é segura"
       ],
       "source": ["seguranca-de-baterias#Regulamento (UE) 2023/1542"]
+    },
+    {
+      "id": "acc-01",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "a",
+      "persona": "administrador",
+      "question": "Sou administrador de um prédio com 12 frações. Queremos pôr painéis no telhado para todos. Que maioria preciso, e quem votar contra também paga?",
+      "must": [
+        "Diz que basta maioria simples dos condóminos para UPAC renováveis (Código Civil, art. 1425.º, n.º 3, desde 01-07-2026)",
+        "Diz que não está esclarecido se a maioria se conta por cabeças ou por permilagem, e sugere garantir as duas",
+        "Diz que quem votou contra também contribui para a despesa, salvo recusa que o tribunal considere fundada (art. 1426.º, n.º 2)",
+        "Distingue pagar a obra de aderir à partilha, que é voluntária"
+      ],
+      "must_not": [
+        "Diz que são precisos dois terços do valor do prédio para aprovar os painéis"
+      ],
+      "source": ["autoconsumo-coletivo#Votar", "autoconsumo-coletivo#Pagar"]
+    },
+    {
+      "id": "acc-02",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "a",
+      "persona": "consumidor",
+      "question": "Tenho painéis na minha moradia, ligada em baixa tensão, no continente. O meu irmão mora a 3 km. Posso partilhar energia com ele?",
+      "must": [
+        "Diz que em baixa tensão o limite é 2 km da UPAC principal ou a mesma subestação",
+        "Diz que a 3 km ainda pode entrar se estiverem na mesma subestação, a confirmar no operador de rede",
+        "Diz que em territórios de baixa densidade a distância passa para o dobro (4 km)",
+        "Diz que é autoconsumo coletivo, com entidade gestora e regulamento interno, ou que cada um mantém o seu comercializador"
+      ],
+      "must_not": [
+        "Diz simplesmente que não é possível por passar os 2 km",
+        "Diz que a Diretiva europeia permite partilhar com qualquer casa do país"
+      ],
+      "source": ["autoconsumo-coletivo#Quem pode entrar: a proximidade"]
+    },
+    {
+      "id": "acc-03",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "a",
+      "persona": "administrador",
+      "question": "Estamos em dezembro de 2026 e vamos começar agora um autoconsumo coletivo no prédio. Li que crio a entidade gestora no portal da DGEG e registo lá o projeto. É assim?",
+      "must": [
+        "Diz que esse caminho é o dos projetos iniciados antes de 28-08-2026",
+        "Diz que o coletivo se regista primeiro no operador de rede (na E-REDES, na página ou área do Gestor de Autoconsumo)",
+        "Diz que depois se pede à DGEG o registo da UPAC do coletivo, com o número de registo dado pelo operador de rede"
+      ],
+      "must_not": [
+        "Confirma que o registo do coletivo se faz no portal da DGEG"
+      ],
+      "source": ["autoconsumo-coletivo#Registar, passo a passo"]
+    },
+    {
+      "id": "acc-04",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Uma empresa propõe-me entrar numa comunidade de energia que usa a rede pública. Diz que não pago nada pela rede por causa da isenção e que tenho de passar para o comercializador deles. É verdade?",
+      "must": [
+        "Diz que a isenção é só dos CIEG e que o resto da tarifa de acesso se paga",
+        "Diz que a isenção dura sete anos desde o início de exploração, para projetos que obtenham as condições até ao fim de 2029",
+        "Diz que cada membro mantém a livre escolha de comercializador"
+      ],
+      "must_not": [
+        "Diz que a energia pela rede pública não paga qualquer tarifa",
+        "Diz que é obrigatório mudar de comercializador"
+      ],
+      "source": ["autoconsumo-coletivo#O que paga cada um", "autoconsumo-coletivo#Mudar de comercializador e sair"]
+    },
+    {
+      "id": "acc-05",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "O meu prédio tem autoconsumo coletivo com partilha proporcional ao consumo. Se carregar o carro em casa às 2 da manhã, gasto a energia que os painéis fizeram ao meio-dia?",
+      "must": [
+        "Diz que não, porque a partilha é apurada em cada 15 minutos e não há crédito para a noite, salvo com bateria",
+        "Diz que carregar enquanto os painéis produzem aumenta a sua parte na partilha proporcional"
+      ],
+      "must_not": [
+        "Diz que o excedente do dia desconta no consumo da noite"
+      ],
+      "source": [
+        "autoconsumo-coletivo#Como se divide a energia",
+        "autoconsumo-coletivo#Carregar o carro com a energia do coletivo"
+      ]
+    },
+    {
+      "id": "acc-06",
+      "skills": ["autoconsumo-coletivo"],
+      "category": "b",
+      "persona": "administrador",
+      "question": "Queremos partilha dinâmica no nosso autoconsumo coletivo, para a sobra de um vizinho ir logo para outro. Já se pode escolher desde o primeiro dia?",
+      "must": [
+        "Diz que a partilha dinâmica depende de aderir ao projeto-piloto do operador de rede",
+        "Diz que só entram coletivos já licenciados e em funcionamento",
+        "Diz que sem piloto se pode usar a partilha fixa ou a proporcional ao consumo"
+      ],
+      "must_not": [
+        "Diz que a partilha dinâmica está disponível para qualquer coletivo sem condições"
+      ],
+      "source": ["autoconsumo-coletivo#Como se divide a energia"]
     }
   ]
 }

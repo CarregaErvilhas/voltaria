@@ -99,7 +99,7 @@ Prazos que a lei fixa (estão redigidos para os procedimentos de produção reno
 - A DGEG trata o registo no portal com «Nova MCP» (comunicação prévia até 30 kW) ou «Nova UPAC» (registo acima de 30 kW); há uma opção de armazenamento nos procedimentos.
 - A potência dos inversores da bateria conta para a potência da UPAC e pode fazer subir o escalão (por exemplo, de comunicação prévia para registo prévio). Num inversor híbrido conta uma vez. Numa bateria AC com inversor próprio, a leitura literal da definição do art. 3.º, alínea fff), levaria a somar as potências, mas não está confirmado que a DGEG as some em vez de aplicar o procedimento mais exigente a cada uma: confirma na DGEG.
 - **Bateria sem renovável e sem injeção:** não há norma que diga expressamente que está isenta de controlo prévio. A leitura defensável é que é parte da instalação elétrica de utilização, mas não está confirmada: di-lo e sugere confirmar na DGEG.
-- **Condomínio, dois casos:** UPAC do prédio, maioria simples (art. 85.º, n.º 1; Código Civil, art. 1425.º); UPAC de um só condómino, aviso de 60 dias e direito de oposição (art. 85.º, n.os 2 a 8). Ver `licenciamento-de-paineis`, «Condomínio e casa arrendada», também para o contrato de cedência do telhado (CAER). **Partilha entre vizinhos:** `autoconsumo-coletivo`.
+- **Condomínio, dois casos:** UPAC do prédio, maioria simples (art. 85.º, n.º 1; Código Civil, art. 1425.º); UPAC de um só condómino, aviso de 60 dias e direito de oposição (art. 85.º, n.os 2 a 8). Ver `licenciamento-de-paineis`, «Condomínio e casa arrendada», também para o contrato de cedência do telhado (CAER). **Partilha entre vizinhos:** `autoconsumo-coletivo`. Os 6 MW do art. 86.º, n.º 7, não são um máximo para a bateria do prédio nem dispensam registo ou licença: até aí, a entidade gestora ou um terceiro pode deter a bateria afeta ao coletivo sem ser considerado autoconsumidor.
 
 ## Obrigações do titular
 
@@ -114,7 +114,7 @@ DL 15/2022:
 ## Madeira e Açores
 
 - **Madeira:** aplica-se o DLR n.º 9/2026/M, na Direção Regional de Energia (DREN). A bateria é ali definida como associada a uma UPAC e destinada só à energia dela (art. 3.º, al. w)): não há figura para uma bateria ligada apenas à rede. Juntá-la a uma UPAC existente pede comunicação prévia até 30 kW e registo até 1 MW, com averbamento ao título (art. 5.º, n.os 2, 3 e 10). A isenção é até **700 W**, não 800 W; o resto do regime está em `licenciamento-de-paineis`.
-- **Açores:** aplica-se o DL 15/2022, com os serviços do Governo Regional no lugar da DGEG (art. 264.º, n.º 3), sem as regras do mercado organizado (n.º 1).
+- **Açores:** aplica-se o DLR n.º 2/2026/A, em vigor desde julho de 2026, que adapta o DL 15/2022. Reconhece a bateria autónoma e a colocalizada (art. 3.º, al. dd)) e quem licencia é a direção regional da energia. Para o autoconsumo com bateria, remete as situações sujeitas a controlo prévio para regulamentação complementar (art. 62.º), que não encontrámos: não dês os escalões do continente como certos. Em regime independente, com renováveis, pede licença de produção e de exploração (art. 50.º, n.º 1).
 
 ## Serviços de sistema e mercados
 
@@ -144,6 +144,7 @@ DL 15/2022:
 - Portaria n.º 464-A/2026/1, de 22 de outubro (ligação de armazenamento à RESP): https://diariodarepublica.pt/dr/detalhe/portaria/464-a-2026-1184484214
 - Decreto-Lei n.º 151-B/2013, de 31 de outubro (regime de AIA): https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863
 - Decreto Legislativo Regional n.º 9/2026/M, de 11 de maio (autoconsumo na Madeira): https://www.madeira.gov.pt//Portals/62/Documentos/DLR%20n%C2%BA%209-2026-M%20-%20regime%20jur%C3%ADdico%20autoconsumo%20energia%20renov%C3%A1vel%20RAM.pdf
+- Decreto Legislativo Regional n.º 2/2026/A, de 21 de janeiro (Sistema Elétrico dos Açores): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036
 - ERSE, Diretiva n.º 5/2026 (altera o MPGGS, encargos de regulação): https://www.erse.pt/media/wzubmom1/diretiva-n%C2%BA-5_2026.pdf
 - ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário 2026-2029): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
 - ERSE, Regulamento n.º 815/2023 (autoconsumo): https://diariodarepublica.pt/dr/detalhe/regulamento/815-2023-216251911

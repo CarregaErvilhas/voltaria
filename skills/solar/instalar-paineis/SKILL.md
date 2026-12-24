@@ -28,6 +28,8 @@ São duas perguntas diferentes (DL 15/2022, na redação do DL 130/2026, em vigo
 - **Controlo prévio** (art. 11.º): tenho de comunicar ou registar?
 - **Quem executa** (art. 84.º): preciso de um técnico habilitado?
 
+Estes escalões são os do continente. Na Madeira a isenção vai até 700 W e nos Açores ainda não há escalões confirmados: vê `licenciamento-de-paineis`.
+
 | Potência do inversor | Controlo prévio (art. 11.º) | Quem instala (art. 84.º) |
 |---|---|---|
 | Até 800 W, sem injetar na rede | Isento (n.º 5, alínea a)) | O artigo não obriga a EI nem a técnico |
