@@ -1,6 +1,6 @@
 ---
 name: paineis-solares
-description: "Ajuda a decidir se painéis solares fotovoltaicos servem para uma casa em Portugal, quantos pôr e o que comprar: quanto produz 1 kWp em Lisboa, Porto, Faro, Bragança, Funchal e Ponta Delgada, virado a sul, este, oeste, plano ou na fachada; dimensionar pelo consumo das horas de sol; percentagens de autoconsumo de estudos; ficha do painel e do inversor; microinversor, otimizador ou inversor de string com sombra; garantias; painéis ou solar térmico para água quente; limpeza; fim de vida; cibersegurança; orçamentos, venda à porta e desistir do contrato. Usa quando o utilizador pergunta quantos painéis precisa, quanto produzem, se compensam, que inversor escolher, se a proposta que recebeu é boa, se foi enganado ou como cancelar."
+description: "Ajuda a decidir se painéis solares fotovoltaicos servem para uma casa em Portugal, quantos pôr e o que comprar: como estimar a produção no telhado concreto, a sul, este, oeste ou na fachada; dimensionar pelo consumo das horas de sol; percentagens de autoconsumo de estudos; ficha do painel e do inversor; microinversor, otimizador ou inversor de string com sombra; garantias; painéis ou solar térmico para água quente; limpeza; fim de vida; cibersegurança; orçamentos, venda à porta e desistir do contrato. Usa quando o utilizador pergunta quantos painéis precisa, quanto produzem, se compensam, que inversor escolher, se a proposta que recebeu é boa, se foi enganado ou como cancelar."
 ---
 
 # Painéis solares: escolher, dimensionar e comprar
@@ -27,22 +27,13 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Quanto produz 1 kWp
 
-Estimativa em kWh por ano e por kWp, do Global Solar Atlas, para um pequeno sistema de telhado (valores arredondados, dezembro de 2026). Dá-a como ordem de grandeza. **Já conta com** calor num painel mal ventilado, sujidade (4,5 %), cabos, inversor e 3 % de tempo parado: não descontes isto outra vez. **Não conta com** a sombra de prédios, árvores ou chaminés, só com a do relevo: diz isto com o número.
+**Não dês um número de memória.** Depende do local, da inclinação, da orientação, da sombra e das perdas.
 
-| Local | Sul, 35° | Sul, 15° | Plano | Este, 35° | Oeste, 35° | Fachada sul | Fachada este ou oeste |
-|---|---|---|---|---|---|---|---|
-| Lisboa | 1560 | 1500 | 1360 | 1230 | 1240 | 955 | 760 |
-| Porto | 1475 | 1405 | 1255 | 1125 | 1155 | 930 | 670 a 705 |
-| Faro | 1695 | 1635 | 1475 | 1340 | 1335 | 1040 | 830 |
-| Bragança | 1505 | 1435 | 1285 | 1190 | 1140 | 950 | 695 a 750 |
-| Funchal | 1340 | 1335 | 1240 | 1175 | 1060 | 760 | 610 a 725 |
-| Ponta Delgada | 1175 | 1160 | 1075 | 965 | 965 | 685 | 540 a 550 |
-
-- **Para a casa concreta, usa o PVGIS** da Comissão Europeia: morada, inclinação, orientação e perdas (14 % por defeito). A tabela **não é do PVGIS**: os valores podem diferir.
-- **Este ou oeste não é um telhado mau.** A 35° dá menos 12 % a 24 % do que a sul; em Lisboa, menos 21 %, e só menos 14 % se a inclinação for de 20°. Os dois em conjunto espalham a produção pelo dia, o que ajuda o autoconsumo.
-- **Norte a 35°** dá cerca de metade de sul no continente, e em dezembro menos de um quinto.
-- **O inverno é o limite.** Em Lisboa, 1 kWp a sul a 35° dá perto de 85 kWh em dezembro e 165 em julho. Plano, dá 48 em dezembro.
-- **Fachada sul:** cerca de 40 % menos no ano, mas no continente, em dezembro, iguala ou passa o telhado a 35°. Serve também para um painel vertical numa varanda sem sombra.
+- **Faz a conta no PVGIS**, da Comissão Europeia: morada, inclinação, orientação e perdas (14 % por defeito). Dá a produção por ano e por mês. A 24-12-2026 estava fora de serviço, com regresso anunciado para depois de 3-01-2027. O Global Solar Atlas, do Banco Mundial, é uma alternativa para consultar à mão; os resultados podem diferir.
+- **Junta a sombra do local.** Prédios, árvores e chaminés têm de ser vistos no sítio.
+- **Pede ao instalador a mesma conta**, com as perdas e a sombra escritas, e compara-a com a tua.
+- **Este ou oeste não é motivo para desistir.** Produz menos do que a sul, mas de manhã ou à tarde, o que pode coincidir melhor com o consumo. Compara as duas orientações no PVGIS.
+- **Vê o mês mais fraco, não só o ano.** No inverno produz-se muito menos, e é quando o aquecimento elétrico mais gasta.
 - **Montado rente ao telhado, sem ar por trás, o painel aquece mais** (até 15 °C, com sol forte) e rende menos [JRC, manual do PVGIS]. No PVGIS, isso escolhe-se no tipo de montagem.
 
 ## Quantos painéis
@@ -74,8 +65,8 @@ A segunda coluna é conta nossa (cobertura a dividir pela parte usada em casa). 
 ### Método
 
 1. **Consumo nas horas de sol**, em kWh por ano, de preferência mês a mês.
-2. **Produção de 1 kWp** nesse telhado (tabela ou PVGIS).
-3. **Ponto de partida, conta nossa:** consumo nas horas de sol a dividir pela produção de 1 kWp. No Porto: 2100 ÷ 1475 ≈ 1,4 kWp (a DECO foi a cerca de 1,8 kW, contando com 30 % de sobra). Casa vazia de dia, só com consumo de base: bem abaixo.
+2. **Produção de 1 kWp** nesse telhado (PVGIS).
+3. **Ponto de partida, conta nossa:** consumo nas horas de sol a dividir pela produção de 1 kWp. No exemplo da DECO, 2700 kWh com 1,76 kW são cerca de 1530 kWh por kW, e 2100 ÷ 1530 ≈ 1,4 kW (a DECO foi a cerca de 1,8 kW, contando com 30 % de sobra). Casa vazia de dia, só com consumo de base: bem abaixo.
 4. **Confirma com a curva de 15 minutos** num dia de verão e num de inverno.
 5. **Junta o que vem aí:** carro carregado de dia, ar condicionado, bomba de calor.
 6. **Na dúvida, começa pequeno e mede.** A DECO aconselha pelo menos seis meses de medição antes de aumentar. Pergunta já se o inversor deixa crescer.
@@ -235,8 +226,7 @@ Lidos o âmbito e o título, não o texto pago:
 
 ### Outras fontes
 
-- Dados de produção por kWp obtidos do «Global Solar Atlas 2.0», aplicação web gratuita desenvolvida e operada pela Solargis s.r.o. em nome do Grupo Banco Mundial, com dados da Solargis e financiamento do ESMAP; CC BY 4.0, valores arredondados por nós: https://globalsolaratlas.info
-- Global Solar Atlas, método e perdas («small residential»): https://globalsolaratlas.info/support/methodology
+- Global Solar Atlas, para consultar à mão: https://globalsolaratlas.info
 - [JRC, manual do PVGIS] Comissão Europeia, manual do PVGIS 5: https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-user-manual_en
 - Foles, Fialho e Collares-Pereira, Universidade de Évora, 2019 (perfil doméstico, Évora, Porto e Açores; tabelas 9 e 10): https://arxiv.org/pdf/1909.00657.pdf
 - Casaleiro e outros, 2018 (casa em Lisboa, água quente com excedente): https://hrcak.srce.hr/file/295883
