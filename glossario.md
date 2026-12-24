@@ -118,3 +118,8 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | balizagem | — | Pintura e luzes que tornam uma torre visível para aeronaves. |
 | TUPEM | — | Título de utilização privativa do espaço marítimo: o direito de ocupar uma zona do mar, por concessão, licença ou autorização (DL 38/2015). |
 | PAER | — | Plano de afetação para as energias renováveis offshore: as zonas do mar reservadas para esses projetos (Resolução do Conselho de Ministros n.º 19/2025). |
+| título de utilização dos recursos hídricos (TURH) | — | A autorização, licença ou concessão da APA para usar a água, o leito ou a margem (Lei 58/2005 e DL 226-A/2007). |
+| queda útil | — | A diferença de altura que a turbina aproveita, já sem as perdas na grelha, no canal e no tubo. |
+| caudal ecológico | — | A água que tem de continuar no rio para manter os peixes e o ecossistema (Lei 7/2008, arts. 3.º e 12.º). |
+| açude | — | Obra baixa que atravessa um rio para subir ou desviar a água. Para a segurança conta a altura: pode ser uma barragem (DL 21/2018). |
+| bomba a funcionar como turbina | — | Bomba centrífuga usada ao contrário para produzir eletricidade. Precisa de caudal estável. |

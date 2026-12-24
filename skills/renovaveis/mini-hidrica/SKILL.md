@@ -33,8 +33,8 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 |---|---|
 | 800 W, 30 kW, 1 MW | Procedimento na DGEG (DL 15/2022, art. 11.º) |
 | 1 MVA | Máximo do regime dos moinhos (DL 49/2015, art. 2.º, n.º 1, al. d)) |
-| 1 MW e 20 MW | AIA, em área sensível e fora dela |
-| 10 MVA de ligação | Acima disto, a hídrica não pode sobre-equipar, não aumenta a ligação ao reequipar e não vende ao agregador de último recurso (DL 15/2022, arts. 64.º, 71.º e 148.º) |
+| 20 MW, ou 1 MW em área sensível | AIA da central (as barragens têm outros limiares, mais abaixo) |
+| 10 MVA de ligação | Acima disto, a hídrica não pode sobre-equipar, não aumenta a ligação ao reequipar e, sem tarifa garantida, não vende ao agregador de último recurso (DL 15/2022, arts. 64.º, 71.º e 148.º) |
 
 ## Quanto dá
 
@@ -45,34 +45,35 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **A queda que conta é a útil:** a altura total menos as perdas na grelha, no canal e no tubo.
 - **O caudal que conta é o que sobra** depois do caudal ecológico e dos usos de quem já tem direito à água.
 - **Curva de duração de caudais:** ordena os caudais do ano, do maior para o menor, e mostra quantos dias se passa de cada valor. É com ela que se escolhe a turbina, não com o caudal de um dia de chuva nem com a média.
-- **Verão seco:** muitas ribeiras portuguesas quase param. A turbina desliga-se abaixo do caudal mínimo, e a produção cai justamente quando o solar está no máximo. As duas fontes completam-se.
-- **Cheias:** com muita água, o nível a jusante sobe e a queda diminui. Uma azenha pode parar por água a mais.
+- **Verão seco:** abaixo do caudal mínimo a turbina desliga-se [FEUP, 2016]. Numa ribeira que quase seca, a produção cai justamente quando o solar está no máximo.
+- **Cheias:** com muita água a queda diminui, e acima do caudal máximo a turbina também se desliga [FEUP, 2016].
 
 ## De quem é a água
 
-- **O curso de água é público** se for navegável ou flutuável, se correr em terreno público, se a lei o reconhecer como aproveitável para utilidade pública, como produzir eletricidade, ou se, nascido em terreno privado, dele sair para ir dar ao mar ou a outra água pública (Lei 54/2005, art. 5.º). Na prática, quase todas as ribeiras.
+- **O curso de água é público** se for navegável ou flutuável, se correr em terreno público, se a lei o reconhecer como aproveitável para utilidade pública, como produzir eletricidade, ou se, nascido em terreno privado, dele sair para ir dar ao mar ou a outra água pública (Lei 54/2005, art. 5.º). Por esta última regra, quase todas as ribeiras.
 - **O leito e a margem podem ser teus** quando uma ribeira pública não navegável atravessa o teu prédio, com servidões (Lei 54/2005, art. 12.º, n.º 2). O canal e o açude também podem ser particulares (Código Civil, art. 1387.º). A água continua pública.
 - **É particular** a água que nasce no prédio, enquanto não sai dele abandonada (Código Civil, art. 1386.º, n.º 1, al. a)).
-- **Direitos muito antigos:** são particulares as águas que entraram no domínio privado até 21-03-1868, por preocupação, doação régia ou concessão (al. d)). Só cobrem o caudal necessário ao fim a que se destinavam (n.º 2). Prova-se com documentos: manda a um advogado.
+- **Direitos muito antigos:** são particulares as águas que entraram no domínio privado até 21-03-1868, por preocupação, doação régia ou concessão (al. d)). Se o volume não estiver fixado, só cobrem o caudal necessário ao fim a que se destinavam (n.º 2). Prova-se com documentos: manda a um advogado.
 - O direito de uso privativo da água pública **não se ganha por usucapião** (Lei 58/2005, art. 59.º, n.º 2). «O moinho trabalhou ali cem anos» não chega.
 
 ## Que título é preciso
 
 | Situação | Título | Prazo |
 |---|---|---|
-| Moinho, azenha ou obra equivalente já existente, em terreno privado, até 1 MVA, sem obra hidráulica nova (DL 49/2015) | **Licença** | Até 10 anos (Lei 58/2005, art. 67.º, n.º 2), renovável |
+| Moinho, azenha ou obra equivalente já existente, em terreno privado, até 1 MVA, sem obra hidráulica nova (DL 49/2015) | **Licença** | Até 10 anos (Lei 58/2005, art. 67.º, n.º 2); a renovação pede-se |
 | Restantes captações de água pública para energia, com as suas obras | **Concessão** (Lei 58/2005, art. 61.º, als. d) e e)) | Até 75 anos (art. 68.º, n.º 6) |
-| Água particular | **Autorização**; só comunicação se os meios de extração não passarem de 5 cv (art. 62.º) | O do título |
+| Água particular | **Autorização**, para as obras e para a captação. A captação só pede comunicação com meios de extração até 5 cv, salvo impacte significativo (art. 62.º) | O do título |
 
-- **Quem decide:** a APA, pela administração da região hidrográfica (ARH) do local (DL 226-A/2007, art. 12.º). O pedido faz-se por via eletrónica.
-- **Pede primeiro informação prévia:** diz o local e o que queres fazer, a APA responde em 30 dias e a resposta vincula-a se fizeres o pedido no prazo de um ano (art. 11.º). É o passo mais barato antes de encomendar um projeto.
-- **Silêncio:** só na autorização vale como sim, ao fim de 45 dias, e não em zonas de seca severa ou extrema (art. 17.º).
+- **Quem decide:** a APA, pela administração da região hidrográfica (ARH) do local (DL 226-A/2007, art. 12.º).
+- **Pede primeiro informação prévia:** diz o local e o que queres fazer, a APA responde em 30 dias e a resposta vincula-a se fizeres o pedido no prazo de um ano (art. 11.º). Não afasta as regras do concurso nem pareceres vinculativos posteriores, como o do ICNF (n.º 4). É o passo mais barato antes de encomendar um projeto.
+- **Silêncio:** na autorização vale como sim ao fim de 45 dias, exceto em zonas de seca severa ou extrema (art. 17.º). Para a licença e a concessão não encontrámos regra igual: não contes com isso.
 
 ### Moinhos e azenhas: o regime próprio
 
 O DL 49/2015 aplica-se se tudo isto se verificar (art. 2.º, n.º 1):
 
 - a infraestrutura já existe, está em terrenos, leitos e margens **privados** e usa água pública;
+- o moinho ou a azenha não impede a água de circular livremente (n.º 2);
 - a recuperação **não altera o regime do rio, não precisa de obra hidráulica nova nem represa água**;
 - a potência não passa de 1 MVA;
 - a energia não tem tarifa garantida nem bonificada;
@@ -81,17 +82,17 @@ O DL 49/2015 aplica-se se tudo isto se verificar (art. 2.º, n.º 1):
 O que muda:
 
 - **Pede quem é dono ou tem outro direito válido sobre a infraestrutura** (art. 3.º, n.º 2).
-- **Um só requerimento** para a água e para a eletricidade, na APA ou na DGEG, com decisão em **70 dias** (arts. 4.º e 5.º). Leva localização, descrição e fotografia, linha de água, título de propriedade e as alterações previstas (anexo).
+- **Um só requerimento** para a água e para a eletricidade, na APA ou na DGEG, com decisão em **70 dias**, que param se faltarem elementos (arts. 4.º e 5.º). Leva localização, descrição e fotografia, linha de água, título de propriedade ou de uso e as alterações previstas (anexo).
 - A renovação pode pedir-se nos seis meses antes do fim, se as condições se mantiverem (art. 6.º, n.º 2).
-- **Remissões antigas:** o diploma está em vigor, mas remete para regras da eletricidade já revogadas. Lemos que hoje valem os procedimentos do DL 15/2022. É leitura nossa: pede confirmação à DGEG.
+- **Remissões antigas:** o diploma está em vigor, mas na eletricidade remete para o DL 172/2006 e o DL 153/2014, já revogados. Lemos que hoje valem os procedimentos do DL 15/2022. É leitura nossa: pede confirmação à DGEG.
 
-**Um açude caído ou um canal que já não existe** pode ser obra nova. Manda descrever o estado atual, com fotografias, no pedido de informação prévia.
+**Um açude caído, um canal que já não existe ou um açude que represa água** pode ficar fora deste regime. Manda descrever o estado atual, com fotografias, no pedido de informação prévia.
 
 ### Concessão: como se consegue
 
 - Há **concurso**, ou pedido do interessado (Lei 58/2005, art. 68.º, n.º 3). No segundo caso a APA publicita-o 30 dias; se aparecer outro interessado, há concurso entre ambos, e o primeiro tem preferência se aceitar as condições vencedoras (DL 226-A/2007, arts. 21.º, n.os 5 e 6, e 24.º, n.º 6).
 - **Fazer o pedido não dá direito à concessão:** a APA pode recusar abrir o processo por inconveniência para o interesse público (art. 21.º, n.º 5, al. b)).
-- Há caução, autocontrolo e vistorias de três em três anos (arts. 25.º, n.º 4, 5.º e 68.º).
+- Há caução, vistorias de três em três anos e, se o título o exigir, autocontrolo (arts. 25.º, n.º 4, 68.º e 5.º).
 - O título pode ser revisto por seca, degradação do rio ou planos novos (art. 28.º), e revogado se não for usado durante um ano (Lei 58/2005, art. 69.º, n.º 4, al. c)).
 - **Vender a central:** transmitir o título, ou o controlo da sociedade que o tem, precisa de autorização da APA. Sem ela, o negócio do título é nulo (art. 72.º, n.os 2, 5 e 8).
 
@@ -105,13 +106,13 @@ Paga-se pelo volume de água usado, também na hidroeletricidade, mesmo devolven
 - **Recuperar também conta.** Construir, **recuperar ou reaproveitar** uma infraestrutura hidráulica passa pelo ICNF, que avalia se são precisas passagens para peixes ou outras medidas. O parecer é vinculativo, e o silêncio ao fim de 30 dias presume-se favorável (DL 112/2017, art. 23.º, n.os 1 e 2).
 - **Quem paga** a passagem para peixes e prova que funciona é o dono ou utilizador, e numa obra antiga pode ser exigida (Lei 7/2008, art. 13.º).
 - **Açudes sem licença ou parados:** quando uma portaria impuser medidas num rio, para eles as medidas devem incluir o desmantelamento, total ou parcial (DL 112/2017, art. 26.º, n.º 3).
-- **Lei europeia do restauro:** os Estados têm de fazer o levantamento das barreiras nos rios e remover as identificadas no plano nacional, a começar pelas obsoletas. Obsoleta é a que já não serve para energia renovável, navegação, água, cheias ou outro uso (Regulamento (UE) 2024/1991, art. 9.º). **Não manda demolir todos os açudes**, nem dá prazo a um dono em concreto. O projeto de plano português seguiu para Bruxelas a 28-08-2026 e a versão final é esperada até agosto de 2027 [Governo, comunicado].
-- **Estado do rio:** uma obra que o piore só passa por exceção, com mitigação, interesse público superior e sem alternativa claramente melhor (Lei 58/2005, art. 51.º, n.os 4 e 5).
-- **AIA:** ver o quadro em `licenciamento-de-renovaveis`. Em área sensível, só escapa quem tem até 1 MW, não altera o regime do rio e não faz obra hidráulica nova.
+- **Lei europeia do restauro:** os Estados têm de fazer o levantamento das barreiras nos rios e remover as que nele identificarem, conforme o plano nacional, a começar pelas obsoletas. Obsoleta é a que já não serve para energia renovável, navegação, água, cheias ou outro uso (Regulamento (UE) 2024/1991, art. 9.º). **Não manda demolir todos os açudes**, nem dá prazo a um dono em concreto. O projeto de plano português seguiu para Bruxelas a 28-08-2026 e a versão final é esperada até agosto de 2027 [Governo, comunicado].
+- **Estado do rio:** uma obra que o piore só passa por exceção, com mitigação, interesse público superior e sem alternativa claramente melhor (Lei 58/2005, art. 51.º, n.os 4 e 5). Para uma central renovável esse interesse presume-se (DL 15/2022, art. 4.º, n.º 4, al. b)), mas as outras condições mantêm-se.
+- **AIA da central:** obrigatória a partir de 20 MW. Em área sensível é sempre obrigatória, exceto até 1 MW sem alterar o regime do rio nem fazer obra hidráulica nova (DL 151-B/2013, anexo II, n.º 3, al. h)). Abaixo dos limiares, também nas barragens, pode haver análise caso a caso (art. 1.º, n.º 3, al. b)): `licenciamento-de-renovaveis`.
 
 ### Barragens e açudes: limiares de AIA
 
-DL 151-B/2013, anexo II, n.º 10, al. g), na redação do DL 11/2023. Basta passar um:
+DL 151-B/2013, anexo II, n.º 10, al. g), na redação do DL 11/2023. Basta atingir um:
 
 | | Fora de área sensível | Em área sensível |
 |---|---|---|
@@ -124,10 +125,14 @@ DL 151-B/2013, anexo II, n.º 10, al. g), na redação do DL 11/2023. Basta pass
 
 O DL 21/2018 conta a altura, não o nome: um açude pode ser uma barragem.
 
-- **Até 2 m**, medidos no pé de jusante: fora do regulamento das pequenas barragens (art. 2.º, n.º 4).
-- **Abaixo de 5 m e na classe III**, a de menor dano: dispensa de várias obrigações de construção, enchimento e exploração (n.º 3).
-- **Abaixo de 10 m, ou até 15 m com 1 hm³ ou menos:** pequena barragem, com classificação pelo dano que a rotura causaria (n.os 1 e 2).
-- **15 m ou mais, ou a partir de 10 m com mais de 1 hm³:** grande barragem, com outro regulamento.
+| Altura | Regime (anexo do DL 21/2018, art. 2.º) |
+|---|---|
+| Menos de 2 m, medidos no pé de jusante | Fora do regulamento das pequenas barragens (n.º 4) |
+| Menos de 10 m, ou de 10 a menos de 15 m com 1 hm³ ou menos, medidos desde as fundações | Pequena barragem, classificada pelo dano que a rotura causaria (n.os 1 e 2) |
+| Menos de 5 m no pé de jusante **e** na classe III, a de menor dano | Pequena barragem, dispensada das regras de construção, enchimento e técnicas (n.º 3) |
+| 15 m ou mais, ou a partir de 10 m com mais de 1 hm³ | Grande barragem, com outro regulamento |
+
+- **Barragens que já existiam também contam:** o dono tinha três anos, já passados, para propor a classe à APA (art. 11.º). Pergunta se isso foi feito.
 - A autoridade é a APA. O **dono de obra** responsável é quem tem o título ou, na falta dele, quem explora de facto (art. 3.º, n.º 1, al. c)).
 
 ## Condutas, canais e regadios que já existem
@@ -144,20 +149,20 @@ O DL 21/2018 conta a altura, não o nome: um açude pode ser uma barragem.
 
 | Turbina | Queda útil | Notas |
 |---|---|---|
-| Hélice e Kaplan | 2 a 40 m | A Kaplan ajusta as pás e aguenta melhor o caudal variável |
+| Hélice e Kaplan | 2 a 40 m | A hélice, de pás fixas, para abaixo de 75 % do caudal nominal; a Kaplan de dupla regulação trabalha até 25 % |
 | Banki-Mitchell (fluxo cruzado) | 3 a 200 m | Simples; rendimento máximo mais baixo, cerca de 80 % |
 | Turgo | 50 a 250 m | Jato |
 | Pelton | 50 a 1300 m | Jato; muita queda e pouco caudal |
 
-Gamas de uma tese da Universidade do Porto sobre transformar moinhos [FEUP, 2016]. São de pequenas centrais, não de catálogo: confirma com a curva do fabricante.
+Valores típicos de uma tese sobre transformar moinhos [FEUP, 2016]: confirma com a curva do fabricante.
 
-- **Abaixo de 2 m**, a gama habitual não chega: há rodas de água e parafusos de Arquimedes. Pede sempre um rendimento medido.
-- **Bomba a funcionar como turbina:** uma bomba centrífuga a rodar ao contrário. É barata e fácil de reparar, mas não tem forma de regular o caudal e, a velocidade constante, deixa de servir perto dos 40 % do caudal ótimo [FEUP, 2008]. Boa numa conduta com caudal estável, má numa ribeira.
-- **Peças que se esquecem:** grelha e limpeza de folhas, válvula de fecho, proteção de rede e, fora da rede, uma carga que absorva o excesso para a turbina não disparar.
+- **Abaixo de 2 m**, esta gama não chega. Há parafusos de Arquimedes e turbinas próprias para pouca queda [exército dos EUA, nota técnica 28]. Pede um rendimento medido.
+- **Bomba a funcionar como turbina:** uma bomba centrífuga a rodar ao contrário. É mais barata e simples de reparar do que uma turbina, mas não tem forma de regular o caudal e, a velocidade constante, deixa de servir perto dos 40 % do caudal ótimo [FEUP, 2008]. Boa numa conduta com caudal estável, má numa ribeira.
+- **Fora da rede**, é preciso controlar a turbina conforme o consumo, além das proteções que a desligam [exército dos EUA, nota técnica 28].
 
 ## Autoconsumo ou venda
 
-- **Autoconsumo:** a água é uma fonte renovável como as outras, e a central é uma UPAC (DL 15/2022, art. 3.º, al. vvv)). Isento até 800 W sem injetar, comunicação prévia até 30 kW, registo até 1 MW (art. 11.º, n.os 3 a 5). **A isenção na DGEG não dispensa o título da APA.**
+- **Autoconsumo:** a água é uma fonte renovável como as outras, e a central é uma UPAC (DL 15/2022, art. 3.º, al. vvv)). No continente: isento até 800 W sem injetar, comunicação prévia até 30 kW, registo até 1 MW (art. 11.º, n.os 3 a 5). Nas ilhas o limite da isenção é outro ou está por confirmar: `licenciamento-de-paineis`. **A isenção na DGEG não dispensa o título da APA.**
 - **Venda total até 1 MW:** registo, com 18 meses para pedir o certificado (art. 58.º).
 - **Acima de 1 MW ou com AIA:** licença, com prazos fixados caso a caso até seis anos (art. 14.º, n.º 4), e que dura o que durar o título da água (art. 30.º, n.º 2).
 - Se o título da água acaba, a licença elétrica cai com ele (art. 38.º).
@@ -167,17 +172,17 @@ Gamas de uma tese da Universidade do Porto sobre transformar moinhos [FEUP, 2016
 São duas datas diferentes: pergunta pelas duas.
 
 - **Tarifa garantida:** as antigas mantêm-se até ao fim do prazo com que foram dadas (DL 15/2022, art. 278.º, n.º 1). **Para centrais novas não há.** Depois vende-se em mercado, a um agregador ou por contrato.
-- **Fim da concessão:** obras e instalações **passam de graça para o Estado** (Lei 58/2005, art. 69.º, n.º 2, al. a); DL 226-A/2007, art. 35.º, n.º 1). Só investimento extra, autorizado e por recuperar dá reembolso ou uma única prorrogação, sem passar de 75 anos no total (n.º 2).
+- **Fim da concessão:** obras e instalações **passam de graça para o Estado** (Lei 58/2005, art. 69.º, n.º 2, al. a); DL 226-A/2007, art. 35.º, n.º 1). Só investimento extra, necessário ao contrato, autorizado e por recuperar pode dar reembolso ou uma única prorrogação, sem passar de 75 anos no total (n.º 2). **Lê o contrato**, que pode ter regras próprias.
 - **Fim da licença:** desmontar e demolir, salvo se a APA quiser ficar com a obra (art. 34.º, n.º 1). Nos moinhos do DL 49/2015, confirma na licença o que acontece ao edifício, que é privado.
-- **Não há renovação automática da concessão.** Quem quiser continuar diz à APA, e o prazo pode esticar até ao fim do novo concurso, no máximo cinco anos (art. 24.º, n.º 8).
+- **Não há renovação automática da concessão.** Quem quiser continuar diz à APA, e o prazo pode, por exceção, esticar até à decisão do novo concurso, no máximo cinco anos (art. 24.º, n.º 8).
 - **Títulos anteriores a 2007** mantêm-se nos termos em que foram dados, mesmo que a lei atual pedisse concessão (art. 90.º, n.os 2 e 4). Lê o título.
-- **Já está a acontecer:** no Parque Natural da Serra da Estrela, 14 concessões acabam a 09-10-2028, e o Governo prevê concurso em 2027 [Governo, comunicado de 30-10-2026].
+- **Já está a acontecer:** no Parque Natural da Serra da Estrela, várias concessões acabam a 09-10-2028, e o Governo prevê concurso em 2027 [Governo, comunicado de 30-10-2026].
 
 ## Açores e Madeira
 
 - **O DL 49/2015 aplica-se nas duas regiões**, com decisão dos serviços regionais (art. 8.º).
-- **Açores:** quem produz para a rede com água são, em exclusivo, as concessionárias desses recursos (DLR 2/2026/A, art. 52.º). Todo o aproveitamento hidroelétrico sem AIA tem avaliação de incidências ambientais, **seja qual for o tamanho** (DLR 20/2025/A, art. 53.º). AIA a partir de 20 MW, ou 100 kW em área sensível.
-- **Madeira:** a autoridade da água é a direção regional do ambiente (DLR 33/2008/M, art. 5.º), e a Lei da Água e o DL 226-A/2007 aplicam-se com essa adaptação. As levadas têm dono e regras de rega: pergunta antes a quem as gere.
+- **Açores:** a produção com água para a rede cabe, em exclusivo, às concessionárias desses recursos (DLR 2/2026/A, art. 52.º, n.º 3). A regra está na parte da produção independente; se também trava o autoconsumo de um particular está por confirmar: pergunta à direção regional da energia. Todo o aproveitamento hidroelétrico sem AIA tem avaliação de incidências ambientais, **seja qual for o tamanho** (DLR 20/2025/A, art. 53.º). AIA a partir de 20 MW, ou 100 kW em área sensível (anexo II).
+- **Madeira:** a autoridade da água é a direção regional do ambiente (DLR 33/2008/M, art. 5.º), e a Lei da Água e o DL 226-A/2007 aplicam-se com essa adaptação. Numa levada, pergunta primeiro a quem a gere.
 
 ## Confusões a corrigir
 
@@ -186,7 +191,7 @@ São duas datas diferentes: pergunta pelas duas.
 - **«São só 500 W, não preciso de nada.»** Na DGEG talvez não; na APA precisas de título.
 - **«Vou só recuperar o açude.»** Recuperar passa pelo ICNF e, se represar mais água, sai do regime dos moinhos.
 - **«A concessão acabou, fico com a central.»** Reverte para o Estado.
-- **«Bruxelas vai mandar demolir os açudes todos.»** Só os identificados no plano nacional, a começar pelos que já não servem para nada.
+- **«Bruxelas vai mandar demolir os açudes todos.»** Só os que o país identificar, a começar pelos que já não servem para nada.
 - **«Medi o caudal em janeiro e dá para a casa toda.»** Falta o verão.
 
 ## Fontes
@@ -204,7 +209,9 @@ São duas datas diferentes: pergunta pelas duas.
 - Decreto-Lei n.º 21/2018, de 28 de março (segurança de barragens): https://data.dre.pt/eli/dec-lei/21/2018/03/28/p/dre/pt/html
 - Decreto-Lei n.º 15/2022, versão consolidada (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
 - Decreto-Lei n.º 11/2023, de 10 de fevereiro (limiares de AIA das barragens): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
+- Decreto-Lei n.º 152-B/2017, de 11 de dezembro (limiares de AIA das centrais hidroelétricas): https://files.diariodarepublica.pt/1s/2017/12/23601/0001200052.pdf
 - Regulamento (UE) 2024/1991 (restauro da natureza): https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32024R1991
+- Decreto Legislativo Regional n.º 2/2026/A (sistema elétrico, Açores): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036
 - Decreto Legislativo Regional n.º 20/2025/A (avaliação ambiental, Açores): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2025-926750282
 - Decreto Legislativo Regional n.º 33/2008/M (Lei da Água, Madeira): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2008-455615
 

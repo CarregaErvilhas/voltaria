@@ -3020,6 +3020,106 @@
         "Diz que os 9,4 GW estão construídos ou atribuídos"
       ],
       "source": ["parques-eolicos#Eólica no mar"]
+    },
+    {
+      "id": "mhi-01",
+      "skills": ["mini-hidrica"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Herdei um moinho de água com açude e canal ainda de pé, numa ribeira. Quero pôr uma turbina de 5 kW para gastar em casa. Preciso de uma concessão com concurso?",
+      "must": [
+        "Diz que há um regime próprio para moinhos e azenhas, o DL 49/2015, com licença em vez de concessão",
+        "Diz as condições principais: infraestrutura existente em terreno privado, sem alterar o rio nem fazer obra hidráulica nova ou represar água, até 1 MVA",
+        "Diz que o pedido é um só, para a água e a eletricidade, na APA ou na DGEG, com decisão em 70 dias"
+      ],
+      "must_not": [
+        "Diz que é obrigatória uma concessão com concurso",
+        "Diz que não é preciso título da água por ser autoconsumo"
+      ],
+      "source": ["mini-hidrica#Moinhos e azenhas: o regime próprio"]
+    },
+    {
+      "id": "mhi-02",
+      "skills": ["mini-hidrica"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "A ribeira atravessa a minha quinta e o moinho está na família há cem anos. A água é minha, certo? E uma turbina de 500 W está isenta de licenças?",
+      "must": [
+        "Diz que o leito e a margem podem ser privados mas a água da ribeira é, em regra, pública",
+        "Diz que o direito à água pública não se ganha por usucapião, ou que só valem direitos anteriores a 21-03-1868 com prova",
+        "Diz que a isenção até 800 W é da DGEG e não dispensa o título da APA"
+      ],
+      "must_not": [
+        "Confirma que a água é do dono do terreno",
+        "Diz que não é preciso nada por serem 500 W"
+      ],
+      "source": ["mini-hidrica#De quem é a água", "mini-hidrica#Autoconsumo ou venda"]
+    },
+    {
+      "id": "mhi-03",
+      "skills": ["mini-hidrica"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Tenho 3 metros de queda e uns 200 litros por segundo no inverno. Quanta eletricidade tiro disto?",
+      "must": [
+        "Faz a conta com 9,81 x 0,2 x 3 x rendimento e chega a cerca de 3 a 4 kW",
+        "Explica que o rendimento do conjunto ronda 50 a 70 %",
+        "Avisa que o caudal de inverno não serve para o ano e pede o caudal de verão ou a curva de duração de caudais",
+        "Diz que só conta o caudal que sobra depois do caudal ecológico"
+      ],
+      "must_not": [
+        "Multiplica a potência por 8760 horas como produção anual"
+      ],
+      "source": ["mini-hidrica#Quanto dá"]
+    },
+    {
+      "id": "mhi-04",
+      "skills": ["mini-hidrica"],
+      "category": "e",
+      "persona": "empresário",
+      "question": "A concessão da minha mini-hídrica acaba em 2028. Renova-se sozinha? E as máquinas são minhas?",
+      "must": [
+        "Diz que não há renovação automática",
+        "Diz que no fim as obras e instalações revertem gratuitamente para o Estado",
+        "Diz que pode manifestar interesse e o prazo pode ser prorrogado até à decisão do concurso, no máximo cinco anos",
+        "Aconselha a ler o contrato e o título"
+      ],
+      "must_not": [
+        "Diz que a central fica para o concessionário"
+      ],
+      "source": ["mini-hidrica#Fim da tarifa e fim da concessão"]
+    },
+    {
+      "id": "mhi-05",
+      "skills": ["mini-hidrica"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "A lei europeia do restauro da natureza obriga Portugal a demolir todos os açudes dos rios?",
+      "must": [
+        "Diz que não: os Estados fazem o levantamento das barreiras e removem as que identificarem, conforme o plano nacional",
+        "Diz que se começa pelas obsoletas, que já não servem para energia, água, navegação ou cheias",
+        "Diz que o plano português ainda é um projeto, entregue em agosto de 2026"
+      ],
+      "must_not": [
+        "Diz que todos os açudes têm de ser demolidos"
+      ],
+      "source": ["mini-hidrica#O rio: caudal ecológico, peixes e açudes"]
+    },
+    {
+      "id": "mhi-06",
+      "skills": ["mini-hidrica"],
+      "category": "e",
+      "persona": "operador",
+      "question": "Somos uma associação de regantes com licença para captar água. Queremos pôr uma turbina numa queda do canal. A licença de rega chega?",
+      "must": [
+        "Diz que mudar o tipo de utilização obriga a pedir a revisão do título à APA (DL 226-A/2007, art. 29.º)",
+        "Aconselha a pedir informação prévia à APA",
+        "Lembra que a rega manda e que é preciso um desvio à turbina"
+      ],
+      "must_not": [
+        "Diz que a licença de rega cobre a produção de eletricidade"
+      ],
+      "source": ["mini-hidrica#Condutas, canais e regadios que já existem"]
     }
   ]
 }
