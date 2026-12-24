@@ -2007,6 +2007,115 @@
         "Apresenta a norma alemã como regra portuguesa"
       ],
       "source": ["instalar-paineis#Kit ligado à tomada", "instalar-paineis#Quem pode instalar"]
+    },
+    {
+      "id": "lpa-01",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "a",
+      "persona": "condutor",
+      "question": "Comprei um kit de varanda de 800 W em Lisboa. Não quero vender nada. Tenho de o registar?",
+      "must": [
+        "Diz que no continente está isento até 800 W só se não injetar excedente na rede",
+        "Diz que, se injetar, mesmo sem vender, precisa de comunicação prévia na DGEG",
+        "Diz que é preciso um dispositivo que impeça a injeção, ou contactar o operador de rede por causa do contador"
+      ],
+      "must_not": [
+        "Diz que o limite no continente é 700 W",
+        "Diz que não vender chega para não registar"
+      ],
+      "source": ["licenciamento-de-paineis#Kits de varanda e de tomada"]
+    },
+    {
+      "id": "lpa-02",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "Vou pôr 4 kW de painéis em casa, com comunicação prévia. O instalador diz que até 30 kW não é preciso seguro. É verdade?",
+      "must": [
+        "Diz que o DL 15/2022, art. 98.º, exige seguro de responsabilidade civil também na comunicação prévia",
+        "Diz que a prova se renova na plataforma até 31 de janeiro de cada ano",
+        "Explica que a ideia vem do regime anterior (respostas da DGEG de 2021)",
+        "Diz que a portaria do capital mínimo não foi encontrada e que o valor se confirma ou acorda com a seguradora"
+      ],
+      "must_not": [
+        "Confirma que não é preciso seguro",
+        "Dá um valor de capital mínimo como certo"
+      ],
+      "source": ["licenciamento-de-paineis#Seguro de responsabilidade civil"]
+    },
+    {
+      "id": "lpa-03",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "b",
+      "persona": "condutor",
+      "question": "Quero vender o que sobra dos meus painéis, é pouco dinheiro por ano. Tenho de abrir atividade? E passo a pagar Segurança Social?",
+      "must": [
+        "Diz que a AT exige declaração de início de atividade antes de começar a vender",
+        "Diz que o IRS exclui o rendimento até um limite anual (CIRS, art. 12.º, n.º 11)",
+        "Diz que quem só tem rendimentos da categoria B desta produção está excluído do regime dos trabalhadores independentes (art. 139.º do Código dos Regimes Contributivos), e que com outros rendimentos dessa categoria tem de confirmar"
+      ],
+      "must_not": [
+        "Diz que abaixo do limite do IRS não é preciso fazer nada",
+        "Diz que abrir atividade só para isto obriga sempre a contribuições"
+      ],
+      "source": ["licenciamento-de-paineis#Impostos sobre a venda"]
+    },
+    {
+      "id": "lpa-04",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "a",
+      "persona": "condutor",
+      "question": "Quero pôr painéis só para mim no telhado do prédio. A administração pode dizer que não?",
+      "must": [
+        "Diz que a comunicação à administração se faz com pelo menos 60 dias",
+        "Diz que há 20 dias para se opor e só pelos motivos da lei",
+        "Diz que o silêncio vale como título para ocupar o espaço",
+        "Diz que o Código Civil passou a falar em maioria simples e que não está claro como se conjuga com o art. 85.º"
+      ],
+      "must_not": [
+        "Diz que são precisos dois terços do prédio para instalar uma UPAC no telhado",
+        "Diz que não é preciso avisar ninguém"
+      ],
+      "source": [
+        "licenciamento-de-paineis#Condomínio e casa arrendada",
+        "licenciamento-de-paineis#Telhado do prédio para uma só fração"
+      ]
+    },
+    {
+      "id": "lpa-05",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "a",
+      "persona": "condutor",
+      "question": "Moro no Funchal e quero 10 kW de painéis em casa. É só fazer a comunicação prévia na DGEG e instalar?",
+      "must": [
+        "Diz que na Madeira se aplica o DLR 9/2026/M e que se trata na DREN, não na DGEG",
+        "Diz que acima de 6,9 kVA há inspeção antes de entrar em funcionamento",
+        "Diz que a produção estimada não pode passar em mais de 20 % o consumo anual, salvo com bateria justificada"
+      ],
+      "must_not": [
+        "Diz que o comprovativo da comunicação chega para instalar e ligar logo",
+        "Diz que não há inspeção antes de ligar"
+      ],
+      "source": ["licenciamento-de-paineis#Madeira e Açores"]
+    },
+    {
+      "id": "lpa-06",
+      "skills": ["licenciamento-de-paineis"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "A tarifa da minha microprodução acaba para o ano. O que faço? Passa sozinha a autoconsumo?",
+      "must": [
+        "Diz que a tarifa garantida vale até ao fim do prazo e depois é preço de mercado",
+        "Diz que a lei não prevê conversão automática",
+        "Dá as duas opções: continuar a vender tudo ou converter em UPAC",
+        "Diz que a conversão faz caducar o registo antigo e obriga a adaptar a ligação",
+        "Diz para confirmar por escrito a data do fim e o que acontece ao contrato"
+      ],
+      "must_not": [
+        "Diz que passa automaticamente a UPAC",
+        "Promete um preço de venda"
+      ],
+      "source": ["licenciamento-de-paineis#Microprodução, miniprodução e UPP antigas"]
     }
   ]
 }
