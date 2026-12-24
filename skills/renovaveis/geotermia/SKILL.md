@@ -9,12 +9,12 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Regras
 
-- **Descobre primeiro de qual das três geotermias se fala** (secção seguinte). A lei, a profundidade e o preço são outros.
+- **Descobre primeiro de qual das três geotermias se fala** (secção seguinte).
 - **Não digas que uma casa «não precisa de licença» nem que «precisa de licença de geotermia».** Não há regime próprio para a geotermia superficial. Aplicam-se regras gerais, e a primeira pergunta é se o sistema tira água do subsolo.
-- **Nunca dês metros de furo como projeto.** Os W/m daqui servem para estranhar um orçamento.
-- **Em Portugal, compara sempre com uma ar-água.** A geotérmica rende mais, mas o furo pode não se pagar.
+- **Nunca dês metros de furo como projeto.** Os W/m daqui servem só para questionar um orçamento.
+- **Compara sempre com uma ar-água.** A geotérmica rende mais, mas o furo pode não se pagar.
 - **Circuito aberto: ninguém fura antes de a APA responder por escrito sobre a reinjeção.** A lei deixa uma dúvida séria.
-- Não apresentes medições de outros países como portuguesas. `[conta nossa]` e `[raciocínio nosso]` marcam o que nenhuma fonte diz diretamente.
+- `[conta nossa]` e `[raciocínio nosso]` marcam o que nenhuma fonte diz diretamente.
 - Outras skills: `bombas-de-calor` (a máquina, ficha, potência, gás), `aquecer-a-casa` (rendimentos medidos e custo do calor), `chao-radiante`, `licenciamento-de-renovaveis` (central elétrica), `incentivos`.
 
 ## As três coisas que se confundem
@@ -23,12 +23,10 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 |---|---|---|---|
 | O que usa | Fluido muito quente, a 1 ou 2 km | Água já quente do subsolo | Solo ou água a temperatura quase constante |
 | Temperatura | 240 a 300 °C nos campos dos Açores [EDA Renováveis, 2019] | 30 a 73 °C nas ocorrências do continente [DGEG, 2025] | 16 a 20 °C em ensaios feitos cá [DGEG, seminário] |
-| Precisa de eletricidade | Produz | Só bombas de circulação | Sim, no compressor |
 | Onde | São Miguel e Terceira | Onde há água quente | Potencial em todo o continente [DGEG, 2025] |
 | Serve para | Rede elétrica | Termas, edifícios, piscinas, estufas, secagem | Aquecer, arrefecer e água quente |
-| Quem trata | Concessionária | Titular de uma concessão | Dono do edifício, com projetista e sondador |
 
-- **Aquecer sem bomba de calor pede água a mais de 35 a 40 °C**; a água das torneiras pede mais [Geotecnia, 2025]. É por isso que quase todas as casas precisam da máquina.
+- **Aquecer sem bomba de calor pede água a mais de 35 a 40 °C** [Geotecnia, 2025]. Por isso quase todas as casas precisam da máquina.
 - No continente, os recursos geotérmicos qualificados são também águas minerais naturais, usadas sobretudo nos balneários termais. Há redes de calor em Chaves e em São Pedro do Sul [DGEG, 2025].
 - **A água quente também cria problemas**: um hospital em Lisboa teve um furo de 1500 m, com água a 50 °C, que a corrosão obrigou a desativar [Geotecnia, 2025].
 
@@ -49,47 +47,45 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 | Profundidade | 60 a 250 m [DGEG, seminário] | 1,2 a 1,5 m; cestos, até 5 m | 10 a 50 m [DGEG, seminário] |
 | Área | Pouca, mas a máquina tem de entrar | 1,5 a 2 vezes a área a aquecer [ADEME, 2017] | Pouca, com os furos afastados |
 | Rende | Muito estável | Menos no fim do inverno | O melhor, se houver água |
-| Ponto fraco | Preço do furo | Come o jardim | Licença, qualidade da água, manutenção |
 
 ### Furo vertical
 
-- **W/m é o calor que se tira por metro de furo.** Depende da rocha, da água no solo, das horas de uso por ano, do furo e dos vizinhos. Valores oficiais só como ordem de grandeza: em mais de metade de Berlim, 40 a 45 W/m para aquecer 1800 horas por ano, e **30 a 35 W/m** se também fizer água quente, com 2400 horas. A própria carta avisa que não serve para projetar [Berlim, atlas ambiental].
+- **W/m é o calor que se tira por metro de furo.** Depende da rocha, da água no solo, das horas de uso por ano, do furo e dos vizinhos. Valores oficiais só como ordem de grandeza: em mais de metade de Berlim, 40 a 45 W/m para aquecer 1800 horas por ano, e **30 a 35 W/m** se também fizer água quente, com 2400 horas. [Berlim, atlas ambiental]. A carta avisa que não serve para projetar.
 - **Exemplo** [conta nossa]: máquina de 8 kW com COP de 4,5 tira cerca de 6,2 kW ao solo. A 30 a 45 W/m, são 140 a 210 m.
-- **Obras portuguesas mostradas por um projetista:** 80 a 120 m para 10 kW e 150 a 180 m para 15 kW [DGEG, seminário]. São exemplos sem medição publicada. O solo é mais quente cá, o que ajuda, mas não o uses para cortar metros.
+- **Obras portuguesas mostradas por um projetista:** 80 a 120 m para 10 kW e 150 a 180 m para 15 kW [DGEG, seminário]. São exemplos, sem medição publicada.
 - **Distâncias:** 5 a 6 m entre furos do mesmo campo [Geotecnia, 2025]. Na Baixa Saxónia aconselham 5 m ao limite do terreno e 10 m à instalação vizinha [LBEG, 2022]. Não encontrámos distância legal portuguesa.
-- **O furo dura mais do que a máquina**, até 50 anos, mas quase não se repara [Geotecnia, 2025]. Por isso a execução conta tanto.
+- **O furo dura mais do que a máquina**, até 50 anos, mas quase não se repara [Geotecnia, 2025].
 
 ### Captação horizontal
 
 - **Vive do sol e da chuva.** Não se pavimenta nem se constrói por cima e não se plantam árvores ali; o solo tem de recuperar no verão [LBEG, 2022].
-- Uma casa de 120 m² pediria 180 a 240 m² livres, pela regra francesa. Com boa casa e inverno ameno pode bastar menos: é o projeto que o diz.
-- Afastamento de 1 m do limite do terreno, 2 m nos cestos [LBEG, 2022]. Uma casa pode precisar de 5 a 10 cestos [ADEME, 2017].
-- É a opção a ver primeiro quando a obra já vai abrir terreno [raciocínio nosso].
+- Uma casa de 120 m² pediria 180 a 240 m² livres, pela regra francesa.
 
 ### Água subterrânea
 
 - **Não basta ter um furo.** Uma casa pede alguns metros cúbicos **por hora** enquanto a máquina trabalha, e a água volta 3 a 4 °C mais fria. O nível não deve estar a mais de 5 a 10 m de fundo [LBEG, 2022], ou a bomba come o ganho.
 - Exige **ensaio de caudal e análise da água**: ferro e manganês entopem o furo de devolução, água dura cria calcário, e a água pode corroer o permutador [LBEG, 2022].
-- O furo de devolução fica longe do de captação, para não se voltar a beber a água já arrefecida.
-- **É a opção com mais lei:** ver «Regras: o que se aplica a uma casa».
+- O furo de devolução fica longe do de captação. É também a opção com mais lei: ver «A dúvida da reinjeção».
 
 ## Ensaio de resposta térmica
 
 - **O que é:** aquece-se água a potência constante num furo-piloto e regista-se como a temperatura sobe. Dá a condutividade do terreno, a temperatura natural e a resistência do furo. Nunca menos de 50 horas [DGEG, seminário].
-- **Porque vale a pena:** num mesmo terreno do Algarve, cinco ensaios deram entre 1,6 e 2,6 W/(m.K) e entre 16 e 20 °C [DGEG, seminário]. Uma carta geológica não mostra isso.
-- **Quando pedir:** sempre que há vários furos. O furo-piloto aproveita-se no campo final. Numa moradia com um só furo pode não ser proporcional; então o projetista tem de escrever que valores assumiu e de onde vêm [raciocínio nosso].
+- **Porque vale a pena:** num mesmo terreno do Algarve, cinco ensaios deram entre 1,6 e 2,6 W/(m.K) e entre 16 e 20 °C [DGEG, seminário].
+- **Quando pedir:** sempre que há vários furos. Numa moradia com um só furo, exige pelo menos os valores assumidos e a origem deles [raciocínio nosso].
 - A norma é a EN ISO 17628, para furos até cerca de 400 m.
 
 ## Quando compensa em Portugal
 
 **A máquina custa parecido com uma ar-água; o que encarece são os furos** [DGEG, seminário]. A conta é saber se a eletricidade poupada os paga.
 
-- **O ganho de rendimento é real:** para o clima quente, a Comissão Europeia usa por defeito 3,5 numa solo-água e 2,7 numa ar-água (Decisão 2013/114/UE, quadro 1). São valores prudentes para estatística, não medições.
-- **O que isso vale em kWh** [conta nossa]: numa casa que precise de 3000 kWh de calor por ano, a poupança anda pelos 250 kWh de eletricidade por ano. Com 12 000 kWh, pelos 1000. Multiplica pelo preço da pessoa e compara com o orçamento dos furos.
-- **O inverno ameno joga contra o furo:** a ar-água já trabalha bem com 8 ou 10 °C na rua, e há menos horas para recuperar o investimento.
-- **Uma simulação portuguesa** (Figueira da Foz, moradia, 2016) deu 28 % mais eficiência à fonte geotérmica com condensação a 40 °C e só 15 % a 65 °C. **Com radiadores muito quentes a vantagem encolhe.** É uma dissertação, sem medição.
-- **Medição portuguesa:** num piso de escritórios em Coimbra, sete furos de 125 m deram água a 16 °C no inverno e 20 °C no verão. Nos oito edifícios do projeto europeu, o rendimento a aquecer foi de 3,6 a 5,9, contando a bomba do circuito do solo [Ground-Med, 2016]. São protótipos e edifícios acompanhados por investigadores.
-- Não encontrámos medições publicadas em moradias portuguesas. Prazos de retorno que circulam (3 a 10 anos, por exemplo) dependem do que se substitui: pergunta sempre contra o quê.
+- **O ganho de rendimento é real:** para o clima quente, a Comissão Europeia usa por defeito 3,5 numa solo-água e 2,7 numa ar-água (Decisão 2013/114/UE, quadro 1). São valores para estatística, não medições.
+- **O que isso vale em kWh** [conta nossa]: numa casa que precise de 3000 kWh de calor por ano, a poupança anda pelos 250 kWh de eletricidade por ano. Com 12 000 kWh, pelos 1000. Compara isso com o orçamento dos furos.
+- **O inverno ameno joga contra o furo:** há menos horas de uso para o pagar, e a ar-água trabalha com ar menos frio [raciocínio nosso].
+- **Uma simulação portuguesa** (Figueira da Foz, moradia, 2016) deu 28 % mais eficiência à fonte geotérmica com condensação a 40 °C e só 15 % a 65 °C. **Com radiadores muito quentes a vantagem encolhe.** É uma dissertação, não uma medição.
+- **Medição portuguesa:** num piso de escritórios em Coimbra, sete furos de 125 m deram água a 16 °C no inverno e 20 °C no verão. Nos oito edifícios do projeto europeu, o rendimento a aquecer foi de 3,6 a 5,9, contando a bomba do circuito do solo [Ground-Med, 2016]. São protótipos, acompanhados por investigadores.
+- Não encontrámos medições publicadas em moradias portuguesas. Perante um prazo de retorno, pergunta contra que sistema foi calculado.
+
+Critério nosso, não de uma fonte [raciocínio nosso]:
 
 | Vale a pena pedir orçamento | Em regra, fica pela ar-água |
 |---|---|
@@ -98,13 +94,13 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 | Sítio onde não cabe unidade exterior, por ruído ou fachada | Uso de fim de semana |
 | Várias casas a partilhar o mesmo campo de furos | Radiadores antigos a 60 °C ou mais |
 
-**Antes do furo, isola.** Menos calor pedido são menos metros. E pede sempre dois orçamentos para as mesmas perdas da casa: um geotérmico, um ar-água.
+**Antes do furo, isola:** menos calor pedido são menos metros. E pede dois orçamentos para as mesmas perdas da casa, um geotérmico e um ar-água.
 
 ## Arrefecer e deixar o solo recuperar
 
-- **Arrefecimento passivo:** no verão, a água do solo passa por um permutador e arrefece a casa com o compressor parado. Só trabalham as bombas de circulação. Em Coimbra, em maio, chegou aos ventiloconvetores a 18 a 19 °C; em pleno verão foi preciso ligar a máquina [Ground-Med, 2016].
-- **Não prometas ar condicionado de graça.** É um arrefecimento suave e não desumidifica como um split. No piso, o limite é a condensação: `chao-radiante`.
-- **O calor retirado da casa no verão volta ao solo** e ajuda o inverno seguinte. Um campo que só aquece, ou só arrefece, pode desviar a temperatura do terreno ano após ano.
+- **Arrefecimento passivo:** no verão, a água do solo passa por um permutador e arrefece a casa com o compressor parado. Em Coimbra, em maio, chegou aos ventiloconvetores a 18 a 19 °C; em pleno verão foi preciso ligar a máquina [Ground-Med, 2016].
+- **Não prometas ar condicionado de graça.** É um arrefecimento suave. No piso, o limite é a condensação: `chao-radiante`.
+- **O calor retirado da casa no verão volta ao solo** e ajuda o inverno seguinte.
 - **Furos a menos ou demasiado juntos** baixam o rendimento e, no limite, gelam a argamassa e estragam o furo [LBEG, 2022]. Pede a simulação da temperatura do solo a 20 anos ou mais.
 
 ## O que exigir
@@ -116,22 +112,21 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 3. Temperatura mínima e máxima do fluido ao longo de 20 anos.
 4. Ficha da máquina à temperatura certa. **B0/W35** quer dizer fluido a 0 °C à entrada e água a 35 °C. Compara ao mesmo ponto, e nunca com o A7/W35 de uma ar-água.
 5. Rendimento anual **com a bomba do circuito do solo incluída**, e contadores para o verificar.
-6. Comparação com uma ar-água para as mesmas necessidades.
-7. Que títulos são precisos, quem os pede e a resposta escrita da APA, se houver água.
+6. Que títulos são precisos, quem os pede e a resposta escrita da APA, se houver água.
 
 ### À empresa de sondagem
 
 - **Licença para pesquisa e captação de água subterrânea**, válida (cinco anos), com técnico responsável (Decreto-Lei n.º 133/2005, arts. 2.º, 4.º e 7.º). É obrigatória quando se procura ou capta água. A lei não nomeia as sondas fechadas, mas pede-a na mesma: o furo atravessa aquíferos. Ainda não há qualificação portuguesa própria para furos geotérmicos: a DGEG aponta-a como medida por criar [DGEG, 2025].
-- **Preço por metro** e o que acontece se aparecer rocha dura, areia solta, água sob pressão ou uma cavidade.
-- **Argamassa injetada de baixo para cima**, a encher o furo todo: conduz o calor e impede que águas de camadas diferentes se misturem. Um furo tapado com terra não serve.
+- **Preço por metro** e quem paga se aparecer rocha dura, água sob pressão ou uma cavidade.
+- **Argamassa injetada de baixo para cima**, a encher o furo todo: conduz o calor e impede que águas de camadas diferentes se misturem.
 - **Ensaio de pressão** de cada sonda, com registo, antes de tapar.
 - **Fluido** sem risco para a água, com ficha de segurança, e deteção de fugas.
-- **Relatório final:** camadas atravessadas, níveis de água, profundidades, materiais e planta com a posição exata. Quem comprar a casa vai precisar dela.
+- **Relatório final:** camadas atravessadas, níveis de água, profundidades, materiais e planta com a posição exata.
 - **Seguro.** O proprietário pode fazer poços e escavações no seu prédio, mas o autor da obra indemniza os vizinhos pelos danos, mesmo que tenha tomado todas as precauções (Código Civil, art. 1348.º).
 
 ## Regras: o que se aplica a uma casa
 
-**Continente. Não há regime próprio da geotermia superficial.** A estratégia da DGEG de 2025 propõe criá-lo, com um título rápido; até 24-12-2026 não encontrámos diploma aprovado. Uma estratégia não é lei.
+**Continente. Não há regime próprio da geotermia superficial.** A estratégia da DGEG de 2025 propõe criá-lo, com um título rápido; até 24-12-2026 não encontrámos diploma aprovado.
 
 | Situação | O que se aplica |
 |---|---|
@@ -143,7 +138,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - **Prazo:** a autorização tem-se por deferida ao fim de 45 dias sem resposta, exceto para consumo humano ou em seca severa ou extrema (Decreto-Lei n.º 226-A/2007, art. 17.º). **Isto é a autorização para captar, não a licença para devolver.**
 - **Furo novo:** 100 m entre captações de utilizadores diferentes na mesma massa de água, salvo outro limite da APA, e relatório em 60 dias (art. 41.º, n.os 2, al. d), e 3).
-- **5 cv** são cerca de 3,7 kW da bomba que tira a água, não da bomba de calor. «Comunicação» não é «nada».
+- **5 cv** são cerca de 3,7 kW da bomba que tira a água, não da bomba de calor.
 - **Já tem furo de rega?** Não assumas que o título cobre o novo uso, nem que a água usada pode ir para a ribeira ou para o esgoto. Pergunta à APA.
 
 ### A dúvida da reinjeção
@@ -159,7 +154,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ### Câmara
 
-O regime da urbanização (Decreto-Lei n.º 555/99) não nomeia furos geotérmicos. Pergunta à câmara pelo regulamento municipal, plano diretor, redes enterradas e, em imóvel classificado, património. Em obra nova, o furo vai no projeto.
+O regime da urbanização (Decreto-Lei n.º 555/99) não nomeia furos geotérmicos. Pergunta à câmara pelo regulamento municipal, plano diretor e redes enterradas.
 
 ## Recurso geotérmico: de quem é e como se pede
 
@@ -169,34 +164,29 @@ O regime da urbanização (Decreto-Lei n.º 555/99) não nomeia furos geotérmic
 - **Quem pode pedir:** qualquer interessado com capacidade técnica e financeira. Os direitos são exclusivos e dados por contrato. O Decreto-Lei n.º 87/90 continua a aplicar-se no que for compatível, até haver regulamento novo (Lei n.º 54/2015, art. 62.º, n.º 4).
 - **O caminho:**
   1. **Prospeção e pesquisa.** Requerimento entregue na DGEG com área, plano de trabalhos, investimento e prova de capacidade; caução; aviso público com 30 dias para reclamações; contrato (DL 87/90, arts. 4.º, 5.º e 7.º). O Governo também pode abrir concurso (art. 6.º).
-  2. **Concessão de exploração**, para quem revelou o recurso (art. 16.º) ou a pedido direto sobre um recurso já conhecido (art. 17.º), com plano de exploração aprovado (art. 24.º).
-- **A quem:** à DGEG, que está a ser integrada na **Agência de Geologia e Energia (AGE, I. P.)**, criada pelo Decreto-Lei n.º 58/2026. A transição deve estar concluída até 30-06-2027 (anexo III, art. 4.º, n.º 2), e as referências legais à DGEG passam a ler-se como feitas à AGE (art. 16.º). Em dezembro de 2026 o serviço ainda respondia no sítio da DGEG: confirma o contacto antes de enviar.
+  2. **Concessão de exploração**, para quem revelou o recurso (art. 16.º) ou a pedido direto sobre um recurso já conhecido (art. 17.º).
+- **A quem:** à DGEG, que está a ser integrada na **Agência de Geologia e Energia (AGE, I. P.)**, criada pelo Decreto-Lei n.º 58/2026. A transição deve estar concluída até 30-06-2027 (anexo III, art. 4.º, n.º 2), e as referências legais à DGEG passam a ler-se como feitas à AGE (art. 16.º). Confirma o contacto antes de enviar.
 - **Produzir eletricidade** precisa também do licenciamento elétrico: `licenciamento-de-renovaveis`.
 
 ## Açores
 
 - **Lei própria:** Decreto Legislativo Regional n.º 21/2012/A. O recurso geotérmico é aí o de **temperatura elevada** (art. 2.º, al. o)), ao contrário do continente. Aplica-se o DL 87/90 com órgãos regionais, e quem qualifica o recurso é o Conselho do Governo Regional (art. 19.º, n.º 4). Pede-se à Região, não à DGEG.
-- **Centrais:** Ribeira Grande e Pico Vermelho, em São Miguel, num reservatório a 240 °C; Pico Alto, na Terceira, a 270 a 300 °C. Furos de 1 a 2 km. São centrais binárias: a água quente aquece outro fluido, que move a turbina [EDA Renováveis, 2019].
-- **Trabalham dia e noite.** O limite é o consumo baixo da madrugada em ilhas sem ligação entre si, não a falta de calor [EDA Renováveis, 2019].
+- **Centrais:** Ribeira Grande e Pico Vermelho, em São Miguel; Pico Alto, na Terceira. São centrais binárias: a água quente aquece outro fluido, que move a turbina [EDA Renováveis, 2019].
 - **Gases:** o vapor traz sobretudo CO2 e um pouco de sulfureto de hidrogénio (H2S), que as centrais libertam. A empresa que as explora calcula um quarto a um terço das emissões das centrais a fuelóleo por kWh. **Não são emissões zero**, e o número é de parte interessada.
 - **Sismos:** as ilhas têm sismicidade natural. Não encontrámos fonte que atribua sismos às centrais açorianas, nem uma avaliação pública que o exclua. Lá fora, a estimulação de reservatórios profundos provocou sismos de magnitude 3,4 em Basileia (2006) e 3,5 em São Galo (2013), na Suíça [Serviço Sismológico Suíço]. **Isso não se transfere para um furo doméstico de 100 m**, que não injeta água sob pressão na rocha.
-- **Em casa:** há água a menos de 100 °C e a menos de 250 m em alguns sítios, pouco usada, e o clima ameno pede pouco aquecimento [EDA Renováveis, 2019]. Perto de fumarolas o solo liberta CO2: pede parecer local antes de furar [raciocínio nosso].
+- **Em casa:** o clima ameno pede pouco aquecimento [EDA Renováveis, 2019]. Perto de fumarolas o solo liberta CO2: pede parecer local antes de furar [raciocínio nosso].
 
 ## Madeira
 
 - Cabe à Região atribuir direitos sobre os recursos geológicos (Lei n.º 54/2015, art. 65.º, n.º 2). Não encontrámos regime regional próprio nem central geotérmica: confirma com a direção regional da energia.
-- Um relatório de 2015 para o Governo Regional pôs de parte a geotermia profunda, por falta de locais e recurso favoráveis. A bomba de calor geotérmica não depende disso.
+- Um relatório de 2015 para o Governo Regional pôs de parte a geotermia profunda, por falta de locais e recurso favoráveis.
 
 ## Confusões a corrigir
 
-- **«A geotermia é grátis.»** O calor do solo é; a eletricidade do compressor e das bombas não, e o furo é o maior custo.
+- **«A geotermia é grátis.»** O calor do solo é; a eletricidade do compressor e das bombas não, e o furo é caro.
 - **«Preciso de vulcões.»** Só para produzir eletricidade como nos Açores. Para uma bomba de calor chega o solo a 16 ou 18 °C.
-- **«É o mesmo que chão radiante.»** O chão radiante distribui o calor dentro de casa. A geotermia é de onde ele vem. Combinam bem, mas uma não obriga à outra.
-- **«Vai buscar o calor do magma.»** Perto da superfície, o calor vem sobretudo do sol e da chuva. A profundidade serve para fugir às estações.
-- **«Um furo mais fundo dispensa a máquina.»** A temperatura sobe uns 3 °C por cada 100 m [LBEG, 2022, norte da Alemanha]. A 150 m a água continua morna demais para aquecer sozinha.
-- **«O calor debaixo do meu terreno é meu.»** Um recurso geotérmico qualificado é do Estado.
-- **«Sonda fechada é captação de água.»** Não é: circula sempre o mesmo fluido.
-- **«COP 5, logo é o dobro da ar-água.»** Compara rendimentos anuais, com as bombas incluídas.
+- **«É o mesmo que chão radiante.»** O chão radiante distribui o calor dentro de casa. A geotermia é de onde ele vem.
+- **«Um furo mais fundo dispensa a máquina.»** A temperatura sobe uns 3 °C por cada 100 m [LBEG, 2022, norte da Alemanha]. A 150 m continua longe dos 35 a 40 °C.
 
 ## Fontes
 
