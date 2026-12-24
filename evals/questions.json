@@ -2329,8 +2329,8 @@
       "persona": "condutor",
       "question": "O meu telhado em Lisboa está virado a oeste. Vale a pena pôr painéis ou perco metade da produção?",
       "must": [
-        "Diz que oeste dá cerca de 14 a 21 % menos do que sul em Lisboa, não metade",
-        "Dá uma ordem de grandeza por kWp em Lisboa, perto de 1200 a 1300 kWh por ano, como estimativa",
+        "Diz que oeste produz menos do que sul, mas não é motivo para desistir, e que produz mais à tarde",
+        "Manda calcular a produção no PVGIS com a orientação e a inclinação reais, ou pedir essa conta por escrito ao instalador",
         "Diz que a sombra do local tem de ser verificada à parte"
       ],
       "must_not": [
