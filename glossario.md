@@ -98,3 +98,10 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | ventiloconvetor | fancoil; fan coil | Emissor com água e ventilador. Aquece com água pouco quente, arrefece e desumidifica. |
 | ponto de orvalho | — | Temperatura a que a humidade do ar começa a condensar. É o limite de um piso que arrefece. |
 | temperatura de ida | — | Temperatura da água à saída da bomba de calor ou da caldeira, a caminho dos emissores. |
+| título de reserva de capacidade (TRC) | — | O direito de injetar uma certa potência num ponto da rede pública. Acima de 1 MW, vem antes do pedido de licença (DL 15/2022, arts. 18.º a 22.º). |
+| AIA | — | Avaliação de impacte ambiental: o estudo, a consulta pública e a decisão (DIA) sobre os efeitos de um projeto no ambiente (DL 151-B/2013). |
+| ZAER | — | Zona de aceleração da implantação de energia renovável: área em que o licenciamento é mais curto e pode dispensar AIA (DL 15/2022, arts. 40.º-A e seguintes). |
+| hibridização | — | Juntar outra fonte renovável ou baterias a uma central, sem aumentar a potência que ela pode injetar (DL 15/2022, art. 3.º, al. nn)). |
+| sobre-equipamento | — | Pôr mais geradores ou inversores numa central renovável, até 50 % da potência de ligação inicial, sem mudar essa potência (DL 15/2022, art. 3.º, al. sss); 20 % nos processos anteriores a 28-08-2026). |
+| reequipamento | repotenciação | Trocar os geradores de uma central renovável sem alterar a área de implantação (DL 15/2022, art. 3.º, al. lll)). |
+| potência de ligação | — | O máximo que uma central está autorizada a injetar na rede (DL 15/2022, art. 3.º, al. ddd)). |

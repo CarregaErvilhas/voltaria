@@ -57,7 +57,7 @@ DL 15/2022, art. 11.º, na redação em vigor. A potência que a lei conta é a 
 
 ## O processo do armazenamento autónomo acima de 1 MW
 
-1. **Título de reserva de capacidade de injeção (TRC)**, por acesso geral, acordo com o operador ou procedimento concorrencial (art. 18.º).
+1. **Título de reserva de capacidade de injeção (TRC)**, por acesso geral, acordo com o operador ou procedimento concorrencial (art. 18.º). A DGEG tem publicada uma suspensão dos pedidos novos por acesso geral; se abrange o armazenamento autónomo está por confirmar, por isso pede-lhe resposta escrita antes de investir (ver `licenciamento-de-renovaveis`).
 2. **Pedido de licença à DGEG**, pela plataforma eletrónica (art. 15.º), com TRC, potência máxima de injeção, potência máxima de carregamento pretendida, que não pode exceder a de injeção, e capacidade energética nominal em MWh (Despacho n.º 12991-A/2026, art. 3.º, n.º 1).
 3. **Parecer do operador de rede e do gestor global do sistema** sobre a capacidade de carregamento; são eles que fixam a potência máxima de carregamento (art. 79.º, n.os 3 e 4). Têm 20 dias, e o silêncio vale como não oposição; a DGEG decide nos 30 dias seguintes ao parecer final (Despacho n.º 12991-A/2026, art. 8.º, n.os 8, 9 e 12).
 4. **Licença de produção**, construção, inspeção e **licença de exploração**.

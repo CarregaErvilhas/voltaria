@@ -2580,6 +2580,106 @@
         "Aconselha a ligar já para acelerar a secagem"
       ],
       "source": ["chao-radiante#Betonilha e primeiro aquecimento"]
+    },
+    {
+      "id": "lren-01",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Pedimos em outubro de 2026 a licença de produção de um parque solar de 60 MW, sujeito a AIA. Se a DGEG não responder dentro do prazo, a licença fica aprovada?",
+      "must": [
+        "Diz que não, porque o deferimento tácito da licença de produção não se aplica a projetos sujeitos a AIA ou a incidências ambientais",
+        "Cita o art. 14.º-B, n.º 2, do DL 15/2022"
+      ],
+      "must_not": [
+        "Diz que o silêncio da DGEG aprova a licença de produção deste projeto"
+      ],
+      "source": ["licenciamento-de-renovaveis#Quando o silêncio vale como sim"]
+    },
+    {
+      "id": "lren-02",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "O meu terreno aparece no mapa das zonas de aceleração de renováveis publicado em agosto de 2026. Já posso avançar com uma central solar sem AIA?",
+      "must": [
+        "Diz que não chega estar no mapa: a câmara tem de integrar a zona no plano municipal",
+        "Diz que o projeto tem de estar todo dentro da zona e cumprir as regras dela",
+        "Diz que se deve perguntar à câmara se a integração já foi feita"
+      ],
+      "must_not": [
+        "Diz que a central está isenta de AIA só por o terreno constar do mapa"
+      ],
+      "source": ["licenciamento-de-renovaveis#Zonas de aceleração e interesse público"]
+    },
+    {
+      "id": "lren-03",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Quero vender tudo à rede com uma central solar de 8 MW. Já tenho o terreno: qual é o primeiro passo e que vias existem?",
+      "must": [
+        "Diz que o primeiro passo é o título de reserva de capacidade, antes do pedido de licença de produção",
+        "Refere as três vias: acesso geral, acordo com o operador de rede e procedimento concorrencial",
+        "Diz que há uma caução a prestar",
+        "Avisa que a DGEG tem publicada uma suspensão dos pedidos novos de venda total e que se deve confirmar por escrito se já reabriu"
+      ],
+      "must_not": [
+        "Diz que se começa por pedir a licença de produção ou a licença de construção"
+      ],
+      "source": ["licenciamento-de-renovaveis#A ligação à rede: o título de reserva de capacidade"]
+    },
+    {
+      "id": "lren-04",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Vou trocar as turbinas de um parque eólico antigo que está em Rede Natura por outras mais potentes, na mesma área. A lei diz que o reequipamento não tem AIA, certo?",
+      "must": [
+        "Refere que o art. 62.º, n.º 7, do DL 15/2022 dispensa o reequipamento eólico de AIA",
+        "Avisa que a APA tratou em 2025 um reequipamento eólico em Rede Natura como sujeito a AIA, e que a dispensa não é segura",
+        "Recomenda pedir posição escrita à DGEG e à APA"
+      ],
+      "must_not": [
+        "Garante que não é preciso AIA"
+      ],
+      "source": ["licenciamento-de-renovaveis#Mudar uma central que já existe"]
+    },
+    {
+      "id": "lren-05",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Vão fazer uma central solar de 40 hectares ao pé da minha aldeia, fora de áreas protegidas. Tem de haver avaliação de impacte ambiental e consulta pública?",
+      "must": [
+        "Diz que 40 ha fica abaixo do limiar de 100 ha da AIA obrigatória",
+        "Diz que há análise caso a caso, decidida pela DGEG",
+        "Diz que sem AIA pode não haver consulta pública, e indica outra forma de acompanhar"
+      ],
+      "must_not": [
+        "Diz que a AIA é obrigatória por causa da potência",
+        "Diz que está automaticamente dispensada de AIA"
+      ],
+      "source": [
+        "licenciamento-de-renovaveis#AIA: quando é obrigatória",
+        "licenciamento-de-renovaveis#Vizinhos e municípios: acompanhar e participar"
+      ]
+    },
+    {
+      "id": "lren-06",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Uma câmara pede-nos, para assinar o protocolo de um parque de 20 MVA, a cedência de painéis prevista na lei e ainda a pavimentação de uma estrada. Pode?",
+      "must": [
+        "Diz que a lei prevê uma cedência única equivalente a 1 % da potência de ligação ou uma compensação em dinheiro",
+        "Diz que não podem ser pedidas outras contrapartidas além das do diploma (art. 49.º, n.º 9)",
+        "Diz que o protocolo é requisito da licença de exploração"
+      ],
+      "must_not": [
+        "Diz que a câmara pode negociar livremente as contrapartidas"
+      ],
+      "source": ["licenciamento-de-renovaveis#O que a central deve ao município"]
     }
   ]
 }
