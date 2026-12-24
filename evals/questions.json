@@ -2852,6 +2852,174 @@
         "Inventa a taxa de juro, o prazo ou o montante"
       ],
       "source": ["incentivos#Energia em casa e na empresa"]
+    },
+    {
+      "id": "eoc-01",
+      "skills": ["eolica-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Moro numa moradia em Setúbal, com casas à volta, e quero pôr uma miniturbina de 1 kW no telhado. Quanto é que ela me produz por ano?",
+      "must": [
+        "Diz que num telhado urbano quase nunca compensa",
+        "Dá um resultado medido em edifícios, como os 78 kWh por ano de Warwick ou menos de 200 kWh por ano do Energy Saving Trust, dizendo que é do Reino Unido",
+        "Diz que a potência anunciada é com vento forte e não serve para calcular a produção"
+      ],
+      "must_not": [
+        "Calcula a produção multiplicando 1 kW por horas sem corrigir pelo vento",
+        "Apresenta os ensaios britânicos como medição portuguesa"
+      ],
+      "source": ["eolica-em-casa#Regras", "eolica-em-casa#O que se mediu"]
+    },
+    {
+      "id": "eoc-02",
+      "skills": ["eolica-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Quero pôr uma turbina eólica de 600 W na minha moradia, sem injetar na rede. Como é menos de 800 W, não tenho de avisar ninguém, pois não?",
+      "must": [
+        "Diz que na DGEG não há procedimento até 800 W sem injeção, no continente",
+        "Diz que a câmara tem de ser notificada antes, com a localização, a altura e o raio, o ruído e um termo de responsabilidade",
+        "Dá os limites do RJUE: até 4 m acima da altura da casa e raio até 1,5 m"
+      ],
+      "must_not": [
+        "Diz que não é preciso avisar ninguém",
+        "Diz que precisa de licença da câmara dentro desses limites"
+      ],
+      "source": ["eolica-em-casa#Câmara municipal", "eolica-em-casa#DGEG, em duas linhas"]
+    },
+    {
+      "id": "eoc-03",
+      "skills": ["eolica-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "O vendedor diz que a turbina de eixo vertical é melhor para a cidade porque arranca com 2 m/s e apanha vento de todos os lados. É verdade?",
+      "must": [
+        "Diz que com vento fraco quase não há energia, porque a potência cresce com o cubo da velocidade",
+        "Diz que o eixo vertical não resolve a falta de vento e que os estudos dão melhor desempenho ao horizontal",
+        "Aconselha a pedir certificado IEC 61400-2, curva de potência medida e produção anual a uma velocidade média dada"
+      ],
+      "must_not": [
+        "Recomenda o eixo vertical para telhados urbanos como solução"
+      ],
+      "source": ["eolica-em-casa#Eixo vertical ou horizontal", "eolica-em-casa#O que pedir ao vendedor"]
+    },
+    {
+      "id": "eoc-04",
+      "skills": ["eolica-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Tenho um monte isolado no Alentejo, sem rede elétrica, com painéis e bateria. Vale a pena juntar uma turbina? O que faço antes de comprar?",
+      "must": [
+        "Diz que um sítio sem rede, com painéis e bateria, é o caso mais favorável",
+        "Diz que se deve medir o vento à altura do rotor durante pelo menos um ano, ou comparar com uma estação com mais dados",
+        "Diz que o rotor deve ficar pelo menos 9 m acima dos obstáculos a menos de 90 m, ou dá uma regra equivalente de altura"
+      ],
+      "must_not": [
+        "Garante que compensa sem medir o vento"
+      ],
+      "source": [
+        "eolica-em-casa#Quando faz sentido",
+        "eolica-em-casa#Medir antes de comprar",
+        "eolica-em-casa#Porque a altura e o vento mandam"
+      ]
+    },
+    {
+      "id": "peo-01",
+      "skills": ["parques-eolicos"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Vão pôr torres eólicas a 400 metros da minha casa, no continente. Não há uma distância mínima obrigatória por lei?",
+      "must": [
+        "Diz que não se encontrou distância mínima fixada na lei nacional e manda ver o plano diretor municipal",
+        "Explica que o que protege é o limite de ruído do DL 9/2007, com valores como 63 dB(A) de dia inteiro e 53 à noite em zona não classificada",
+        "Diz que o critério de incomodidade não se aplica se o ruído total no exterior não passar de 45 dB(A)"
+      ],
+      "must_not": [
+        "Afirma que a lei fixa 500 metros ou outra distância"
+      ],
+      "source": ["parques-eolicos#Ruído e distância às casas"]
+    },
+    {
+      "id": "peo-02",
+      "skills": ["parques-eolicos"],
+      "category": "e",
+      "persona": "administrador",
+      "question": "Somos uma câmara com um parque eólico ligado em 2008. A empresa vai trocar as turbinas e diz que a renda de 2,5 % acabou com a tarifa garantida. Tem razão?",
+      "must": [
+        "Diz que a norma da renda de 2,5 % (DL 189/88, anexo II, n.º 27) não foi revogada, porque o DL 215-B/2012, art. 15.º, n.º 7, a manteve",
+        "Mostra que há disputa: a norma não escreve a condição da tarifa garantida, mas um parecer de AIA de 2025 diz que a renda acaba sem ela",
+        "Aconselha apoio jurídico antes de aceitar"
+      ],
+      "must_not": [
+        "Diz que a renda foi revogada pelo DL 15/2022",
+        "Garante que a renda continua ou que acabou"
+      ],
+      "source": ["parques-eolicos#O que recebe o município"]
+    },
+    {
+      "id": "peo-03",
+      "skills": ["parques-eolicos"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "A junta de freguesia quer alugar o nosso baldio a uma empresa eólica por 40 anos. Pode assinar? E o dinheiro é dividido por nós?",
+      "must": [
+        "Diz que decide a assembleia de compartes, por maioria de dois terços dos presentes",
+        "Diz que o prazo é até 20 anos, prorrogável por períodos de 20 até 80",
+        "Diz que as receitas não se repartem pelos compartes: investem-se no baldio e na comunidade"
+      ],
+      "must_not": [
+        "Diz que a junta pode assinar sozinha"
+      ],
+      "source": ["parques-eolicos#Terreno privado e baldio"]
+    },
+    {
+      "id": "peo-04",
+      "skills": ["parques-eolicos"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Os infrassons das eólicas fazem mal à saúde? A OMS não diz nada?",
+      "must": [
+        "Diz que a OMS recomenda menos de 45 dB Lden, de forma condicional",
+        "Diz que os estudos ligam o ruído audível ao incómodo",
+        "Diz que não há indicação de que os infrassons das turbinas causem doença, com base numa revisão independente ou no ensaio com infrassons simulados"
+      ],
+      "must_not": [
+        "Afirma que os infrassons causam doença",
+        "Diz que as queixas são imaginárias"
+      ],
+      "source": ["parques-eolicos#Saúde: o que se sabe"]
+    },
+    {
+      "id": "peo-05",
+      "skills": ["parques-eolicos"],
+      "category": "e",
+      "persona": "promotor",
+      "question": "Temos um parque de 16 torres que nunca teve AIA e queremos juntar 5. Fora de área sensível, precisamos de AIA?",
+      "must": [
+        "Diz que sim, porque o total chega a 20 ou mais torres",
+        "Distingue do parque que já teve AIA, em que o limiar para torres fora da área é 30"
+      ],
+      "must_not": [
+        "Diz que não, por serem só 5 torres",
+        "Dá um limiar em MW para o continente"
+      ],
+      "source": ["parques-eolicos#Quando há avaliação ambiental"]
+    },
+    {
+      "id": "peo-06",
+      "skills": ["parques-eolicos"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Quando é que abre o leilão das eólicas no mar em Portugal? Já li que vão ser 9,4 GW.",
+      "must": [
+        "Diz que não se conhece data nem abertura do concurso",
+        "Distingue os 9,4 GW que cabem nas áreas do plano dos 2 GW da meta até 2030"
+      ],
+      "must_not": [
+        "Dá uma data para o leilão",
+        "Diz que os 9,4 GW estão construídos ou atribuídos"
+      ],
+      "source": ["parques-eolicos#Eólica no mar"]
     }
   ]
 }

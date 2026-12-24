@@ -4,6 +4,7 @@
     {"id": "carregamento", "pt": "Carregamento", "en": "Charging", "standards": true},
     {"id": "veiculos", "pt": "Veículos", "en": "Vehicles", "standards": false},
     {"id": "solar", "pt": "Solar", "en": "Solar", "standards": true},
+    {"id": "renovaveis", "pt": "Outras renováveis", "en": "Other renewables", "standards": true},
     {"id": "armazenamento", "pt": "Armazenamento", "en": "Storage", "standards": true},
     {"id": "energia", "pt": "Energia", "en": "Energy", "standards": false},
     {"id": "edificios", "pt": "Edifícios", "en": "Buildings", "standards": true},

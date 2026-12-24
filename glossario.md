@@ -109,3 +109,12 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | sistema agrovoltaico | — | Na lei, painéis que servem só o autoconsumo da atividade agrícola do próprio terreno. "Agrivoltaico" é o uso corrente para qualquer mistura de painéis e agricultura. |
 | RAN | — | Reserva Agrícola Nacional: solos agrícolas protegidos. |
 | REN (reserva ecológica) | — | Reserva Ecológica Nacional: áreas com função ecológica ou de risco. Não confundir com a REN que opera a rede de transporte. |
+| turbina eólica | ventoinha eólica; moinho elétrico | Máquina que transforma vento em eletricidade. As pequenas, para casas e quintas, seguem a norma IEC 61400-2. |
+| curva de potência | — | A potência que uma turbina dá a cada velocidade do vento. Mede-se pela IEC 61400-12-1. |
+| limite de Betz | — | O máximo teórico, 59 %, da energia do vento que atravessa o rotor e que uma turbina consegue tirar. |
+| aerogerador | — | Turbina eólica de um parque. A lei da AIA conta torres. |
+| baldio | — | Terreno comunitário de uma localidade. Decide sobre ele a assembleia de compartes, não a junta (Lei n.º 75/2017). |
+| comparte | — | Quem tem direito a usar e gerir um baldio e consta do caderno de recenseamento. |
+| balizagem | — | Pintura e luzes que tornam uma torre visível para aeronaves. |
+| TUPEM | — | Título de utilização privativa do espaço marítimo: o direito de ocupar uma zona do mar, por concessão, licença ou autorização (DL 38/2015). |
+| PAER | — | Plano de afetação para as energias renováveis offshore: as zonas do mar reservadas para esses projetos (Resolução do Conselho de Ministros n.º 19/2025). |
