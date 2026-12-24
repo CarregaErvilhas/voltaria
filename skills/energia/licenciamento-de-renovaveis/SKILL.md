@@ -111,7 +111,7 @@ O deferimento da licença prova-se com certidão (DL 15/2022, art. 14.º-B, n.º
 
 ### AIA: quando é obrigatória
 
-Continente e Madeira: DL 151-B/2013, anexo II, n.os 2, 3 e 10. Os do solar, da eólica e das linhas no caso geral são do DL 11/2023; os restantes, do DL 152-B/2017. Nos Açores são outros: ver «Açores e Madeira».
+Continente e Madeira: DL 151-B/2013, anexo II, n.os 2, 3 e 10. Os do solar, da eólica, das linhas e das barragens no caso geral são do DL 11/2023; os restantes, do DL 152-B/2017. Nos Açores são outros: ver «Açores e Madeira».
 
 | Projeto | Fora de área sensível | Em área sensível |
 |---|---|---|
@@ -227,7 +227,7 @@ Art. 49.º, para centrais e baterias com mais de 1 MVA de potência de ligação
 - Decreto-Lei n.º 100/2026, de 22 de maio (gestão dos títulos de reserva de capacidade, até 30-06-2027): https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2026-1125313599
 - Resolução do Conselho de Ministros n.º 172-A/2026, de 25 de agosto (programa das zonas de aceleração): https://files.diariodarepublica.pt/1s/2026/08/16401/0000200084.pdf
 - Decreto-Lei n.º 151-B/2013, versão consolidada (avaliação de impacte ambiental): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-70122774
-- Decreto-Lei n.º 11/2023, de 10 de fevereiro (limiares de AIA do solar, da eólica e das linhas, no anexo II): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
+- Decreto-Lei n.º 11/2023, de 10 de fevereiro (limiares de AIA do solar, da eólica, das linhas e das barragens, no anexo II): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
 - Decreto-Lei n.º 152-B/2017, de 11 de dezembro (limiares de AIA que o anterior não mudou: hídrica, furos, linhas em área sensível): https://files.diariodarepublica.pt/1s/2017/12/23601/0001200052.pdf
 - Declaração de Retificação n.º 6/2025/1, de 24 de janeiro (reequipamento e AIA, art. 62.º do DL 15/2022): https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2025-904742816
 - Decreto-Lei n.º 73/2009, versão consolidada (RAN): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34546775

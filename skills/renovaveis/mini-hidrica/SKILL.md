@@ -66,7 +66,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - **Quem decide:** a APA, pela administração da região hidrográfica (ARH) do local (DL 226-A/2007, art. 12.º).
 - **Pede primeiro informação prévia:** diz o local e o que queres fazer, a APA responde em 30 dias e a resposta vincula-a se fizeres o pedido no prazo de um ano (art. 11.º). Não afasta as regras do concurso nem pareceres vinculativos posteriores, como o do ICNF (n.º 4). É o passo mais barato antes de encomendar um projeto.
-- **Silêncio:** na autorização vale como sim ao fim de 45 dias, exceto em zonas de seca severa ou extrema (art. 17.º). Para a licença e a concessão não encontrámos regra igual: não contes com isso.
+- **Silêncio:** na autorização vale como sim ao fim de 45 dias, exceto na captação para consumo humano e em zonas de seca severa ou extrema (art. 17.º). Para a licença e a concessão não encontrámos regra igual: não contes com isso.
 
 ### Moinhos e azenhas: o regime próprio
 

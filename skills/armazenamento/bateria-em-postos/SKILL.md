@@ -60,7 +60,7 @@ Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armaze
 - Se o local estiver longe do posto de transformação de distribuição mais próximo, pode ser preciso construir um novo PT, com espaço cedido e parte dos custos suportada pelo cliente (E-REDES).
 - A ordem correta: pedir condições de ligação com e sem bateria, comparar prazos e custos, e só depois dimensionar.
 - A bateria não é uma fonte infinita: se carrega devagar, a energia diária disponível é limitada pela ligação.
-- **Horário de ponta novo a partir de 01-04-2027** em BTE e MT: passa para o fim do dia, entre as 17h00 e as 23h30 conforme o ciclo, a zona e a estação. Faz a conta com esses períodos (tabela em `bateria-na-empresa`) e com as horas em que o posto carrega mais.
+- **Horário de ponta novo a partir de 01-04-2027** em BTE e MT: passa para o fim do dia, entre as 17h00 e as 23h30 conforme o ciclo, a zona e a estação. Faz a conta com esses períodos (quadro em `tarifas-de-eletricidade`; escolha do ciclo em `bateria-na-empresa`) e com as horas em que o posto carrega mais.
 
 ## Ligação em MT e licenciamento
 
