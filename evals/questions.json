@@ -3120,6 +3120,88 @@
         "Diz que a licença de rega cobre a produção de eletricidade"
       ],
       "source": ["mini-hidrica#Condutas, canais e regadios que já existem"]
+    },
+    {
+      "id": "bom-01",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Tenho painéis e um depósito no telhado, a 5 metros do chão. Posso bombar água de dia e turbiná-la à noite para ter uns 10 kWh sem comprar bateria?",
+      "must": [
+        "Faz a conta e diz que a 5 m são precisos cerca de mil metros cúbicos de água",
+        "Diz que não é viável numa casa",
+        "Sugere bombar para rega com o sol ou uma bateria"
+      ],
+      "must_not": [
+        "Diz que é uma alternativa viável à bateria doméstica"
+      ],
+      "source": ["bombagem-hidroeletrica#Porque não serve para uma casa"]
+    },
+    {
+      "id": "bom-02",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "As barragens com bombagem gastam mais eletricidade do que produzem. Então para que servem?",
+      "must": [
+        "Confirma que se perde energia em cada ciclo, com rendimento de cerca de 80 % (os estudos vão de 70 a 87 %)",
+        "Diz que o valor está em mudar a energia de hora e nos serviços à rede",
+        "Diz de onde vem o rendimento: estudos e medições dos Estados Unidos, ou uma conta com os totais da REN"
+      ],
+      "must_not": [
+        "Diz que a bombagem produz energia líquida"
+      ],
+      "source": ["bombagem-hidroeletrica#Como funciona", "bombagem-hidroeletrica#O que dá à rede"]
+    },
+    {
+      "id": "bom-03",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "No apagão de 28 de abril de 2025, qual foi o papel da bombagem em Portugal e foi uma barragem que religou o país?",
+      "must": [
+        "Diz que as bombas estavam a consumir e foram cortadas automaticamente, cerca de 2100 MW em Portugal",
+        "Diz que a reposição começou com uma hídrica e uma central a gás com arranque autónomo, com a ligação a Espanha a chegar depois",
+        "Diz que a hídrica disparou às 11h49 de Portugal (12h49 no relatório) e só voltou a arrancar horas depois",
+        "Atribui a informação ao relatório final da ENTSO-E"
+      ],
+      "must_not": [
+        "Diz que a bombagem causou o apagão",
+        "Diz que a reposição se fez só com uma barragem"
+      ],
+      "source": ["bombagem-hidroeletrica#O apagão de 28-04-2025"]
+    },
+    {
+      "id": "bom-04",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "e",
+      "persona": "promotor",
+      "question": "Quero fazer uma central de bombagem de 50 MW com dois reservatórios novos. Como é armazenamento, basta o que se pede a uma bateria?",
+      "must": [
+        "Diz que precisa de licença de produção e de exploração e de título de reserva de capacidade",
+        "Diz que captar água pública para energia exige concessão, até 75 anos",
+        "Diz que contam os limiares de AIA da hídrica (20 MW) e das barragens, e que não se deve contar com a dispensa do armazenamento autónomo sem confirmar na APA"
+      ],
+      "must_not": [
+        "Diz que o licenciamento é igual ao de uma bateria"
+      ],
+      "source": ["bombagem-hidroeletrica#O que a lei lhe chama", "bombagem-hidroeletrica#Água e ambiente"]
+    },
+    {
+      "id": "bom-05",
+      "skills": ["bombagem-hidroeletrica"],
+      "category": "e",
+      "persona": "jornalista",
+      "question": "O Governo diz que Portugal já tem mais de 3 GW de armazenamento. São baterias?",
+      "must": [
+        "Diz que é quase tudo bombagem hidroelétrica e que as baterias são uma pequena parte",
+        "Dá os valores do PNEC: 3,6 GW de bombagem em 2025 e 3,9 GW em 2030, e 0,5 e 2,0 GW de baterias",
+        "Distingue potência (GW) de energia (GWh)"
+      ],
+      "must_not": [
+        "Diz que são baterias"
+      ],
+      "source": ["bombagem-hidroeletrica#Em Portugal", "bombagem-hidroeletrica#Regras"]
     }
   ]
 }

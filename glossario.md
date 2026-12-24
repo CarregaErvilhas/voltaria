@@ -123,3 +123,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | caudal ecológico | — | A água que tem de continuar no rio para manter os peixes e o ecossistema (Lei 7/2008, arts. 3.º e 12.º). |
 | açude | — | Obra baixa que atravessa um rio para subir ou desviar a água. Para a segurança conta a altura: pode ser uma barragem (DL 21/2018). |
 | bomba a funcionar como turbina | — | Bomba centrífuga usada ao contrário para produzir eletricidade. Precisa de caudal estável. |
+| bombagem hidroelétrica | — | Guardar eletricidade a bombar água para um reservatório alto e turbiná-la depois. É armazenamento, não é produção. |
+| grupo reversível | — | Máquina hidroelétrica que trabalha como bomba e como turbina. |
+| rendimento do ciclo | — | A energia que sai a dividir pela que entrou, numa volta completa de carga e descarga. |
+| arranque autónomo | — | Capacidade de uma central arrancar sem ajuda da rede, para a repor depois de um apagão. Também se diz black start (DL 15/2022, art. 101.º). |
