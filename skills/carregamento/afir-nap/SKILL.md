@@ -10,7 +10,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Regras
 
 - Distingue sempre o que é obrigação europeia (AFIR) do que é legislação nacional portuguesa (DL 93/2025, DL 155/2026) e do que é a operação concreta do NAP (MOBI.E, IMT-IP).
-- Não cites números (prazos, distâncias, potências mínimas) de memória. Consulta o texto do AFIR e os decretos-lei para valores exatos. O AFIR fixa potências mínimas por nó da rede TEN-T e prazos de implantação; confirma sempre na versão oficial.
+- Não cites números (prazos, distâncias, potências mínimas) de memória. Consulta o texto do AFIR e os decretos-lei para valores exatos. As distâncias, potências e prazos da rede TEN-T estão na skill `afir`, com o artigo.
 - Quando o utilizador pedir a lista de NAP europeus, de OPC ou de eMSP, remete para as listas de referência do Voltaria, no seu repositório (NAP, OPC e eMSP europeus: `docs/nap-europeus.md`, `docs/opcs-europeus.md`, `docs/emps-europeus.md`) e para os registos IDRO nacionais, que são a fonte que faz fé.
 - Para preços e estados em tempo real de postos portugueses, usa as ferramentas do ohmigo (`find_chargers`, `lookup_charger`), que leem o NAP da MOBI.E.
 

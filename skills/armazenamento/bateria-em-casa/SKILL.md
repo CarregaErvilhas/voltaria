@@ -53,7 +53,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Com bateria e backup:** alimenta os circuitos ligados à saída EPS enquanto houver carga. De dia pode usar PV e carregar **só se o sistema PV estiver configurado para funcionar em ilha**: um inversor PV AC acoplado do lado da rede desliga-se no apagão e não carrega a bateria. A potência contínua e de pico do EPS e a energia da bateria limitam o que se pode apoiar.
 - **Tempo de comutação:** de milissegundos (inversor com função UPS) a segundos (caixa de backup externa). Para um router ou um computador, 10 a 20 ms pode passar despercebido, mas a compatibilidade depende do equipamento (a reserva da fonte de alimentação varia) e deve ser verificada; para certos equipamentos médicos, não chega. Não compares números de arquiteturas diferentes sem ler o que medem.
 - **Island mode vs. off-grid:** em modo ilha a casa continua ligada à rede e isola-se quando ela falha; off-grid não há ligação. Uma instalação isolada não segue o procedimento de UPAC, mas cumpre as regras elétricas e de segurança. Confirma o enquadramento concreto com a DGEG.
-- Contexto do apagão ibérico de 28-04-2025: o relatório final da ENTSO-E descreve problemas de controlo de tensão e reativa, oscilações e disparos em cascata. O restabelecimento em Portugal continental ficou completo no início da madrugada seguinte (fonte: ERSE Explica e ENTSO-E).
+- Contexto do apagão ibérico de 28-04-2025: o relatório final da ENTSO-E descreve problemas de controlo de tensão e reativa, oscilações e disparos em cascata. Em Portugal continental, a rede de transporte ficou reposta às 23h22 desse dia e a distribuição às 3h00 do dia seguinte (hora de Portugal; o relatório usa a de Espanha, uma a mais).
 
 ## Dimensionamento
 
@@ -78,7 +78,9 @@ ciclos/ano = energia descarregada por dia / (nominal × DoD) × 365
 
 Exemplo aritmético, sem preços: 10 kWh, DoD 90 %, eficiência 90 %, reserva 20 % → 6,48 kWh AC numa noite. Para consumos de referência, a ERSE publica consumidores-tipo (casal sem filhos e casal com dois filhos) e a fração em vazio que usa nas contas tarifárias: é uma hipótese de referência, não a tua casa.
 
-Tarifas horárias: guardar 1 kWh no vazio e usá-lo na ponta só compensa se `eficiência × preço final da ponta − preço final do vazio − custo do ciclo` for positivo. Compara preços finais da fatura, não só as tarifas de acesso às redes. No continente, os períodos horários mudam em 2027 (Diretiva n.º 3/2026), em datas diferentes conforme o contador: ver `tarifas-de-eletricidade`.
+Tarifas horárias: guardar 1 kWh no vazio e usá-lo na ponta só compensa se `eficiência × preço final da ponta − preço final do vazio − custo do ciclo` for positivo. Compara preços finais da fatura, não só as tarifas de acesso às redes.
+
+**Os horários mudam em 2027.** No continente, cada contador bi ou tri-horário muda na sua data, entre 01-07 e 31-12-2027, e o comercializador avisa com 30 dias (Diretiva ERSE n.º 3/2026). Nessa altura é preciso reprogramar as horas de carga da bateria. As horas novas estão em `tarifas-de-eletricidade`.
 
 Vender excedente vs. guardar: o excedente vale, em regra, muito menos do que o kWh que compras. Guardar evita comprar à tarifa de consumo, mas tem perdas e desgaste. A resposta depende do preço da tua tarifa, do preço de venda e dos ciclos que a bateria fará. Vender não desgasta.
 
@@ -87,24 +89,25 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 ## Registo e licenciamento (resumo)
 
 - Uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1). Uma bateria sem produção ligada diretamente à rede é armazenamento autónomo, com registo prévio e certificado de exploração até 1 MW e licença acima disso (art. 11.º). Atrás do contador de uma casa, integrada na instalação de utilização, o enquadramento não está expressamente resolvido: confirma o caso concreto na DGEG antes de indicar um procedimento.
-- Os escalões de UPAC (isenção até 800 W sem injeção, comunicação prévia até 30 kW, registo prévio até 1 MW, licença acima) estão em `licenciamento-de-baterias`.
+- Os escalões de UPAC no continente (isenção até 800 W sem injeção, comunicação prévia até 30 kW, registo prévio até 1 MW, licença acima), a câmara, o condomínio e os impostos da venda estão em `licenciamento-de-paineis`; o que a bateria acrescenta, em `licenciamento-de-baterias`. Na Madeira a isenção é até 700 W e há inspeção acima de 6,9 kVA.
+- Fora da isenção, a lei exige ao titular **seguro de responsabilidade civil**, mesmo na comunicação prévia (art. 98.º, n.º 1).
 - A potência dos inversores pode fazer subir o escalão. Uma alteração de bateria na UPAC trata-se pelos mecanismos de alteração do título (art. 82.º).
-- O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração. Com armazenamento colocalizado há também o registo prévio da instalação de armazenamento (Despacho n.º 12991-A/2026): a comunicação prévia da produção não é o procedimento completo.
-- Acima de 800 W, a instalação tem de ser feita por entidade instaladora de instalações elétricas de serviço particular ou por técnico responsável, nos termos da Lei n.º 14/2015 e do DL n.º 96/2017. Em baixa tensão até 41,4 kVA, um técnico responsável pode executar a título individual, com seguro de responsabilidade civil.
+- O registo faz-se no Portal do Autoconsumo e das CER: "Nova MCP" até 30 kW ou "Nova UPAC" acima. Acima de 30 kW há inspeção e certificado de exploração. Com armazenamento colocalizado, o Despacho n.º 12991-A/2026 pede registo prévio até 1 MW, num só procedimento com a produção, o mais exigente dos dois (arts. 1.º, n.os 1, al. b), iii), e 5, e 2.º, n.º 2): a comunicação prévia dos painéis pode não chegar.
+- Acima de 800 W, a instalação tem de ser feita por entidade instaladora de instalações elétricas de serviço particular ou por técnico responsável, nos termos da Lei n.º 14/2015 e do DL n.º 96/2017 (art. 84.º, n.º 1). A exceção é o equipamento certificado que não careça de instalação, abaixo de 1,5 kW (n.º 2). Em baixa tensão até 41,4 kVA, um técnico responsável pode executar a título individual, com seguro de responsabilidade civil.
 
 ## Instalação e segurança (resumo)
 
-- RTIEBT (Portaria 949-A/2006), secção 551.8: baterias fixas em locais afetos a serviços elétricos ou recintos fechados de acesso condicionado, com ventilação quando aplicável.
+- RTIEBT (Portaria 949-A/2006), secção 551.8: bateria fixa em local afeto a serviços elétricos ou recinto fechado de acesso condicionado. O local, a ventilação e as exceções estão em `seguranca-de-baterias`.
 - Manual do fabricante: prevalece para temperatura, afastamentos, IP, humidade e orientação.
 - Boas práticas de incêndio (ex.: PAS 63100:2024, Reino Unido, não é lei portuguesa): não instalar em dormitórios, vias de evacuação, sótãos ou caves sem acesso ao exterior; prever ventilação e deteção.
-- Em Portugal não há norma específica para BESS residencial: aplica-se a SCIE ao local e aos circuitos de serviços elétricos (ver `seguranca-de-baterias`).
+- Em Portugal não há norma específica para BESS residencial, mas a regra de incêndio das baterias acima de 1 000 VAh (cerca de 1 kWh), pela letra da lei, aplica-se **também dentro de casa** [leitura nossa]. Manda confirmar com quem fiscaliza, antes de instalar: ver `seguranca-de-baterias`.
 - Local mais comum: garagem técnica ou compartimento técnico, longe de água, calor e colisão. Um sótão quente ou um armário pequeno costumam ser má ideia.
 
 ## IVA, IRS e apoios
 
-- **IVA:** a taxa reduzida da verba 2.37 da Lista I do CIVA (equipamentos de aproveitamento solar) cessou em 30-06-2025 e não foi reposta pelo OE 2026. Desde então aplica-se a taxa normal (23 % no continente, 22 % na Madeira, 16 % nos Açores). Baterias vendidas em kit com solar beneficiaram dela até essa data; isoladas, só se a utilização se esgotasse na aplicação solar (informações vinculativas da AT). Não aceites um orçamento com 6 % sem justificação escrita.
-- **IRS:** não há dedução específica pela compra de painéis ou baterias (art. 78.º do CIRS). Existe a exclusão de tributação dos rendimentos da venda de excedente de UPAC até 1 MW, até um limite anual (art. 12.º, n.º 11 do CIRS; acima disso entra uma parte no regime simplificado).
-- **Apoios:** em dezembro de 2026 não encontrei aviso nacional aberto para uma bateria doméstica isolada. Existem programas regionais e municipais com prazos próprios, e o Vale Eficiência II simplificado, limitado a famílias já elegíveis. O Governo anunciou um "E-Lar fotovoltaico" sem aviso publicado: trata-o como **anunciado, não aberto**, e não prometas o apoio. Confirma sempre no Fundo Ambiental e no site da tua câmara.
+- **IVA:** a taxa reduzida da verba 2.37 da Lista I do CIVA (equipamentos de aproveitamento solar) cessou em 30-06-2025 e não foi reposta pelo OE 2026. Desde então aplica-se a taxa normal (23 % no continente, 22 % na Madeira, 16 % nos Açores). Baterias vendidas em kit com solar beneficiaram dela até essa data; isoladas, só se a utilização se esgotasse na aplicação solar (informações vinculativas da AT). Não aceites um orçamento com 6 % sem justificação escrita. A partir de 1 de janeiro de 2027 confirma se o OE 2027 mudou isto (`incentivos`).
+- **IRS:** não encontrámos dedução em vigor pela compra de painéis ou baterias; o antigo benefício foi revogado em 2011 (Estatuto dos Benefícios Fiscais, art. 73.º). Existe a exclusão de tributação dos rendimentos da venda de excedente de UPAC até 1 MW, até um limite anual (art. 12.º, n.º 11 do CIRS; acima disso entra uma parte no regime simplificado).
+- **Apoios:** a 24-12-2026 não encontrámos nenhum apoio nacional aberto a novos candidatos para uma bateria em casa. O mecanismo simplificado do Vale Eficiência inclui painéis com ou sem bateria, mas só para famílias já dadas como elegíveis que aguardavam facilitador técnico, e com um prazo curto. Do "E-Lar fotovoltaico" só conhecemos declarações do Governo [imprensa]: não prometas o apoio. O que está fechado, o que foi anunciado, as ilhas e como confirmar estão em `incentivos`.
 
 ## Confusões a corrigir
 
@@ -115,7 +118,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - **«As baterias pagam IVA a 6 %.»** A taxa reduzida terminou em 30-06-2025, salvo reposição.
 - **«Há um apoio do Fundo Ambiental para baterias.»** Verifica a data: os avisos mudam e muitos estão encerrados.
 - **«A bateria muda o regime da UPAC.»** Segue o procedimento da produção; pode mudar o escalão e o carregamento da rede.
-- **«Até 30 kW não preciso de tratar de nada.»** Até 800 W sem injeção há isenção; acima disso e até 30 kW há comunicação prévia, exceto se a isenção se aplicar; mesmo uma UPAC isenta é inscrita no portal da DGEG. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
+- **«Até 30 kW não preciso de tratar de nada.»** Só até 800 W e sem injeção é que os painéis não têm procedimento na DGEG (art. 11.º, n.º 5, al. a)); com bateria, não é claro se há registo (`licenciamento-de-baterias`). Até 800 W com injeção, e daí até 30 kW, há comunicação prévia. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
 - **«O inversor híbrido é sempre a melhor escolha.»** Num retrofit, uma bateria AC pode ser mais simples e barata.
 - **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
 - **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.
@@ -127,7 +130,8 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 
 ### Legislação
 
-- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional, UPAC e armazenamento): https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016
+- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional, UPAC e armazenamento): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
+- Despacho n.º 12991-A/2026, publicado a 23 de outubro e em vigor desde 24 (procedimentos de controlo prévio de armazenamento; revoga o Despacho n.º 1859/2025): https://files.diariodarepublica.pt/2s/2026/10/206000002/0000200009.pdf
 - Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao regime do SEN): https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687
 - Código do IRS (art. 12.º, n.º 11, venda de excedente): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cod_download/Documents/cirs.pdf
 - CIVA, Lista I (taxas reduzidas): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/c-iva-listas.aspx
@@ -139,13 +143,14 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - IEC 60364-5-57:2022 (instalações BT: baterias secundárias estacionárias): https://webstore.iec.ch/en/publication/29235
 - IEC 62485-5:2020 (operação segura de baterias estacionárias de iões de lítio): https://webstore.iec.ch/en/publication/29086
 - EN 50549-1:2019+A1:2023 (ligação de geradores à rede de distribuição BT): https://www.evs.ee/en/evs-en-50549-1-2019-a1-2023-consolidated
-- IEC 62116 (ensaio de anti-ilhamento): https://webstore.iec.ch/en/publication/27720
+- IEC 62116:2014 (ensaio de anti-ilhamento): https://webstore.iec.ch/en/publication/6479
 - PAS 63100:2024 (instalação de baterias em edifícios, Reino Unido): https://www.bsigroup.com/siteassets/pdf/en/insights-and-media/insights/brochures/pas-63100-2024.pdf
 
 ### Outras fontes
 
-- ERSE, Tarifas e preços 2026: https://www.erse.pt/media/irglmtt3/tarifas-e-pre%C3%A7os-se-2026.pdf
+- ERSE, Tarifas e preços 2027: https://www.erse.pt/media/nrzbuoja/tarifas-e-pre%C3%A7os-se-2027.pdf
 - ERSE, Diretiva n.º 3/2026 (períodos horários): https://www.erse.pt/media/3hanbooq/diretiva-n%C2%BA-3_2026-19-de-agosto-aprova-os-per%C3%ADodos-hor%C3%A1rios.pdf
+- ERSE, comunicado sobre os novos períodos horários (31-07-2026): https://www.erse.pt/media/4kply050/comunicado_novos-per%C3%ADodos-hor%C3%A1rios.pdf
 - ERSE, FAQ do regime de autoconsumo: https://www.erse.pt/media/441ar2pe/faq-do-regime-de-autoconsumo_v20250513.pdf
 - E-REDES, Guia explicativo do autoconsumo (07/2025): https://www.e-redes.pt/sites/eredes/files/2025-07/Guia_Explicativo_do_Autoconsumo.pdf
 - DGEG, autoconsumo e CER (pedido de inscrição e registo): https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/producao-descentralizada-autoconsumo-e-upp-mp-mn/autoconsumo-e-cer/1-pedido-de-inscricao-e-registo/

@@ -60,20 +60,21 @@ Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armaze
 - Se o local estiver longe do posto de transformação de distribuição mais próximo, pode ser preciso construir um novo PT, com espaço cedido e parte dos custos suportada pelo cliente (E-REDES).
 - A ordem correta: pedir condições de ligação com e sem bateria, comparar prazos e custos, e só depois dimensionar.
 - A bateria não é uma fonte infinita: se carrega devagar, a energia diária disponível é limitada pela ligação.
+- **Horário de ponta novo a partir de 01-04-2027** em BTE e MT: passa para o fim do dia, entre as 17h00 e as 23h30 conforme o ciclo, a zona e a estação. Faz a conta com esses períodos (quadro em `tarifas-de-eletricidade`; escolha do ciclo em `bateria-na-empresa`) e com as horas em que o posto carrega mais.
 
 ## Ligação em MT e licenciamento
 
 - Processo em duas fases: **PCND** (pedido de condições) e **PLR** (pedido de ligação), no Manual de Ligações da E-REDES. Documentos: ficha eletrotécnica, planta do ponto de entrega, polígono do recinto, acessos, coordenadas, esquema unifilar e planta do PT. A E-REDES conduz o estudo, submete o processo à DGEG e o requisitante suporta vistoria e licença de exploração; antes de ligar há protocolo de exploração, ensaio das proteções de interligação e contrato com comercializador.
 - A potência requisitada não pode ser inferior a 75 % da potência dos transformadores (excluindo reserva) e a contratada não pode exceder a requisitada. Instalar um transformador grande para o BESS pode obrigar a pedir mais potência do que a bateria precisa [inferido].
-- **Atividade de armazenamento** (DL 15/2022): no armazenamento autónomo, até 1 MW registo prévio e certificado; acima de 1 MW licença; com AIA **ou avaliação de incidências ambientais**, licença. Se a bateria estiver colocalizada com uma UPAC, o procedimento da produção incorpora o armazenamento (art. 79.º, n.º 1). O carregamento da rede depende da capacidade fixada pelo operador de rede e pelo gestor global (art. 79.º, n.os 3 e 4).
+- **Atividade de armazenamento** (DL 15/2022): no armazenamento autónomo, até 1 MW registo prévio e certificado; acima de 1 MW licença; com AIA **ou avaliação de incidências ambientais**, licença. Se a bateria estiver colocalizada com uma UPAC, o procedimento da produção incorpora o armazenamento (art. 79.º, n.º 1), mas **a verificação da capacidade de carregamento continua obrigatória** (art. 79.º, n.os 3 e 4; Despacho n.º 12991-A/2026, art. 1.º, n.os 2 e 3): são o operador de rede e o gestor global que a fixam. Obrigações do titular e soma de potências a menos de 2 km: `licenciamento-de-baterias`.
 - **Instalação elétrica** (DL 96/2017): em MT é serviço particular do Tipo B, com projeto e vistoria da DGEG; em BT é Tipo C, com inspeção por EIIEL, dispensada em potências muito baixas.
-- **AIA:** a APA enquadra os BESS no Anexo II do RJAIA; o Despacho Conjunto APA/DGEG n.º 2/2025 pode dispensar AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação [terceiros]: confirma no texto as condições (localização e trabalhos associados). Um BESS de posto está em regra muito abaixo desses limiares [inferido], mas continua sujeito a SCIE, município e outras autorizações.
-- O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede, e admite acesso com restrições onde o reforço não seja eficiente (art. 52.º-A), com dispositivo certificado de controlo de potência.
+- **AIA:** um BESS de posto está em regra muito abaixo dos limiares de dispensa, 50 MW/200 MWh ou 20 MW/80 MWh em áreas sensíveis [inferido]; condições em `licenciamento-de-baterias`. Continua sujeito a SCIE e, até 1 MW, a notificação prévia à câmara (DL 15/2022, art. 48.º, n.º 6).
+- O DL 130/2026 admite acesso com restrições onde o reforço não seja eficiente (art. 52.º-A), com dispositivo certificado de controlo de potência.
 
 ## Segurança
 
 - Não há norma nacional dedicada a BESS. O setor usa IEC 62933-5-2, IEC 62619, UL 9540/9540A e NFPA 855 (esta última dos EUA, não lei portuguesa).
-- A SCIE aplica-se ao posto e ao BESS (compartimentação, ventilação, meios de socorro). Um contentor ao ar livre é analisado caso a caso.
+- A SCIE aplica-se ao posto e ao BESS (compartimentação, ventilação, meios de socorro). Um contentor ao ar livre é analisado caso a caso: a lei não o prevê (ver `seguranca-de-baterias`).
 - Para cargas críticas, lembra que um BESS não é uma UPS por omissão.
 - Em postos, a separação entre a bateria estacionária do edifício e a bateria do carro é uma fronteira a explicar ao utilizador.
 
@@ -97,26 +98,28 @@ Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armaze
 ### Legislação
 
 - Decreto-Lei n.º 93/2025, de 6 de agosto (novo regime da mobilidade elétrica): https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025-928937303
-- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016
+- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
 - Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular): https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2017-107987277
 - Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao SEN): https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687
 - Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
 - Regulamento Delegado (UE) 2025/656 (normas de comunicação veículo-posto): https://eur-lex.europa.eu/eli/reg_del/2025/656/oj
 - ERSE, Regulamento n.º 7/2026 (Regulamento da Mobilidade Elétrica): https://www.erse.pt/media/xelfooyw/rme-reg-7_2026.pdf
+- ERSE, Diretiva n.º 3/2026, de 19 de agosto (novos períodos horários): https://diariodarepublica.pt/dr/detalhe/diretiva/3-2026-1159784501
+- Despacho n.º 12991-A/2026 da DGEG (controlo prévio do armazenamento): https://files.diariodarepublica.pt/2s/2026/10/206000002/0000200009.pdf
 - ERSE, Regulamento n.º 815/2023 (autoconsumo): https://diariodarepublica.pt/dr/detalhe/regulamento/815-2023-216251911
-- Decreto-Lei n.º 151-B/2013, de 31 de outubro (AIA): https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-164144
+- Decreto-Lei n.º 151-B/2013, de 31 de outubro (AIA): https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863
 
 ### Normas e standards
 
 - IEC 62933-5-2:2025 (segurança de sistemas de armazenamento eletroquímicos ligados à rede): https://webstore.iec.ch/en/publication/68297
 - IEC 62619:2022 (segurança de células e baterias de lítio industriais): https://webstore.iec.ch/en/publication/64073
-- ISO 15118-20 (comunicação veículo-posto, segunda geração): https://webstore.iec.ch/en/publication/59678
+- ISO 15118-20 (comunicação veículo-posto, segunda geração): https://www.iso.org/standard/77845.html
 - EN 50549-1:2019+A1:2023 (ligação de geradores à rede BT): https://www.evs.ee/en/evs-en-50549-1-2019-a1-2023-consolidated
 
 ### Outras fontes
 
 - Comissão Europeia, perguntas e respostas sobre o AFIR: https://transport.ec.europa.eu/transport-themes/clean-transport/alternative-fuels-sustainable-mobility-europe/alternative-fuels-infrastructure/questions-and-answers-regulation-deployment-alternative-fuels-infrastructure-eu-20231804_en
-- E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://www.e-redes.pt/sites/eredes/files/2026-01/Manual%20Ligaco%CC%83es%20a%CC%80%20Rede%20Revisto_11%20Edica%CC%83o_2025_26Dez.pdf
+- E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://provedordocliente.e-redes.pt/Files/PDF/Manual_Ligacoes_a_Rede_Revisto_11_%20Edicao_2025_26Dez.pdf
 - E-REDES, pedidos de ligação à rede (FAQ): https://www.e-redes.pt/pt-pt/ajuda/perguntas-frequentes/pedidos-de-ligacao-a-rede
 - DGEG, instalações elétricas de serviço particular: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/instalacoes-eletricas-de-servico-particular/procedimentos-e-controlo-das-instalacoes/inspecoes-e-vistorias/
 - APA, nota sobre AIA de sistemas BESS (28-05-2025): https://apambiente.pt/sites/default/files/_Avaliacao_Gestao_Ambiental/AAE/nota-bess_28.05.2025.pdf

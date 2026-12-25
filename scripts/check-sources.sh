@@ -61,6 +61,12 @@ if [ "$check_links" = 1 ]; then
     sed -n '/^## Fontes/,$p' "$f" | grep -Eo 'https://[^ )>,"]+' | sed 's/[.;,`]$//' | sort -u > "$tmp"
     while read -r url; do
       res=$(curl -s -o /dev/null -w '%{http_code} %{url_effective}' -L --max-time 30 -A 'Mozilla/5.0' "$url" || true)
+      # A server error counts only if it is still there a moment later.
+      case "$res" in
+        5*)
+          sleep 15
+          res=$(curl -s -o /dev/null -w '%{http_code} %{url_effective}' -L --max-time 30 -A 'Mozilla/5.0' "$url" || true) ;;
+      esac
       code=${res%% *}
       [ -n "$code" ] || code=000
       case "$res" in
@@ -76,10 +82,11 @@ if [ "$check_links" = 1 ]; then
       case "$code" in
         # 202/403/405: EUR-Lex, ISO and UNECE reject curl's user agent; the page exists.
         2*|3*|403|405) ;;
-        # No answer at all: some Portuguese public sites (ENSE) drop
-        # connections from cloud runners. A moved or deleted page answers
-        # 404/410, so this is reported but does not fail the check.
-        000) echo "::warning::$f: no answer from $url" ;;
+        # No answer, or a server error twice in a row: some Portuguese public sites (ENSE)
+        # drop connections from cloud runners, and the MOBI.E NAP API answers
+        # 500 to runners now and then. A moved or deleted page answers
+        # 404/410, so these are reported but do not fail the check.
+        000|5*) echo "::warning::$f: $code from $url" ;;
         *) echo "$f: $code $url"; bad=1 ;;
       esac
     done < "$tmp"

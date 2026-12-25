@@ -40,7 +40,7 @@ O EMS decide, o BMS protege, o PCS executa. Se o EMS pedir mais potência do que
 
 ## A fatura de uma empresa
 
-O Regulamento Tarifário da ERSE (Regulamento n.º 1218/2025) tem quatro parcelas relevantes em BTE, MT, AT e MAT:
+O Regulamento Tarifário da ERSE (aprovado pelo Regulamento n.º 1218/2025, na redação do Regulamento n.º 1530/2026, de 5 de novembro) tem quatro parcelas relevantes em BTE, MT, AT e MAT:
 
 1. **Potência contratada** (por kW e dia): a potência disponibilizada no ponto de entrega. Em BTE/MT/AT/MAT é atualizada pela **máxima potência tomada nos 12 meses anteriores, incluindo o mês da fatura**. Há um mínimo regulamentar para a potência contratada (Regulamento de Relações Comerciais, art. 193.º): o corte de picos não reduz a contratada abaixo desse valor sem acordo escrito, por isso não estimes poupanças lineares.
 2. **Potência em horas de ponta** (por kW e dia): `Pp = Ep ÷ Hp`, a energia ativa consumida em ponta a dividir pelas horas de ponta do período.
@@ -53,7 +53,15 @@ Notas:
 
 - A opção **tetra-horária** é a do segmento não residencial (BTE, MT, AT, MAT).
 - Em BTE/MT já não há tarifa regulada de venda: a energia é contratada no mercado liberalizado.
-- No continente, os períodos horários mudam em 2027 (Diretiva n.º 3/2026; em BTE, MT, AT e MAT, a partir de 1 de abril): ver `tarifas-de-eletricidade`. Confirma os períodos em vigor antes de programar o EMS: uma alteração de horários muda os picos da empresa.
+- Os períodos horários mudam em 2027: ver a secção seguinte.
+
+### Horários de ponta a partir de 01-04-2027
+
+No continente, em BTE, MT, AT e MAT, os novos períodos aplicam-se todos a **1 de abril de 2027**; até lá valem os antigos (Diretiva ERSE n.º 3/2026, art. 3.º, n.º 1). Deixa de haver ponta de manhã e ao início da tarde: no ciclo semanal, a ponta dos dias úteis passa para as 17h00-22h00 na hora de inverno e as 19h30-22h30 na de verão. O quadro completo está em `tarifas-de-eletricidade`.
+
+- **Muda o dimensionamento:** a ponta passa a um bloco seguido de 3 a 5 horas ao fim do dia, quando os painéis já produzem pouco. Um estudo feito com os horários antigos tem de ser refeito, e o EMS reprogramado para essa data.
+- **O ciclo semanal por épocas é outro ciclo**, só para quem o escolheu em MT, AT ou MAT. Não o confundas com o ciclo semanal do parágrafo anterior. No de épocas, a hora da ponta muda com a época e a área de rede. Nas áreas A e B, 17h00-22h00 na alta, 17h30-22h30 na média e 19h00-22h00 na baixa; na área C, 18h30-23h30, 17h00-22h00 e 18h00-21h00.
+- **Escolha do ciclo em MT, AT e MAT:** se a empresa nada disser até ao prazo que o comercializador comunicar, fica no ciclo semanal; pode mudar nos 60 dias seguintes sem a permanência de 12 meses (art. 8.º, n.os 4 a 6).
 
 ## Peak shaving
 
@@ -109,19 +117,18 @@ Receita aproximada por ciclo:
 
 ## Autoconsumo industrial e comunidades
 
-- Uma UPAC acima de 800 W e até 30 kW exige comunicação prévia; acima de 30 kW e até 1 MW, registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração (ver `licenciamento-de-baterias`).
-- O armazenamento numa UPAC segue o procedimento da produção, que o incorpora (DL 15/2022, art. 79.º, n.º 1). O carregamento da rede depende da capacidade fixada pelo operador de rede e pelo gestor global do SEN (art. 79.º, n.os 3 e 4).
-- **Autoconsumo coletivo (ACC):** tem regulamento interno, entidade gestora e regras de partilha; a partilha incide sobre a energia injetada por produção, armazenamento ou consumo com UPAC, apurada em períodos de 15 minutos. O armazenamento segue as regras da UPAC ou da instalação de consumo, conforme carrega ou descarrega (Regulamento do Autoconsumo, Regulamento n.º 815/2023).
-- **CER:** pode produzir, consumir, armazenar, comprar e vender energia renovável e aceder aos mercados, incluindo serviços de sistema, diretamente ou por agregação (DL 15/2022, art. 189.º, n.º 2).
-- **Hibridização:** acrescentar armazenamento a um centro eletroprodutor ou UPAC já titulado segue os arts. 74.º e seguintes; o título subsequente identifica a capacidade da nova unidade e altera o título de reserva preexistente. Só é hibridização se não aumentar a capacidade de injeção: se o armazenamento a exceder, o incremento tem procedimento próprio de reserva de capacidade. O setor lê que, dentro da hibridização, dispensa um novo TRC [análise de terceiros]: confirma na DGEG.
+- Os escalões da UPAC, a câmara e o condomínio estão em `licenciamento-de-paineis`; o que a bateria acrescenta, em `licenciamento-de-baterias`. O carregamento da rede depende da capacidade fixada pelo operador de rede e pelo gestor global do SEN (art. 79.º, n.os 3 e 4).
+- **Autoconsumo coletivo e CER:** ver `autoconsumo-coletivo`. Uma bateria pode entrar na partilha, e segue as regras da UPAC ou da instalação de consumo conforme descarrega ou carrega (Regulamento do Autoconsumo, Regulamento n.º 815/2023).
+- **Hibridização:** acrescentar armazenamento a um centro eletroprodutor ou UPAC já titulado segue os arts. 74.º e seguintes; o título subsequente identifica a capacidade da nova unidade e altera o título de reserva preexistente. Se não aumentar a capacidade de injeção, a lei dispensa um novo TRC (DL 15/2022, art. 18.º, n.º 3, al. b)); se a exceder, o acréscimo precisa de capacidade atribuída.
 
 ## Licenciamento (resumo)
 
 - **Atividade de armazenamento autónomo** (DGEG, DL 15/2022): até 1 MW, registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração; se sujeito a AIA, licença qualquer que seja a potência. Se a bateria estiver integrada numa UPAC, segue o procedimento da produção, que incorpora o armazenamento (art. 79.º, n.º 1). Prazos e títulos estão em `licenciamento-de-baterias`.
 - **Instalação elétrica** (DL 96/2017): em MT é instalação de serviço particular do Tipo B, com projeto obrigatório e vistoria da DGEG para a licença de exploração (uma inspeção por EIIEL pode substituir a vistoria nos termos do DL 96/2017, art. 12.º); em BT é Tipo C. As duas licenças são processos diferentes: um projeto pode ter uma e falhar a outra.
 - **Ligação à rede:** pedido de condições (PCND) e pedido de ligação (PLR) à E-REDES. A potência requisitada não pode ser inferior a 75 % da potência dos transformadores (excluindo reserva), e a contratada não pode exceder a requisitada (Manual de Ligações da E-REDES). Ter título de injeção não dá direito a carregar da rede.
-- **AIA:** a APA enquadra os BESS no Anexo II do RJAIA; o Despacho Conjunto APA/DGEG n.º 2/2025 dispensa AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação [terceiros]: confirma no texto. Num projeto colocalizado com produção já sujeita a AIA, a avaliação é a do projeto como um todo, incluindo a bateria: a dispensa do armazenamento não isenta o conjunto. O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede.
-- **Municipal:** o RJUE aplica-se conforme a potência e o PDM; há isenção de controlo prévio urbanístico até 1 MW e comunicação prévia acima (DL 30-A/2022, art. 4.º-A, segundo o guia municipal EMER 2030). Mesmo com isenção, confirma os deveres de notificação ao município (DL 15/2022, art. 48.º).
+- **AIA:** uma bateria autónoma de empresa fica em regra muito abaixo dos limiares (50 MW/200 MWh; 20 MW/80 MWh em áreas sensíveis) [inferido]. Com produção que precise de AIA, avalia-se o conjunto. Condições em `licenciamento-de-baterias`.
+- **Municipal:** até 1 MW não há controlo prévio urbanístico, mas é obrigatório notificar a câmara antes do registo na DGEG; acima, comunicação prévia, salvo em zona de aceleração de renováveis (ZAER) (DL 15/2022, art. 48.º, n.os 1, 3 e 6). O que cabe nestas zonas: `licenciamento-de-renovaveis`.
+- **Depois de ligada:** seguro obrigatório, inspeção de 8 em 8 anos e participação de acidentes, em `licenciamento-de-baterias`.
 
 ## Modelos de negócio e apoios
 
@@ -145,14 +152,15 @@ Receita aproximada por ciclo:
 
 ### Legislação
 
-- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016
+- Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
 - Decreto-Lei n.º 99/2024, de 3 de dezembro (armazenamento e hibridização): https://files.diariodarepublica.pt/1s/2024/12/23400/0000200217.pdf
 - Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao SEN): https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687
 - Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular): https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2017-107987277
-- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
-- ERSE, Diretiva n.º 1/2026 (tarifas de 2026): https://files.diariodarepublica.pt/2s/2026/01/004000000/0018600288.pdf
+- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário, texto original; o Regulamento n.º 1530/2026 mudou os arts. 87.º, 114.º e 181.º): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
+- ERSE, Diretiva n.º 3/2026, de 19 de agosto (novos períodos horários): https://diariodarepublica.pt/dr/detalhe/diretiva/3-2026-1159784501
+- ERSE, Diretiva n.º 1/2026 (tarifas de 2026, até 31-12-2026): https://files.diariodarepublica.pt/2s/2026/01/004000000/0018600288.pdf
 - ERSE, Regulamento n.º 815/2023 (autoconsumo): https://diariodarepublica.pt/dr/detalhe/regulamento/815-2023-216251911
-- Decreto-Lei n.º 151-B/2013, de 31 de outubro (AIA): https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-164144
+- Decreto-Lei n.º 151-B/2013, de 31 de outubro (AIA): https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863
 
 ### Normas e standards
 
@@ -163,11 +171,12 @@ Receita aproximada por ciclo:
 
 ### Outras fontes
 
-- ERSE, Tarifas e preços 2026: https://www.erse.pt/media/irglmtt3/tarifas-e-pre%C3%A7os-se-2026.pdf
+- ERSE, Tarifas e preços 2027: https://www.erse.pt/media/nrzbuoja/tarifas-e-pre%C3%A7os-se-2027.pdf
 - ERSE, Diretiva n.º 3/2026 (períodos horários): https://www.erse.pt/media/3hanbooq/diretiva-n%C2%BA-3_2026-19-de-agosto-aprova-os-per%C3%ADodos-hor%C3%A1rios.pdf
+- ERSE, comunicado sobre os novos períodos horários (31-07-2026): https://www.erse.pt/media/4kply050/comunicado_novos-per%C3%ADodos-hor%C3%A1rios.pdf
 - E-REDES, faturação de energia reativa: https://www.e-redes.pt/sites/eredes/files/2023-09/Factura%C3%A7%C3%A3o%20de%20energia%20reactiva.pdf
-- E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://www.e-redes.pt/sites/eredes/files/2026-01/Manual%20Ligaco%CC%83es%20a%CC%80%20Rede%20Revisto_11%20Edica%CC%83o_2025_26Dez.pdf
+- E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://provedordocliente.e-redes.pt/Files/PDF/Manual_Ligacoes_a_Rede_Revisto_11_%20Edicao_2025_26Dez.pdf
 - E-REDES, perguntas frequentes sobre pedidos de ligação: https://www.e-redes.pt/pt-pt/ajuda/perguntas-frequentes/pedidos-de-ligacao-a-rede
 - DGEG, produção de energia elétrica: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/
 - APA, nota sobre AIA de sistemas BESS (28-05-2025): https://apambiente.pt/sites/default/files/_Avaliacao_Gestao_Ambiental/AAE/nota-bess_28.05.2025.pdf
-- EMER 2030, Guia municipal para projetos de energia (março de 2026): https://emer.gov.pt/wp-content/uploads/2026/03/Guia-municipal_EMER_17-03.pdf
+- APA e DGEG, Despacho Conjunto n.º 2, de 31-07-2025 (armazenamento e AIA): https://www.dgeg.gov.pt/media/qygibgrz/apa_dgeg_2_armazenamento-de-energia-el%C3%A9trica-1.pdf

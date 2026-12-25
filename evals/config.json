@@ -18,11 +18,8 @@
     }
   },
   "backend": "cli",
-  "today": "2026-11-06",
-  "facts_for_skills": {
-    "incentivos": "*",
-    "empresas-e-frotas": "*"
-  },
+  "today": "2026-12-24",
+  "facts_for_skills": ["incentivos", "empresas-e-frotas"],
   "thresholds": {
     "improve": 0.2,
     "regress": -0.2,
@@ -44,6 +41,7 @@
   },
   "smoke_ids": [
     "cec-01", "cec-08", "sub-01", "sub-04", "ie-02",
-    "cp-01", "cp-02", "inc-02", "ef-01", "nap-01"
+    "cp-01", "cp-02", "inc-02", "ef-01", "nap-01",
+    "ps-01", "bdc-01", "lpa-01"
   ]
 }

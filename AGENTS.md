@@ -9,7 +9,7 @@ Voltaria is a set of Agent Skills in pt-PT about electric mobility and energy in
 - the **ohmigo MCP** (`CarregaErvilhas/ohmigo-mcp`), which serves both through one tool, `ev_rules_portugal`: `topic` alone returns a skill, `topic` + `query` the matching facts in `knowledge/` (the facts topic is the file name, e.g. `incentives`);
 - an **agent that rebuilds ocarroeletrico.com** from each Voltaria release. Its system prompt lives in the site's repo, not here.
 
-Each consumer decides how to present the content and in which language. Decisions and the reasons for them are in `docs/decisoes.md`: read it before changing structure, licensing or how sources are handled. Open work is in `docs/plano.md`; remove an item once it is done.
+Each consumer decides how to present the content and in which language. Decisions and the reasons for them are in `docs/decisoes.md`: read it before changing structure, licensing or how sources are handled. Open work is in `docs/plano.md`; remove an item once it is done. What nobody could verify (blocked sites, unread documents, our own readings of the law) is in `docs/por-verificar.md`, and sources that contradict each other are in `docs/contradicoes.md`: read both before settling a doubt in a skill, and take an item out in the PR that settles it.
 
 The one page for people is the website in `site/` (https://voltaria.ocarroeletrico.com), which explains what Voltaria is and sends people to ohmigo. It never repeats what the skills say; `site/README.md` has how it's built.
 
@@ -74,7 +74,7 @@ The default backend `cli` runs a nested `claude -p` (no tools, no MCP, no CLAUDE
 - **Third-party text is a source, not text.** Rewrite in our own words. Copying requires written permission from the author, recorded in `docs/fontes/<author>.md` with what came from each page and where it went. The UVE has given permission, but we still rewrite, because it doesn't cover relicensing its text under CC-BY-4.0. The UVE manual is CC BY 4.0 and can be adapted, with credit.
 - **Mark who is speaking.** A point taken from a third party carries an inline marker such as `[UVE, manual]`, `[DGEG, FAQ …]` or `[MOBI.E, …]`, so the agent presents it as that body's position rather than as law. Ministers' statements reported in the press are `[imprensa]` and are never a rule. What a professional knows from the job, with no law or standard behind it, is `[prática, instalador]` (or whoever says it).
 - **No brands, shops or installers recommended, and no affiliate links.** Contributors may sell what they write about: CONTRIBUTING.md asks them to say so.
-- **Incentives are official sources only** (Fundo Ambiental, AT, Diário da República). The only exception is `kind: "municipal"` entries: their `source` is the UVE parking list, and the town hall's link goes in `official`.
+- **Incentives are official sources only** (Fundo Ambiental, AT, Diário da República, the Government's site, IFAP, or whichever public body runs the support). The only exception is `kind: "municipal"` entries: their `source` is the UVE parking list, and the town hall's link goes in `official`.
 - **`knowledge/incentives.json`** (`schema: 2`). Every entry has `id`, `kind` (`apoio`/`fiscal`/`municipal`/`mercado`), `text.pt` + `text.en`, an https `source{url,name}`, `checkedAt`, and `validFrom`/`validTo`.
 - Fundo Ambiental entries also need `series` + `edition`.
 - Closed entries stay as history and are never presented as open.
