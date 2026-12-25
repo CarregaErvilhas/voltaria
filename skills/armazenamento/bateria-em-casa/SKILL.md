@@ -118,7 +118,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - **«As baterias pagam IVA a 6 %.»** A taxa reduzida terminou em 30-06-2025, salvo reposição.
 - **«Há um apoio do Fundo Ambiental para baterias.»** Verifica a data: os avisos mudam e muitos estão encerrados.
 - **«A bateria muda o regime da UPAC.»** Segue o procedimento da produção; pode mudar o escalão e o carregamento da rede.
-- **«Até 30 kW não preciso de tratar de nada.»** Só até 800 W e sem injeção é que não há procedimento na DGEG (art. 11.º, n.º 5, al. a)). Até 800 W com injeção, e daí até 30 kW, há comunicação prévia. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
+- **«Até 30 kW não preciso de tratar de nada.»** Só até 800 W e sem injeção é que os painéis não têm procedimento na DGEG (art. 11.º, n.º 5, al. a)); com bateria, não é claro se há registo (`licenciamento-de-baterias`). Até 800 W com injeção, e daí até 30 kW, há comunicação prévia. Com armazenamento colocalizado, o procedimento pode ser registo prévio.
 - **«O inversor híbrido é sempre a melhor escolha.»** Num retrofit, uma bateria AC pode ser mais simples e barata.
 - **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
 - **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.

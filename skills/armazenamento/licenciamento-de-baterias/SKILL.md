@@ -47,7 +47,7 @@ DL 15/2022, art. 11.º, na redação em vigor. A potência que a lei conta é a 
 | UPAC com armazenamento acima de 30 kW e até 1 MW | Registo prévio | Registo; certificado de exploração |
 | UPAC com armazenamento acima de 800 W e até 30 kW | Comunicação prévia da produção; havendo instalação de armazenamento colocalizada, registo prévio | Comprovativo de comunicação prévia; registo |
 | Instalação de armazenamento colocalizada com UPAC até 1 MW | Registo prévio (Despacho n.º 12991-A/2026, art. 1.º, n.º 1, al. b), iii), e n.º 5) | Registo; certificado de exploração |
-| UPAC até 800 W, sem injeção de excedente | Isento | — |
+| UPAC até 800 W, sem injeção de excedente | Isenta na produção. Com bateria não é claro: o Despacho n.º 12991-A/2026 não fixa mínimo para o registo prévio, mas junta a bateria ao procedimento da produção (art. 1.º, n.os 1 e 2), que aqui não existe. Pergunta à DGEG | — |
 
 - O limiar de isenção das UPAC passou de 700 W para **800 W** com o DL 130/2026 (em vigor desde 28-08-2026).
 - O art. 11.º, n.º 7, manda aplicar **o procedimento mais exigente** quando se quer exercer mais de uma atividade (produção e armazenamento, por exemplo). O n.º 8 admite averbar armazenamento a um título existente; o n.º 9 exige novo procedimento para alteração substancial.

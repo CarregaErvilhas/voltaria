@@ -27,7 +27,7 @@ O **Regulamento (UE) 2023/1804** (AFIR — Alternative Fuels Infrastructure Regu
 
 ## Metas da rede de estradas
 
-Regulamento (UE) 2023/1804, arts. 3.º e 4.º, na versão consolidada de 08-01-2026. A TEN-T (RTE-T no texto português) é a rede transeuropeia de transportes. Tem uma rede **principal** (*core*, às vezes "central") e uma **global** (*comprehensive*), e as metas são diferentes. Uma **plataforma** é o conjunto de postos num mesmo sítio.
+Regulamento (UE) 2023/1804, arts. 3.º e 4.º, na versão consolidada de 08-01-2026. A TEN-T (RTE-T no texto português) é a rede transeuropeia de transportes. Tem uma rede **principal** (*core*, às vezes "central") e uma **global** (*comprehensive*), e as metas são diferentes. Uma **plataforma** é o conjunto de postos num mesmo sítio. **Só contam as acessíveis ao público.**
 
 **Carros e outros ligeiros** (art. 3.º, n.º 4): **no máximo 60 km entre plataformas, em cada sentido, nas duas redes.** Cada plataforma tem de ter pelo menos:
 
@@ -44,14 +44,14 @@ Regulamento (UE) 2023/1804, arts. 3.º e 4.º, na versão consolidada de 08-01-2
 | Rede | Até | Distância máxima | Potência da plataforma | Pontos de 350 kW ou mais |
 |---|---|---|---|---|
 | 15 % da extensão da TEN-T | 31-12-2025 | Ver a nota | 1400 kW | 1 |
-| 50 % da extensão, na principal | 31-12-2027 | Ver a nota | 2800 kW | 2 |
-| 50 % da extensão, na global | 31-12-2027 | Ver a nota | 1400 kW | 1 |
+| 50 % da extensão da TEN-T: plataformas na principal | 31-12-2027 | Ver a nota | 2800 kW | 2 |
+| 50 % da extensão da TEN-T: plataformas na global | 31-12-2027 | Ver a nota | 1400 kW | 1 |
 | Principal, toda | 31-12-2030 | 60 km | 3600 kW | 2 |
 | Global, toda | 31-12-2030 | 100 km | 1500 kW | 1 |
 
-Nota: até 2030 não há distância fixa para pesados, mas um troço com mais de 120 km entre plataformas não conta para a percentagem (art. 4.º, n.º 2). Há ainda metas para os nós urbanos e para os parques de estacionamento seguros (n.º 1, als. e) a h)).
+Nota: os 15 % e os 50 % contam-se sobre as duas redes juntas, não em cada uma. Até 2030 não há distância fixa para pesados, mas um troço com mais de 120 km entre plataformas não conta para a percentagem (art. 4.º, n.º 2). Há ainda metas para os nós urbanos e para os parques de estacionamento seguros (n.º 1, als. e) a h)).
 
-- **Exceções nas estradas com pouco trânsito:** para ligeiros, até 100 km com menos de 3000 veículos ligeiros por dia; com menos de 8500, e se o custo não se justificar, uma plataforma pode servir os dois sentidos ou ter até metade da potência (art. 3.º, n.os 7 a 9). Para pesados, até 100 km na rede principal com menos de 800 pesados por dia (art. 4.º, n.º 6). É a média diária no ano, e o Estado tem de avisar a Comissão.
+- **Exceções nas estradas com pouco trânsito:** para ligeiros, até 100 km com menos de 3000 veículos ligeiros por dia; com menos de 8500, e se o custo não se justificar, uma plataforma pode servir os dois sentidos, ou servir só um com a potência reduzida em 50 % no máximo (art. 3.º, n.os 7 a 9). Para pesados, até 100 km na rede principal com menos de 800 pesados por dia (art. 4.º, n.º 6). Nos 100 km, a distância tem de estar sinalizada. É a média diária no ano, e o Estado tem de avisar a Comissão.
 - **A frota também conta:** no fim de cada ano, o país tem de ter 1,3 kW de potência pública por cada ligeiro elétrico a bateria matriculado e 0,80 kW por cada híbrido plug-in (art. 3.º, n.º 1).
 - **A obrigação é do Estado, não de cada operador.** Um OPC não está em falta por ter um posto a mais de 60 km do seguinte.
 - **Não digas que Portugal cumpre ou falha** sem um relatório que o mostre: não verificámos.
