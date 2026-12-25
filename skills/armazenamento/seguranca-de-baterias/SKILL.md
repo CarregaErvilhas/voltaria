@@ -72,7 +72,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 - **Dentro de casa também se aplica.** O interior de cada habitação está fora do regime geral de incêndio, mas não das condições de segurança das **instalações técnicas** (DL 220/2008, art. 3.º, n.º 4), que são o título do RT-SCIE onde estão os arts. 70.º e 71.º.
 - **Ao ar livre**, o art. 70.º, n.º 2, só prevê transformadores e geradores. Não menciona baterias: não é uma proibição, é uma lacuna. Trata o caso com quem fiscaliza: a câmara na 1.ª categoria de risco, a ANEPC nas outras (DL 220/2008, art. 5.º, n.º 1).
 - O **RTIEBT** (Portaria 949-A/2006), secção 551.8, pede para a bateria fixa um local afeto a serviços elétricos ou um recinto fechado de acesso condicionado (551.8.2.1); até 1 000 VAh aceita outro local, desde que ventilado (551.8.2.6). A ventilação pode ser dispensada com acumuladores que não libertem gases explosivos e carregador adequado (551.8.2.3), mas o art. 71.º do RT-SCIE não tem essa dispensa. A fórmula de caudal é a clássica de gases de carga de chumbo-ácido; para lítio, a fuga térmica exige análise própria (deteção de gás, ventilação de emergência, alívio de deflagração), segundo a IEC 62485-5 e a IEC 62933-5-2.
-- Não há orientação técnica nacional específica para BESS de lítio publicada que se possa citar como regra.
+- Não há orientação técnica nacional específica para BESS de lítio publicada que se possa citar como regra: a lista de notas técnicas da ANEPC (NT 01 a 29, consultada a 25-12-2026) não tem nenhuma sobre baterias nem sobre fotovoltaico [ANEPC, notas técnicas].
 - O manual da ANEPC de emergências com matérias perigosas inclui o Guia 147 para baterias de ião de lítio: isolar, evacuar, usar proteção respiratória de pressão positiva, atenção ao fluoreto de hidrogénio e água pulverizada em incêndio grande.
 
 ## Fuga térmica, gases e deflagração
@@ -153,6 +153,7 @@ Diz sempre que a compra de um equipamento deve ser decidida pela documentação 
 - E-REDES, armazenamento: https://www.e-redes.pt/pt-pt/armazenamento
 - E-REDES, Anexo II — condições técnicas de proteções de interligação e osciloperturbografia para BESS (nov. 2026): https://www.e-redes.pt/sites/eredes/files/2026-11/Anexo%20II%20-%20Condicoes%20Tecnicas%20-%20Protecoes%20de%20Interligacao%20e%20Sistema%20de%20Oscilopertubografia_BESS.pdf
 - E-REDES, Manual de Ligações à Rede (11.ª edição, dez. 2025): https://provedordocliente.e-redes.pt/Files/PDF/Manual_Ligacoes_a_Rede_Revisto_11_%20Edicao_2025_26Dez.pdf
+- ANEPC, notas técnicas (lista NT 01 a 29, consultada a 25-12-2026): https://prociv.gov.pt/pt/seguranca-contra-incendio/documentacao-tecnica/notas-tecnicas
 - ANEPC, Manual de intervenção em emergências com matérias perigosas (Guia 147): https://prociv.gov.pt/media/ppcmw1sw/manual-interven%C3%A7%C3%A3o-emerg%C3%AAncias-mat%C3%A9rias-perigosas.pdf
 - APA, baterias e resíduos de baterias: https://apambiente.pt/residuos/baterias-e-residuos-de-baterias
 - JRC, análise das normas de segurança de baterias face ao Regulamento 2023/1542: https://publications.jrc.ec.europa.eu/repository/bitstream/JRC135870/JRC135870_01.pdf

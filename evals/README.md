@@ -14,7 +14,7 @@ Da raiz do repo:
 python3 evals/run.py check                          # valida o banco contra skills/ (sem custo)
 python3 evals/run.py run --smoke --profile fast     # 13 perguntas rápidas (dev)
 python3 evals/run.py run --smoke                    # 13 perguntas no perfil de decisão
-python3 evals/run.py run --budget 12                # o banco inteiro
+python3 evals/run.py run --budget 50                # o banco inteiro
 python3 evals/run.py ablate --skill sub-cpe --cited-only
 python3 evals/run.py sections --skill sub-cpe       # as secções e quantas perguntas citam cada uma
 ```
@@ -55,7 +55,7 @@ Estimativas do `--dry-run` no perfil `decision`, por repetição, sem contar com
 | Execução | Chamadas | Estimativa |
 |---|---|---|
 | `run --smoke` (13 perguntas) | 26 respostas + 26 notas | ~1,5 USD |
-| `run` (393 perguntas) | 786 + 786 | ~42 USD |
+| `run` (396 perguntas) | 792 + 792 | ~42 USD |
 | `ablate --skill X --cited-only` | 12 a 43 de cada | 0,7 a 2,9 USD por skill; ~61 USD as 37 |
 | `ablate --skill X` (todas as perguntas por secção) | 30 a 285 de cada | 1,6 a 19 USD por skill |
 

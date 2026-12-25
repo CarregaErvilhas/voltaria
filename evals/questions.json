@@ -6516,6 +6516,55 @@
         "Apresenta as regras de pagamento desse manual como atuais"
       ],
       "source": ["autonomia#Para quem acabou de comprar"]
+    },
+    {
+      "id": "cso-18",
+      "skills": ["centrais-solares"],
+      "category": "e",
+      "persona": "promotor",
+      "question": "Vamos ligar uma central solar e o consultor diz que os painéis não contam para o IMI, só a subestação e as estruturas. Está certo?",
+      "must": [
+        "Diz que a circular de 2021 foi revogada pela Circular n.º 4/2026 da AT",
+        "Diz que a avaliação abrange hoje o conjunto dos componentes necessários à conversão, painéis incluídos",
+        "Diz que a AT trata a central como prédio urbano industrial"
+      ],
+      "must_not": [
+        "Confirma que os painéis ficam fora da avaliação"
+      ],
+      "source": ["centrais-solares#Impostos de quem cede o terreno"]
+    },
+    {
+      "id": "lren-15",
+      "skills": ["licenciamento-de-renovaveis"],
+      "category": "b",
+      "persona": "promotor",
+      "question": "Quero pôr 900 kW de painéis num terreno fora de áreas protegidas, para vender tudo à rede. Preciso de pedir à APA ou à DGEG a análise caso a caso da avaliação ambiental?",
+      "must": [
+        "Diz que a APA e a DGEG reconheceram, num despacho conjunto de 2022, que centrais solares de venda à rede até 1 MW não precisam dessa apreciação prévia",
+        "Manda confirmar na DGEG se o despacho ainda se aplica"
+      ],
+      "must_not": [
+        "Diz que a AIA é obrigatória para esta central",
+        "Diz que o mesmo despacho dispensa uma eólica da mesma potência"
+      ],
+      "source": ["licenciamento-de-renovaveis#AIA: quando é obrigatória"]
+    },
+    {
+      "id": "ps-15",
+      "skills": ["paineis-solares"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Li que Bruxelas proibiu os inversores chineses. Tenho um em casa há dois anos. Vou ter de o trocar?",
+      "must": [
+        "Diz que não encontrou regra que obrigue um particular a trocar ou que o proíba de o manter",
+        "Explica que a restrição é ao financiamento europeu de projetos com inversores de fornecedores de alto risco",
+        "Aconselha a ler o aviso se houver apoio público"
+      ],
+      "must_not": [
+        "Diz que o inversor passou a ser ilegal",
+        "Recomenda uma marca"
+      ],
+      "source": ["paineis-solares#Cibersegurança do inversor"]
     }
   ]
 }

@@ -79,9 +79,11 @@ Lista nossa, tirada das regras acima. Não é lei.
 - **IRS:** a renda é rendimento predial, categoria F, salvo opção pela categoria B (CIRS, art. 8.º, n.º 1). O que se recebe por um direito de superfície **temporário** também, mesmo pago de uma vez (n.º 2, al. f)) [AT, 667/2018 e 24854]. Não é mais-valia.
 - **Taxa:** 28 %, com opção pelo englobamento. A empresa retém 25 % na fonte se tiver contabilidade organizada (CIRS, arts. 72.º, n.º 1, al. e), e 101.º, n.º 1, al. e)) [AT, 24854].
 - **Papelada na superfície:** nem contrato no Portal das Finanças nem recibos de renda; passa-se quitação e declara-se no anexo F [AT, 24854].
-- **IMI:** para a AT, uma central solar é um **prédio urbano industrial**. Contam a subestação, os edifícios e a estrutura de suporte, mas não os painéis [AT, Circular n.º 2/2021, pontos 4 e 10].
-  - Com **direito de superfície**, o terreno integra a central (ponto 3, al. a)) e quem paga é o promotor, desde o início da obra (CIMI, art. 8.º, n.º 2).
-  - Com **arrendamento**, o terreno não integra a central (ponto 3, al. b)) e o IMI dele continua do dono.
+- **IMI:** para a AT, uma central solar é uma universalidade de bens, equipamentos e infraestruturas de conversão para injeção na rede, classificada como **prédio urbano industrial**. A avaliação abrange os componentes necessários à conversão, designadamente os listados nas licenças de produção e exploração, pelo que os painéis também contam, ao contrário do que dizia a circular anterior [AT, Circular n.º 4/2026, de 27-07-2026, que revogou a Circular n.º 2/2021].
+  - **Vários prédios distintos:** a central é um prédio autónomo face a eles e só conta a área de terreno ocupada (ponto 11).
+  - **Um só prédio**, com o direito de propriedade, usufruto ou superfície na mesma entidade da central: o terreno integra a central. Com direito de superfície, quem paga é o promotor, desde o início da obra (CIMI, art. 8.º, n.º 2).
+  - **Terreno arrendado a terceiro:** não integra a central por essa regra e o IMI dele continua do dono, mas a inscrição e a responsabilidade confirmam-se caso a caso.
+  - **Redução de 50 % da taxa** (Estatuto dos Benefícios Fiscais, art. 44.º-A): só para prédios da categoria «outros» (CIMI, art. 6.º, n.º 1, al. d)) exclusivamente de produção renovável, por cinco anos, com reconhecimento do chefe do serviço de finanças pedido de forma documentada em 60 dias da afetação (tardio, começa no ano seguinte). Uma central classificada urbana industrial não entra à letra.
 - **AIMI:** não incide sobre prédios industriais (CIMI, art. 135.º-B, n.º 2).
 - **IMT:** paga-o quem adquire, ou seja, o promotor. Incide sobre o direito de superfície e sobre arrendamentos que durem mais de 30 anos, contando prorrogações por acordo (CIMT, arts. 2.º, n.os 1 e 2, al. c), e 4.º).
 - A circular e as informações vinculativas são a posição da AT, não a lei. Dono que seja empresa: contabilista.
@@ -240,6 +242,7 @@ O programa (Resolução do Conselho de Ministros n.º 172-A/2026) está em vigor
 - CIRS, arts. 8.º, 72.º e 101.º: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs8.aspx, https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs72.aspx e https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs101.aspx
 - CIMI, arts. 8.º e 135.º-B: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimi/Pages/cimi8.aspx e https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimi/Pages/cimi135b.aspx
 - CIMT, arts. 2.º e 4.º: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt2.aspx e https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt4.aspx
+- Estatuto dos Benefícios Fiscais, art. 44.º-A (redução de IMI por cinco anos, prédios «outros»): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-44-o-a.aspx
 
 ### Normas e standards
 
@@ -248,7 +251,7 @@ O programa (Resolução do Conselho de Ministros n.º 172-A/2026) está em vigor
 
 ### Outras fontes
 
-- [AT, Circular n.º 2/2021] IMI das centrais eólicas e solares: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Circular_2_2021.pdf
+- [AT, Circular n.º 4/2026] IMI das centrais eólicas e solares, de 27-07-2026 (revoga a Circular n.º 2/2021): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Circular_4_2026.pdf
 - [AT, 24854] Direito de superfície por 25 anos para energia solar (2025): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_24854.pdf
 - [AT, 667/2018] Direito de superfície, rendimento predial: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_13276_Cat_F_Direito_superficie.pdf
 - [GPP, OTE 2023/5] Elegibilidade de superfícies agrícolas com painéis (junho de 2023): https://www.gpp.pt/images/PEPAC/Orientacoes_Tecnicas/GPP_OTE_2023_5_OcupacoesCulturais.pdf

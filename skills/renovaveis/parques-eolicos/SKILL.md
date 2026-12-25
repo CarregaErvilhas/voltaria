@@ -45,9 +45,9 @@ Continente e Madeira, DL 151-B/2013, anexo II, n.º 3, al. i), na redação do D
 ## Trocar turbinas antigas por novas
 
 - **O reequipamento reduz as torres e aumenta a altura.** Num projeto na serra do Marão, 20 turbinas com o eixo a 44 m dão lugar a 4 com o eixo a 130 m, e estima-se que o parque produza mais 53 % [APA, processo 3740]. Vizinhos e câmara devem comparar altura, ruído e paisagem, não o número de torres.
-- **Não garantas a dispensa de AIA.** O DL 15/2022, art. 62.º, n.º 7, diz que o reequipamento eólico não passa por AIA, mas em 2025 dois reequipamentos em Rede Natura foram avaliados em AIA, como alteração de projetos que não a tinham tido [APA, processos 3740 e 3797]. A análise do conflito está em `licenciamento-de-renovaveis`. Pede posição escrita à DGEG e à APA.
+- **Não garantas a dispensa de AIA.** O DL 15/2022, art. 62.º, n.º 7, dispensa o reequipamento eólico de apreciação prévia e de AIA desde dezembro de 2024, sem alterar a área de implantação preexistente; a Declaração de Retificação n.º 6/2025/1 só alinhou o anexo de republicação, não retirou condições. O processo 3740 já estava em AIA antes da dispensa, mas o 3797 entrou depois dela, em janeiro de 2025, e teve AIA na mesma [APA, processos 3740 e 3797]. Em Rede Natura 2000, a avaliação de incidência do DL n.º 140/99, art. 10.º, pode continuar a aplicar-se. A análise está em `licenciamento-de-renovaveis`. Pede posição escrita à DGEG e à APA.
 - **Caso mais seguro:** o próprio regime de AIA dispensa a troca de equipamentos num parque que já teve DIA favorável, dentro da área avaliada, a cumprir as condições dela e fora de área sensível (DL 151-B/2013, art. 1.º, n.º 6).
-- **O resultado varia.** A comissão de avaliação deu parecer favorável com condições no processo 3740 e desfavorável no 3797: as turbinas novas, com cerca do dobro da altura, prejudicavam um radar meteorológico, e uma delas destruía rocha que é habitat protegido. São pareceres, não a decisão final, que não lemos.
+- **O resultado varia.** A comissão de avaliação deu parecer favorável com condições no processo 3740 e desfavorável no 3797: as turbinas novas, com cerca do dobro da altura, prejudicavam um radar meteorológico, e uma delas destruía rocha que é habitat protegido. No 3797, após modificação do projeto, a decisão final foi favorável condicionada a 26-08-2026 [APA, processo 3797].
 - **Reequipar não é sobre-equipar.** O primeiro troca; o segundo acrescenta, sem aumentar a potência que se pode injetar.
 
 ## Ruído e distância às casas
@@ -67,8 +67,8 @@ DL 9/2007 (Regulamento Geral do Ruído). O parque é uma atividade ruidosa perma
 
 ## Saúde: o que se sabe
 
-- **A OMS recomenda menos de 45 dB Lden** para o ruído de turbinas (média ponderada do dia inteiro) [OMS]. É uma recomendação **condicional**, feita com prova limitada [instituto de saúde pública dos Países Baixos, revisão de 2021]. Os 63 dB(A) da lei portuguesa para zonas não classificadas são bem menos exigentes. A OMS não é lei.
-- **O incómodo é real e sobe com o ruído.** É a conclusão mais firme da mesma revisão, que acrescenta: com o mesmo nível, as turbinas incomodam mais do que muitas outras fontes. Para o sono e outros efeitos, a prova é inconsistente ou insuficiente. No estudo do Ministério da Saúde do Canadá, lançado em 2012 (1238 casas, até cerca de 10 km das turbinas), aumentou a partir de 35 dB(A). Com 40 ou mais, diziam-se muito incomodados 16,5 % numa província e 6,3 % na outra.
+- **A OMS recomenda menos de 45 dB Lden** para o ruído de turbinas (média ponderada do dia inteiro) [OMS]. É uma recomendação **condicional**, feita com prova limitada [instituto de saúde pública dos Países Baixos, revisão de 2021], e não há recomendação para o ruído noturno (Lnight). Os limites portugueses do quadro acima (DL 9/2007, art. 11.º) são do ruído ambiente total junto a recetores sensíveis, não da turbina isolada, e os 63 dB(A) Lden e 53 dB(A) Ln das zonas não classificadas são bem menos exigentes. A OMS não é lei.
+- **O incómodo é real e sobe com o ruído.** É a conclusão mais firme da mesma revisão, que acrescenta: com o mesmo nível, as turbinas incomodam mais do que muitas outras fontes. Para o sono e outros efeitos, a prova é inconsistente ou insuficiente. No estudo do Ministério da Saúde do Canadá, lançado em 2012 (1238 casas, até cerca de 10 km das turbinas), aumentou a partir de 35 dB(A) calculados no exterior. Com 40 ou mais, diziam-se muito incomodados 16,5 % numa província e 6,3 % na outra. Esses dB(A) calculados não são diretamente intercambiáveis com o Lden da OMS.
 - **O mesmo estudo não encontrou ligação** entre o nível de ruído das turbinas e sono, tonturas, enxaquecas, tensão arterial ou stress. Encontrou-a entre **estar muito incomodado** e vários desses problemas. Limite: é um retrato de um momento e não prova causas.
 - **Infrassons:** a revisão não encontra indicação de efeito dos infrassons das turbinas, que ficam muito abaixo do que se ouve. Num ensaio na Austrália (publicado em 2023), 37 adultos sensíveis ao ruído passaram 72 horas com infrassons simulados, sem saberem quando. Não pioraram o sono nem nenhuma outra medida; o ruído de trânsito piorou o sono. Limites: poucas pessoas, saudáveis, três dias e em laboratório.
 - **Resposta equilibrada:** «Não há prova de que os infrassons causem doença. Há prova de que o ruído audível incomoda, e quem está muito incomodado queixa-se mais da saúde, sem se saber o que causa o quê.» Quem dorme mal deve ir ao médico **e** pedir medição do ruído.
@@ -98,7 +98,7 @@ DL 9/2007 (Regulamento Geral do Ruído). O parque é uma atividade ruidosa perma
 - **Faixa contra incêndios de 100 m**, que pode apanhar terrenos à volta: `centrais-solares`.
 - **As pás passam por cima do vizinho?** Pergunta se ele também assina.
 - **Pagamento:** por torre, por MW ou por percentagem da receita. Define um mínimo com a turbina parada e o que muda **no reequipamento**: com menos torres, quem fica sem torre deixa de receber.
-- **IMI:** para a AT, contam a fundação, a torre e o terreno que ocupam, a subestação e o edifício de comando, não as pás, o rotor nem a cabine [AT, Circular n.º 2/2021, ponto 9].
+- **IMI:** para a AT, o parque é uma universalidade de bens, equipamentos e infraestruturas de conversão para injeção na rede, classificada como **prédio urbano industrial**; a avaliação abrange os componentes necessários à conversão, designadamente os listados nas licenças de produção e exploração, pelo que as pás, o rotor e a cabine também contam, ao contrário do que dizia a circular anterior [AT, Circular n.º 4/2026, de 27-07-2026, que revogou a Circular n.º 2/2021]. Se o parque ocupar vários prédios distintos, é um prédio autónomo face a eles e só conta a área de terreno ocupada (ponto 11); num só prédio cujo direito de propriedade, usufruto ou superfície seja da mesma entidade do parque, o terreno integra o parque; terreno arrendado a terceiro não integra por essa regra, mas a inscrição e a responsabilidade pelo IMI confirmam-se caso a caso. A redução de 50 % da taxa do Estatuto dos Benefícios Fiscais, art. 44.º-A, é só para prédios da categoria «outros» (CIMI, art. 6.º, n.º 1, al. d)) exclusivamente de produção renovável, por cinco anos, com reconhecimento do chefe do serviço de finanças pedido de forma documentada em 60 dias da afetação (tardio, começa no ano seguinte): um parque classificado urbano industrial não entra à letra.
 
 **Baldio** (Lei n.º 75/2017; em 24-12-2026 o Diário da República não lhe mostrava alterações):
 
@@ -122,11 +122,11 @@ DL 9/2007 (Regulamento Geral do Ruído). O parque é uma atividade ruidosa perma
 | Antes de 15-01-2022 | Renda de 2,5 % |
 | Depois de 15-01-2022 | Cedência única, sem renda |
 
-A PGR fez este corte para a renda das barragens e centrais térmicas (DL 424/83), que não é a dos eólicos. Desta só diz, como exemplo, que foi criada em 2001 e «mantida» [PGR, Parecer n.º 24/2024, homologado em 2025, conclusões 33 e 43 a 45].
+A PGR, no Parecer n.º 24/2024 (votado a 05-09-2024, homologado a 09-06-2025), tratou das rendas hidroelétricas do Baixo Sabor no contexto do DL n.º 424/83. Nas conclusões 43 a 45, o corte por data é só para a aplicabilidade do art. 49.º do DL 15/2022 a títulos obtidos depois de 15-01-2022, preservando o regime anterior exemplificado pelo DL n.º 424/83. Não decidiu a renda eólica, o reequipamento nem o fim da tarifa garantida: aplicar o raciocínio à renda eólica é analogia nossa [PGR, Parecer n.º 24/2024].
 
 **Em disputa: parque reequipado ou já sem tarifa garantida.** Mostra os dois lados e não garantas nenhum:
 
-- **A renda acaba:** num processo de 2025, o parecer da comissão de avaliação diz que deixa de ser devida, porque o projeto reequipado não tem remuneração garantida [APA, processo 3797].
+- **A renda acaba:** num processo de 2025, o parecer da comissão de avaliação diz que deixa de ser devida, porque o projeto reequipado não tem remuneração garantida [APA, processo 3797]. Esse processo terminou com decisão final favorável condicionada a 26-08-2026, após modificação do projeto; o parecer sobre o projeto modificado e o título ambiental já não repetem essa frase sobre a renda, e também não dizem o contrário.
 - **A renda continua:** o n.º 27 não escreve essa condição, e a lei de 2012 manteve-o num número à parte das regras da tarifa.
 - **O que está em jogo:** o mesmo parecer conta com a cedência do art. 49.º, mas o n.º 8 exclui o reequipamento. A câmara pode ficar sem as duas, e deve pedir apoio jurídico antes de aceitar que a renda acabou.
 
@@ -182,6 +182,7 @@ Situação lida em 24-12-2026:
 - Decreto-Lei n.º 38/2015, consolidado (espaço marítimo): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-69897360
 - Decreto Legislativo Regional n.º 20/2025/A, de 29 de julho (AIA nos Açores): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2025-926750282
 - Decreto Legislativo Regional n.º 23/2010/A, consolidado (ruído nos Açores): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-872147836
+- Estatuto dos Benefícios Fiscais, art. 44.º-A (redução de IMI por cinco anos, prédios «outros»): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-44-o-a.aspx
 
 ### Normas e standards
 
@@ -194,7 +195,8 @@ Situação lida em 24-12-2026:
 - [APA, processo 3740] Reequipamento do Parque Eólico de Pena Suar: https://siaia.apambiente.pt/AIADOC/AIA3740/parecerca_3740_final202532615533.pdf
 - [APA, processo 3797] Reequipamento do Parque Eólico de Pinheiro (setembro de 2025): https://siaia.apambiente.pt/AIADOC/AIA3797/parecerca_3797_final2026515144831.pdf
 - [ICNF, recomendações de 2017] Morcegos em parques eólicos: https://www.icnf.pt/api/file/doc/acc27c2d9cad609c
-- [AT, Circular n.º 2/2021] IMI das centrais eólicas e solares: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Circular_2_2021.pdf
+- [AT, Circular n.º 4/2026] IMI das centrais eólicas e solares, de 27-07-2026 (revoga a Circular n.º 2/2021): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Circular_4_2026.pdf
+- [APA, processo 3797] Decisão final favorável condicionada a 26-08-2026: https://siaia.apambiente.pt/ProcessoAIA/Detalhes/3797
 - [OMS, orientações para a Europa] Orientações sobre ruído ambiente para a Europa: https://www.who.int/europe/publications/i/item/9789289053563
 - [OMS] Compêndio de saúde e ambiente, capítulo do ruído (o valor de 45 dB): https://cdn.who.int/media/docs/default-source/who-compendium-on-health-and-environment/who_compendium_noise_01042022.pdf
 - [instituto de saúde pública dos Países Baixos, revisão de 2021] Van Kamp e van den Berg, efeitos na saúde do som das turbinas: https://pmc.ncbi.nlm.nih.gov/articles/PMC8430592

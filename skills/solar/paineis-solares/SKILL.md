@@ -29,7 +29,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 **Não dês um número de memória.** Depende do local, da inclinação, da orientação, da sombra e das perdas.
 
-- **Faz a conta no PVGIS**, da Comissão Europeia: morada, inclinação, orientação e perdas (14 % por defeito). Dá a produção por ano e por mês. A 24-12-2026 estava fora de serviço, com regresso anunciado para depois de 3-01-2027. O Global Solar Atlas, do Banco Mundial, é uma alternativa para consultar à mão; os resultados podem diferir.
+- **Faz a conta no PVGIS**, da Comissão Europeia: morada, inclinação, orientação e perdas (14 % por defeito). Dá a produção por ano e por mês. Estava fora de serviço de 23-12-2026 a 3-01-2027, com regresso anunciado a 4-01-2027 [JRC, PVGIS]. O Global Solar Atlas, do Banco Mundial, é uma alternativa para consultar à mão; os resultados podem diferir.
 - **Junta a sombra do local.** Prédios, árvores e chaminés têm de ser vistos no sítio.
 - **Pede ao instalador a mesma conta**, com as perdas e a sombra escritas, e compara-a com a tua.
 - **Este ou oeste não é motivo para desistir.** Produz menos do que a sul, mas de manhã ou à tarde, o que pode coincidir melhor com o consumo. Compara as duas orientações no PVGIS.
@@ -58,7 +58,7 @@ A segunda coluna é conta nossa (cobertura a dividir pela parte usada em casa). 
 ### Autoconsumo noutros estudos
 
 - **Lisboa, uma só casa, três pessoas, 3381 kWh por ano e água quente a gás** (simulação publicada em 2018): 1 kWp aproveitou 68 %. Com a água quente num termoacumulador elétrico, comandado para aquecer com o excedente, 2,5 kWp aproveitaram 86 % e cobriram 57 % do consumo total. **Um depósito de água quente fez o papel de uma bateria.**
-- **Revisão internacional de 2015:** sem bateria nem gestão, entre 15 % e 56 % da produção é usada em casa. Uma bateria de 0,5 a 1 kWh por cada kWp soma 13 a 24 pontos; mudar consumos de hora soma 2 a 15. Os autores avisam que havia poucos estudos; não é um valor para Portugal.
+- **Revisão internacional de 2015 (Luthander e outros):** sem armazenamento nem gestão de energia, entre 15 % e 56 % da produção é usada em casa. Uma bateria de 0,5 a 1 kWh por cada kWp soma 13 a 24 pontos; mudar consumos de hora soma 2 a 15. Os autores avisam que havia poucos estudos; não é um valor para Portugal.
 - **Exemplo da DECO PROteste (2026), moradia no Porto, casal em teletrabalho, tudo elétrico:** 4845 kWh por ano, dos quais 2100 nas horas de sol. Resultado: quatro painéis, 1760 W no total, cerca de 2700 kWh produzidos. Os 70 % usados em casa são hipótese da DECO, não medição.
 - Uma proposta com 90 % de autoconsumo, sem bateria nem gente em casa de dia, tem de o provar com os dados da casa.
 
@@ -146,7 +146,7 @@ Pergunta sempre quem paga mão de obra, andaime e transporte, quem representa a 
 
 - Muitos inversores ligam-se à nuvem do fabricante, que os atualiza e pode comandar à distância. O risco maior é para a rede, se muitos forem atacados ao mesmo tempo.
 - **Lei:** equipamentos rádio ligados à internet, como os que têm Wi-Fi, têm requisitos de cibersegurança desde 01-08-2025 (Regulamento Delegado (UE) 2022/30). O Regulamento de Ciber-Resiliência aplica-se a produtos postos no mercado a partir de **11-12-2027**: correções de segurança durante pelo menos cinco anos, em regra, e data de fim do suporte visível na compra (Regulamento (UE) 2024/2847, arts. 13.º e 71.º).
-- **Restrições a fornecedores:** em 2026 a Comissão limitou o dinheiro europeu para projetos com inversores de fornecedores que considera de alto risco, e há propostas para ir mais longe [imprensa]. **Não encontrámos regra que proíba um particular de os comprar ou manter.** Se há apoio público, lê o aviso.
+- **Restrições a fornecedores:** a Comissão Europeia limitou o financiamento europeu, direto ou indireto, a projetos solares, eólicos e de armazenamento na UE ou ligados à rede europeia, com inversores de fornecedores que considera de alto risco, apresentados à Comissão para aprovação depois de 01-11-2026. Até 31-12-2027 ficam de fora os projetos abaixo de um certo custo total, o que deve abranger qualquer casa [Comissão Europeia, perguntas e respostas sobre inversores]. **Não encontrámos regra que proíba um particular de os comprar ou manter.** Se há apoio público, lê o aviso.
 - **Na prática:** mudar a palavra-passe de origem, rede Wi-Fi de convidados, atualizações ligadas, nenhuma porta aberta no router, conta em nome do dono e não do instalador. Pergunta se funciona e mostra dados **sem** a nuvem, e o que acontece se o fabricante fechar.
 
 ## O que tem de vir no orçamento
@@ -240,6 +240,7 @@ Lidos o âmbito e o título, não o texto pago:
 - Inquérito suíço a inversores, Universidade de Ciências Aplicadas de Berna [imprensa]: https://www.pv-magazine.com/2023/02/08/survey-shows-34-3-failure-rate-for-residential-inverters-over-15-years/
 - BRE, guia britânico de instalação, 2.ª edição, 2006 (potência do inversor): https://files.bregroup.com/solar/Guide_to_the_installation_of_PV_systems_2nd_Edition.pdf
 - Fernández Solas e outros, 2025 (sujidade na Europa): https://iris.uniroma1.it/bitstream/11573/1729273/1/Fern%c3%a1ndez%20Solas_Photovoltaic_2025.pdf
-- [imprensa] Comissão Europeia e inversores de alto risco, dezembro de 2026: https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies
+- [Comissão Europeia, perguntas e respostas sobre inversores] Inversores de fornecedores de alto risco e financiamento europeu: https://policy.trade.ec.europa.eu/economic-security/questions-and-answers-inverters_en
+- [JRC, PVGIS] Atualizações e correções (indisponibilidade de 23-12-2026 a 3-01-2027): https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/updates-and-bug-fixes_en
 - [CIAB, sentença de 17-03-2025] Tribunal arbitral de consumo, decisão anonimizada: https://ciab.pt/wp-content/uploads/2026/03/P.-3230.2024.pdf
 - [imprensa, 2019] Alerta da ERSE sobre visitas em seu nome: https://eco.sapo.pt/2019/02/01/procuraram-no-a-porta-de-casa-em-nome-da-erse-e-fraude/

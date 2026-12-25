@@ -35,7 +35,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Metas e planeamento
 
 - O **PNEC 2030 revisto** foi aprovado pela Resolução da Assembleia da República n.º 127/2025 e fixa metas para baterias e bombagem em 2030. Confirma os valores no documento.
-- A **ENAE** (Estratégia Nacional de Armazenamento de Energia), proposta do Governo que esteve em consulta de 28-08 a 30-09-2026 e continua «em análise», sem aprovação publicada (lido a 23-12-2026), aponta metas mais ambiciosas para baterias em 2030 e 2040. Não altera leis, não cria apoios nem atribui capacidade de rede [advogados, análise]: é orientação.
+- A **ENAE** (Estratégia Nacional de Armazenamento de Energia), proposta do Governo que esteve em consulta de 28-08 a 30-09-2026 e continua «em análise», sem aprovação publicada (lido a 23-12-2026), aponta metas de armazenamento total de 6,9 GW em 2030 e 9,76 GW em 2040 [DGEG, consulta pública da ENAE]. Não altera leis, não cria apoios nem atribui capacidade de rede [advogados, análise]: é orientação.
 - **Não são a mesma coisa:** a meta total de armazenamento da ENAE soma bombagem e baterias. Dizer "a meta de baterias é o total" é o erro mais comum.
 - Os estudos da ENAE concluem que durações de cerca de 4 horas captam a maior parte dos benefícios, sem ganho evidente para durações superiores na integração de renováveis e arbitragem [INESC TEC, estudo].
 
@@ -67,7 +67,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - **FCR** (contenção da frequência): ativação em segundos para desequilíbrios até 1 500 MW, entre 15 e 30 s para 1 500-3 000 MW.
 - **aFRR** (restabelecimento automático): atuação até 30 s, concluída em 5 min; tem produtos de **banda** e de **energia**.
-- **mFRR** (restabelecimento manual): ativação até 12,5 min.
+- **mFRR** (restabelecimento manual): ativação total em 12,5 min (MPGGS, tabela 12). O MPGGS tem ainda um produto transitório de **reserva rápida**, também manual, com ativação total de 1 a 10 min (tabela 17): não é a mFRR normalizada.
 - **RR** (reserva de reposição): 30 min.
 - **Serviços não ligados à frequência:** controlo de tensão (obrigatório e não remunerado dentro dos intervalos do Regulamento das Redes; contratado bilateralmente fora deles), injeções rápidas de reativa, inércia, corrente de curto-circuito.
 - **Black start:** o DL 15/2022 exige pelo menos dois centros ligados à RNT com capacidade de arranque autónomo.
@@ -162,6 +162,7 @@ Espanha tem muito mais solar e mais bombagem, uma meta de armazenamento muito ma
 - ENTSO-E, relatório final do incidente ibérico de 28-04-2025: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf
 - ENTSO-E, página do apagão ibérico: https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/
 - ENAE, consulta pública: https://participa.pt/pt/consulta/estrategia-nacional-de-armazenamento-de-energia-enae
+- [DGEG, consulta pública da ENAE] Notícia de 07-09-2026 (metas de 6,9 GW em 2030 e 9,76 GW em 2040; ainda com o prazo de 16-09-2026, que a página da consulta mostra prolongado até 30-09-2026): https://www.dgeg.gov.pt/pt/destaques/consulta-publica-estrategia-nacional-de-armazenamento-de-energia-enae
 - E-REDES, Anexo II - condições técnicas para BESS (nov. 2026): https://www.e-redes.pt/sites/eredes/files/2026-11/Anexo%20II%20-%20Condicoes%20Tecnicas%20-%20Protecoes%20de%20Interligacao%20e%20Sistema%20de%20Oscilopertubografia_BESS.pdf
 - DGEG, armazenamento autónomo, Programa do Procedimento: https://www.dgeg.gov.pt/media/j0xd1uxq/20261022_pp_aa.pdf
 - DGEG, armazenamento autónomo, Caderno de Encargos: https://www.dgeg.gov.pt/media/mqgd4pqp/20261022_ce_aa.pdf

@@ -61,6 +61,12 @@ if [ "$check_links" = 1 ]; then
     sed -n '/^## Fontes/,$p' "$f" | grep -Eo 'https://[^ )>,"]+' | sed 's/[.;,`]$//' | sort -u > "$tmp"
     while read -r url; do
       res=$(curl -s -o /dev/null -w '%{http_code} %{url_effective}' -L --max-time 30 -A 'Mozilla/5.0' "$url" || true)
+      # A server error counts only if it is still there a moment later.
+      case "$res" in
+        5*)
+          sleep 15
+          res=$(curl -s -o /dev/null -w '%{http_code} %{url_effective}' -L --max-time 30 -A 'Mozilla/5.0' "$url" || true) ;;
+      esac
       code=${res%% *}
       [ -n "$code" ] || code=000
       case "$res" in
@@ -73,13 +79,6 @@ if [ "$check_links" = 1 ]; then
         code=$(curl -s -o /dev/null -w '%{http_code}' -L -I --max-time 90 -A 'Mozilla/5.0' "$url" || true)
         [ -n "$code" ] || code=000
       fi
-      # A server error counts only if it is still there a moment later.
-      case "$code" in
-        5*)
-          sleep 15
-          code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 30 -A 'Mozilla/5.0' "$url" || true)
-          [ -n "$code" ] || code=000 ;;
-      esac
       case "$code" in
         # 202/403/405: EUR-Lex, ISO and UNECE reject curl's user agent; the page exists.
         2*|3*|403|405) ;;

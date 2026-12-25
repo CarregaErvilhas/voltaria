@@ -79,9 +79,9 @@ Prazos que a lei fixa (estão redigidos para os procedimentos de produção reno
 
 ## Tarifas de acesso e encargos
 
-- O Regulamento Tarifário de 2026 (Regulamento n.º 1218/2025) isenta de tarifas de acesso às redes o armazenamento, autónomo ou associado a centro eletroprodutor, que não participe em autoconsumo, quando a energia de carregamento a partir da RESP se destine a reinjeção na RESP (art. 56.º). A isenção vigora até ao fim de 2029.
+- O Regulamento Tarifário (aprovado pelo Regulamento n.º 1218/2025, na redação do Regulamento n.º 1530/2026, de 5 de novembro) isenta de tarifas de acesso às redes o armazenamento, autónomo ou associado a centro eletroprodutor, que não participe em autoconsumo, quando a energia de carregamento a partir da RESP se destine a reinjeção na RESP (art. 56.º). A isenção vigora até ao fim de 2029.
 - Há isenção dos encargos CIEG que incidem na tarifa de Uso Global do Sistema.
-- Os **encargos de regulação** do MPGGS aplicam-se ao carregamento e à injeção com exceções: o carregamento para reinjeção está isento; a injeção está sujeita, salvo isenções (instalações habilitadas para serviços de sistema, ligação abaixo de 10 MVA, período de comissionamento e três meses). Sobre a injeção só recaem os encargos líquidos com a banda de aFRR e com a banda diária de mFRR (MPGGS, art. 407.º, n.º 4, na redação da Diretiva ERSE n.º 5/2026).
+- Os **encargos de regulação** do MPGGS aplicam-se ao carregamento e à injeção com exceções: o carregamento para reinjeção está isento; a injeção está sujeita, salvo isenções (instalações habilitadas para serviços de sistema, ligação abaixo de 10 MVA, período de comissionamento e três meses). Sobre a injeção só recaem os encargos líquidos com a banda de aFRR e com a banda diária de mFRR (MPGGS, art. 407.º, n.º 4, na redação da Diretiva ERSE n.º 5/2026); a Orientação ERSE n.º 1/2026, de 27-01-2026, trata destes encargos no armazenamento, com a repercussão na injeção a produzir efeitos até 01-04-2027.
 - No **autoconsumo** há isenção de TAR na energia produzida ou armazenada e autoconsumida na rede interna; quando a partilha usa a RESP pagam-se as TAR do autoconsumo, sem duplo pagamento. A instalação de armazenamento que participa em autoconsumo e está **ligada diretamente à RESP** não paga essas TAR, também até ao fim de 2029 (Regulamento Tarifário, art. 62.º, n.os 8 e 9).
 - Não prometas um valor de fatura: as tarifas são fixadas todos os anos pela ERSE (a Diretiva n.º 1/2026 vale até 31-12-2026; os preços de 2027 são outros).
 
@@ -147,7 +147,8 @@ DL 15/2022:
 - Decreto Legislativo Regional n.º 9/2026/M, de 11 de maio (autoconsumo na Madeira): https://www.madeira.gov.pt//Portals/62/Documentos/DLR%20n%C2%BA%209-2026-M%20-%20regime%20jur%C3%ADdico%20autoconsumo%20energia%20renov%C3%A1vel%20RAM.pdf
 - Decreto Legislativo Regional n.º 2/2026/A, de 21 de janeiro (Sistema Elétrico dos Açores): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036
 - ERSE, Diretiva n.º 5/2026 (altera o MPGGS, encargos de regulação): https://www.erse.pt/media/wzubmom1/diretiva-n%C2%BA-5_2026.pdf
-- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário 2026-2029): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
+- ERSE, Orientação n.º 1/2026, de 27-01-2026 (encargos de regulação em instalações de armazenamento; isenção abaixo de 10 MVA; efeitos até 01-04-2027): https://www.erse.pt/media/dvschszg/orientacao-n%C2%BA-1_2026_encargos_instarmaz.pdf
+- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário 2026-2029, na redação do Regulamento n.º 1530/2026, de 5 de novembro): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
 - ERSE, Regulamento n.º 815/2023 (autoconsumo): https://diariodarepublica.pt/dr/detalhe/regulamento/815-2023-216251911
 - ERSE, Regulamento n.º 818/2023 (acesso às redes): https://diariodarepublica.pt/dr/detalhe/regulamento/818-2023-216251914
 - ERSE, Regulamento n.º 827/2023 (relações comerciais): https://diariodarepublica.pt/dr/detalhe/regulamento/827-2023-216305857
