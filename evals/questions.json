@@ -3527,7 +3527,7 @@
       "question": "Já há uma tarifa de acesso especial para postos fora da MOBI.E, parecida com a da mobilidade elétrica, para depois de 2027?",
       "must": [
         "Diz que o DL 93/2025 não prevê uma TAR própria para postos fora da MOBI.E",
-        "Diz que até à data da verificação (2026-11-06) não se encontrou proposta da ERSE nesse sentido",
+        "Diz que não se encontrou proposta da ERSE nesse sentido, sem o dar como definitivo",
         "Diz que fora da MOBI.E o OPC paga a TAR normal do nível de tensão"
       ],
       "must_not": [
