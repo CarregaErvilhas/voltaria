@@ -114,7 +114,8 @@ Em BTN há também um ciclo semanal, e em MT e BTE (na Madeira também em AT) um
 ### Legislação
 
 - Decreto-Lei n.º 15/2022, de 14 de janeiro (Sistema Elétrico Nacional; art. 289.º, tarifas transitórias): https://data.dre.pt/eli/dec-lei/15/2022/01/14/p/dre/pt/html
-- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico, na redação do Regulamento n.º 1530/2026, de 5 de novembro): https://diariodarepublica.pt/dr/detalhe/regulamento/1218-2025-944873898
+- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico, texto original): https://diariodarepublica.pt/dr/detalhe/regulamento/1218-2025-944873898
+- Regulamento n.º 1530/2026, de 5 de novembro (ERSE; 1.ª alteração ao Regulamento Tarifário: arts. 87.º, 114.º e 181.º): https://diariodarepublica.pt/dr/detalhe/regulamento/1530-2026-1191166674
 
 ### Outras fontes
 

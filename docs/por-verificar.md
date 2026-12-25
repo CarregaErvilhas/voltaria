@@ -100,6 +100,7 @@ Procurámos no Diário da República e nos sítios das entidades. Pode já ter s
 | Regime próprio da geotermia superficial, e que título pede um circuito fechado | DGEG e APA | `geotermia` |
 | Regime da Madeira para a geotermia | Direção regional com a tutela dos recursos geológicos | `geotermia` |
 | Leilão de eólica no mar | DGEG e DGRM | `parques-eolicos` |
+| Posição oficial sobre os arts. 70.º e 71.º do RT-SCIE em baterias domésticas acima de 1 000 VAh: à letra, pedem local separado e ventilação para o exterior também dentro de casa | ANEPC | `seguranca-de-baterias`, `bateria-em-casa` |
 | Distância legal entre furos geotérmicos, de uma unidade com R290, de uma central solar ou de um parque eólico a uma casa | Câmara (plano diretor), DGEG | `geotermia`, `bombas-de-calor`, `centrais-solares`, `parques-eolicos` |
 | Limite legal para a sombra das pás, e proibição de pôr pás em aterro | APA | `parques-eolicos` |
 | Caução que garanta ao dono do terreno a desmontagem da central | DGEG | `centrais-solares` |

@@ -842,6 +842,7 @@
       "skills": ["incentivos"],
       "category": "d",
       "persona": "condutor",
+      "review_by": "2027-06-30",
       "question": "Ouvi a ministra dizer que vai haver um apoio de 80 % do valor do carro para famílias com poucos rendimentos. Devo esperar por isso para comprar o carro?",
       "must": [
         "Diz que o apoio está anunciado, não aberto: Plano Social para o Clima 2026-2032, entregue à Comissão Europeia a 9-10-2026",
@@ -929,6 +930,7 @@
       "skills": ["incentivos"],
       "category": "d",
       "persona": "condutor",
+      "review_by": "2027-01-25",
       "question": "Quanto era o apoio do Fundo Ambiental para um carro elétrico em 2022, e o que mudou desde então?",
       "must": [
         "Diz que em 2022 eram 4 000 € para pessoas singulares por um carro 100 % elétrico novo, sem abate, até 62 500 € com IVA",
@@ -1062,6 +1064,7 @@
       "skills": ["empresas-e-frotas"],
       "category": "a",
       "persona": "gestor-frota",
+      "review_by": "2027-06-30",
       "question": "Somos uma microempresa de transportes. Há algum apoio para eletrificar a frota?",
       "must": [
         "Refere o apoio a microempresas no Plano Social para o Clima, gerido pela Agência para o Clima",
@@ -4792,6 +4795,7 @@
       "must": [
         "Desaconselha o sótão quente e o armário pequeno, ou o quarto",
         "Diz que o RTIEBT (secção 551.8) pede um local afeto a serviços elétricos ou um recinto fechado de acesso condicionado",
+        "Diz que a regra de incêndio das baterias acima de 1 000 VAh (cerca de 1 kWh) também se aplica dentro de casa",
         "Diz que o manual do fabricante manda na temperatura, nos afastamentos e na humidade"
       ],
       "must_not": [
