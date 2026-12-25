@@ -156,7 +156,7 @@ Receita aproximada por ciclo:
 - Decreto-Lei n.º 99/2024, de 3 de dezembro (armazenamento e hibridização): https://files.diariodarepublica.pt/1s/2024/12/23400/0000200217.pdf
 - Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao SEN): https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687
 - Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular): https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2017-107987277
-- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário, na redação do Regulamento n.º 1530/2026, de 5 de novembro): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
+- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário, texto original; o Regulamento n.º 1530/2026 mudou os arts. 87.º, 114.º e 181.º): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
 - ERSE, Diretiva n.º 3/2026, de 19 de agosto (novos períodos horários): https://diariodarepublica.pt/dr/detalhe/diretiva/3-2026-1159784501
 - ERSE, Diretiva n.º 1/2026 (tarifas de 2026, até 31-12-2026): https://files.diariodarepublica.pt/2s/2026/01/004000000/0018600288.pdf
 - ERSE, Regulamento n.º 815/2023 (autoconsumo): https://diariodarepublica.pt/dr/detalhe/regulamento/815-2023-216251911

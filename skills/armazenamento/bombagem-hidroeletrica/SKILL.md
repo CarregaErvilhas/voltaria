@@ -131,7 +131,7 @@ A água guarda pouca energia por metro cúbico. Para tirar **10 kWh**, com 70 % 
 - Despacho n.º 12991-A/2026, de 23 de outubro (controlo prévio do armazenamento): https://files.diariodarepublica.pt/2s/2026/10/206000002/0000200009.pdf
 - Decreto-Lei n.º 151-B/2013, versão consolidada (regime de AIA; os anexos leem-se no diploma seguinte): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-70122774
 - Decreto-Lei n.º 11/2023, de 10 de fevereiro (republica os anexos da AIA): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
-- Regulamento n.º 1218/2025 da ERSE (Regulamento Tarifário 2026-2029, na redação do Regulamento n.º 1530/2026, de 5 de novembro, art. 56.º): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
+- Regulamento n.º 1218/2025 da ERSE (Regulamento Tarifário 2026-2029, texto original; o art. 56.º não mudou com o Regulamento n.º 1530/2026): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
 - Resolução da Assembleia da República n.º 127/2025, de 10 de abril (PNEC 2030): https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/127-2025-914597185
 - Decreto Legislativo Regional n.º 16/2026/M, de 4 de agosto (concessão da Calheta): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2026-1154275226
 - Decreto Legislativo Regional n.º 2/2026/A, de 21 de janeiro (sistema elétrico dos Açores): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036

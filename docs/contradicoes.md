@@ -149,7 +149,7 @@ Decide se se paga tarifa de acesso às redes. Resolvido juridicamente; a classif
 
 ## Avisos e textos oficiais que não coincidem
 
-- **2.º aviso das comunidades de energia (2024).** O aviso encerrou a 05-11-2024; uma página nova e curta do Fundo Ambiental diz «Aviso cancelado a 25/11/2026», sem despacho nem destino das candidaturas, e as listas do PRR continuam a dizer encerrado. O facto em `knowledge/incentives.json` diz as duas coisas. Quem decide: Fundo Ambiental.
+- **2.º aviso das comunidades de energia (2024).** O aviso encerrou a 05-11-2024; a página do aviso no Fundo Ambiental, agora reduzida a um texto curto, diz «Aviso cancelado a 25/11/2026», sem despacho nem destino das candidaturas, e as listas do PRR continuam a dizer encerrado. O facto em `knowledge/incentives.json` diz as duas coisas. Quem decide: Fundo Ambiental.
 - **Aviso 04/2026 do IFAP, duas datas de abertura.** O ponto 4 do aviso diz candidaturas desde 08-10-2026; o ponto 8.1.2 diz 01-10-2026. Seguimos 08-10, que é também a data dos anúncios do IFAP; a nota está no facto em `knowledge/incentives.json`. Quem decide: IFAP.
 - **Cascais, Fundo Verde.** A dotação citada nas fontes é de 3 M€, mas o balanço oficial de 10-12-2026 fala em mais de 4 M€ executados. Ou a dotação foi reforçada, ou os números não são comparáveis; a skill não cita a dotação. Quem decide: Câmara Municipal de Cascais.
 - **Gás R410A em máquinas novas desde 2025.** O Regulamento (UE) 2024/573, anexo IV, fala em inglês de «single split systems» (uma só unidade interior); em português, de «sistemas em dois componentes», sem essa limitação. Seguimos a inglesa. Quem decide: APA. Skill: `bombas-de-calor`.

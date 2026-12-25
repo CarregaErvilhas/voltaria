@@ -147,7 +147,7 @@ Só faz obras se o contrato o permitir ou com **autorização escrita do senhori
 - **Comparar:** a ERSE tem de manter um comparador gratuito que inclua os agregadores (art. 184.º, n.º 2). Ver se o preço é fixo ou indexado, e se há mensalidade ou fidelização.
 - **Para vender é preciso** o registo na DGEG em nome de quem vende, o contador adequado e o CPE de produção, que a E-REDES comunica [E-REDES, autoconsumo individual e sessão de 2025].
 
-**Seis meses para sair do último recurso?** Essa regra é do agregador de último recurso (art. 148.º, n.º 3; ver «Que redação vigora»): o prazo original era de quatro meses, a Lei n.º 29/2026 revogou-o e o DL n.º 130/2026 repô-lo a seis meses, provavelmente por inadvertência. Não encontrámos nenhum licenciado: a SU Eletricidade exerce transitoriamente como CUR, sem essa licença. O art. 288.º, sobre o CUR, não tem esse prazo. Quem receber uma carta assim deve pedir a base legal e confirmar na ERSE.
+**Seis meses para sair do último recurso?** Essa regra é do agregador de último recurso (art. 148.º, n.º 3; ver «Que redação vigora»): o prazo original era de quatro meses, a Lei n.º 29/2026 revogou-o e o DL n.º 130/2026 repô-lo a seis meses, provavelmente por inadvertência. A lista da ERSE regista a SU Eletricidade como agregador de último recurso (AUR0098EE), mas não encontrámos licença nem concurso do art. 149.º: lemos que exerce transitoriamente, como CUR [leitura nossa]. O art. 288.º, sobre o CUR, não tem esse prazo. Quem receber uma carta assim deve pedir a base legal e confirmar na ERSE.
 
 ## Impostos sobre a venda
 

@@ -104,7 +104,7 @@ Fora dessa página há um aviso para alguns **agricultores**, gerido pelo IFAP (
 
 **Açores e Madeira** têm apoios regionais próprios, que os factos só trazem em parte (o SOLENERGE fechado). Não digas que não há apoio nas ilhas:
 
-- **Açores:** o SOLENERGE, regime de incentivos a painéis fotovoltaicos (Decreto Regulamentar Regional n.º 17/2022/A, alterado pelo n.º 21/2025/A), fechou candidaturas a 28-02-2026; foi anunciado um sucessor pelo Açores 2030, sem aviso que tenhamos lido. O PROENERGIA está suspenso por tempo indeterminado desde fevereiro de 2026. Manda ver o Portal da Energia dos Açores.
+- **Açores:** o SOLENERGE, regime de incentivos a painéis fotovoltaicos (Decreto Regulamentar Regional n.º 17/2022/A, alterado pelo n.º 21/2025/A), fechou candidaturas a 28-02-2026; foi anunciado um apoio à eficiência energética pelo Açores 2030, sem aviso que tenhamos lido e sem se saber se inclui painéis. O PROENERGIA está suspenso por tempo indeterminado desde fevereiro de 2026. Manda ver o Portal da Energia dos Açores.
 - **Madeira:** o +ENERGIA apoia painéis, baterias, solar térmico e bombas de calor para água quente, para famílias, condomínios e PME. O aviso que lemos fechou a 30-05-2025. Em agosto de 2026 houve um reforço de verba, só para candidaturas já entregues que tinham ficado por analisar (Portaria n.º 412/2026 da Região). Não conseguimos confirmar se abriu outro aviso. Manda ver a Direção Regional de Energia.
 
 **Tarifa social:** é um desconto na fatura, não um apoio à compra. Está em `tarifas-de-eletricidade` e `tarifas-de-gas`. Conta aqui porque alguns apoios dão mais, ou só dão, a quem a tem.
