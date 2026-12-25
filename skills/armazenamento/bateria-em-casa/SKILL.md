@@ -100,7 +100,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - RTIEBT (Portaria 949-A/2006), secção 551.8: bateria fixa em local afeto a serviços elétricos ou recinto fechado de acesso condicionado. O local, a ventilação e as exceções estão em `seguranca-de-baterias`.
 - Manual do fabricante: prevalece para temperatura, afastamentos, IP, humidade e orientação.
 - Boas práticas de incêndio (ex.: PAS 63100:2024, Reino Unido, não é lei portuguesa): não instalar em dormitórios, vias de evacuação, sótãos ou caves sem acesso ao exterior; prever ventilação e deteção.
-- Em Portugal não há norma específica para BESS residencial, mas a regra de incêndio das baterias acima de 1 000 VAh (cerca de 1 kWh) aplica-se **também dentro de casa**: ver `seguranca-de-baterias`.
+- Em Portugal não há norma específica para BESS residencial, mas a regra de incêndio das baterias acima de 1 000 VAh (cerca de 1 kWh), pela letra da lei, aplica-se **também dentro de casa** [leitura nossa]. Manda confirmar com quem fiscaliza, antes de instalar: ver `seguranca-de-baterias`.
 - Local mais comum: garagem técnica ou compartimento técnico, longe de água, calor e colisão. Um sótão quente ou um armário pequeno costumam ser má ideia.
 
 ## IVA, IRS e apoios
