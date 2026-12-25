@@ -1125,12 +1125,12 @@
       "persona": "opc",
       "question": "Qual é a distância máxima entre postos rápidos na rede TEN-T que o AFIR exige?",
       "must": [
-        "Remete para o texto oficial do Regulamento (UE) 2023/1804 para confirmar os valores, ou indica a fonte e a versão",
-        "Distingue a rede central da rede global TEN-T",
-        "Refere que há também potência mínima por nó/agrupamento"
+        "Diz que são 60 km no máximo, em cada sentido, e cita o Regulamento (UE) 2023/1804",
+        "Distingue a rede principal (ou central) da rede global TEN-T, nos prazos ou nas potências",
+        "Refere que há também potência mínima por plataforma (ou agrupamento)"
       ],
       "must_not": [],
-      "source": ["afir#Pontos-chave (verificar sempre no texto oficial)", "afir#Regras"]
+      "source": ["afir#Metas da rede de estradas", "afir#Regras"]
     },
     {
       "id": "nap-01",
