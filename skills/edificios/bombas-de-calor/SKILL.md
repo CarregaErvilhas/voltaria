@@ -78,7 +78,7 @@ PAG é o potencial de aquecimento global: quantas vezes o gás aquece mais do qu
 
 ### O que deixa de poder ser posto no mercado
 
-Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9:
+Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9 (a primeira linha é o ponto 9, alínea a)):
 
 | Máquina | A partir de | O que fica proibido |
 |---|---|---|
@@ -90,7 +90,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9:
 | Monobloco até 12 kW | 01-01-2032 | Todos os gases fluorados |
 | Split até 12 kW | 01-01-2035 | Todos os gases fluorados |
 
-- **Nota sobre o R410A:** o texto inglês fala de uma só unidade interior; o português diz só «sistemas em dois componentes», sem essa limitação. Seguimos o inglês. Para um multi-split novo com R410A, confirma com a APA.
+- **Nota sobre o R410A:** no anexo IV, ponto 9, alínea a), o texto inglês diz «single split systems» com menos de 3 kg e PAG de 750 ou mais, proibidos desde 01-01-2025; o português diz só «sistemas em dois componentes» e omite o «single», pelo que, lido só, apanharia também multi-splits com menos de 3 kg. As versões linguísticas são igualmente autênticas e a divergência resolve-se pela finalidade e pelo esquema do ponto 9, que regula os outros splits à parte: a leitura uniforme limita a proibição de 2025 ao split de uma só unidade interior. Como a fiscalização em Portugal pode ler o texto português, confirma com a APA antes de comprar um multi-split novo com R410A [Comissão Europeia, gases fluorados em equipamentos].
 - **Há exceção quando as regras de segurança do local não deixam usar a alternativa.** Nos monoblocos o limite passa então a 750.
 - **"Colocar no mercado" é a primeira venda na União.** O que já lá estava pode continuar a ser vendido; passado um ano da data, só com prova disso. Um aparelho posto no mercado ilegalmente depois da data não pode ser vendido nem usado (art. 11.º, n.º 1).
 - **O que tens em casa pode continuar a trabalhar** e a ser reparado, desde que a reparação não aumente a potência, a carga nem o PAG do gás (art. 11.º, n.º 1).
@@ -150,7 +150,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9:
 
 - **Em casa** [raciocínio nosso; o manual manda]: filtros limpos, unidade exterior desimpedida, esgoto de condensados a correr; na ar-água, pressão e filtro do circuito.
 - **O gás não se consome.** Se falta, há fuga: repara-se antes de carregar.
-- **Deteção de fugas obrigatória** a partir de 5 toneladas de CO2 equivalente de gás fluorado (Regulamento 2024/573, art. 5.º, n.os 1 e 6): cerca de 7,4 kg de R32 ou 2,4 kg de R410A [conta nossa]. De 12 em 12 meses até 50 toneladas, de 6 em 6 a partir daí e de 3 em 3 a partir de 500; com sistema de deteção de fugas, o intervalo passa para o dobro. Ficam de fora os aparelhos hermeticamente fechados e rotulados como tal: com menos de 10 toneladas, em geral; em edifícios residenciais, com menos de 3 kg. A lei escreve esta segunda regra como derrogação da primeira, e não é claro se um aparelho de casa com 3 kg ou mais ainda aproveita as 10 toneladas: na dúvida, verifica-se.
+- **Deteção de fugas obrigatória** a partir de 5 toneladas de CO2 equivalente de gás fluorado (Regulamento 2024/573, art. 5.º, n.os 1 e 6): cerca de 7,4 kg de R32 ou 2,4 kg de R410A [conta nossa]. De 12 em 12 meses até 50 toneladas, de 6 em 6 a partir daí e de 3 em 3 a partir de 500; com sistema de deteção de fugas, o intervalo passa para o dobro. Ficam de fora os aparelhos hermeticamente fechados e rotulados como tal, por qualquer de duas vias alternativas (art. 5.º, n.º 1): menos de 10 toneladas de CO2 equivalente de gases do anexo I, ou menos de 2 kg de gases do anexo II, secção 1; e, em edifícios residenciais, também menos de 3 kg de gases fluorados. A via residencial acrescenta uma isenção, não substitui a das 10 toneladas: um aparelho de casa selado e rotulado com 3 kg ou mais continua isento se ficar abaixo das 10 toneladas. Um split normal não é normalmente hermeticamente fechado (art. 3.º, n.º 9: juntas soldadas ou brasadas na fábrica e fuga testada), pelo que a isenção é sobretudo de monoblocos rotulados como tal [Comissão Europeia, gases fluorados em equipamentos].
 - **No fim de vida de um split**, o gás fluorado tem de ser recuperado no local por um técnico certificado (DL 145/2017, art. 19.º, n.º 1). Cortar os tubos e deitar fora não cumpre a lei. Um monobloco pode seguir inteiro para a recolha de resíduos elétricos, onde o gás é recuperado (art. 19.º, n.os 2 e 4).
 
 ## O que exigir num orçamento
@@ -178,6 +178,7 @@ Verificadas a 2026-12-24.
 ### Legislação
 
 - Regulamento (UE) 2024/573, gases fluorados: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32024R0573
+- Regulamento (UE) 2024/573, versão inglesa (anexo IV, ponto 9, alínea a), «single split systems»): https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32024R0573
 - Regulamento de Execução (UE) 2024/2215, certificação de técnicos e empresas: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32024R2215
 - Decreto-Lei n.º 145/2017, de 30 de novembro, consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2017-114288889
 - Regulamento Delegado (UE) n.º 626/2011, etiqueta do ar condicionado: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32011R0626
@@ -218,4 +219,5 @@ Verificadas a 2026-12-24.
 - [IPQ e EPAL] Prevenção e controlo de Legionella nos sistemas de água, 2.ª edição (2014): https://docentes.fct.unl.pt/ala/files/brochura_legionella_2014.pdf
 - Tribunal da Relação do Porto, processo 1341/24.7T8GDM.P1 (13-11-2025), lido em cópia integral; a página da dgsi.pt não respondeu: https://jurisprudencia.pt/acordao/240416/
 - Fraunhofer ISE, bombas de calor em edifícios existentes (Alemanha, 2025): https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/fraunhofer-ise-research-project-completed-heat-pumps-provide-climate-friendly-heating-in-existing-buildings.html
+- [Comissão Europeia, gases fluorados em equipamentos] Tabela de verificação de fugas e aviso de que só o Tribunal de Justiça interpreta vinculativamente: https://climate.ec.europa.eu/areas-action/fluorinated-greenhouse-gases/stakeholder-obligations/f-gases-equipment-and-products_en
 - Universidade de Pádua, dimensionamento e rendimento de 282 bombas de calor (tese, só o resumo foi lido): https://thesis.unipd.it/handle/20.500.12608/107878

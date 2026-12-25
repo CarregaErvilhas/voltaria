@@ -40,7 +40,7 @@ O EMS decide, o BMS protege, o PCS executa. Se o EMS pedir mais potência do que
 
 ## A fatura de uma empresa
 
-O Regulamento Tarifário da ERSE (Regulamento n.º 1218/2025) tem quatro parcelas relevantes em BTE, MT, AT e MAT:
+O Regulamento Tarifário da ERSE (aprovado pelo Regulamento n.º 1218/2025, na redação do Regulamento n.º 1530/2026, de 5 de novembro) tem quatro parcelas relevantes em BTE, MT, AT e MAT:
 
 1. **Potência contratada** (por kW e dia): a potência disponibilizada no ponto de entrega. Em BTE/MT/AT/MAT é atualizada pela **máxima potência tomada nos 12 meses anteriores, incluindo o mês da fatura**. Há um mínimo regulamentar para a potência contratada (Regulamento de Relações Comerciais, art. 193.º): o corte de picos não reduz a contratada abaixo desse valor sem acordo escrito, por isso não estimes poupanças lineares.
 2. **Potência em horas de ponta** (por kW e dia): `Pp = Ep ÷ Hp`, a energia ativa consumida em ponta a dividir pelas horas de ponta do período.
@@ -156,7 +156,7 @@ Receita aproximada por ciclo:
 - Decreto-Lei n.º 99/2024, de 3 de dezembro (armazenamento e hibridização): https://files.diariodarepublica.pt/1s/2024/12/23400/0000200217.pdf
 - Decreto-Lei n.º 130/2026, de 29 de junho (alterações ao SEN): https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687
 - Decreto-Lei n.º 96/2017, de 10 de agosto (instalações elétricas de serviço particular): https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2017-107987277
-- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
+- ERSE, Regulamento n.º 1218/2025 (Regulamento Tarifário, na redação do Regulamento n.º 1530/2026, de 5 de novembro): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
 - ERSE, Diretiva n.º 3/2026, de 19 de agosto (novos períodos horários): https://diariodarepublica.pt/dr/detalhe/diretiva/3-2026-1159784501
 - ERSE, Diretiva n.º 1/2026 (tarifas de 2026, até 31-12-2026): https://files.diariodarepublica.pt/2s/2026/01/004000000/0018600288.pdf
 - ERSE, Regulamento n.º 815/2023 (autoconsumo): https://diariodarepublica.pt/dr/detalhe/regulamento/815-2023-216251911

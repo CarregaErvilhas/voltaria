@@ -110,10 +110,10 @@ São duas perguntas diferentes (DL 15/2022, na redação do DL 130/2026, em vigo
 
 - **Alemanha, até janeiro de 2013:** cerca de 210 casos de fogo ou sobreaquecimento com origem no sistema, para 1,3 milhões de sistemas; em 12 o edifício ardeu por completo. Não é um registo completo [TÜV Rheinland/Fraunhofer ISE, 2015]. Outra publicação dá 0,006 % dos sistemas como causa de um fogo com dano grande [Fraunhofer ISE].
 - **Reino Unido, até 2018:** 80 incidentes investigados, 58 com origem no sistema. O corte DC foi a peça mais vezes implicada, seguido dos conectores; a causa provável só se achou em cerca de metade, e aí foi na maior parte das vezes má instalação. Os próprios autores pedem cautela com estes números [BRE, 2018].
-- **Reino Unido, Itália, Suécia e Eslovénia (2026):** cerca de 4 a 11 fogos por GW e por ano nos três primeiros e 35 a 40 na Eslovénia, que regista de forma mais larga. Conta também fogos que começaram noutro sítio. Na Suécia, cabos e conectores DC foram a origem mais comum [*Fire Safety Journal*, 2026, resumo; imprensa].
+- **Reino Unido, Itália, Suécia e Eslovénia (2026):** fogos por GW e por ano: Reino Unido 2 a 4, Itália 5 a 13, Suécia 7 a 19 e Eslovénia 35 a 40. A Eslovénia e a Suécia registam de forma mais larga, contando também componentes, cabos e inversores; são incidentes ligados ao fotovoltaico, nem sempre com origem provada nele. Na Suécia, cabos e conectores DC foram a origem mais comum [*Fire Safety Journal*, 2026, resumo; imprensa].
 - Em resumo: raro, e muitas vezes ligado a conectores e cortes DC mal feitos. Os painéis **integrados na cobertura** pesam mais nos danos ao edifício, porque falta a telha entre o calor e a madeira [TÜV Rheinland/Fraunhofer ISE].
 
-**A regra portuguesa.** O regulamento técnico de incêndio (RT-SCIE, Portaria n.º 1532/2008, com a alteração de 2020) **não menciona fotovoltaico**. Não encontrámos nota técnica da ANEPC sobre o tema, mas não conseguimos percorrer o sítio dela: confirma lá. Aplicam-se as regras gerais das coberturas (art. 10.º):
+**A regra portuguesa.** O regulamento técnico de incêndio (RT-SCIE, Portaria n.º 1532/2008, com a alteração de 2020) **não menciona fotovoltaico**. A lista de notas técnicas da ANEPC (NT 01 a 29, consultada a 25-12-2026) não tem nenhuma sobre fotovoltaico nem sobre baterias [ANEPC, notas técnicas]. Aplicam-se as regras gerais das coberturas (art. 10.º):
 
 - acesso à cobertura, exceto em edifícios com um só piso acima da entrada e em moradias unifamiliares (n.º 1);
 - acima de 28 m de altura, terraço acessível, em que as instalações técnicas não ocupam mais de 50 % da área útil (n.os 2 e 3);
@@ -193,3 +193,4 @@ Lidos o âmbito e o título, não o texto pago:
 - [ISSGA, 2023] Placas solares sobre fibrocimento com amianto (Galiza): https://issga.xunta.gal/sites/default/files/grupo_contido/documento/placas_solares.pdf
 - [HSE] Superfícies frágeis: https://www.hse.gov.uk/Construction/safetytopics/fragile.htm
 - [HSENI] Instalar painéis em segurança: https://hseni.gov.uk/alert/installing-solar-panels-safely
+- [ANEPC, notas técnicas] Lista NT 01 a 29, consultada a 25-12-2026: https://prociv.gov.pt/pt/seguranca-contra-incendio/documentacao-tecnica/notas-tecnicas

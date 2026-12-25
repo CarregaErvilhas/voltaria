@@ -44,9 +44,9 @@ Rendimento = kWh de calor por kWh de energia comprada. Só os valores com país 
 | Solução | Rendimento | Faz sentido quando | Limites |
 |---|---|---|---|
 | Aquecedor elétrico (óleo, convetor, cerâmico, infravermelhos) | 1, por física | Uma divisão, poucas horas, sem obra, casa arrendada | O menor rendimento com eletricidade; circuito e extensões |
-| Ar condicionado split (ar-ar) | Média 3, de 2,4 a 3,4 conforme a zona climática (EUA, Noroeste, relatório de 2014); 1,2 a 2,5 na maioria das máquinas em frio severo (EUA, inverno de 2021-22) | Aquecer e arrefecer divisões usadas todos os dias; não há circuito de água | Uma unidade interior por zona; unidade exterior; ruído; não aquece a água das torneiras |
+| Ar condicionado split (ar-ar) | COP sazonal médio 3,00 em 69 mini-splits, médias por zona de 2,41 a 3,40 (EUA, Noroeste, campo de 2012, síntese de 2014); em frio severo, COP sazonal do compressor médio 2,5, de 1,7 a 3,5, em 12 sistemas centrais com condutas (EUA, inverno de 2021-22) | Aquecer e arrefecer divisões usadas todos os dias; não há circuito de água | Uma unidade interior por zona; unidade exterior; ruído; não aquece a água das torneiras |
 | Ar condicionado portátil de um tubo | 2,04 a aquecer: mínimo legal de ensaio, não medição | Não há como instalar split e o uso é curto | Puxa ar da rua para dentro; ruído na divisão |
-| Bomba de calor ar-água | Mediana 2,78 (Reino Unido, instalações de 2020-21); média 3,4, de 2,6 a 4,9 (Alemanha, publicado em 2025) | Casa toda, muitas horas, com radiadores ou piso, ou obra grande | Projeto, espaço, depósito; rende menos com água muito quente |
+| Bomba de calor ar-água | Mediana SPFH4 de 2,78, sistema completo, em 428 bombas ar-fonte (Reino Unido, 2024); SPF médio 3,4, de 2,6 a 4,9, em 49 bombas ar-água avaliadas em 2024 (Alemanha, publicado em 2025) | Casa toda, muitas horas, com radiadores ou piso, ou obra grande | Projeto, espaço, depósito; rende menos com água muito quente |
 | Bomba de calor geotérmica | Média 4,3, de 3,6 a 5,4 (Alemanha, publicado em 2025, 16 máquinas) | Obra nova ou terreno livre e muito uso | Furo ou captação: ver `geotermia` |
 | Caldeira a gás de condensação | 0,825 mista; 0,80 a 0,85 só aquecimento, em PCS (Reino Unido, publicado em 2009) | Já existe e funciona, com gás natural | Combustível fóssil, chaminé, manutenção |
 | Lareira aberta | Mínimo legal em aparelhos novos: 0,30. A ZERO aponta cerca de 0,15, valor teórico [ZERO, 2023] | Ambiente, não aquecimento | Fumo, monóxido de carbono, puxa ar da casa |
@@ -55,10 +55,10 @@ Rendimento = kWh de calor por kWh de energia comprada. Só os valores com país 
 
 ### O que estes estudos não dizem
 
-- **Reino Unido** (Electrification of Heat, 2024): 428 bombas de ar. Em 92 % das casas o rendimento medido (só da máquina) ficou abaixo do SCOP de projeto, com uma mediana 18 % mais baixa. A amostra não representa todas as casas nem todos os modelos.
-- **Alemanha** (Fraunhofer ISE, 2025): 77 bombas, 61 delas ar-água, em casas de uma a três famílias. Fabricantes participaram no projeto e o tempo foi ameno. A idade do prédio não se relacionou com o rendimento.
-- **EUA, Noroeste** (NEEA, 2014): 95 casas com contadores, 35 delas com COP medido diretamente. Aqueciam antes com resistências, e cerca de 20 % do calor foi para mais conforto, não para poupança. Nas faturas de todo o programa a poupança foi cerca de metade da medida nessas casas, em parte porque muitas também usavam lenha.
-- **EUA, frio severo** (NREL, 2023): 19 máquinas de vários tipos, nem todas split. O valor é o do compressor, sem as resistências de apoio.
+- **Reino Unido** (Electrification of Heat, dezembro de 2024): mediana SPFH4 de 2,78 em 428 bombas ar-fonte; o SPFH4 é o sistema completo, com resistências de apoio e circuladores. À parte, na comparação SPFH2 (essencialmente só a máquina) com o SCOP de projeto, 91,9 % ficaram abaixo, com mediana 17,9 % mais baixa — outra métrica e não necessariamente a mesma amostra. A amostra não representa todas as casas nem todos os modelos.
+- **Alemanha** (Fraunhofer ISE, avaliação de 2024 publicada em 2025): SPF médio 3,4, de 2,6 a 4,9, nas 49 bombas ar-água avaliadas; o projeto tinha 77 bombas no total, 61 de fonte aérea, em casas de uma a três famílias. Fabricantes participaram no projeto e o tempo foi ameno. A idade do prédio não se relacionou com o rendimento.
+- **EUA, Noroeste** (Ecotope/NEEA, relatório de campo de 2012 e síntese de 2014): 95 casas instrumentadas, 69 mini-splits sem condutas com COP sazonal na tabela, média 3,00. Aqueciam antes com resistências, e cerca de 20 % do calor foi para mais conforto, não para poupança. Nas faturas de todo o programa a poupança foi cerca de metade da medida nessas casas, em parte porque muitas também usavam lenha.
+- **EUA, frio severo** (NREL, 2023): 12 sistemas centrais com condutas, inverno de 2021-22. O COP sazonal do compressor foi em média 2,5, de 1,7 a 3,5; com resistências de apoio, o COP do sistema é menor.
 
 ### O que se pode dizer para Portugal
 
@@ -131,25 +131,27 @@ Pontos de partida a confirmar com a conta acima [raciocínio nosso]. O resto est
 
 ## Lenha e pellets
 
-- **Uma lareira aberta aquece quem está em frente** e manda ar interior pela chaminé. Um recuperador no mesmo local rende mais do dobro nos mínimos legais.
+- **Uma lareira aberta aquece quem está em frente** e manda ar interior pela chaminé. Um recuperador no mesmo local rende mais do dobro nos mínimos legais. Em valores típicos antigos [SINTEF/StableWood, 2011]: lareira aberta 10 % a 15 %; insertos e salamandras antigos, 35 % a 50 %.
 - Desde 1 de janeiro de 2022 os aparelhos **novos** têm limites da UE (Regulamento (UE) 2015/1185, art. 3.º, n.º 2, e anexo II):
 
 | Aparelho novo | Rendimento sazonal mínimo | Partículas, máximo (13 % O2) | Monóxido de carbono, máximo |
 |---|---|---|---|
-| Frente aberta | 30 % | 50 mg/m³ | 2000 mg/m³ |
-| Frente fechada, lenha (recuperador, salamandra) | 65 % | 40 mg/m³ | 1500 mg/m³ |
+| Frente aberta, combustível sólido | 30 % | 50 mg/m³ | 2000 mg/m³ |
+| Frente fechada, combustível sólido exceto pellets (recuperador, salamandra) | 65 % | 40 mg/m³ | 1500 mg/m³ |
 | Frente fechada, pellets | 79 % | 20 mg/m³ | 300 mg/m³ |
 
-- O rendimento sazonal parte do rendimento do ensaio, tira 10 pontos e acerta outras parcelas (anexo III): não o compares com o "rendimento" do folheto. A regra não obriga a tirar os aparelhos que já existem.
+Para fogões, o mínimo sazonal é também 65 %.
+
+- O rendimento sazonal regulamentar parte do rendimento do ensaio, tira 10 pontos e acerta outras parcelas (anexo III): não é o rendimento medido em casa nem se compara com o "rendimento" do folheto. A regra não obriga a tirar os aparelhos que já existem.
 
 ## Emissões
 
-- **Eletricidade produzida** [APA, edição 2025, dados de 2023, a mais recente na página da APA]: 0,092 kg de CO2 equivalente por kWh no continente, 0,452 nos Açores e 0,511 na Madeira. Muda muito de ano para ano no continente: a média de 5 anos é 0,156.
+- **Eletricidade produzida** [APA, edição 2025, dados de 2023, a mais recente na página da APA]: 0,092 kgCO2eq por kWh **produzido** no continente, 0,452 nos Açores e 0,511 na Madeira; média de cinco anos (2019-2023) no continente, 0,156. É emissão direta de combustão nas centrais: não é um fator por kWh consumido ajustado a importações e perdas de rede, nem conta emissões a montante do combustível.
 - **Gás**: perto de 0,23 kg por kWh útil com gás natural e 0,26 com GPL, numa caldeira que rende 0,825 em PCS. São contas nossas com os fatores do plano ECO.AP [APA].
 - **No continente**, até um aquecedor elétrico emite menos do que o gás, e uma bomba de calor muito menos (cerca de 0,03 por kWh útil com rendimento 2,8).
 - **Nos Açores e na Madeira é diferente**: uma resistência emite entre 1,7 e 2,2 vezes o que emite o gás. Uma bomba de calor só fica abaixo se render mais do que cerca de 2; com 2,8 emite 0,16 nos Açores e 0,18 na Madeira.
 - São médias anuais de produção. Não contam as perdas da rede nem dizem o que emite uma noite fria de janeiro.
-- **O fator do certificado energético não descreve a rede atual.** O Manual SCE (2021) equivale a 0,36 kg por kWh elétrico (0,144 × 2,5). Não o uses para comparar emissões hoje.
+- **O fator do certificado energético não descreve a rede atual.** O Manual SCE, aprovado em 2021 e alterado até 2024, dá 0,144 kgCO2 por kWh de energia primária; multiplicado pelo fator de conversão 2,5, equivale a 0,36 kgCO2 por kWh final — é uma equivalência calculada, não um fator publicado diretamente [SCE]. Não o uses para comparar emissões hoje.
 
 ## Segurança
 
@@ -164,7 +166,7 @@ Pontos de partida a confirmar com a conta acima [raciocínio nosso]. O resto est
 
 - **Diretamente na tomada da parede, nunca em extensão nem em tomada múltipla**, pelo risco de incêndio [CPSC, agência de segurança de produtos dos EUA]. Se a ficha ou a tomada aquecem, para e chama um eletricista.
 - A cerca de 1 metro de cortinas, camas, sofás e papel; nunca ligado sem ninguém ou a dormir [CPSC]. Não secar roupa nele nem sobrecarregar os circuitos [Proteção civil dos Açores].
-- Não encontrámos regra portuguesa que proíba extensões com aquecedores: é recomendação, não lei.
+- Em Portugal, a ANEPC aconselha não sobrecarregar tomadas nem extensões elétricas e evitar o aquecimento durante o sono [ANEPC, aviso 4/DCS/2023]. Não encontrámos proibição legal de extensões com aquecedores: o «nunca em extensão» é recomendação, não lei.
 
 ## Confusões a corrigir
 
@@ -196,17 +198,20 @@ Verificadas a 2026-12-24.
 
 - [APA] Fator de emissão da eletricidade, edição 2025: https://apambiente.pt/sites/default/files/_Clima/Inventarios/20250808/fe_gee_eletricidade_2025_final_apc.pdf
 - [APA] Plano ECO.AP 2030, fatores dos combustíveis e PCS do gás natural: https://apambiente.pt/sites/default/files/_A_APA/Informacao_institucional/Programa%20ECO.AO%202030/ped_eco.ap2030_25-27_apa.pdf
-- [SCE] Manual SCE (2021): https://www.sce.pt/wp-content/uploads/2021/07/Manual-SCE.pdf
+- [SCE] Manual SCE, aprovado em 2021 e alterado até 2024: https://www.sce.pt/wp-content/uploads/2024/02/Manual-SCE-05022023.pdf
 - [DGS] Frio, recomendações gerais: https://www.dgs.pt/saude-ambiental/areas-de-intervencao/frio/recomendacoes-gerais.aspx
 - [DGS] Tempo frio e seco, recomendações: https://www.dgs.pt/em-destaque/continuacao-de-tempo-frio-e-seco-e-descida-das-temperaturas-do-ar.aspx
 - [DGS] Tempestade Kristin, com o monóxido de carbono: https://www.dgs.pt/em-destaque/tempestade-kristin-cuidados-essenciais-e-comportamentos-seguros.aspx
 - [Proteção civil dos Açores] Medidas gerais de autoproteção: https://www.prociv.azores.gov.pt/fotos/paginas/141677253027.pdf
 - [CPSC, EUA] Reducing Fire Hazards for Portable Electric Heaters: https://www.cpsc.gov/s3fs-public/heaters.pdf
+- [ANEPC, aviso 4/DCS/2023] Aviso à população de 22-02-2023 (não sobrecarregar tomadas nem extensões; evitar aquecimento durante o sono): https://prociv.gov.pt/media/ujgbfvng/aviso4dcs2023-20230222.pdf
 - [ZERO] Viabilidade da descarbonização dos edifícios residenciais (2023): https://zero.ong/wp-content/uploads/2023/08/Estudo-Viabilidade-da-descarbonizacao-dos-edificios-residenciais.pdf
 - Energy Systems Catapult, Electrification of Heat, análise do desempenho (Reino Unido, 2024): https://esc-production-2021.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/12/18093557/EoH-Heat-Pump-Performance-Data-Analysis-Report.pdf
 - Fraunhofer ISE, bombas de calor em edifícios existentes (Alemanha, 2025): https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/fraunhofer-ise-research-project-completed-heat-pumps-provide-climate-friendly-heating-in-existing-buildings.html
-- NEEA/Ecotope, Ductless Heat Pump, relatório final (EUA, 2014): https://ecotopewebstorage.s3.amazonaws.com/2014_003_1_DHPFinalSummary.pdf
-- NREL, bombas de calor em climas muito frios (EUA, 2023): https://www.osti.gov/servlets/purl/2000471
+- NEEA/Ecotope, Ductless Heat Pump, relatório de campo (EUA, 2012): https://ecotope-publications-database.ecotope.com/2012_003_DHPImpact&Process.pdf
+- NEEA/Ecotope, Ductless Heat Pump, síntese final (EUA, 2014): https://ecotopewebstorage.s3.amazonaws.com/2014_003_1_DHPFinalSummary.pdf
+- NREL, bombas de calor em climas muito frios, 12 sistemas com condutas (EUA, 2023): https://heatpumpdata.energy.gov/system/files/files/cchp-2024-09/Winkler%20Ramaraj%20-%202023%20-%20Field%20Validation%20of%20Air-Source%20Heat%20Pumps%20for%20Cold%20Climates.pdf
+- [SINTEF/StableWood, 2011] Rendimentos típicos de lareiras, insertos e salamandras: https://www.sintef.no/globalassets/project/stablewood/stablewood_newsletter_2_2011_web.pdf
 - Building America, termoacumuladores com bomba de calor no Nordeste (EUA, 2016): https://www.osti.gov/servlets/purl/1239736
 - [LBNL] Aparelhos portáteis medidos em casas (EUA): https://www.osti.gov/servlets/purl/1166989
 - GASTEC, caldeiras de condensação medidas em casas (Reino Unido, 2009): https://assets.publishing.service.gov.uk/media/5a75149be5274a3cb28697f7/In-situ_monitoring_of_condensing_boilers_final_report.pdf

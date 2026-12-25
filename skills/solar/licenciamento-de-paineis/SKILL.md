@@ -42,8 +42,8 @@ Continente, DL 15/2022, art. 11.º, na redação do DL 130/2026.
 A lei não tem essa categoria. Contam a potência do inversor e a injeção:
 
 - **Até 800 W sem injeção:** sem comunicação à DGEG e sem obrigação de instalador (arts. 11.º, n.º 5, al. a), e 84.º, n.º 1).
-- **Até 800 W que injeta:** comunicação prévia, com seguro e aviso à câmara. A lei não obriga a instalador, mas a entrada em funcionamento leva um termo de responsabilidade de técnico habilitado (art. 59.º, n.º 4).
-- **Acima de 800 W e abaixo de 1,5 kW:** a lei dispensa o instalador se os equipamentos não carecerem de instalação e estiverem certificados por organismo acreditado (art. 84.º, n.º 2), **mas não dispensa a comunicação prévia**. O termo de responsabilidade do art. 59.º, n.º 4, também não ressalva os kits. Se a DGEG o exige aqui está por confirmar: manda perguntar.
+- **Até 800 W que injeta:** comunicação prévia, com seguro e aviso à câmara. A lei não obriga a instalador, mas o registo da entrada em exploração, depois da instalação, é acompanhado de termo de responsabilidade de técnico habilitado (art. 59.º, n.º 4).
+- **Mais de 800 W e menos de 1,5 kW:** a lei dispensa o instalador só com duas condições cumulativas — equipamentos que não careçam de instalação e certificados por organismo acreditado (art. 84.º, n.º 2) — **mas não dispensa a comunicação prévia**. O termo de responsabilidade do art. 59.º, n.º 4, acompanha o registo da entrada em exploração, depois da instalação, e não tem exceção para estes kits. Se a DGEG o exige aqui está por confirmar: manda perguntar.
 - **Como se garante que não injeta:** com um dispositivo que o impeça [DGEG, Regulamento Técnico e de Qualidade, ponto 3.1]. Ser pequeno não chega: 400 W de sol numa casa que gasta 150 W injetam.
 - **Contador:** quando não há comunicação nem registo, deve contactar-se o operador de rede para o adequar [ERSE, perguntas sobre autoconsumo, 2025]. Antes de ligar.
 - A isenção é do registo, não da segurança do circuito nem da certificação do equipamento (art. 88.º, n.º 2, al. h)): `instalar-paineis`.
@@ -76,7 +76,7 @@ No portal da DGEG (https://apps.dgeg.gov.pt/DGEG/) ou, se estiver em baixo, por 
 ### Mudar de dono, de casa ou de potência
 
 - **Novo titular** (por exemplo, casa vendida): o pedido é do novo autoconsumidor, só pelo portal. **Outro CPE** é um registo novo [DGEG, alterações de UPAC].
-- **Mais painéis com o mesmo inversor** não mudam a potência que a lei conta. **Um inversor maior** pede averbamento, ou procedimento novo se mudar de escalão (arts. 11.º, n.º 9, e 82.º, n.º 1). A lei pede nova inspeção mesmo sem mudar de escalão (art. 82.º, n.º 2); a DGEG só a refere acima de 30 kW [DGEG, alterações de UPAC].
+- **Mais painéis com o mesmo inversor** não mudam a potência que a lei conta. **Um inversor maior** pede averbamento, ou procedimento novo se mudar de escalão (arts. 11.º, n.º 9, e 82.º, n.º 1). A lei pede nova inspeção mesmo sem mudar de escalão e sem limiar de potência (art. 82.º, n.º 2). A página da DGEG está desatualizada — ainda cita o revogado DL 162/2019 — e liga a nova inspeção acima de 30 kW à mudança de localização, sem esclarecer a alteração de potência até 30 kW [DGEG, alterações de UPAC]. Confirma por escrito antes de trocar o inversor.
 
 ## Seguro de responsabilidade civil
 
@@ -112,7 +112,7 @@ DL 15/2022, art. 85.º, n.os 2 a 8:
 4. **Se se opuser**, há recurso para a assembleia, a reunir em 30 dias no máximo.
 5. **Para desmontar:** aviso de 60 dias e o telhado como estava.
 
-**A dúvida que tens de dizer:** o novo art. 1425.º, n.º 3, sujeita a maioria simples a instalação de UPAC renováveis, sem distinguir de quem são. O art. 85.º ficou igual, e nenhum dos textos diz qual prevalece para um só condómino. A favor do art. 85.º: a lei geral não revoga a especial, salvo intenção inequívoca do legislador (Código Civil, art. 7.º, n.º 3). É leitura nossa, não posição oficial. O mais seguro: fazer a comunicação dos 60 dias **e** levar o assunto a votos, com ata.
+**A dúvida que tens de dizer:** o novo art. 1425.º, n.º 3, sujeita a maioria simples a instalação e exploração de UPAC renováveis havendo pelo menos duas frações autónomas, sem dizer «em partes comuns» nem distinguir de quem são. O art. 85.º ficou igual, e nenhum dos textos diz qual prevalece para um só condómino. A favor do art. 85.º: a lei geral não revoga a especial, salvo intenção inequívoca do legislador (Código Civil, art. 7.º, n.º 3), e o Projeto de Lei n.º 206/XVII/1.ª, que deu origem à maioria simples, visava permitir ao condomínio deliberar a instalação de UPAC, sem abolir o procedimento individual do art. 85.º. É leitura nossa, não posição oficial. O mais seguro: fazer a comunicação dos 60 dias **e** levar o assunto a votos, com ata.
 
 ### Varanda e fachada
 
@@ -143,11 +143,11 @@ Só faz obras se o contrato o permitir ou com **autorização escrita do senhori
 ### Quem compra
 
 - **Um agregador:** preço livre, negociado no contrato (Regulamento do Autoconsumo, arts. 8.º, n.º 7, e 15.º, n.º 2). O art. 8.º também admite vender em mercado, por contrato bilateral ou entre pares.
-- **O comercializador de último recurso (CUR)**, enquanto não houver licença de agregador de último recurso. É **obrigado** a celebrar contrato com quem lho pedir pelo formulário do seu sítio, até 1 MW de potência de ligação (DL 15/2022, art. 288.º, n.os 1 a 3). Paga a média mensal do mercado diário, ajustada ao perfil de produção, menos encargos (n.º 5). Não é uma tarifa garantida.
+- **O comercializador de último recurso (CUR)**, enquanto não houver licença de agregador de último recurso: quem exerce essa função, transitoriamente, é a **SU Eletricidade** (AUR0098EE na lista da ERSE), como CUR ao abrigo dos arts. 287.º e 288.º, sem licença do art. 149.º nem concurso aberto que tenhamos encontrado [ERSE, lista de entidades]. É **obrigada** a celebrar contrato com quem lho pedir pelo formulário do seu sítio, até 1 MW de potência de ligação (DL 15/2022, art. 288.º, n.os 1 a 3). Paga a média mensal do mercado diário, ajustada ao perfil de produção, menos encargos (n.º 5). Não é uma tarifa garantida.
 - **Comparar:** a ERSE tem de manter um comparador gratuito que inclua os agregadores (art. 184.º, n.º 2). Ver se o preço é fixo ou indexado, e se há mensalidade ou fidelização.
 - **Para vender é preciso** o registo na DGEG em nome de quem vende, o contador adequado e o CPE de produção, que a E-REDES comunica [E-REDES, autoconsumo individual e sessão de 2025].
 
-**Seis meses para sair do último recurso?** Essa regra é do agregador de último recurso (art. 148.º, n.º 3; ver «Que redação vigora»), e não encontrámos nenhum licenciado. O art. 288.º, sobre o CUR, não tem esse prazo. Quem receber uma carta assim deve pedir a base legal e confirmar na ERSE.
+**Seis meses para sair do último recurso?** Essa regra é do agregador de último recurso (art. 148.º, n.º 3; ver «Que redação vigora»): o prazo original era de quatro meses, a Lei n.º 29/2026 revogou-o e o DL n.º 130/2026 repô-lo a seis meses, provavelmente por inadvertência. Não encontrámos nenhum licenciado: a SU Eletricidade exerce transitoriamente como CUR, sem essa licença. O art. 288.º, sobre o CUR, não tem esse prazo. Quem receber uma carta assim deve pedir a base legal e confirmar na ERSE.
 
 ## Impostos sobre a venda
 
@@ -195,10 +195,10 @@ Só para quem **vende**. Produzir para consumo próprio não é sujeito a IVA [A
 Dois diplomas de junho de 2026 mexeram nos mesmos artigos do DL 15/2022. Usa a versão consolidada.
 
 - **DL n.º 130/2026**, em vigor desde 28-08-2026: é dele a redação atual dos arts. 11.º, 48.º e 84.º (800 W, câmara, instalador). Só se aplica a procedimentos iniciados depois dessa data (art. 9.º).
-- **Lei n.º 29/2026**, em vigor desde 01-07-2026: trouxe a maioria simples no condomínio, o CAER e prazos com deferimento tácito para as **licenças**. Aplica-se também aos procedimentos que já estavam pendentes na DGEG (art. 11.º).
+- **Lei n.º 29/2026**, em vigor desde 01-07-2026: trouxe a maioria simples no condomínio, o CAER e prazos com deferimento tácito para as **licenças**. Aplica-se a **todos** os procedimentos pendentes na DGEG, não só aos de licença (art. 11.º).
 - **Onde chocam**, vale a redação posterior, do DL 130/2026:
-  - **Licença de produção para autoconsumo, acima de 1 MW (art. 14.º, n.º 2):** a lei dava 90 dias; agora é um ano, seis meses em zona de aceleração. Os 90 dias ficaram só na licença de exploração (n.º 3, al. c)). Se um pedido anterior a 28-08-2026 mantém os 90 dias, como as normas de aplicação no tempo sugerem, confirma-se na DGEG.
-  - **Seis meses para mudar de agregador (art. 148.º, n.º 3):** a lei revogou-os e o DL 130/2026 voltou a escrevê-los. Confirmar na ERSE.
+  - **Licença de produção para autoconsumo, acima de 1 MW (art. 14.º, n.º 2):** a Lei n.º 29/2026 dava 90 dias com deferimento tácito; para pedidos novos desde 28-08-2026 é um ano, seis meses em zona de aceleração. Os 90 dias sobrevivem na licença de exploração de autoconsumo renovável (n.º 3, al. c)), que o DL n.º 130/2026 não alterou. Para procedimentos pendentes antes de 28-08-2026, a leitura que resulta dos dois regimes transitórios é que os 90 dias da Lei n.º 29/2026 se mantêm; confirma na DGEG. O pedido entrado no próprio dia 28-08-2026 é fronteira duvidosa: o DL fala em procedimentos iniciados «após a entrada em vigor» (art. 9.º).
+  - **Seis meses para mudar de agregador (art. 148.º, n.º 3):** o prazo original era de quatro meses. A Lei n.º 29/2026 revogou-o com efeitos a 01-07-2026 e o DL n.º 130/2026, aprovado antes dessa lei existir, reinseriu seis meses desde 28-08-2026, sem o mencionar no preâmbulo: provavelmente por inadvertência [Pérez-Llorca, nota de agosto de 2026]. Entre 01-07 e 27-08-2026 não houve prazo. Confirmar na ERSE.
 - **Dúvidas sobre o DL 130/2026:** a DGEG indica apoio.renovaveis@dgeg.gov.pt.
 - **Regras técnicas e de inspeção:** ainda as do Despacho DGEG n.º 4/2020. O Despacho n.º 5825/2026, de maio, mandou aprovar novas em 180 dias: confirma se já saíram.
 
@@ -213,6 +213,7 @@ Dois diplomas de junho de 2026 mexeram nos mesmos artigos do DL 15/2022. Usa a v
 - Despacho n.º 5825/2026 (novos regulamentos técnicos do autoconsumo): https://diariodarepublica.pt/dr/detalhe/despacho/5825-2026-1110001659
 - Portaria n.º 16/2020, de 23 de janeiro (taxas): https://www.dgeg.gov.pt/media/0tqaobzs/2020_portaria16_taxasupac.pdf
 - Código Civil, consolidado (arts. 7.º, 1074.º, 1422.º, 1425.º e 1426.º): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075
+- Projeto de Lei n.º 206/XVII/1.ª, nota técnica (maioria simples para o condomínio deliberar UPAC): https://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d554e425257356c4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e475130597a41795a6a4d744e6a63324e6930304e5456694c546731597a41795a6a4d744e6a63324e6930304e595738764e475130597a41795a6a4d744e6a63324e6930304e&fich=650e1f3a-34aa-4e54-b64c-fc5cdc493e63.docx&Inline=true
 - Regime Jurídico da Urbanização e da Edificação, DL n.º 555/99, consolidado: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34567875
 - Lei n.º 107/2001, de 8 de setembro (património cultural): https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790
 - Código do IRS, art. 12.º: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12.aspx
@@ -236,6 +237,8 @@ Dois diplomas de junho de 2026 mexeram nos mesmos artigos do DL 15/2022. Usa a v
 - [DGEG, FAQ de 2021] Perguntas frequentes, escritas para o regime anterior: https://www.dgeg.gov.pt/media/sm4d2nsn/faq_publica%C3%A7%C3%A3o_20210319.pdf
 - DGEG, CAER e lista de empresas: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/contratos-de-aproveitamento-energetico-renovavel-caer/
 - [ERSE, perguntas sobre autoconsumo, 2025] Apresentação de maio de 2025, anterior às leis de 2026: https://www.erse.pt/media/441ar2pe/faq-do-regime-de-autoconsumo_v20250513.pdf
+- [ERSE, lista de entidades] Entidades registadas, atualizada a 27-04-2026 (AUR0098EE, SU Eletricidade): https://www.erse.pt/media/kt4ddvvx/cria_atualizado.pdf
 - [E-REDES, autoconsumo individual] Guia de 2024, ainda com o limiar antigo: https://e-redes.pt/sites/eredes/files/2024-07/E-redes_autoconsumoindividual.pdf
 - [E-REDES, sessão de 2025] Processo de venda de energia: https://www.e-redes.pt/sites/eredes/files/2025-07/Webinar%20-%20Processo%20de%20Venda%20de%20Energia_2.pdf
 - [AT, FAQ 6067 a 6079] IVA na venda do excedente: https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00603.aspx
+- [Pérez-Llorca, nota de agosto de 2026] DL n.º 130/2026 e a reposição do prazo do art. 148.º, n.º 3: https://www.perezllorca.com/wp-content/uploads/2026/08/Nota-Juridica-Decreto-Lei-n.o-1302026-o-que-muda-no-Sistema-Eletrico-Nacional-a-28-de-agosto.pdf

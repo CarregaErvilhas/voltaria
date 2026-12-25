@@ -101,7 +101,7 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 
 ### Legislação
 
-- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico; arts. 44.º, 45.º, 52.º, 54.º, 57.º e 58.º, Quadro 8): https://diariodarepublica.pt/dr/detalhe/regulamento/1218-2025-944873898
+- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico, na redação do Regulamento n.º 1530/2026, de 5 de novembro; arts. 44.º, 45.º, 52.º, 54.º, 57.º e 58.º, Quadro 8): https://diariodarepublica.pt/dr/detalhe/regulamento/1218-2025-944873898
 - Regulamento n.º 7/2026, de 6 de janeiro (ERSE; Regulamento da Mobilidade Elétrica; arts. 10.º, 98.º e 99.º): https://diariodarepublica.pt/dr/detalhe/regulamento/7-2026-994000576
 - Decreto-Lei n.º 93/2025, de 14 de agosto (mobilidade elétrica; arts. 9.º e 44.º): https://data.dre.pt/eli/dec-lei/93/2025/08/14/p/dre/pt/html
 - Regulamento (UE) 2023/1804 (AFIR): https://eur-lex.europa.eu/eli/reg/2023/1804/oj
