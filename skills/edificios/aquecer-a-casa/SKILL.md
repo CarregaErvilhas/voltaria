@@ -1,6 +1,6 @@
 ---
 name: aquecer-a-casa
-description: "Ajuda a escolher como aquecer (e arrefecer) uma casa em Portugal: ar condicionado, bomba de calor ar-água, chão radiante, aquecedor a óleo, convetor, infravermelhos, caldeira a gás, lareira, salamandra ou pellets. Compara rendimentos medidos no terreno, custo por kWh de calor útil, emissões, isolamento, água quente e segurança (monóxido de carbono, extensões). Usa quando o utilizador pergunta o que gasta menos, se o ar condicionado gasta muito, se compensa trocar o gás, a lareira ou os aquecedores, se os infravermelhos poupam, se vale a pena um ar condicionado portátil, o que fazer numa casa arrendada, ou o que tratar primeiro numa casa fria."
+description: "Ajuda a escolher como aquecer (e arrefecer) uma casa em Portugal: ar condicionado, bomba de calor ar-água, piso radiante, aquecedor a óleo, convetor, infravermelhos, caldeira a gás, lareira, salamandra ou pellets. Compara rendimentos medidos no terreno, custo por kWh de calor útil, emissões, isolamento, água quente e segurança (monóxido de carbono, extensões). Usa quando o utilizador pergunta o que gasta menos, se o ar condicionado gasta muito, se compensa trocar o gás, a lareira ou os aquecedores, se os infravermelhos poupam, se vale a pena um ar condicionado portátil, o que fazer numa casa arrendada, ou o que tratar primeiro numa casa fria."
 ---
 
 # Aquecer (e arrefecer) a casa
@@ -15,7 +15,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **`[raciocínio nosso]`** marca o que deduzimos sem fonte que o afirme. Apresenta-o como sugestão.
 - **Não inventes preços nem poupanças em euros.** Pede o preço por kWh da fatura.
 - **A segurança vem antes da poupança.** Se alguém usa uma braseira, um fogareiro ou um aparelho de exterior dentro de casa, ou fala de dores de cabeça ou tonturas com o aquecimento ligado, começa por "Segurança".
-- Outras skills: `bombas-de-calor` (escolha, etiqueta, ruído, gás refrigerante, instalador), `chao-radiante`, `incentivos` (apoios) e `paineis-solares`.
+- Outras skills: `bombas-de-calor` (escolha, etiqueta, ruído, gás refrigerante, instalador), `piso-radiante`, `incentivos` (apoios) e `paineis-solares`.
 
 ## O que perguntar primeiro
 
@@ -33,7 +33,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Resistência elétrica**: 1 kWh de eletricidade dá 1 kWh de calor. Vale para óleo, convetor, cerâmico, termoventilador, infravermelhos, acumulador e piso elétrico. Muda como, onde e a que velocidade o calor chega, não a quantidade.
 - **Bomba de calor**: vai buscar a maior parte do calor ao ar ou ao solo e entrega cerca de 3 kWh por cada kWh elétrico. **Um ar condicionado que aquece é uma bomba de calor ar-ar.** A ar-água aquece água para radiadores, piso ou torneiras.
 - **Combustão** (gás, lenha, pellets): dá menos de 1 kWh útil por kWh de combustível, porque parte sai pela chaminé. Um rendimento acima de 100 % numa caldeira de condensação vem de o medir em poder calorífico inferior (PCI).
-- **Chão radiante, radiadores e ventiloconvetores são emissores, não fontes de calor.** Um piso com resistência rende 1; com bomba de calor, rende o que ela render, e ajuda-a por pedir água menos quente. Perante "chão radiante ou ar condicionado?", pergunta que fonte aquece o piso.
+- **Piso radiante, radiadores e ventiloconvetores são emissores, não fontes de calor.** Um piso com resistência rende 1; com bomba de calor, rende o que ela render, e ajuda-a por pedir água menos quente. Perante "piso radiante ou ar condicionado?", pergunta que fonte aquece o piso.
 
 COP é o rendimento num instante; SCOP é o da estação, calculado a partir de ensaios (EN 14825); SPF é o medido numa casa ao longo do ano.
 

@@ -14,7 +14,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **O SCOP da etiqueta não é o rendimento que a pessoa vai ter.** Os valores medidos em casas, a comparação com gás, lenha e resistências e a conta do custo por kWh de calor são da skill `aquecer-a-casa`.
 - **Antes de dizer que um gás "é proibido", vê a data e o tipo de máquina.** Usar e reparar o que já está instalado é outra regra.
 - **Nunca digas a um particular como abrir ou carregar o circuito de gás.** Encaminha para um técnico certificado.
-- Outras skills: `chao-radiante` (o emissor), `geotermia` (furos e captação no solo), `tarifas-de-eletricidade` (horas do vazio), `instalacao-eletrica` (só o circuito para carregar o carro), `paineis-solares`, `incentivos` (apoios e IVA).
+- Outras skills: `piso-radiante` (o emissor), `geotermia` (furos e captação no solo), `tarifas-de-eletricidade` (horas do vazio), `instalacao-eletrica` (só o circuito para carregar o carro), `paineis-solares`, `incentivos` (apoios e IVA).
 - `[conta nossa]` e `[raciocínio nosso]` marcam o que nenhuma fonte diz diretamente.
 
 ## Que tipo é qual

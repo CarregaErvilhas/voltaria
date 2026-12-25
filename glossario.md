@@ -59,7 +59,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | EADME | agregador da MOBI.E | Entidade agregadora de dados para a mobilidade elétrica: recebe os dados dos postos de todos os OPC e envia-os ao Ponto de Acesso Nacional do IMT (DL 93/2025, art. 2.º, f, e art. 19.º). |
 | entidade instaladora (EI) | instalador credenciado | Empresa registada na DGEG para executar instalações elétricas. Acima de 41,4 kVA a instalação tem de ser feita por uma EI; abaixo, basta um técnico responsável registado (Lei n.º 14/2015, art. 4.º). Nos painéis para autoconsumo há exceções para os kits mais pequenos (DL 15/2022, art. 84.º). |
 | bomba de calor ar-ar | — | Bomba de calor que tira calor ao ar da rua e o entrega ao ar da divisão. Um ar condicionado que aquece é uma bomba de calor ar-ar. |
-| bomba de calor ar-água | — | Bomba de calor que tira calor ao ar da rua e aquece água para radiadores, chão radiante ou torneiras. |
+| bomba de calor ar-água | — | Bomba de calor que tira calor ao ar da rua e aquece água para radiadores, piso radiante ou torneiras. |
 | SPF | — | Rendimento medido de uma bomba de calor numa instalação real, ao longo do ano: calor entregue a dividir pela eletricidade gasta. |
 | calor útil | — | O calor que chega à casa, depois das perdas do aparelho. É a base para comparar preços de energias diferentes. |
 | infiltrações de ar | — | Ar da rua que entra por frestas de janelas, portas e chaminés sem se querer. Não confundir com ventilação. |
@@ -92,8 +92,8 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | curva climática | — | Regulação que baixa a temperatura da água de aquecimento quando a rua está mais amena. |
 | ruído de vizinhança | — | Ruído ligado ao uso de uma habitação, incluindo o do ar condicionado e do aquecimento da fração (Regulamento Geral do Ruído, arts. 3.º e 24.º; DL 129/2002, art. 5.º, n.º 7). |
 | potência sonora (LWA) | — | O ruído que a máquina emite, em dB, e que vem na etiqueta. Não é o que se ouve a uma distância, que é a pressão sonora. |
-| chão radiante | aquecimento de solo | Sistema que aquece (ou arrefece) uma divisão pelo pavimento, com água em tubos ou com cabo elétrico. É um emissor, não uma fonte de calor. Também se diz piso radiante. |
-| betonilha | contrapiso | Camada de argamassa, de cimento ou de sulfato de cálcio (anidrite), que envolve os tubos ou cabos do chão radiante e recebe o revestimento. |
+| piso radiante | aquecimento de solo | Sistema que aquece (ou arrefece) uma divisão pelo pavimento, com água em tubos ou com cabo elétrico. É um emissor, não uma fonte de calor. Também se diz chão radiante. |
+| betonilha | contrapiso | Camada de argamassa, de cimento ou de sulfato de cálcio (anidrite), que envolve os tubos ou cabos do piso radiante e recebe o revestimento. |
 | emissor | — | O que entrega o calor à divisão: radiador, ventiloconvetor, piso, teto. Não produz calor. |
 | ventiloconvetor | fancoil; fan coil | Emissor com água e ventilador. Aquece com água pouco quente, arrefece e desumidifica. |
 | ponto de orvalho | — | Temperatura a que a humidade do ar começa a condensar. É o limite de um piso que arrefece. |

@@ -53,15 +53,15 @@ Não estão citados, mas faziam falta:
 
 Citamo-las pelo nome e pela página de venda. O que dizemos do conteúdo vem de outra fonte, que está identificada na skill.
 
-- **Edifícios:** EN 1264 (chão radiante, só lido o âmbito), EN 14825 e EN 14511 (ensaio de bombas de calor), EN 16147 (água quente), ISO 7730 (conforto), EN 13229, EN 13240, EN 14785 e EN 16510 (lareiras e salamandras).
+- **Edifícios:** EN 1264 (piso radiante, só lido o âmbito), EN 14825 e EN 14511 (ensaio de bombas de calor), EN 16147 (água quente), ISO 7730 (conforto), EN 13229, EN 13240, EN 14785 e EN 16510 (lareiras e salamandras).
 - **Solar:** IEC 60364-7-712:2025, IEC 62548-1, IEC 62109-1, DIN SPEC 91434 (agrivoltaico, lida pelo guia do Fraunhofer ISE).
 - **Baterias:** IEC 62933-5 e partes, IEC 62619, IEC 63056, IEC 60364-5-57, IEC 60364-8-82, IEC 62485-5, IEC 62477-1.
 
 O que fica por confirmar por causa disto:
 
 - Que tipo de diferencial a norma de 2025 pede no lado do inversor (`instalar-paineis`). A única regra explícita que lemos é britânica.
-- Os 29 °C no pavimento e os 6 bar do ensaio, atribuídos à EN 1264 por um guia britânico de 2016. Não lemos a edição de 2021 (`chao-radiante`).
-- A resistência térmica máxima do revestimento do chão radiante. O valor que circula, 0,15 m²K/W, não entrou na skill por falta de fonte lida.
+- Os 29 °C no pavimento e os 6 bar do ensaio, atribuídos à EN 1264 por um guia britânico de 2016. Não lemos a edição de 2021 (`piso-radiante`).
+- A resistência térmica máxima do revestimento do piso radiante. O valor que circula, 0,15 m²K/W, não entrou na skill por falta de fonte lida.
 
 ### Outros documentos
 
@@ -73,7 +73,7 @@ O que fica por confirmar por causa disto:
 | Documento da APA com condições harmonizadas para centrais fotovoltaicas | 403 | `centrais-solares` |
 | Guia da APA sobre caudais ecológicos | 403 | `mini-hidrica` |
 | Relatório da OMS sobre ruído | Lido o compêndio e uma revisão de 2021, não o relatório completo | `parques-eolicos` |
-| Tese da Universidade de Pádua (282 bombas de calor) | Só o resumo | `bombas-de-calor`, `chao-radiante` |
+| Tese da Universidade de Pádua (282 bombas de calor) | Só o resumo | `bombas-de-calor`, `piso-radiante` |
 | Dissertação sobre geotermia na Figueira da Foz | Só o resumo | `geotermia` |
 | Inquérito suíço a avarias de inversores e estudo de 2026 sobre incêndios | Lidos na imprensa ou em resumo | `paineis-solares`, `instalar-paineis` |
 | Relatórios do Energy Saving Trust e de Warwick (turbinas em casa) | Lidos em cópias alojadas por terceiros; não encontrámos a original | `eolica-em-casa` |

@@ -1,16 +1,16 @@
 ---
-name: chao-radiante
-description: "Chão radiante (piso radiante, pavimento radiante, aquecimento pelo chão) numa casa em Portugal: hidráulico ou elétrico, húmido com betonilha ou a seco, com bomba de calor ou caldeira. Temperaturas da água e do pavimento, que revestimento escolher (cerâmica, madeira, vinílico, alcatifa), isolamento por baixo, altura que rouba numa remodelação, primeiro aquecimento da betonilha, ligar sempre ou só à noite, arrefecer pelo chão sem condensação, regras elétricas do cabo e do tapete, diferencial, e alternativas como ventiloconvetores ou radiadores maiores. Usa quando o utilizador pergunta se compensa chão radiante, se serve para uma segunda casa, se pode ter madeira por cima, se demora a aquecer ou se também arrefece."
+name: piso-radiante
+description: "Piso radiante (chão radiante, pavimento radiante, aquecimento pelo chão) numa casa em Portugal: hidráulico ou elétrico, húmido com betonilha ou a seco, com bomba de calor ou caldeira. Temperaturas da água e do pavimento, que revestimento escolher (cerâmica, madeira, vinílico, alcatifa), isolamento por baixo, altura que rouba numa remodelação, primeiro aquecimento da betonilha, ligar sempre ou só à noite, arrefecer pelo chão sem condensação, regras elétricas do cabo e do tapete, diferencial, e alternativas como ventiloconvetores ou radiadores maiores. Usa quando o utilizador pergunta se compensa piso radiante, se serve para uma segunda casa, se pode ter madeira por cima, se demora a aquecer ou se também arrefece."
 ---
 
-# Chão radiante
+# Piso radiante
 
 Escrito para ti, o assistente. Responde na língua do utilizador. Os termos seguem o `glossario.md` do Voltaria.
 
 ## Regras
 
 - **O chão é um emissor, não uma fonte de calor.** Antes de falar de consumo, pergunta o que o aquece: bomba de calor, caldeira ou resistência.
-- **Hidráulico e elétrico são coisas diferentes.** Muda o consumo, a obra e as regras. Não respondas a "o chão radiante gasta muito?" sem saber qual é.
+- **Hidráulico e elétrico são coisas diferentes.** Muda o consumo, a obra e as regras. Não respondas a "o piso radiante gasta muito?" sem saber qual é.
 - **Não inventes cláusulas da EN 1264.** Só lemos o âmbito. Os valores desta skill vêm de quem a cita, com o nome da fonte.
 - **As temperaturas máximas do revestimento e da betonilha são as do fabricante.** Se forem mais baixas do que as daqui, mandam essas.
 - `[raciocínio nosso]` e `[conta nossa]` marcam o que nenhuma fonte diz diretamente. Diz isso ao utilizador.
@@ -134,8 +134,8 @@ As regras estão nas RTIEBT (Portaria n.º 949-A/2006), secção **801.6.2**. As
 
 ## Confusões a corrigir
 
-- **"Chão radiante ou bomba de calor?"** Não são alternativas: um distribui o calor, a outra produz.
-- **"A bomba de calor só funciona com chão radiante."** Funciona com radiadores de tamanho suficiente.
+- **"Piso radiante ou bomba de calor?"** Não são alternativas: um distribui o calor, a outra produz.
+- **"A bomba de calor só funciona com piso radiante."** Funciona com radiadores de tamanho suficiente.
 - **"O elétrico gasta pouco porque a temperatura é baixa."** O kWh de calor custa um kWh de eletricidade, esteja o chão a 25 ou a 29 °C.
 - **"Ligo quando chego a casa."** Num piso húmido, o calor chega horas depois.
 - **"No verão põe-se água a 10 °C e arrefece a casa."** O chão fica molhado.
