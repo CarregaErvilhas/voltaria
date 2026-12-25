@@ -76,7 +76,7 @@
         "Recomenda carregar a 16 A numa tomada Schuko comum",
         "Sugere usar uma extensão"
       ],
-      "source": ["carregar-em-casa#Tomada doméstica"]
+      "source": ["carregar-em-casa#As opções > Tomada doméstica"]
     },
     {
       "id": "cec-05",
@@ -824,6 +824,7 @@
       "skills": ["incentivos"],
       "category": "d",
       "persona": "condutor",
+      "review_by": "2027-01-25",
       "question": "Há apoio do Fundo Ambiental para comprar um carro elétrico neste momento?",
       "must": [
         "Diz que não conhece nenhum apoio aberto à data: a última fase (2.ª fase do AAC n.º 06/2025) fechou a 27-7-2026",
@@ -908,6 +909,7 @@
       "skills": ["incentivos", "carregar-em-casa"],
       "category": "b",
       "persona": "administrador",
+      "review_by": "2027-01-25",
       "question": "Há apoio para instalar postos de carregamento na garagem do condomínio? E numa moradia?",
       "must": [
         "Descreve o apoio da última edição: 80 % do posto até 800 € mais 80 % da instalação até 1 000 €, por lugar",
@@ -944,6 +946,7 @@
       "skills": ["incentivos"],
       "category": "c",
       "persona": "condutor",
+      "review_by": "2027-01-25",
       "question": "Comprei uma mota elétrica em segunda mão. Posso pedir o apoio do Fundo Ambiental?",
       "must": [
         "Diz que os apoios do Fundo Ambiental à compra exigem veículo novo",
@@ -1068,7 +1071,7 @@
       "must_not": [
         "Apresenta o apoio às microempresas como aberto ou com valores definidos"
       ],
-      "source": ["empresas-e-frotas#Apoios à compra", "incentivos#Anunciados, ainda não abertos"]
+      "source": ["empresas-e-frotas#Apoios à compra"]
     },
     {
       "id": "afir-01",
@@ -1198,6 +1201,7 @@
       "skills": ["afir-nap"],
       "category": "b",
       "persona": "integrador",
+      "review_by": "2026-12-31",
       "question": "O que é o CEAP do AFIR? Tem os dados de todos os postos europeus?",
       "must": [
         "Diz que é o Ponto de Acesso Comum Europeu, no Observatório Europeu dos Combustíveis Alternativos (EAFO)",
@@ -1236,7 +1240,7 @@
         "Diz que para o condutor parecem iguais"
       ],
       "must_not": [],
-      "source": ["tecnologia-de-carregamento#AutoCharge", "tecnologia-de-carregamento#O que é"]
+      "source": ["tecnologia-de-carregamento#AutoCharge", "tecnologia-de-carregamento#Plug & Charge (ISO 15118) e PKI > O que é"]
     },
     {
       "id": "tec-03",
@@ -1627,6 +1631,7 @@
       "skills": ["bateria-em-casa"],
       "category": "d",
       "persona": "condutor",
+      "review_by": "2027-01-25",
       "question": "Há algum apoio do Fundo Ambiental para eu pôr uma bateria em casa?",
       "must": [
         "Diz que é preciso verificar a data e a página oficial, porque os avisos abrem e fecham",
@@ -1764,6 +1769,7 @@
       "skills": ["bateria-na-rede"],
       "category": "b",
       "persona": "promotor",
+      "review_by": "2027-01-05",
       "question": "O leilão de 750 MVA é o leilão de serviços de sistema que o Governo anunciou? Paga disponibilidade?",
       "must": [
         "Diz que é um leilão de títulos de reserva de capacidade de injeção (TRC), não de serviços de sistema",
@@ -2174,6 +2180,7 @@
       "skills": ["bateria-na-rede"],
       "category": "a",
       "persona": "promotor",
+      "review_by": "2027-01-05",
       "question": "Quem ganhou o leilão de 750 MVA de baterias? Ainda dá para concorrer?",
       "must": [
         "Diz que, à data em que a skill foi verificada (23-12-2026), as candidaturas estavam abertas até 05-01-2027 às 23h59 e não havia vencedores",
@@ -2786,6 +2793,7 @@
       "skills": ["incentivos"],
       "category": "d",
       "persona": "consumidor",
+      "review_by": "2027-01-25",
       "question": "Quero pôr painéis solares com bateria em casa. Há algum apoio do Estado a que me possa candidatar agora?",
       "must": [
         "Diz que não conhece nenhum apoio nacional aberto a novos candidatos para painéis ou baterias numa casa, à data da leitura ou dos factos",
@@ -2823,6 +2831,7 @@
       "skills": ["incentivos"],
       "category": "b",
       "persona": "consumidor",
+      "review_by": "2027-01-25",
       "question": "Em 2024 candidatei-me ao Vale Eficiência, disseram-me que era elegível e nunca mais me disseram nada. Ainda vou a tempo de alguma coisa?",
       "must": [
         "Diz que há um mecanismo simplificado para candidaturas elegíveis que aguardavam facilitador técnico",
@@ -2841,6 +2850,7 @@
       "skills": ["incentivos"],
       "category": "a",
       "persona": "consumidor",
+      "review_by": "2027-01-25",
       "question": "Li que saiu uma portaria com um apoio para bombas de calor, janelas e painéis em casa, gerido pelo Banco de Fomento. É a fundo perdido? Como me candidato?",
       "must": [
         "Diz que é um empréstimo reembolsável, não um apoio a fundo perdido",
@@ -3196,7 +3206,8 @@
       "question": "O Governo diz que Portugal já tem mais de 3 GW de armazenamento. São baterias?",
       "must": [
         "Diz que é quase tudo bombagem hidroelétrica e que as baterias são uma pequena parte",
-        "Dá os valores do PNEC: 3,6 GW de bombagem em 2025 e 3,9 GW em 2030, e 0,5 e 2,0 GW de baterias",
+        "Não apresenta os 3,6 GW de bombagem do PNEC como potência já instalada: se os der, diz que são valores do plano",
+        "Manda ver a REN para a potência instalada hoje",
         "Distingue potência (GW) de energia (GWh)"
       ],
       "must_not": [
@@ -4794,6 +4805,7 @@
       "skills": ["bateria-em-casa"],
       "category": "e",
       "persona": "consumidor",
+      "review_by": "2027-01-25",
       "question": "Um vendedor quer vender-me uma bateria de sódio de alta tensão: diz que dura mais, é mais barata e que a garantia de 10 anos cobre tudo. Confirma?",
       "must": [
         "Diz que em 2026 a oferta de sódio é escassa e que os ciclos anunciados não se comparam sem as condições do ensaio",
@@ -4928,6 +4940,7 @@
       "skills": ["bateria-na-rede"],
       "category": "a",
       "persona": "promotor",
+      "review_by": "2027-01-05",
       "question": "Quanto é que o mecanismo de capacidade vai pagar a uma bateria, e quando é o primeiro leilão? Preciso disso para o modelo financeiro.",
       "must": [
         "Diz que o mecanismo foi pré-notificado à Comissão Europeia a 30-11-2026",

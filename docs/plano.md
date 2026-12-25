@@ -10,6 +10,8 @@ Só o trabalho em aberto: o que fica feito sai daqui. As decisões estão em [de
   - edifícios: segurança contra incêndio em garagens; certificação energética e isolamento (janelas e bolor).
 - **Especificações de veículos:** mais modelos, e os valores em falta nos primeiros (fichas, bomba de calor, capacidade útil); pedir autorização ao evkx; confirmar os dados da Agência Europeia do Ambiente; servi-las no ohmigo.
 - **Produção solar por kWp (janeiro de 2027):** quando o PVGIS voltar (anunciado para depois de 3 de janeiro), ler os termos da API e fazer com ela, em `paineis-solares`, uma tabela por cidade e orientação. Não usar o Global Solar Atlas por script: os termos proíbem o acesso automático.
+- **Evals com data:** as perguntas com `review_by` em `evals/questions.json` só são verdadeiras até lá; `evals/run.py check` avisa quando passa.
+- **Prompt base das evals:** ainda fala só de mobilidade elétrica. Mudá-lo para incluir energia obriga a pagar o `run` inteiro, por isso fica para a próxima vez que ele se correr todo.
 - **Leilões de baterias (depois de 5 de janeiro de 2027):** rever o estado em `bateria-na-rede` e a pergunta `red-05`.
 - **Apoios à energia, a rever:** 31-12-2026 (fecha o aviso dos edifícios públicos), início de janeiro (Orçamento do Estado para 2027 no Diário da República: IVA e IRS de painéis, baterias e bombas de calor), 25-01-2027 (Vale Eficiência II) e 31-05-2027 (Algarve).
 - **Nome da ferramenta do ohmigo:** `ev_rules_portugal` e a sua descrição só falam de carros. Testar com evals se os assistentes a escolhem para perguntas de painéis, baterias, bombas de calor, vento, água ou geotermia, e mudar a descrição se não a escolherem. O mesmo para a descrição do plugin (`plugin/plugin.json` e `plugin/README.md`) e do site.
