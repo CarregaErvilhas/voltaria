@@ -12,8 +12,8 @@ Da raiz do repo:
 
 ```bash
 python3 evals/run.py check                          # valida o banco contra skills/ (sem custo)
-python3 evals/run.py run --smoke --profile fast     # 10 perguntas rápidas (dev)
-python3 evals/run.py run --smoke                    # 10 perguntas no perfil de decisão
+python3 evals/run.py run --smoke --profile fast     # 13 perguntas rápidas (dev)
+python3 evals/run.py run --smoke                    # 13 perguntas no perfil de decisão
 python3 evals/run.py run --budget 12                # o banco inteiro
 python3 evals/run.py ablate --skill sub-cpe --cited-only
 python3 evals/run.py sections --skill sub-cpe       # as secções e quantas perguntas citam cada uma
@@ -54,12 +54,14 @@ Estimativas do `--dry-run` no perfil `decision`, por repetição, sem contar com
 
 | Execução | Chamadas | Estimativa |
 |---|---|---|
-| `run --smoke` (10 perguntas) | 20 respostas + 20 notas | ~1 USD |
-| `run` (84 perguntas) | 168 + 168 | ~8 USD |
-| `ablate --skill X --cited-only` | 9 a 29 de cada | 0,5 a 1,9 USD por skill; ~12 USD as 12 |
-| `ablate --skill X` (todas as perguntas por secção) | 100 a 140 de cada | 6 a 9 USD por skill |
+| `run --smoke` (13 perguntas) | 26 respostas + 26 notas | ~1,5 USD |
+| `run` (393 perguntas) | 786 + 786 | ~42 USD |
+| `ablate --skill X --cited-only` | 12 a 43 de cada | 0,7 a 2,9 USD por skill; ~61 USD as 37 |
+| `ablate --skill X` (todas as perguntas por secção) | 30 a 285 de cada | 1,6 a 19 USD por skill |
 
 Com `--reps 3`, vezes três. O juiz é cerca de metade do custo: passá-lo para Sonnet em `config.json` corta-o a metade, à custa de notas menos fiáveis. Com `claude -p` numa subscrição, o custo reportado é o equivalente em API e gasta a quota do plano, não é faturado.
+
+Os números envelhecem com o banco de perguntas: `--dry-run` dá os atuais. O `run` completo gasta cerca de duas janelas de 5 horas do plano; correr aos bocados, com `--ids` ou `--skill`, porque o que já está em cache não se paga.
 
 O orçamento por omissão é `budget_usd` (3 USD). Acima dele, o comando recusa arrancar e diz o `--budget` que é preciso; durante a execução, para quando o gasto real o passa.
 
@@ -83,7 +85,8 @@ Em `questions.json`, uma entrada por pergunta:
 - `category`: a lei depois do corte do modelo (`a`), factos portugueses raros (`b`), processos e decisões locais (`c`), comportamento (`d`), erros comuns a corrigir (`e`).
 - `must`: um item por facto. Itens largos ("explica o sub-CPE") passam sempre e não medem nada.
 - `must_not`: o erro que o modelo dá sem a skill. Só ponha `regex` quando uma resposta certa nunca lhe acertaria (preços, telefones); corrigir um erro ("já não são 60 dias") não pode contar como violação.
-- `source`: `skill#Título exato da secção`. É o que liga a pergunta à ablação. `check` falha se o título não existir.
+- `source`: `skill#Título exato da secção`. É o que liga a pergunta à ablação. Se o título se repete na skill, escrever `skill#Secção > Título`. `check` falha se o título não existir, se for ambíguo ou se a skill não estiver em `skills`.
+- `review_by` (opcional, `AAAA-MM-DD`): para uma rubrica que só é verdadeira até uma data (um apoio aberto, um leilão). Depois dela, `check` avisa. Ao rever, acertar também o `today` de `config.json`.
 - Para o smoke, acrescentar o `id` a `smoke_ids` em `config.json`.
 
 Correr `python3 evals/run.py check` antes de fazer commit.
@@ -94,4 +97,5 @@ Correr `python3 evals/run.py check` antes de fazer commit.
 - **Ruído.** Com uma repetição, um Δ de 0,2 numa pergunta pode ser sorte. Para decidir um corte, `--reps 3`, e o relatório mostra o desvio entre repetições.
 - **As ferramentas não correm.** O modelo diz que ferramenta chamaria; as perguntas de comportamento (`d`) avaliam isso, não o resultado da ferramenta.
 - **A ablação mede só o que as perguntas perguntam.** "cortar?" quer dizer que nenhuma pergunta do banco precisa da secção. Antes de apagar, confirmar que não há uma pergunta realista que falte.
+- **A ablação não tira os factos.** Em `incentivos` e `empresas-e-frotas`, `knowledge/incentives.json` continua no prompt quando se tira uma secção: um "cortar?" nestas skills pode querer dizer só que o facto lá está.
 - O `skill-creator` tem evals de *triggering* (se a descrição faz o modelo ler a skill) e um juiz por agente sobre ficheiros produzidos. Não serve aqui, onde a skill vai sempre no prompt e se compara texto. Daqui ficou o formato `expectations` (aqui `must`) e a forma de lançar `claude -p` aninhado.

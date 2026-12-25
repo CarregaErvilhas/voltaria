@@ -59,7 +59,7 @@ Na coluna "Evitar", os termos vão separados por `;`. Evitam-se sobretudo termos
 | EADME | agregador da MOBI.E | Entidade agregadora de dados para a mobilidade elétrica: recebe os dados dos postos de todos os OPC e envia-os ao Ponto de Acesso Nacional do IMT (DL 93/2025, art. 2.º, f, e art. 19.º). |
 | entidade instaladora (EI) | instalador credenciado | Empresa registada na DGEG para executar instalações elétricas. Acima de 41,4 kVA a instalação tem de ser feita por uma EI; abaixo, basta um técnico responsável registado (Lei n.º 14/2015, art. 4.º). Nos painéis para autoconsumo há exceções para os kits mais pequenos (DL 15/2022, art. 84.º). |
 | bomba de calor ar-ar | — | Bomba de calor que tira calor ao ar da rua e o entrega ao ar da divisão. Um ar condicionado que aquece é uma bomba de calor ar-ar. |
-| bomba de calor ar-água | — | Bomba de calor que tira calor ao ar da rua e aquece água para radiadores, piso radiante ou torneiras. |
+| bomba de calor ar-água | — | Bomba de calor que tira calor ao ar da rua e aquece água para radiadores, chão radiante ou torneiras. |
 | SPF | — | Rendimento medido de uma bomba de calor numa instalação real, ao longo do ano: calor entregue a dividir pela eletricidade gasta. |
 | calor útil | — | O calor que chega à casa, depois das perdas do aparelho. É a base para comparar preços de energias diferentes. |
 | infiltrações de ar | — | Ar da rua que entra por frestas de janelas, portas e chaminés sem se querer. Não confundir com ventilação. |

@@ -73,10 +73,17 @@ if [ "$check_links" = 1 ]; then
         code=$(curl -s -o /dev/null -w '%{http_code}' -L -I --max-time 90 -A 'Mozilla/5.0' "$url" || true)
         [ -n "$code" ] || code=000
       fi
+      # A server error counts only if it is still there a moment later.
+      case "$code" in
+        5*)
+          sleep 15
+          code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 30 -A 'Mozilla/5.0' "$url" || true)
+          [ -n "$code" ] || code=000 ;;
+      esac
       case "$code" in
         # 202/403/405: EUR-Lex, ISO and UNECE reject curl's user agent; the page exists.
         2*|3*|403|405) ;;
-        # No answer, or a server error: some Portuguese public sites (ENSE)
+        # No answer, or a server error twice in a row: some Portuguese public sites (ENSE)
         # drop connections from cloud runners, and the MOBI.E NAP API answers
         # 500 to runners now and then. A moved or deleted page answers
         # 404/410, so these are reported but do not fail the check.

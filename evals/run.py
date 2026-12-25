@@ -110,20 +110,19 @@ def source_matches(src, skill, sec):
     s, _, head = src.partition("#")
     if s != skill:
         return False
-    if head == sec["title"]:
+    if head in (sec["title"], sec["id"]):  # the id ("Section > Heading") tells repeated titles apart
         return True
     if sec["level"] == 3:
         return False
     # a ## section also covers sources naming one of its ### children
-    child = sec.get("children", [])
-    return head in child
+    return head in sec.get("children", []) or head.startswith(sec["id"] + " > ")
 
 
 # ---------------------------------------------------------------- prompts
 
 
 def facts_block(skills, cfg):
-    want = [s for s in skills if s in cfg.get("facts_for_skills", {})]
+    want = [s for s in skills if s in cfg.get("facts_for_skills", [])]
     if not want:
         return ""
     data = json.loads((ROOT / "knowledge" / "incentives.json").read_text(encoding="utf-8"))
@@ -517,7 +516,8 @@ def new_run_dir(kind):
 def cmd_check(a):
     cfg, qs = load_config(), load_questions()
     skills, problems = all_skills(), []
-    heads = {s: {sec["title"] for sec in parse_sections(skill_text(s))} for s in skills}
+    secs = {s: parse_sections(skill_text(s)) for s in skills}
+    today = dt.date.today().isoformat()
     ids = [q["id"] for q in qs]
     for d in {i for i in ids if ids.count(i) > 1}:
         problems.append(f"duplicate id {d}")
@@ -534,8 +534,19 @@ def cmd_check(a):
             problems.append(f"{q['id']}: empty must")
         for src in q.get("source", []):
             s, _, head = src.partition("#")
-            if s not in skills or head not in heads.get(s, ()):
+            hits = [sec for sec in secs.get(s, ()) if head in (sec["title"], sec["id"])]
+            if not hits:
                 problems.append(f"{q['id']}: source '{src}' is not a heading of that skill's SKILL.md")
+            elif len(hits) > 1:
+                problems.append(f"{q['id']}: source '{src}' matches {len(hits)} headings, write 'Section > Heading'")
+            if s in skills and s not in q.get("skills", []):
+                problems.append(f"{q['id']}: source '{src}' cites a skill the question doesn't load")
+        if q.get("review_by"):
+            try:
+                if dt.date.fromisoformat(q["review_by"]).isoformat() < today:
+                    print(f"warning: {q['id']}: rubric due for review since {q['review_by']}")
+            except (TypeError, ValueError):
+                problems.append(f"{q['id']}: review_by must be YYYY-MM-DD")
         for it in q.get("must_not", []):
             if isinstance(it, dict) and it.get("regex"):
                 try:
