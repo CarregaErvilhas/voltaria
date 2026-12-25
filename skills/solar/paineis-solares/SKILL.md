@@ -29,7 +29,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 **Não dês um número de memória.** Depende do local, da inclinação, da orientação, da sombra e das perdas.
 
-- **Faz a conta no PVGIS**, da Comissão Europeia: morada, inclinação, orientação e perdas (14 % por defeito). Dá a produção por ano e por mês. Estava fora de serviço de 23-12-2026 a 3-01-2027, com regresso anunciado a 4-01-2027 [JRC, PVGIS]. O Global Solar Atlas, do Banco Mundial, é uma alternativa para consultar à mão; os resultados podem diferir.
+- **Faz a conta no PVGIS**, da Comissão Europeia: morada, inclinação, orientação e perdas (14 % por defeito). Dá a produção por ano e por mês. Fora de serviço de 23-12-2026 a 3-01-2027, com regresso anunciado a 4-01-2027 [JRC, PVGIS]. O Global Solar Atlas, do Banco Mundial, é uma alternativa para consultar à mão; os resultados podem diferir.
 - **Junta a sombra do local.** Prédios, árvores e chaminés têm de ser vistos no sítio.
 - **Pede ao instalador a mesma conta**, com as perdas e a sombra escritas, e compara-a com a tua.
 - **Este ou oeste não é motivo para desistir.** Produz menos do que a sul, mas de manhã ou à tarde, o que pode coincidir melhor com o consumo. Compara as duas orientações no PVGIS.
