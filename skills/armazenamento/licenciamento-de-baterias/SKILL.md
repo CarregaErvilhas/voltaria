@@ -51,6 +51,7 @@ DL 15/2022, art. 11.º, na redação em vigor. A potência que a lei conta é a 
 
 - O limiar de isenção das UPAC passou de 700 W para **800 W** com o DL 130/2026 (em vigor desde 28-08-2026).
 - O art. 11.º, n.º 7, manda aplicar **o procedimento mais exigente** quando se quer exercer mais de uma atividade (produção e armazenamento, por exemplo). O n.º 8 admite averbar armazenamento a um título existente; o n.º 9 exige novo procedimento para alteração substancial.
+- **Carregar da rede tem uma verificação própria, também até 1 MW:** o operador de rede e o gestor global verificam antes se a rede aguenta e fixam a potência máxima de carregamento, que fica no título (art. 79.º, n.os 3 e 4; Despacho n.º 12991-A/2026, arts. 1.º, n.º 3, e 6.º). Nem a lei nem o despacho fixam um mínimo de potência.
 - **Dividir o projeto não baixa o escalão:** um pedido de registo a menos de 2 km de uma central ou bateria já registada segue o procedimento que corresponde à **soma das duas potências** (art. 56.º, n.º 1). Duas baterias de 750 kW a 1 km contam como 1,5 MW: a segunda pede licença, e o artigo não exige que o titular seja o mesmo.
 - **Converter uma central de produção em armazenamento** pede procedimento novo, não um averbamento (Despacho n.º 12991-A/2026, preâmbulo).
 - A isenção de 800 W é a da produção para autoconsumo e **só vale sem injeção de excedente**: com injeção, mesmo abaixo de 800 W, aplica-se comunicação prévia (confirma o caso na DGEG). **Não é uma isenção geral para armazenamento autónomo** de 800 W (leitura literal do art. 11.º, n.º 5).

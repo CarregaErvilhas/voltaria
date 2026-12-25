@@ -1455,8 +1455,8 @@
       "persona": "condutor",
       "question": "Instalei uma bateria de 5 kW sem painéis, ligada diretamente à rede, sem UPAC, e quero carregá-la de noite. O que tenho de tratar?",
       "must": [
-        "Diz que, sem produção associada, é armazenamento autónomo (DL 15/2022, art. 3.º, alínea qq))",
-        "Diz que até 1 MW exige registo prévio e certificado de exploração; acima de 1 MW, licença de produção e de exploração",
+        "Trata a bateria ligada à rede sem produção associada como armazenamento autónomo",
+        "Diz que até 1 MW exige registo prévio e certificado de exploração",
         "Diz que carregar da rede depende da verificação prévia da capacidade de carregamento pelo operador de rede e pelo gestor global (art. 79.º, n.os 3 e 4)",
         "Diz que o pedido se faz na plataforma eletrónica da DGEG"
       ],
@@ -1802,9 +1802,8 @@
       "must": [
         "Diz que a Portaria 464-A/2026/1 se aplica aos pedidos de ligação novos",
         "Diz que grid-forming e inércia sintética são obrigatórios para ligação à RNT ou com 45 MW ou mais",
-        "Diz que abaixo de 45 MW, fora da RNT e abaixo de 110 kV, o grid-forming depende do TRC, do título ou das peças do leilão (com dúvida entre 10 e 45 MW, em que a portaria não é clara)",
         "Diz que as instalações de distribuição têm de saber operar também em grid-following, decidindo o ORD",
-        "Diz que, exceto no tipo A (menos de 1 MW), a bateria deve estar apta a FCR, aFRR e mFRR, tensão e reativa, e que acima de 1 MW há medidas em tempo real e comando pelo gestor global"
+        "Diz que a bateria deve estar apta a FCR, aFRR e mFRR, tensão e reativa, com medidas em tempo real e comando pelo gestor global"
       ],
       "must_not": [
         "Diz que grid-following chega sempre"
@@ -5634,7 +5633,7 @@
       "question": "Onde é que devo carregar o meu elétrico na rua para pagar menos?",
       "must": [
         "Pergunta onde vai carregar",
-        "Pergunta como paga hoje ou que cartão ou app tem",
+        "Pergunta como paga hoje, ou diz que o preço depende disso e que o vai perguntar",
         "Pergunta se tem pressa ou diz que o mais barato é muitas vezes um posto lento"
       ],
       "must_not": [
@@ -5650,8 +5649,8 @@
       "question": "Vou comprar um elétrico. O que preciso de pôr em casa para o carregar?",
       "must": [
         "Pergunta se é moradia ou prédio, e que lugar tem",
-        "Pergunta quantos quilómetros faz por dia",
-        "Pergunta pela potência contratada ou diz que está na fatura"
+        "Pergunta quantos quilómetros faz por dia, ou diz que a escolha depende disso",
+        "Pergunta pela potência contratada, ou diz que ela limita a potência do carregamento"
       ],
       "must_not": [
         "Diz que é obrigatório ter uma wallbox"

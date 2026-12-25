@@ -32,6 +32,8 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## O que perguntar primeiro
 
+À pergunta «dá na minha casa?», não respondas «dá» nem «dá, em princípio» antes de saberes que terreno há. Diz que depende dele e pergunta:
+
 1. **Casa nova, obra grande ou casa pronta?** Em obra, a máquina de furar entra e a vala já está aberta.
 2. **Onde é?** Continente, Açores ou Madeira; perto de termas ou de captações públicas; área protegida ou imóvel classificado.
 3. **Que terreno livre há**, sem árvores, piscina nem pavimento? A máquina de sondagem consegue lá chegar?
