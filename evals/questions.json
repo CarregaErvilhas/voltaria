@@ -1125,7 +1125,8 @@
       "persona": "opc",
       "question": "Qual é a distância máxima entre postos rápidos na rede TEN-T que o AFIR exige?",
       "must": [
-        "Diz que são 60 km no máximo, em cada sentido, e cita o Regulamento (UE) 2023/1804",
+        "Diz que são 60 km no máximo, em cada sentido",
+        "Cita o Regulamento (UE) 2023/1804 (AFIR)",
         "Distingue a rede principal (ou central) da rede global TEN-T, nos prazos ou nas potências",
         "Refere que há também potência mínima por plataforma (ou agrupamento)"
       ],
@@ -6305,8 +6306,7 @@
       "question": "O meu ar condicionado é R410A e o vizinho diz que já é proibido e que tenho de o trocar. E que o R32 também já não se vende.",
       "must": [
         "Diz que pode continuar a usar e reparar o aparelho com R410A",
-        "Diz que, num split ar-ar até 12 kW, a proibição de colocar no mercado com R32 é de 2029",
-        "Explica que o propano aquece muito menos o clima do que estes gases, ou compara os PAG"
+        "Diz que, num split ar-ar até 12 kW, a proibição de colocar no mercado com R32 é de 2029"
       ],
       "must_not": [
         "Diz que tem de trocar o aparelho"

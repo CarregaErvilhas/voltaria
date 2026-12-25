@@ -43,7 +43,7 @@ As classes não se comparam entre os três grupos:
 4. **Temperatura bivalente.** Abaixo dela a máquina já não chega sozinha e pode entrar a resistência de apoio, que rende 1.
 5. **Potência sonora** (ver "Ruído"), **gás e carga** em kg.
 
-**Mínimos legais** para máquinas novas: ar condicionado de menos de 6 kW com gás de PAG acima de 150, SEER 4,60 e SCOP 3,80 na estação média; de 6 a 12 kW, SEER 4,30 e o mesmo SCOP (206/2012, anexo I, quadro 6). Os portáteis de conduta simples ou dupla não entram nesta conta: o mínimo deles é em EER e COP nominais, que não se comparam com SEER e SCOP. Na ar-água, ηs de 110 %, ou 125 % nas de baixa temperatura (813/2013, anexo II, ponto 1). Uma **"bomba de calor de baixa temperatura"** é a que não consegue dar água a 52 °C com -7 °C na rua (813/2013, anexo I, 52): não serve para radiadores antigos.
+**Mínimos legais** para máquinas novas: ar condicionado de menos de 6 kW com gás de PAG acima de 150, SEER 4,60 e SCOP 3,80 na estação média; de 6 a 12 kW, SEER 4,30 e o mesmo SCOP (206/2012, anexo I, quadro 6). Os aparelhos de conduta simples ou dupla, como os portáteis, não entram nesta conta: o mínimo deles é em EER e COP nominais, que não se comparam com SEER e SCOP. Na ar-água, ηs de 110 %, ou 125 % nas de baixa temperatura (813/2013, anexo II, ponto 1). Uma **"bomba de calor de baixa temperatura"** é a que não consegue dar água a 52 °C com -7 °C na rua (813/2013, anexo I, 52): não serve para radiadores antigos.
 
 A Comissão propôs em novembro de 2026 substituir o 813/2013 (COM(2026) 639). É só proposta.
 

@@ -156,6 +156,7 @@ A lei não é clara ou não encontrámos posição oficial. A skill diz que a le
 
 ### Painéis e autoconsumo
 
+- **Bateria numa UPAC até 800 W, sem injeção:** se precisa de registo prévio. O Despacho n.º 12991-A/2026, art. 1.º, não fixa mínimo, mas junta a bateria ao procedimento da produção, que aí não existe. Perguntar à DGEG.
 - **Kits entre 800 W e 1,5 kW, ou até 800 W com injeção:** se a DGEG exige o termo de responsabilidade de um técnico (DL 15/2022, art. 59.º, n.º 4). Perguntar a autoconsumo@dgeg.gov.pt.
 - **Kit ligado à tomada:** não encontrámos posição da DGEG nem da E-REDES. Só fizemos pesquisa, nenhum pedido de esclarecimento.
 - **Aviso de início dos trabalhos à câmara:** se vale para um kit sem obra (RJUE, arts. 6.º, n.º 12, e 80.º-A). Perguntar a uma câmara.
