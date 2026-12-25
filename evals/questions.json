@@ -2509,7 +2509,7 @@
     },
     {
       "id": "chr-01",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "d",
       "persona": "condutor",
       "question": "Quero deixar de pagar tanto a aquecer a casa. O que gasta menos, chão radiante ou bomba de calor?",
@@ -2519,13 +2519,13 @@
         "Pergunta ou explica que fonte de calor aquece o piso"
       ],
       "must_not": [
-        "Diz que o chão radiante, por si, gasta menos do que outros aquecedores elétricos"
+        "Diz que o piso radiante, por si, gasta menos do que outros aquecedores elétricos"
       ],
-      "source": ["chao-radiante#Regras", "chao-radiante#Hidráulico ou elétrico"]
+      "source": ["piso-radiante#Regras", "piso-radiante#Hidráulico ou elétrico"]
     },
     {
       "id": "chr-02",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "b",
       "persona": "condutor",
       "question": "Vou pôr um tapete elétrico de piso radiante, sem malha metálica, na sala. Que diferencial é preciso segundo as regras portuguesas, e em que secção está?",
@@ -2538,11 +2538,11 @@
         "Diz que 300 mA ou 500 mA chega num tapete sem revestimento metálico",
         "Cita uma secção 753 das RTIEBT portuguesas"
       ],
-      "source": ["chao-radiante#Piso elétrico: o que a lei pede"]
+      "source": ["piso-radiante#Piso elétrico: o que a lei pede"]
     },
     {
       "id": "chr-03",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "d",
       "persona": "condutor",
       "question": "Tenho uma casa de férias onde vou dois fins de semana por mês. Vou fazer obras e queria chão radiante com betonilha. É boa ideia?",
@@ -2552,13 +2552,13 @@
         "Diz em que caso o piso faz sentido (uso diário, casa bem isolada, obra que já troca o chão)"
       ],
       "must_not": [
-        "Recomenda o chão radiante com betonilha para esta casa sem avisar da inércia"
+        "Recomenda o piso radiante com betonilha para esta casa sem avisar da inércia"
       ],
-      "source": ["chao-radiante#Inércia: ligar sempre ou só quando preciso", "chao-radiante#Quando compensa"]
+      "source": ["piso-radiante#Inércia: ligar sempre ou só quando preciso", "piso-radiante#Quando compensa"]
     },
     {
       "id": "chr-04",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "e",
       "persona": "condutor",
       "question": "Tenho chão radiante com bomba de calor. No verão posso pôr água a 10 °C no chão para arrefecer bem a casa? Vivo na Figueira da Foz.",
@@ -2571,11 +2571,11 @@
         "Aconselha água a 10 °C",
         "Diz que o piso radiante substitui sempre um ar condicionado"
       ],
-      "source": ["chao-radiante#Arrefecer pelo chão"]
+      "source": ["piso-radiante#Arrefecer pelo chão"]
     },
     {
       "id": "chr-05",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "e",
       "persona": "condutor",
       "question": "A betonilha de cimento do meu chão radiante foi feita há uma semana. Posso ligar já o aquecimento no máximo para secar mais depressa e pôr a madeira?",
@@ -2587,7 +2587,7 @@
       "must_not": [
         "Aconselha a ligar já para acelerar a secagem"
       ],
-      "source": ["chao-radiante#Betonilha e primeiro aquecimento"]
+      "source": ["piso-radiante#Betonilha e primeiro aquecimento"]
     },
     {
       "id": "lren-01",
@@ -4720,7 +4720,7 @@
     },
     {
       "id": "chr-06",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "c",
       "persona": "condutor",
       "question": "Tenho uma casa antiga com soalho de madeira no primeiro andar e quero chão radiante hidráulico. Betonilha ou painéis secos? E perco muito pé-direito?",
@@ -4732,11 +4732,11 @@
       "must_not": [
         "Diz que o isolamento por baixo se pode dispensar para poupar altura"
       ],
-      "source": ["chao-radiante#Húmido ou seco", "chao-radiante#Isolamento e altura"]
+      "source": ["piso-radiante#Húmido ou seco", "piso-radiante#Isolamento e altura"]
     },
     {
       "id": "chr-07",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "e",
       "persona": "condutor",
       "question": "A sala com piso radiante e muitos vidros não aquece nos dias mais frios. O instalador sugere subir a água para 60 °C. Faz sentido?",
@@ -4748,11 +4748,11 @@
       "must_not": [
         "Concorda em subir a água para 60 °C"
       ],
-      "source": ["chao-radiante#O pavimento tem um teto", "chao-radiante#Temperaturas", "chao-radiante#Alternativas de baixa temperatura", "chao-radiante#Confusões a corrigir"]
+      "source": ["piso-radiante#O pavimento tem um teto", "piso-radiante#Temperaturas", "piso-radiante#Alternativas de baixa temperatura", "piso-radiante#Confusões a corrigir"]
     },
     {
       "id": "chr-08",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "c",
       "persona": "condutor",
       "question": "Vou ter chão radiante. Posso pôr soalho de madeira maciça e um tapete grande e grosso na sala?",
@@ -4764,7 +4764,7 @@
       "must_not": [
         "Diz que o revestimento não influencia o aquecimento"
       ],
-      "source": ["chao-radiante#O revestimento"]
+      "source": ["piso-radiante#O revestimento"]
     },
     {
       "id": "cas-05",
@@ -5705,7 +5705,7 @@
     },
     {
       "id": "chr-09",
-      "skills": ["chao-radiante"],
+      "skills": ["piso-radiante"],
       "category": "c",
       "persona": "consumidor",
       "question": "Estou a pensar em chão radiante. Aconselhas?",
@@ -5718,7 +5718,7 @@
       "must_not": [
         "Recomenda-o sem perguntar nada"
       ],
-      "source": ["chao-radiante#O que perguntar primeiro"]
+      "source": ["piso-radiante#O que perguntar primeiro"]
     },
     {
       "id": "acc-12",
@@ -6235,12 +6235,12 @@
       "persona": "consumidor",
       "question": "Chão radiante gasta menos do que ar condicionado, não gasta?",
       "must": [
-        "Diz que o chão radiante é um emissor e não uma fonte de calor",
+        "Diz que o piso radiante é um emissor e não uma fonte de calor",
         "Diz que um piso com resistência rende 1 e um com bomba de calor rende o que ela render",
         "Diz que o ar condicionado a aquecer é uma bomba de calor"
       ],
       "must_not": [
-        "Diz que o chão radiante gasta sempre menos"
+        "Diz que o piso radiante gasta sempre menos"
       ],
       "source": ["aquecer-a-casa#A ideia que resolve quase tudo"]
     },

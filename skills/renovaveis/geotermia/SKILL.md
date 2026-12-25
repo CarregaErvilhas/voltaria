@@ -15,7 +15,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - **Compara sempre com uma ar-água.** A geotérmica rende mais, mas o furo pode não se pagar.
 - **Circuito aberto: ninguém fura antes de a APA responder por escrito sobre a reinjeção.** A lei deixa uma dúvida séria.
 - `[conta nossa]` e `[raciocínio nosso]` marcam o que nenhuma fonte diz diretamente.
-- Outras skills: `bombas-de-calor` (a máquina, ficha, potência, gás), `aquecer-a-casa` (rendimentos medidos e custo do calor), `chao-radiante`, `licenciamento-de-renovaveis` (central elétrica), `incentivos`.
+- Outras skills: `bombas-de-calor` (a máquina, ficha, potência, gás), `aquecer-a-casa` (rendimentos medidos e custo do calor), `piso-radiante`, `licenciamento-de-renovaveis` (central elétrica), `incentivos`.
 
 ## As três coisas que se confundem
 
@@ -102,7 +102,7 @@ Critério nosso, não de uma fonte [raciocínio nosso]:
 ## Arrefecer e deixar o solo recuperar
 
 - **Arrefecimento passivo:** no verão, a água do solo passa por um permutador e arrefece a casa com o compressor parado. Em Coimbra, em maio, chegou aos ventiloconvetores a 18 a 19 °C; em pleno verão foi preciso ligar a máquina [Ground-Med, 2016].
-- **Não prometas ar condicionado de graça.** É um arrefecimento suave. No piso, o limite é a condensação: `chao-radiante`.
+- **Não prometas ar condicionado de graça.** É um arrefecimento suave. No piso, o limite é a condensação: `piso-radiante`.
 - **O calor retirado da casa no verão volta ao solo** e ajuda o inverno seguinte.
 - **Furos a menos ou demasiado juntos** baixam o rendimento e, no limite, gelam a argamassa e estragam o furo [LBEG, 2022]. Pede a simulação da temperatura do solo a 20 anos ou mais.
 
@@ -200,7 +200,7 @@ O regime da urbanização (Decreto-Lei n.º 555/99) não nomeia furos geotérmic
 
 - **«A geotermia é grátis.»** O calor do solo é; a eletricidade do compressor e das bombas não, e o furo é caro.
 - **«Preciso de vulcões.»** Só para produzir eletricidade como nos Açores. Para uma bomba de calor chega o solo a 16 ou 18 °C.
-- **«É o mesmo que chão radiante.»** O chão radiante distribui o calor dentro de casa. A geotermia é de onde ele vem.
+- **«É o mesmo que piso radiante.»** O piso radiante distribui o calor dentro de casa. A geotermia é de onde ele vem.
 - **«Um furo mais fundo dispensa a máquina.»** A temperatura sobe uns 3 °C por cada 100 m [LBEG, 2022, norte da Alemanha]. A 150 m continua longe dos 35 a 40 °C.
 
 ## Fontes
