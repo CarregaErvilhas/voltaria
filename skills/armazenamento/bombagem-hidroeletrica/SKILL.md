@@ -26,7 +26,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 Dois reservatórios a alturas diferentes, ligados por um túnel ou conduta. Quando a eletricidade é barata ou sobra, a central bombeia água para cima. Quando faz falta, deixa-a descer por uma turbina. Muitas centrais usam a mesma máquina nos dois sentidos: são os **grupos reversíveis**.
 
 - **Energia guardada (kWh) = volume (m³) × queda (m) ÷ 367**, antes de perdas. Um metro cúbico a 100 m vale 0,27 kWh.
-- **Rendimento do ciclo:** cerca de 80 %. De cada 10 kWh gastos a bombar voltam uns 8. Os estudos vão de 70 % a 87 % [PNNL, 2020], e nas centrais dos Estados Unidos mediram-se 79 % em 2019 [EIA]. Em Portugal, dividir a produção por bombagem pelo consumo das bombas, de janeiro a novembro de 2026, também dá 80 %. A conta é nossa, com os totais da REN, que não explicam como se separa a água bombada da que veio do rio.
+- **Rendimento do ciclo:** cerca de 80 %. De cada 10 kWh gastos a bombar voltam uns 8. A revisão de literatura do PNNL (2020) vai de 70 % a 87 %, com 80 % como estimativa central: não é uma medição da frota dos Estados Unidos; nessa frota, a média mensal de 2019 foi 79 % [EIA]. Em Portugal, no relatório semanal da REN com acumulado até 11-11-2026, a produção por bombagem foi 4220 GWh e o consumo das bombas 5299 GWh: 4220 ÷ 5299 = 79,6 % [REN, relatório semanal]. É um rácio de balanço do período, conta nossa, não o rendimento medido de uma central: níveis das albufeiras, afluências naturais, consumos auxiliares e revisões de dados provisórios afetam-no, e a REN não explica como separa a água bombada da que veio do rio.
 - **Preço que compensa:** com 80 %, a energia tem de valer na descarga pelo menos 1,25 vezes o que custou na carga (1 ÷ 0,8), sem contar taxas nem desgaste.
 
 ### Circuito aberto e fechado
@@ -40,7 +40,7 @@ Dois reservatórios a alturas diferentes, ligados por um túnel ou conduta. Quan
 |---|---|---|
 | Duração à potência máxima | 8 a 10 horas nos projetos novos dos Estados Unidos, até 20 nos antigos [PNNL, 2020] | 4 horas é a hipótese habitual [PNNL, 2019] e o mínimo do leilão português: `bateria-na-rede` |
 | Resposta até à potência máxima | 5 a 70 segundos se já estiver a rodar, 1 a 2 minutos parada; passar de turbinar a bombar pode levar 8 minutos [PNNL, 2019] | Cerca de 1 segundo [PNNL, 2019] |
-| Rendimento do ciclo | 80 % na estimativa [PNNL, 2019], 79 % medido em 2019 [EIA] | 86 % e 82 %, das mesmas fontes |
+| Rendimento do ciclo | 70 % a 87 % na literatura, 80 % central [PNNL, 2020]; 79 % de média mensal da frota dos EUA em 2019 [EIA] | 86 % e 82 %, das mesmas fontes |
 | Onde cabe | Só onde há desnível, água e licença | Quase em qualquer lado |
 | Inércia | Dá, com máquinas síncronas a rodar | Só com inversores preparados para isso |
 
@@ -131,7 +131,7 @@ A água guarda pouca energia por metro cúbico. Para tirar **10 kWh**, com 70 % 
 - Despacho n.º 12991-A/2026, de 23 de outubro (controlo prévio do armazenamento): https://files.diariodarepublica.pt/2s/2026/10/206000002/0000200009.pdf
 - Decreto-Lei n.º 151-B/2013, versão consolidada (regime de AIA; os anexos leem-se no diploma seguinte): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-70122774
 - Decreto-Lei n.º 11/2023, de 10 de fevereiro (republica os anexos da AIA): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
-- Regulamento n.º 1218/2025 da ERSE (Regulamento Tarifário 2026-2029, art. 56.º): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
+- Regulamento n.º 1218/2025 da ERSE (Regulamento Tarifário 2026-2029, na redação do Regulamento n.º 1530/2026, de 5 de novembro, art. 56.º): https://www.erse.pt/media/4xwh3all/regulamento-2-2025-numera%C3%A7%C3%A3o-erse-_aprova-rt-se.pdf
 - Resolução da Assembleia da República n.º 127/2025, de 10 de abril (PNEC 2030): https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/127-2025-914597185
 - Decreto Legislativo Regional n.º 16/2026/M, de 4 de agosto (concessão da Calheta): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2026-1154275226
 - Decreto Legislativo Regional n.º 2/2026/A, de 21 de janeiro (sistema elétrico dos Açores): https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2026-1017369036
@@ -148,6 +148,7 @@ A água guarda pouca energia por metro cúbico. Para tirar **10 kWh**, com 70 % 
 - [PNNL, 2020] Bombagem, metodologia de custos e desempenho: https://www.pnnl.gov/sites/default/files/media/file/PSH_Methodology_0.pdf
 - [EIA] Rendimento medido de baterias e bombagem nos Estados Unidos em 2019: https://www.eia.gov/todayinenergy/detail.php?id=46756
 - REN Datahub, balanço mensal (produção por bombagem, consumo das bombas, potência): https://datahub.ren.pt/pt/eletricidade/balanco-mensal/
+- [REN, relatório semanal] Semana 45 de 2026, acumulado até 11-11-2026 (4220 GWh de produção por bombagem, 5299 GWh de consumo das bombas): https://datahub.ren.pt/media/bluedgmo/weekly-report-2026_45.pdf
 - [EDP, 2020] Centrais reversíveis em Portugal, apresentação: https://gesel.ie.ufrj.br/wp-content/uploads/2022/06/52_Filipe-Duarte-EDP.pdf
 - APA e DGEG, Despacho Conjunto n.º 2, de 31-07-2025 (armazenamento e AIA): https://www.dgeg.gov.pt/media/qygibgrz/apa_dgeg_2_armazenamento-de-energia-el%C3%A9trica-1.pdf
 - [EEM, apresentação na ERSE, fevereiro de 2025] Sistema elétrico da Madeira: https://www.erse.pt/media/iraf5mce/painel-i-4%C2%BA-orador_-francisco-taboada_eem.pdf

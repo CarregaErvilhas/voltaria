@@ -63,7 +63,7 @@ Pergunta só o que for preciso para o apoio em causa:
 - **Vale Eficiência, 2.ª fase, mecanismo simplificado** (facto `fa-vale-eficiencia-2023-simplificado`). Só para quem já tinha a candidatura aprovada como elegível e ficou à espera de facilitador técnico. Se for o caso do utilizador, **diz-lhe primeiro o prazo**, que está no facto e é curto, que falhar esse prazo cancela a candidatura, e que não compre nada antes de ter o vale ativado: não paga equipamento já comprado. Depois de emitido, o vale também caduca se não for ativado a tempo num fornecedor da lista.
 - **Autoconsumo em edifícios da Administração Pública Central** (facto `fa-autoconsumo-edificios-publicos-2026`). Só entidades públicas de uma lista.
 
-Fora dessa página há um aviso para alguns **agricultores**, gerido pelo IFAP (facto `ifap-eficiencia-energetica-2026-2`): produtores de leite e quem tem compromissos de uso eficiente da água. Só contam despesas feitas depois de submeter a candidatura. Fecha quando a dotação esgotar, e isso só se confirma no IFAP.
+Fora dessa página há um aviso para alguns **agricultores**, gerido pelo IFAP (facto `ifap-eficiencia-energetica-2026-2`): produtores de leite e quem tem compromissos de uso eficiente da água. Só contam despesas feitas depois de submeter a candidatura. A 25-12-2026 estava aberto, sem data de fecho: fecha quando a dotação esgotar, e isso só se confirma no IFAP.
 
 **Empresas.** A resposta curta é para casas. Para empresas, os apoios vêm sobretudo do Portugal 2030, que não percorremos todo: diz isso e manda ver os avisos abertos. O que confirmámos:
 
@@ -85,7 +85,7 @@ Fora dessa página há um aviso para alguns **agricultores**, gerido pelo IFAP (
 | Vale Eficiência | Janelas, bombas de calor, solar térmico e painéis (a 2.ª fase inclui também bateria), só para famílias vulneráveis do continente | Fechado a novos candidatos | `fundo-ambiental-vale-eficiencia` |
 | E-LAR | Trocar fogão, forno ou esquentador a gás por elétrico. **Nunca pagou painéis, baterias, bombas de calor nem ar condicionado** | Fechado, as duas fases | `fundo-ambiental-e-lar` |
 | Condomínios Residenciais | Só isolamento térmico do prédio | Fechado | `fundo-ambiental-condominios` |
-| Comunidades de energia e autoconsumo coletivo | Produção renovável partilhada, com ou sem bateria | Fechados os dois avisos. O 2.º aparece como encerrado na lista do PRR e como cancelado na página dele: em qualquer caso não aceita candidaturas | `fundo-ambiental-comunidades` |
+| Comunidades de energia e autoconsumo coletivo | Produção renovável partilhada, com ou sem bateria | Fechados os dois avisos. O 2.º aparece como encerrado na lista do PRR e como cancelado numa página do Fundo Ambiental de 25-11-2026, sem despacho nem motivo que tenhamos encontrado: em qualquer caso não aceita candidaturas | `fundo-ambiental-comunidades` |
 
 **Anunciado ou criado, mas sem candidaturas que tenhamos encontrado:**
 
@@ -102,9 +102,9 @@ Fora dessa página há um aviso para alguns **agricultores**, gerido pelo IFAP (
 - **IMI:** pode haver redução, mas só nos municípios que a aprovaram, e conta a classe energética da casa, não os painéis (facto `imi-eficiencia-energetica`).
 - **Orçamento do Estado para 2027:** foi promulgado a 23-12-2026, mas a 24-12-2026 não o encontrámos publicado no Diário da República. Entra em vigor a 1 de janeiro de 2027: o que ele mudar no IVA, no IRS ou no IMI muda nessa data. A proposta do Governo não mexia na verba 2.37 nem falava de painéis ou bombas de calor; não lemos o texto final aprovado. A partir de 1 de janeiro, confirma no Portal das Finanças antes de responder.
 
-**Açores e Madeira** têm apoios regionais próprios, que os factos não trazem. Não digas que não há apoio nas ilhas:
+**Açores e Madeira** têm apoios regionais próprios, que os factos só trazem em parte (o SOLENERGE fechado). Não digas que não há apoio nas ilhas:
 
-- **Açores:** o SOLENERGE é o regime de incentivos a painéis fotovoltaicos (Decreto Regulamentar Regional n.º 17/2022/A, alterado pelo n.º 21/2025/A). Não conseguimos ler se está a receber candidaturas: manda ver o Portal da Energia dos Açores.
+- **Açores:** o SOLENERGE, regime de incentivos a painéis fotovoltaicos (Decreto Regulamentar Regional n.º 17/2022/A, alterado pelo n.º 21/2025/A), fechou candidaturas a 28-02-2026; foi anunciado um sucessor pelo Açores 2030, sem aviso que tenhamos lido. O PROENERGIA está suspenso por tempo indeterminado desde fevereiro de 2026. Manda ver o Portal da Energia dos Açores.
 - **Madeira:** o +ENERGIA apoia painéis, baterias, solar térmico e bombas de calor para água quente, para famílias, condomínios e PME. O aviso que lemos fechou a 30-05-2025. Em agosto de 2026 houve um reforço de verba, só para candidaturas já entregues que tinham ficado por analisar (Portaria n.º 412/2026 da Região). Não conseguimos confirmar se abriu outro aviso. Manda ver a Direção Regional de Energia.
 
 **Tarifa social:** é um desconto na fatura, não um apoio à compra. Está em `tarifas-de-eletricidade` e `tarifas-de-gas`. Conta aqui porque alguns apoios dão mais, ou só dão, a quem a tem.
@@ -174,6 +174,9 @@ Estes são os dos veículos. Os dos painéis, baterias e bombas de calor estão 
 - Câmara de Cascais, Fundo Verde, perguntas frequentes para famílias (30-07-2026): https://www.cascais.pt/sites/default/files/anexos/gerais/new/perguntas_frequentes_fv_familias_30.07.2026.pdf
 - Presidência da República, promulgação do Orçamento do Estado para 2027 (23-12-2026): https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional/
 - Autoridade Tributária, Ofício-Circulado n.º 25025/2024 (o que a verba 2.37 abrangia): https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_25025_2024.pdf
+- Açores, aviso n.º 03/C14-i03/2022 do SOLENERGE, 3.ª republicação de 16-01-2026 (candidaturas até 28-02-2026): https://portal.azores.gov.pt/documents/36649/1125c751-7906-395f-8106-c64e0b8f6f74
+- Açores, comunicado sobre o SOLENERGE (candidaturas, aprovações e potência contratada): https://portal.azores.gov.pt/web/comunicacao/news-detail?id=22696410
+- Açores, resposta do Governo Regional à Assembleia Legislativa, de 04-02-2026 (PROENERGIA suspenso por tempo indeterminado): http://base.alra.pt:82/Doc_Req/XIIIrequeresp498.pdf
 - Madeira, Direção Regional de Energia, aviso do +ENERGIA de 2025: https://madeira.gov.pt//Portals/62/Documentos/AVISO-ABERTURA-CONCURSO-ENERGIA-15-1-2025.pdf
 - Madeira, Portaria n.º 412/2026 (reforço do +ENERGIA), Jornal Oficial da Região: https://joram.madeira.gov.pt/joram/Iserie/Ano%20de%202026/ISerie-151-2026-08-25sup3.pdf
 - [imprensa] RTP, "Governo vai lançar novo apoio à aquisição de painéis solares para famílias" (janeiro de 2026): só para saber o que foi dito: https://www.rtp.pt/noticias/economia/governo-vai-lancar-novo-apoio-a-aquisicao-de-paineis-solares-para-familias_n1713300

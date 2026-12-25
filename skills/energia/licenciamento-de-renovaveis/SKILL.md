@@ -81,6 +81,7 @@ O gestor do procedimento na DGEG é o ponto único de contacto (art. 16.º, n.º
 | Dizer se o pedido está completo, com um só pedido de elementos (art. 14.º-A) | 45 dias | 30 dias |
 | Licença de produção (art. 14.º, n.º 2) | 1 ano | 6 meses |
 | Licença de exploração, a contar da de produção (n.º 3) | 1 ano; se depender de rede por construir ou atrasada, até 90 dias depois de ela estar pronta | Igual |
+| Licença de exploração de autoconsumo renovável (n.º 3, al. c)) | 90 dias, com deferimento tácito | Igual |
 | Todo o procedimento (n.º 7) | 2 anos; no mar, 3 | 1 ano; no mar, 2 |
 | Sobre-equipamento e reequipamento, com a AIA que houver (art. 62.º, n.os 2 e 3) | 1 ano | 6 meses |
 
@@ -105,7 +106,7 @@ O gestor do procedimento na DGEG é o ponto único de contacto (art. 16.º, n.º
 
 O deferimento da licença prova-se com certidão (DL 15/2022, art. 14.º-B, n.º 3).
 
-**Processos anteriores:** a Lei n.º 29/2026, aplicável desde 01-07-2026 aos processos pendentes, deu deferimento tácito à licença de produção ao fim de um ano, sem falar da AIA (arts. 8.º e 11.º). O DL 130/2026 substituiu essa redação. Se ela ainda vale para eles está por esclarecer: manda perguntar à DGEG ou a um advogado.
+**Processos anteriores:** a Lei n.º 29/2026 aplica-se desde 01-07-2026 a **todos** os procedimentos pendentes na DGEG (art. 11.º). Deu deferimento tácito à licença de produção ao fim de um ano ou, no autoconsumo renovável, de 90 dias, sem falar da AIA (art. 14.º, n.º 2, na redação dessa lei). O DL n.º 130/2026 substituiu essa redação, mas só se aplica a procedimentos iniciados depois da sua entrada em vigor, a 28-08-2026 (art. 9.º). A nossa leitura é que os pedidos anteriores mantêm os prazos da Lei n.º 29/2026; não é posição oficial, por isso confirma na DGEG ou com um advogado. Os 90 dias da licença de **exploração** de autoconsumo renovável sobrevivem em qualquer caso (art. 14.º, n.º 3, al. c)).
 
 ## Ambiente
 
@@ -127,7 +128,8 @@ Continente e Madeira: DL 151-B/2013, anexo II, n.os 2, 3 e 10. Os do solar, da e
 - **Abaixo do limiar há análise caso a caso** (art. 1.º, n.º 3, al. b)), com decisão em 25 dias (art. 3.º, n.º 4). Fora de área sensível decide a DGEG (DL 15/2022, art. 42.º, n.º 1); em área sensível, a autoridade de AIA.
 - **Excluídos da análise, fora de área sensível:**
   - solar que cumpra as três condições: menos de 15 ha; sem centrais solares acima de 1 MW a menos de 2 km que, juntas, cheguem aos 15 ha; ligação até 60 kV e menos de 10 km;
-  - uma só torre eólica a mais de 2 km de outras; linhas até 30 kV com menos de 10 km.
+  - uma só torre eólica a mais de 2 km de outras; linhas até 30 kV com menos de 10 km;
+  - centrais solares de venda à rede (UPP) até 1 MW, que a APA e a DGEG reconhecem não ter impactes significativos. Várias agregadas ou contíguas também, se somarem até 12 MW, estiverem fora de área sensível, a mais de 2 km de outras centrais acima de 1 MW, e a ligação for até 30 kV com menos de 10 km [APA e DGEG, despacho conjunto de 15-03-2022]. O despacho é anterior às mudanças de 2023 e 2026 no regime: confirma na DGEG que ainda o aplica. Não há dispensa equivalente para eólica até 1 MVA.
 - **Isentos de AIA** (DL 15/2022, art. 42.º, n.º 2): solar em edifícios e estruturas artificiais, e renováveis em zona de aceleração que cumpram as regras dela. A isenção cai em albufeiras e massas de água artificiais, património, zonas de defesa e casos com impacte noutro país (n.º 3).
 
 ### Como corre a AIA
@@ -180,7 +182,7 @@ Art. 49.º, para centrais e baterias com mais de 1 MVA de potência de ligação
 | **Reequipamento** | Trocar geradores sem alterar a área de implantação (al. lll)) | Se for total, em regra até mais 20 % de potência de ligação, uma só vez (art. 71.º). Fora hídricas acima de 10 MVA | Alteração não substancial, ou comunicação prévia se a potência da central não subir (solar e eólica). Até mais 20 % dessa potência: três meses no máximo, sem prejuízo da AIA (art. 35.º, n.os 8 e 9) |
 
 - **Sobre-equipamento, 50 % ou 20 %?** O DL 130/2026 subiu o limite para 50 %, só em procedimentos iniciados depois de 28-08-2026. A página da DGEG ainda diz 20 %, o limite antigo.
-- **Reequipar dispensa AIA? Não o prometas.** O art. 62.º, n.º 7, diz que o reequipamento solar ou eólico não está sujeito a apreciação prévia nem a AIA, sem condições: uma retificação de 2025 tirou as que tinham saído na republicação (Declaração n.º 6/2025/1). Mas o mesmo artigo fala da AIA «a que haja lugar» (n.º 2), e o art. 35.º, n.º 9, ressalva-a. Em 2025, já com essa norma, duas comissões da APA trataram como sujeitos a AIA dois reequipamentos eólicos em Rede Natura, com menos torres mas noutros sítios, sem referir o art. 62.º [APA, pareceres dos processos 3740 e 3797]. As torres a trocar vinham de projetos sem AIA. Manda pedir posição escrita à DGEG e à APA.
+- **Reequipar dispensa AIA? Não o prometas.** O art. 62.º, n.º 7, dispensa o reequipamento solar ou eólico de apreciação prévia e de AIA, mas só o que for legalmente reequipamento: trocar geradores sem alterar a área de implantação preexistente. A dispensa vigora desde dezembro de 2024 (DL n.º 99/2024); a Declaração de Retificação n.º 6/2025/1 não retirou condições a uma regra já eficaz, alinhou o anexo de republicação com o texto alterador. Para a eólica, a DGEG lê a área preexistente como uma faixa de 150 m para cada lado da linha que une os centros das turbinas e a subestação, com as infraestruturas terrestres dentro da faixa [DGEG, Nota Explicativa n.º 4/DG/2025]. O processo 3740 (Pena Suar) já estava em AIA antes da dispensa, pelo que não prova que a APA a tenha ignorado; o 3797 (Pinheiro) foi instruído em janeiro de 2025, já com a dispensa em vigor, e mesmo assim teve AIA, sem que o parecer referisse o art. 62.º: acabou com decisão favorável condicionada a 26-08-2026, depois de o projeto ser modificado [APA, processos 3740 e 3797]. Em Rede Natura 2000, a avaliação de incidência do DL n.º 140/99, art. 10.º, pode continuar a aplicar-se, porque a dispensa não a afasta expressamente. Manda pedir posição escrita à DGEG e à APA.
 - O regime geral de AIA dispensa a troca de equipamentos em projetos que já tiveram DIA favorável, na mesma área, a cumprir as condições dela e **fora de área sensível** (DL 151-B/2013, art. 1.º, n.º 6).
 
 ## Vender a energia
@@ -230,6 +232,8 @@ Art. 49.º, para centrais e baterias com mais de 1 MVA de potência de ligação
 - Decreto-Lei n.º 11/2023, de 10 de fevereiro (limiares de AIA do solar, da eólica, das linhas e das barragens, no anexo II): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
 - Decreto-Lei n.º 152-B/2017, de 11 de dezembro (limiares de AIA que o anterior não mudou: hídrica, furos, linhas em área sensível): https://files.diariodarepublica.pt/1s/2017/12/23601/0001200052.pdf
 - Declaração de Retificação n.º 6/2025/1, de 24 de janeiro (reequipamento e AIA, art. 62.º do DL 15/2022): https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2025-904742816
+- Decreto-Lei n.º 99/2024, de 3 de dezembro (dispensa de AIA no reequipamento, eficaz desde dezembro de 2024): https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893
+- Decreto-Lei n.º 140/99, consolidado (Rede Natura 2000; avaliação de incidência no art. 10.º): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34526464
 - Decreto-Lei n.º 73/2009, versão consolidada (RAN): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-34546775
 - Decreto-Lei n.º 166/2008, versão consolidada (REN): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34501775
 - Portaria n.º 419/2012, de 20 de dezembro (usos na REN com parecer da APA): https://data.dre.pt/eli/port/419/2012/12/20/p/dre/pt/html
@@ -247,10 +251,13 @@ Art. 49.º, para centrais e baterias com mais de 1 MVA de potência de ligação
 - [DGEG, página das UPP] Suspensão nos registos até 1 MW: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/producao-descentralizada-autoconsumo-e-upp-mp-mn/unidades-de-pequena-producao-upp-mp-mn/
 - [DGEG, FAQ do DL 100/2026] Prazo dos pedidos, versão de 11-12-2026: https://www.dgeg.gov.pt/media/1rsjwp0i/faq_dl100-2026_20261211.pdf
 - [APA e DGEG, Despacho Conjunto n.º 1] TRC e AIA, republicado em 30-07-2025: https://dgeg.gov.pt/media/isqnb4kr/apa_dgeg_1_altera%C3%A7%C3%A3o-despacho-conjunto-14-de-abril.pdf
+- [APA e DGEG, despacho conjunto de 15-03-2022] UPP solar até 1 MW sem apreciação prévia; agregadas ou contíguas até 12 MW fora de área sensível, com condições: https://www.dgeg.gov.pt/media/doslx4fj/20220315-despacho_conjunto-upp-apa-dgeg_final-signed.pdf
 - DGEG, página do DL 100/2026 (mecanismos e tabelas de capacidade): https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/decreto-lei-n-%C2%BA-100-2026-de-22-de-maio/
 - DGEG, reserva de capacidade: as três vias do TRC e o aviso de suspensão: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/reserva-de-capacidade/
 - DGEG, produção acima de 1 MVA (documentos a entregar; ainda com o limite antigo do sobre-equipamento): https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/producao-de-energia-eletrica/producao-potencia-instalada-superior-a-1-mva/
 - [DGEG, compensação aos municípios] Despacho n.º 6119/2025: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/servicos-e-redes/compensa%C3%A7%C3%A3o-munic%C3%ADpios-despacho-n-%C2%BA-6119-2025/
 - [APA, parecer do processo 3740] Reequipamento do Parque Eólico de Pena Suar (março de 2025): https://siaia.apambiente.pt/AIADOC/AIA3740/parecerca_3740_final202532615533.pdf
 - [APA, parecer do processo 3797] Reequipamento do Parque Eólico de Pinheiro (setembro de 2025): https://siaia.apambiente.pt/AIADOC/AIA3797/parecerca_3797_final2026515144831.pdf
+- [APA, processo 3797] Decisão final favorável condicionada a 26-08-2026: https://siaia.apambiente.pt/ProcessoAIA/Detalhes/3797
+- [DGEG, Nota Explicativa n.º 4/DG/2025] Dispensa de AIA no reequipamento e faixa de 150 m (14-07-2025): https://www.dgeg.gov.pt/media/h5mnhnha/20250714_nota_explicativa_4_2025.pdf
 - Portal Participa (consultas públicas): https://participa.pt

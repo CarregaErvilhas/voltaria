@@ -59,7 +59,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 | Ensaio | Resultado | Limites |
 |---|---|---|
 | **Warwick Wind Trials** (Reino Unido, 2007-2008): 26 turbinas em edifícios, cinco fabricantes | Média de 78 kWh por ano por turbina: 0,85 % da produção máxima teórica. Sem contar o tempo paradas, 230 kWh e 4,15 %. Enquanto ligadas, a melhor deu o equivalente a 869 kWh por ano e a pior menos do que a eletrónica dela consumia. | Modelos dessa época. O próprio relatório diz que não vale para turbinas em torre, longe de obstáculos. |
-| **Energy Saving Trust** (Reino Unido, relatório de 2009): 57 turbinas domésticas acompanhadas, em edifícios e em poste | Em poste, média de 19 % da produção máxima teórica; os melhores sítios, 30 % ou mais. Em edifícios de zona urbana ou suburbana, nenhuma passou de 200 kWh por ano, 3 % ou menos. | Vento britânico. Os melhores sítios eram rurais, isolados e expostos. |
+| **Energy Saving Trust** (Reino Unido, relatório de 2009): 57 turbinas domésticas acompanhadas, em edifícios e em poste | Em poste ou autónomas, sobretudo em locais rurais expostos, média de cerca de 19 % da produção máxima teórica; os melhores sítios, cerca de 30 % ou mais. Em edifícios de zona urbana ou suburbana, nenhuma passou de 200 kWh por ano, 3 % ou menos. | Vento britânico. Os 19 % são a média desse conjunto em poste, não só dos melhores sítios. |
 
 - **A previsão falha para cima.** Em Warwick, usar o mapa nacional de vento e a curva do fabricante sem correção chegou a dar 15 a 17 vezes mais do que se mediu.
 - **Os prédios altos produziram mais, e foram desligados.** Em três edifícios altos, as turbinas ficaram paradas a maior parte do ensaio por queixas de ruído dos moradores.
@@ -131,7 +131,7 @@ Contam os mesmos escalões dos painéis, porque o art. 11.º do DL 15/2022 não 
 
 ## Promessas a desconfiar
 
-- «1 kW dá 8760 kWh por ano.» Só com vento forte todas as horas. Num bom sítio em poste, os ensaios deram cerca de 19 % disso.
+- «1 kW dá 8760 kWh por ano.» Só com vento forte todas as horas. Nas turbinas em poste do ensaio britânico, sobretudo rurais e expostas, a média foi cerca de 19 % disso; em edifícios urbanos, 3 % ou menos.
 - «Silenciosa», sem ensaio de ruído. «Certificada», sem número de certificado.
 - Produção a 11 ou 12 m/s, sem dizer a que média anual corresponde.
 - Um rotor de 1 m a prometer eletricidade para a casa: com 5 m/s de média, a fórmula dá cerca de 200 kWh por ano.

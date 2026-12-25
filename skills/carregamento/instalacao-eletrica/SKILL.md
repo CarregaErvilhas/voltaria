@@ -115,11 +115,11 @@ O guia tem esquemas-tipo para cada caso, nas figuras 6 a 19 [DGEG, guia técnico
 - **Lugar que faz parte da fração** (vem na descrição da fração): em regra é alimentado do quadro de entrada da habitação (RTIEBT, secção 803.6.4). Num prédio existente, se isso não for possível, pode ser alimentado do quadro de colunas ou dos serviços comuns [DGEG, guia técnico, 2.6.3, nota 2, e 3.1.1, nota 5].
 - **Espaço comum de uso exclusivo** (por exemplo, um lugar da garagem comum atribuído à fração, que não faz parte da descrição dela): não pode ser alimentado do quadro de entrada da habitação [DGEG, guia técnico, 2.6.4, nota 2]. Fica o quadro de colunas ou o dos serviços comuns.
 - **Serviços comuns só em último caso.** O guia recomenda estas soluções só quando as outras não forem viáveis técnica ou economicamente, e exige sempre, além do contador dos serviços comuns, a contagem individual de cada ponto [DGEG, guia técnico, 3.1.1, nota de rodapé 2, e parte 7, nota 1]. Num lugar sem boxe e sem autenticação do utilizador, o acesso à tomada ou ao posto tem de ser controlado [DGEG, guia técnico, figura 13].
-- Num esclarecimento de 2024, a DGEG diz que a alimentação a partir do quadro de colunas responde às limitações da alimentação a partir dos serviços comuns [DGEG, esclarecimento 2024]. Quando o utilizador hesitar entre as duas, apresenta o quadro de colunas como a solução que a DGEG prefere.
+- Num esclarecimento de 02-12-2024, a DGEG diz que a alimentação a partir do quadro de colunas responde às limitações da alimentação a partir dos serviços comuns [DGEG, esclarecimento 2024]. Quando o utilizador hesitar entre as duas, apresenta o quadro de colunas como a solução que a DGEG prefere. Não cites os números de figura do esclarecimento: não batem com os da 3.ª edição do guia.
 
 ### Zona de carregamento partilhada
 
-- Numa zona dedicada de um parque (prédio, empresa, hotel), com acesso só para condóminos ou clientes, alimenta-se de uma instalação própria com ramal, do quadro de colunas ou dos serviços comuns [DGEG, guia técnico, 3.1.1, alínea c, e figuras 14 a 19].
+- Numa zona dedicada de um parque (prédio, empresa, hotel), com acesso só para condóminos ou clientes, alimenta-se de uma instalação própria com ramal, do quadro de colunas (figuras 16 e 17) ou dos serviços comuns (figuras 18 e 19) [DGEG, guia técnico, 3.1.1, alínea c, e figuras 14 a 19].
 - Sem autenticação do utilizador, recomenda-se controlar o acesso à tomada ou ao posto, para evitar usos indevidos [DGEG, guia técnico, figura 5].
 
 ### Por onde passam os cabos

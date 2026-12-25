@@ -95,6 +95,7 @@ O que muda:
 - Há caução, vistorias de três em três anos e, se o título o exigir, autocontrolo (arts. 25.º, n.º 4, 68.º e 5.º).
 - O título pode ser revisto por seca, degradação do rio ou planos novos (art. 28.º), e revogado se não for usado durante um ano (Lei 58/2005, art. 69.º, n.º 4, al. c)).
 - **Vender a central:** transmitir o título, ou o controlo da sociedade que o tem, precisa de autorização da APA. Sem ela, o negócio do título é nulo (art. 72.º, n.os 2, 5 e 8).
+- **O DL 126/2010 continua em vigor**, mas com âmbito estreito: só regula os concursos dos aproveitamentos hidroelétricos da Resolução do Conselho de Ministros n.º 72/2010. Não é uma via geral nova para pedir uma concessão.
 
 ### Taxa de recursos hídricos
 
@@ -208,6 +209,7 @@ São duas datas diferentes: pergunta pelas duas.
 - Decreto-Lei n.º 112/2017, de 6 de setembro (parecer do ICNF, passagens para peixes, obstáculos existentes): https://data.dre.pt/eli/dec-lei/112/2017/09/06/p/dre/pt/html
 - Decreto-Lei n.º 21/2018, de 28 de março (segurança de barragens): https://data.dre.pt/eli/dec-lei/21/2018/03/28/p/dre/pt/html
 - Decreto-Lei n.º 15/2022, versão consolidada (Sistema Elétrico Nacional): https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-177634029
+- Decreto-Lei n.º 126/2010 (concursos dos aproveitamentos da Resolução do Conselho de Ministros n.º 72/2010): https://files.diariodarepublica.pt/1s/2010/11/22700/0533405336.pdf
 - Decreto-Lei n.º 11/2023, de 10 de fevereiro (limiares de AIA das barragens): https://files.diariodarepublica.pt/1s/2023/02/03000/0000300192.pdf
 - Decreto-Lei n.º 152-B/2017, de 11 de dezembro (limiares de AIA das centrais hidroelétricas): https://files.diariodarepublica.pt/1s/2017/12/23601/0001200052.pdf
 - Regulamento (UE) 2024/1991 (restauro da natureza): https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32024R1991
