@@ -47,6 +47,8 @@ A ERSE aprovou períodos novos para o continente (Diretiva n.º 3/2026). **A mud
 
 O comercializador tem de avisar cada cliente pelo menos 30 dias antes.
 
+Cada contrato segue **um só ciclo**, o diário ou o semanal. Pergunta qual é o do utilizador e usa só essa tabela; se ele não souber, apresenta os dois em separado, sem misturar horas de um com as do outro.
+
 **Ciclo diário** (BTE e BTN), igual todos os dias:
 
 | Período | Horas |
