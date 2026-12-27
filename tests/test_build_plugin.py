@@ -1,0 +1,46 @@
+"""Plugin build unit tests: python3 -B -m unittest discover -s tests."""
+
+import importlib.util
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+SPEC = importlib.util.spec_from_file_location("build_plugin", ROOT / "scripts/build-plugin.py")
+plugin = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(plugin)
+
+
+def refused(text):
+    return [what for line in text.split("\n") for pattern, what in plugin.FORBIDDEN if pattern.search(line)]
+
+
+class Scrub(unittest.TestCase):
+    """Text that the directory refused in 2.1.5 and 2.2.1."""
+
+    def check(self, before, after):
+        self.assertTrue(refused(before), before)
+        self.assertEqual(plugin.scrub(before), after)
+        self.assertEqual(refused(after), [])
+
+    def test_section_numbers_do_not_read_as_ip_addresses(self):
+        self.check("- Nota [DGEG, guia técnico, 5.1.2.1.1, nota 1].",
+                   "- Nota [DGEG, guia técnico, 5.1.2, ponto 1.1, nota 1].")
+        self.check("(4.4 e 5.1.2.3)", "(4.4 e 5.1.2, ponto 3)")
+        self.check("RTIEBT, 722.531.2.101.", "RTIEBT, 722.531.2, ponto 101.")
+
+    def test_names_do_not_read_as_domains(self):
+        self.check("a área MOBI.DATA da MOBI.E", "a área MOBI DATA da MOBI.E")
+
+    def test_code_blocks_become_lists(self):
+        self.check("Contas:\n\n```\na = b × c\nd ≥ e\n```\n\nFim.", "Contas:\n\n- a = b × c\n- d ≥ e\n\nFim.")
+
+    def test_leaves_the_rest_alone(self):
+        for text in ("n.º 3 do art. 5.1.2", "NTS.PT.GC.0009", "v2.3.0", "Regra da MOBI.E.", "10.09.2026", "`a × b`"):
+            with self.subTest(text=text):
+                self.assertEqual(plugin.scrub(text), text)
+                self.assertEqual(refused(text), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -16,6 +16,10 @@ README.md and the link fields of plugin.json. So the skills, glossario.md and kn
 without them: a Markdown link keeps its text, a bare address goes, and the `url` fields of the facts
 go, keeping the source's name. The repo keeps the links; ohmigo serves the skills with them.
 
+It also refuses an update whose text has code blocks or anything shaped like an address (2.1.5 and
+2.2.1): the formulas in a code block become a list, section 5.1.2.1.1 of a guide, which reads as an
+IP address, becomes "5.1.2, ponto 1.1", and MOBI.DATA becomes "MOBI DATA".
+
 Fails if the result holds anything the directory would hold for review: a file type other than
 text, PNG, JSON or Markdown, a non-image file over 256 KiB, or text the policy refuses (FORBIDDEN).
 
@@ -61,12 +65,21 @@ DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
 # A bare host keeps its first name: "e-clearing.net" is e-clearing, "www.dgeg.gov.pt" is dgeg.
 DOMAIN = re.compile(HOST)
 
+FENCE = re.compile(r"^\s*(?:```|~~~)")
+# Section numbers of the DGEG guide and of the RTIEBT with four levels or more.
+SECTION = re.compile(r"(?<![\w.])(\d+\.\d+\.\d+)\.(\d+(?:\.\d+)*)(?![\w])")
+# Names of two upper-case words, such as MOBI.DATA. "MOBI.E" and "NTS.PT.GC.0009" stay: they passed.
+CAPS_NAME = re.compile(r"(?<![\w.])([A-Z]{2,})\.([A-Z]{2,})(?!\w|\.\w)")
+
 # What the directory's check refuses, as far as its findings say.
 FORBIDDEN = [
     (re.compile(r"https?://|\bwww\.", re.I), "web address"),
     (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "email address"),
     (DOMAIN, "bare domain"),
     (re.compile(r"\]\("), "link"),
+    (FENCE, "code block"),
+    (re.compile(r"\d+(?:\.\d+){3}"), "number like an IP address"),
+    (CAPS_NAME, "name like an address"),
     (re.compile(r"\bdocs/"), "repo path"),
     (re.compile(r"\w@\w"), "email-like name"),
     # Dotted names such as `window.top` read as addresses; shipped file names (glossario.md) don't.
@@ -122,7 +135,13 @@ def _tidy(line):
 def scrub(text):
     """The text without web addresses, emails and bare domains (see the module docstring)."""
     out = []
+    in_code = False
     for line in text.split("\n"):
+        if FENCE.match(line):
+            in_code = not in_code
+            continue
+        if in_code and line.strip():
+            line = "- " + line.strip()
         new = MD_LINK.sub(r"\1", line)
         new = REPO_PATH.sub("", new)
         new = CODE_URL.sub("", new)
@@ -132,6 +151,8 @@ def scrub(text):
         new = EMAIL.sub("", new)
         new = DOMAIN_IN_PARENS.sub("", new)
         new = DOMAIN.sub(r"\1", new)
+        new = SECTION.sub(r"\1, ponto \2", new)
+        new = CAPS_NAME.sub(r"\1 \2", new)
         if new != line:
             new = _tidy(new)
             if re.fullmatch(r"\s*[-*]\s*", new):
