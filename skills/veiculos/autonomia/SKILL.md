@@ -111,7 +111,7 @@ A UVE tem um manual para novos condutores com estas bases: unidades, autonomia, 
 
 ### Normas e standards
 
-- UNECE, Regulamento n.º 101 (consumo de energia e autonomia dos veículos elétricos) — lista das regulamentações UNECE: https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-101-120
+- UNECE, Regulamento n.º 101 (como se medem o consumo de energia e a autonomia dos elétricos, e o CO2 e o consumo dos carros a combustão e híbridos; lida a revisão 3, de 2013), na lista dos regulamentos UNECE: https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-101-120
 - UNECE, GTR n.º 15 (WLTP — Worldwide harmonized Light vehicles Test Procedure), índice das Regulamentações Técnicas Globais: https://unece.org/transport/vehicle-regulations-wp29/standards/united-nations-global-technical-regulations
 
 ### Outras fontes

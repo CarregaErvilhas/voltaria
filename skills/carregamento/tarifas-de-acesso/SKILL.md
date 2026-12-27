@@ -45,7 +45,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - A ERSE converte os preços de potência da TAR em BTN em preços por kWh, por período horário, com base no perfil de consumo da rede de mobilidade elétrica. Justifica-o por a carga (os carros) variar no tempo e no espaço. Há quatro variantes, conforme o nível de tensão da ligação do posto (BT, MT, AT, MAT): todas partem da TAR em BTN, e as de tensão mais alta tiram o uso das redes que não usam [ERSE, estrutura tarifária 2027].
 - O ORD fatura a TAR ME ao comercializador que abastece o CEME (Regulamento n.º 7/2026, art. 10.º), e o CEME repercute-a na fatura do condutor, à parte da tarifa do OPC.
 - **O que isto dá ao OPC**: o custo fixo da rede de um posto MOBI.E é pago pelo condutor, por kWh. Um posto rápido que quase não é usado não paga a potência que tem. O custo da rede só existe quando há carregamentos.
-- A TAR ME só se aplica durante o período transitório e só às entregas dos CEME em postos que continuem integrados na MOBI.E [ERSE, estrutura tarifária 2027]. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E. Até 2026-11-06 não encontrámos nenhuma proposta da ERSE nesse sentido; se o utilizador falar de uma, pede a fonte.
+- A TAR ME só se aplica durante o período transitório e só às entregas dos CEME em postos que continuem integrados na MOBI.E [ERSE, estrutura tarifária 2027]. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E, e a ERSE recusou criá-la em dezembro de 2025, quando vários operadores a pediram: podia ser discriminatória e pôr uns utilizadores a pagar por outros, e os postos com pouco uso devem ser apoiados por políticas públicas, não pela TAR [ERSE, relatório da CP 135, 2.2.3.3]. Se o utilizador falar de uma proposta mais recente, pede a fonte.
 
 ## Fora da MOBI.E e depois de 2027
 
@@ -87,7 +87,7 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 
 - O ponto de entrega interno paga **todos os termos da TAR**, menos a energia reativa, ao nível de tensão da instalação onde está (Regulamento n.º 7/2026, art. 99.º). Em BTE e MT, a potência contratada é a máxima potência tomada medida no ponto interno; em BTN, é o escalão contratado com o comercializador do sub-CPE, que não pode ser superior ao da instalação principal.
 - A instalação principal paga a TAR sobre o consumo por diferença (ponto de medição virtual). Em BTN, a instalação principal fica no escalão igual ou logo acima da máxima potência tomada desse ponto virtual nos últimos 12 meses (art. 98.º).
-- Ou seja: o sub-CPE não foge ao termo de potência. A proposta da ERSE de 2025 previa que o ponto interno pagasse só a energia e a potência em horas de ponta, mas o texto aprovado não ficou assim. Se alguém citar a proposta, corrige.
+- Ou seja: o sub-CPE não foge ao termo de potência. A proposta da ERSE de 2025 previa que o ponto interno pagasse só a energia e a potência em horas de ponta, mas o texto aprovado não ficou assim [ERSE, relatório da CP 135, 2.2.3.1]. Se alguém citar a proposta, corrige.
 - Para o processo do sub-CPE, usa `sub-cpe`.
 
 ## Como responder
@@ -119,8 +119,12 @@ Verificadas a 2026-12-15:
 - [ERSE, estrutura tarifária 2027] ERSE, "Estrutura tarifária do setor elétrico em 2027", secções 2.6 e 3.4: https://www.erse.pt/media/pnuf1vi1/estrutura-tarif%C3%A1ria-se-2027.pdf
 - ERSE, Diretiva n.º 7/2026 (tarifas e preços da energia elétrica para 2027; TAR no art. 15.º e TAR ME no art. 23.º): https://www.erse.pt/media/m12pdhw4/diretiva-erse-7-2026-tep-se-2027.pdf
 
-Verificadas a 2026-11-06:
+Verificadas a 2026-12-27:
 
 - ERSE, Diretiva n.º 10/2025 (tarifas e preços da energia elétrica para 2026; TAR no art. 15.º e TAR ME no art. 23.º): https://www.erse.pt/media/lamnmp31/diretiva-erse-10-2025-tep-se-2026.pdf
+- [ERSE, relatório da CP 135] ERSE, Relatório da Consulta Pública n.º 135, dezembro de 2025 (explica as decisões, não é a norma): https://www.erse.pt/media/kfinmy0t/relatorio_cp135.pdf
+
+Verificadas a 2026-11-06:
+
 - Texto consolidado do Regulamento Tarifário publicado pela ERSE (janeiro de 2026): https://www.erse.pt/media/5ewbseeb/articulado_rt-se_publicado-dr-com-dretif.pdf
 - [E-REDES, manual de ligações] E-REDES, Manual de Ligações à Rede Elétrica de Serviço Público (11.ª edição): https://www.e-redes.pt/sites/eredes/files/2026-01/Manual%20Ligaco%CC%83es%20a%CC%80%20Rede%20Revisto_11_%20Edica%CC%83o_2025_26Dez.pdf
