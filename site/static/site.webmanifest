@@ -1,7 +1,7 @@
 {
   "name": "Voltaria",
   "short_name": "Voltaria",
-  "description": "As regras do carro elétrico em Portugal, para o teu assistente.",
+  "description": "As regras do carro elétrico e da energia em Portugal, para o teu assistente.",
   "lang": "pt-PT",
   "start_url": "/",
   "scope": "/",

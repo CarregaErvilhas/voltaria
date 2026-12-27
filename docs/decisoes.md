@@ -78,5 +78,6 @@ As skills são sempre escritas para agentes, nunca como páginas para humanos. C
 ### ohmigo (ohmigo.ocarroeletrico.com)
 
 - As regras de apresentação (ordenar opções, promoções, preços de ponta, créditos, estado em tempo real) passam das `INSTRUCTIONS` para as **descrições das ferramentas de preço** (`find_cheapest_charging`, `estimate_charging_cost`). São regras de uso das ferramentas do ohmigo, não do Voltaria, e assim chegam sempre ao modelo.
+- O ohmigo serve só as skills de **mobilidade elétrica**, pela lista que tem no repo dele, como o ocarroeletrico.com. As de energia chegam às pessoas pelo plugin e pelas Agent Skills, e o site do Voltaria diz isso. Os factos datados continuam todos disponíveis no ohmigo.
 - O ohmigo recebe o Voltaria por **git submodule**: a versão que serve fica fixada no repo dele e muda por PR.
 - Os temas chegam por uma só ferramenta, **`ev_rules_portugal`** (`topic` devolve a skill; `topic` + `query` os factos). As mesmas skills são servidas pela extensão de skills do MCP, a quem a suporta.
