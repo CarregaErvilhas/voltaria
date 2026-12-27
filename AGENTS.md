@@ -6,7 +6,7 @@ Guidance for AI coding agents working in this repository.
 
 Voltaria is a set of Agent Skills in pt-PT about electric mobility and energy in Portugal, written **for agents, never as pages for humans**. It is the single content source for two consumers, and it doesn't know about either of them:
 
-- the **ohmigo MCP** (`CarregaErvilhas/ohmigo-mcp`), which serves both through one tool, `ev_rules_portugal`: `topic` alone returns a skill, `topic` + `query` the matching facts in `knowledge/` (the facts topic is the file name, e.g. `incentives`);
+- the **ohmigo MCP** (`CarregaErvilhas/ohmigo-mcp`), which serves both through one tool, `ev_rules_portugal`: `topic` alone returns a skill, `topic` + `query` the matching facts in `knowledge/` (the facts topic is the file name, e.g. `incentives`). ohmigo keeps to electric mobility: it serves the skills in its own list (`SERVED` in its `src/voltaria.js`), so a new one here only reaches it when added there. `OHMIGO_AREAS` in `scripts/build-site.py` follows that list;
 - an **agent that rebuilds ocarroeletrico.com** from each Voltaria release. Its system prompt lives in the site's repo, not here.
 
 Each consumer decides how to present the content and in which language. Decisions and the reasons for them are in `docs/decisoes.md`: read it before changing structure, licensing or how sources are handled. Open work is in `docs/plano.md`; remove an item once it is done. What nobody could verify (blocked sites, unread documents, our own readings of the law) is in `docs/por-verificar.md`, and sources that contradict each other are in `docs/contradicoes.md`: read both before settling a doubt in a skill, and take an item out in the PR that settles it.

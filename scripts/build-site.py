@@ -38,6 +38,10 @@ SITE_URL = "https://voltaria.ocarroeletrico.com"
 REPO_URL = "https://github.com/CarregaErvilhas/voltaria"
 RAW_URL = "https://raw.githubusercontent.com/CarregaErvilhas/voltaria/main"
 OHMIGO_MCP = "https://ohmigo.ocarroeletrico.com/mcp"
+# ohmigo keeps to electric mobility (SERVED in its src/voltaria.js). Only its topics get a "copy the MCP
+# call" button; the others would answer with an error.
+OHMIGO_AREAS = {"carregamento", "veiculos", "apoios"}
+OHMIGO_EXTRA = {"garantias-de-origem"}
 LANGS = {
     # path: where the page lives; root: how that page reaches the site's root (relative, so the
     # build also works opened from disk or under another domain).
@@ -273,6 +277,10 @@ def catalog_chips_html(catalog, areas, lang, lang_strings, used):
     return "\n".join(chips)
 
 
+def in_ohmigo(skill):
+    return skill["area"] in OHMIGO_AREAS or skill["name"] in OHMIGO_EXTRA
+
+
 def catalog_cards_html(catalog, areas, lang, lang_strings, used):
     for k in ("cat.sections", "cat.open", "cat.mcp", "cat.skillmd"):
         used.add(k)
@@ -289,6 +297,8 @@ def catalog_cards_html(catalog, areas, lang, lang_strings, used):
         search_hay = " ".join([s["name"], s["title"], s["description"], area["pt"], area["en"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
         badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
         mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
+        mcp_btn = "" if not in_ohmigo(s) else f"""
+            <button type="button" class="btn-chip js-copy" data-copy="ev_rules_portugal {mcp_cmd}" hidden><svg aria-hidden="true"><use href="#i-copy"/></svg><span>{mcp_label}</span></button>"""
         cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-area-alt="{html.escape(area['en' if lang == 'pt' else 'pt'], quote=True)}" data-search="{html.escape(search_hay, quote=True)}">
           <div class="skill-top">
             <code>{html.escape(s['name'])}</code>
@@ -298,8 +308,7 @@ def catalog_cards_html(catalog, areas, lang, lang_strings, used):
           <p class="skill-desc"{pt_attr}>{html.escape(s['description'])}</p>
           <div class="skill-badges">{badges_html}</div>
           <div class="skill-actions">
-            <button type="button" class="btn-chip btn-chip-primary js-skill-open" data-skill="{html.escape(s['name'])}" hidden>{open_label}</button>
-            <button type="button" class="btn-chip js-copy" data-copy="ev_rules_portugal {mcp_cmd}" hidden><svg aria-hidden="true"><use href="#i-copy"/></svg><span>{mcp_label}</span></button>
+            <button type="button" class="btn-chip btn-chip-primary js-skill-open" data-skill="{html.escape(s['name'])}" hidden>{open_label}</button>{mcp_btn}
             <span class="status-msg" role="status" aria-live="polite"></span>
             <a class="btn-chip" href="{html.escape(s['githubUrl'])}" target="_blank" rel="noopener"><span>{skill_label}</span><svg aria-hidden="true"><use href="#i-ext"/></svg></a>
           </div>
@@ -314,6 +323,7 @@ def skills_json_html(catalog):
             "title": s["title"],
             "description": s["description"],
             "sections": s["sections"],
+            "mcp": in_ohmigo(s),
         }
         for s in catalog
     ]
@@ -611,15 +621,17 @@ def llms_txt(catalog, facts, areas):
     lines = [
         "# Voltaria",
         "",
-        "> Agent Skills in European Portuguese about electric mobility in Portugal: charging at home and",
-        "> in public, condominiums, the electrical installation, grants and tax, batteries and range, and",
-        "> the law (DL 93/2025, AFIR). Written for AI assistants, not for people. Answer in the user's",
-        "> language.",
+        "> Agent Skills in European Portuguese about electric mobility and energy in Portugal: charging at",
+        "> home and in public, condominiums, the electrical installation, grants and tax, batteries and",
+        "> range, solar panels, storage, heating, renewables, energy tariffs, and the law. Written for AI",
+        "> assistants, not for people. Answer in the user's language.",
         "",
-        f"Read it through the ohmigo MCP server ({OHMIGO_MCP}, Streamable HTTP, no auth),",
-        "tool `ev_rules_portugal`: no arguments lists the topics, `topic` returns that skill, and",
-        "`topic` + `query` returns dated facts with their source. In Claude, install the Voltaria plugin",
-        "from Anthropic's plugin directory (it includes ohmigo). Other agents without MCP:",
+        f"Read the electric mobility skills through the ohmigo MCP server ({OHMIGO_MCP}, Streamable HTTP,",
+        "no auth), tool `ev_rules_portugal`: no arguments lists the topics it serves, `topic` returns that",
+        "skill, and `topic` + `query` returns dated facts with their source. ohmigo doesn't serve the energy",
+        "skills (solar, storage, heating, renewables, home tariffs): read those from the links below. In",
+        "Claude, the Voltaria plugin from Anthropic's plugin directory has every skill and includes ohmigo.",
+        "Other agents without MCP:",
         f"`npx skills add CarregaErvilhas/voltaria`, or one zip per skill in {REPO_URL}/releases",
         "",
         "Content is CC-BY-4.0. Credit it with:",
@@ -636,7 +648,7 @@ def llms_txt(catalog, facts, areas):
         lines.append(f"- [{name}]({RAW_URL}/knowledge/{name}.json): `topic` \"{name}\" + `query`")
     # The website's own pages (PAGES), in English like the rest of this file.
     about = {"index": ("Home", "what Voltaria is, the searchable topics index, and how to use it via ohmigo MCP or standalone Agent Skills"),
-             "glossary": ("Glossary", "the European Portuguese EV terminology enforced across all skills, terms to avoid, and short definitions"),
+             "glossary": ("Glossary", "the European Portuguese EV and energy terminology enforced across all skills, terms to avoid, and short definitions"),
              "privacy": ("Privacy", "what the site does not collect"),
              "terms": ("Terms of service", "rules for using the hosted site and hosted MCP access; commercial or heavy use requires a licence"),
              "group": ("The group", "the other sites of the O Carro Elétrico group, what each one does and where its code is")}
