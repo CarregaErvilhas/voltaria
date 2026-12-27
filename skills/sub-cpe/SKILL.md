@@ -43,10 +43,10 @@ Foi criado no novo regime da mobilidade elétrica para dar livre escolha de come
 
 ## Os três modelos para separar o consumo do carro
 
-O sub-CPE é uma das três formas de o fazer. A escolha é do titular da instalação (Relatório da Consulta Pública n.º 135 da ERSE):
+Até ao fim do período transitório, tirar um posto da MOBI.E é decisão do OPC, salvo se alguém criar um sub-CPE na mesma instalação: aí saem todos (Regulamento n.º 7/2026, art. 101.º, n.º 2). Depois ficam só o modelo acordado e o sub-CPE, e a escolha entre os dois é dos titulares das instalações [ERSE, relatório da CP 135, 2.2.1.2 e 2.2.2]. As três formas de o fazer:
 
 1. **Posto integrado na MOBI.E.** O carregamento passa pela plataforma e pelo cartão de um CEME. É o modelo do regime anterior, que se mantém até 31-12-2027 (DL 93/2025, art. 44.º, na redação do DL 155/2026). Só existe enquanto o período transitório durar.
-2. **Modelo acordado.** O consumo fica no contrato da instalação principal e as partes acertam entre si como se imputa o custo, muitas vezes com o contador do próprio posto. Não há contrato de eletricidade novo, nem intervenção do ORD. É o que se faz hoje em muitos condomínios e empresas.
+2. **Modelo acordado.** O consumo fica no contrato da instalação principal e as partes acertam entre si como se imputa o custo, muitas vezes com o contador do próprio posto. Não há contrato de eletricidade novo, nem intervenção do ORD. É o que se faz hoje em muitos condomínios e empresas. Para a ERSE, repassar assim o custo ao OPC ou ao DPC não é ceder energia a terceiros, porque não há instalações de consumo distintas (RRC, art. 71.º, n.º 2) [ERSE, relatório da CP 135, 2.3.2].
 3. **sub-CPE.** Há contador do ORD, contrato de fornecimento próprio e fatura própria.
 
 Explica a diferença principal: no modelo acordado, o dinheiro da energia passa de uma pessoa para a outra por acordo privado; no sub-CPE, passa a haver dois clientes do setor elétrico, cada um com o seu comercializador. A ERSE enquadra o sub-CPE como uma opção, não como substituto obrigatório do modelo acordado.
@@ -97,7 +97,7 @@ O corte telecomandável acima de 41,4 kVA é o lado técnico da regra da falta d
 
 - **O contador**: preço regulado, em euros por equipamento, aprovado anualmente pela ERSE para aquisição, instalação, exploração e manutenção. Os ORD propõem o valor até 15 de setembro; sem proposta, aplica-se o preço do autoconsumo para equipamentos de produção ou armazenamento (Regulamento n.º 7/2026, art. 100.º). O valor muda com o nível de tensão: não o inventes.
 - **O resto**: adaptação da instalação, certificação, técnico certificado e, se for preciso, equipamento de corte. É orçamento de cada caso.
-- **Na E-REDES**, o equipamento de medida fica a pertencer ao requerente e é renovado ao fim de 10 anos; nesse período a manutenção é da E-REDES [E-REDES, submedição]. Confirma no ORD da zona, porque isto é prática de cada operador.
+- **De quem é o contador**: do titular do sub-CPE, mas quem o detém e gere é o ORD [ERSE, relatório da CP 135, 2.3.2]. Na E-REDES é renovado ao fim de 10 anos e nesse período a manutenção é dela [E-REDES, submedição]; noutro ORD, confirma o prazo.
 - **A energia**: ao preço do contrato do sub-CPE, mais as tarifas de acesso às redes. Como no resto do setor elétrico, não é só o kWh: conta também o termo de potência. O ponto interno paga todos os termos da TAR, menos a energia reativa (Regulamento n.º 7/2026, art. 99.º); o pormenor está em `tarifas-de-acesso`.
 
 Sobre a duplicação de custos, sê exato: **a energia do posto deixa de ser faturada no contrato principal** e passa para o do sub-CPE. O ORD apura o consumo da instalação principal por diferença, no chamado ponto de medição virtual (Regulamento n.º 7/2026, art. 98.º). O que aparece de novo é uma parcela fixa na fatura do sub-CPE — e a potência contratada da instalação principal pode descer, se o consumo que fica lá passar a um escalão inferior.
@@ -116,7 +116,7 @@ Sobre a duplicação de custos, sê exato: **a energia do posto deixa de ser fat
 - **Potência em BTN**: o escalão do sub-CPE não pode ser superior ao da instalação onde se insere, e a potência contratada da instalação principal não pode ser inferior ao maior escalão dos seus pontos internos (art. 98.º).
 - **Dados**: os saldos são quarto-horários. O ORD entrega ao titular do contrato principal os dados do ponto de ligação e os do ponto de medição virtual e, se ele pedir, os de cada ponto interno; ao titular de cada sub-CPE entrega os do seu contador (GMLDD, art. 97.º-A, n.os 5 e 6).
 - **Qualidade de serviço**: o ponto interno não conta como ponto de entrega para as compensações de continuidade de serviço, e o limite de compensação calcula-se pelo consumo anual do ponto de ligação à rede, sem descontar o consumo interno (RQS, art. 2.º, alínea kk) e art. 102.º, n.º 5).
-- **Autoconsumo**: os pontos internos podem participar em autoconsumo como qualquer ponto de entrega (Regulamento do Autoconsumo, art. 7.º). O que for injetado no ponto interno conta como injeção na rede (GMLDD, art. 97.º-A, n.º 4). Durante o período transitório, os postos integrados na MOBI.E continuam excluídos do autoconsumo (GMLDD, art. 128.º-A).
+- **Autoconsumo**: os pontos internos podem participar em autoconsumo como qualquer ponto de entrega (Regulamento do Autoconsumo, art. 7.º). O que for injetado no ponto interno conta como injeção na rede (GMLDD, art. 97.º-A, n.º 4). A partilha entre pontos de entrega da mesma instalação faz-se pela rede interna e não paga tarifas de acesso às redes [ERSE, relatório da CP 135, 2.2.5]. Durante o período transitório, os postos integrados na MOBI.E continuam excluídos do autoconsumo (GMLDD, art. 128.º-A).
 - **Cortes**: o sub-CPE depende do CPE principal. Uma interrupção no principal corta também o posto, e o sub-CPE não tem potência própria acima da que a ligação principal consegue dar.
 - **Falta de pagamento no sub-CPE**: aplicam-se as regras de interrupção do Regulamento de Relações Comerciais, como em qualquer ponto de entrega. O ORD tem de conseguir cortar o ponto interno, de preferência à distância. As instalações que já existiam quando o regulamento entrou em vigor têm até **12 meses** para se adaptar a isso; a responsabilidade é do titular do sub-CPE. Não dês uma data-limite: o artigo só produz efeitos desde 6-7-2026 e a contagem não é clara; manda confirmar no ORD. Nesse prazo, se o ORD não conseguir cortar o ponto interno por facto imputável ao cliente, pode cortar a **instalação principal**, com o pré-aviso regulamentar. Sem adaptação no prazo, a instalação deixa de poder ter ponto de entrega interno (Regulamento n.º 7/2026, art. 103.º). Num condomínio, diz isto claramente: uma dívida do sub-CPE pode, nesse período, afetar os serviços comuns.
 
@@ -125,7 +125,7 @@ Sobre a duplicação de custos, sê exato: **a energia do posto deixa de ser fat
 - "Vou pedir um sub-CPE para ter mais potência no posto." Não. A potência continua limitada pela ligação principal. Para mais potência é preciso reforço.
 - "O sub-CPE é o contador da MOBI.E." Não. É um ponto de entrega do setor elétrico, com CPE próprio.
 - "A partir de 2027 é obrigatório ter sub-CPE." Não. A ERSE enquadra-o como opção; o que acaba em 31-12-2027 é o período transitório do modelo da EGME.
-- "Basta o contador do posto para separar as contas." Para separar contas dentro de casa ou do condomínio basta o modelo acordado. Para haver contrato de eletricidade próprio é que é preciso o sub-CPE.
+- "Basta o contador do posto para separar as contas." Para separar contas dentro de casa ou do condomínio basta o modelo acordado. Para haver contrato de eletricidade próprio é que é preciso o sub-CPE, com contador do ORD: a ERSE recusou usar para isso os contadores dos postos, mesmo com certificação MID [ERSE, relatório da CP 135, 2.2.2 e 2.3.2].
 - "Na garagem não há rede, mas o contador é da E-REDES, eles resolvem." Não. A cobertura 4G no local do contador é condição de ligação da E-REDES e é o requerente que a tem de garantir.
 - "Tenho BTN e quero um sub-CPE de 50 kVA para carregadores rápidos." Na E-REDES, acima de 41,4 kVA o sub-CPE só é possível com a instalação principal em BTE, MT ou AT.
 - "O condómino pede o sub-CPE em nome próprio à E-REDES." Não. O pedido é do OPC ou do DPC, com autorização do titular da instalação, que num prédio é o condomínio.
@@ -152,7 +152,7 @@ Sobre a duplicação de custos, sê exato: **a energia do posto deixa de ser fat
 
 ### Outras fontes
 
-- ERSE, Relatório da Consulta Pública n.º 135 (modelo sub-CPE e modelo acordado, adesão opcional)
+- [ERSE, relatório da CP 135] ERSE, Relatório da Consulta Pública n.º 135, dezembro de 2025 (explica as decisões, não é a norma; ainda dá o período transitório até 31-12-2026, antes do DL 155/2026), lido a 2026-12-27
 - E-REDES, "Condições de ligação de submedição para a mobilidade elétrica", NTS.PT.GC.0009 (DIT-C17-551 Ed1), aprovado a 29-06-2026 e publicado em julho de 2026 (pedido, sequência do processo e requisitos técnicos por escalão), verificado a 2026-12-10
 - E-REDES, "Submedição para a mobilidade elétrica" (sessão de 1 de junho de 2026: pedido, PSUB, atribuição de CPE, certificação e contrato), verificado a 2026-11-04
 

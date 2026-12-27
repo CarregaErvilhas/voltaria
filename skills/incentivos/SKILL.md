@@ -158,7 +158,7 @@ Estes são os dos veículos. Os dos painéis, baterias e bombas de calor estão 
 ### Normas e standards
 
 - Regulamento (UE) 2017/1151 (homologação WLTP — base das emissões e da autonomia usadas nos escalões fiscais)
-- UNECE, Regulamento n.º 101 (consumo de energia e autonomia dos veículos elétricos)
+- UNECE, Regulamento n.º 101 (como se medem o consumo de energia e a autonomia dos elétricos, e o CO2 e o consumo dos carros a combustão e híbridos; lida a revisão 3, de 2013)
 - ISO 15118-2 (Plug & Charge — relevante para o apoio à instalação de postos)
 
 ### Outras fontes

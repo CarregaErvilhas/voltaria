@@ -88,7 +88,7 @@ Ajuda a ler a garantia da bateria, não só os anos [UVE, química das baterias]
 
 ### Normas e standards
 
-- UNECE, Regulamento n.º 100 (segurança das baterias nos veículos elétricos)
+- UNECE, Regulamento n.º 100 (segurança do sistema elétrico de tração, na parte I, e da bateria, na parte II; lida a revisão 3, de 2022)
 - ISO 12405-4 (sistemas de bateria de tração — ensaios de desempenho)
 - IEC 62660-1 (células de iões de lítio para tração — desempenho)
 - IEC 62196-3 (fichas e conectores DC — interface do carregamento rápido)

@@ -90,7 +90,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9 (a prime
 | Monobloco até 12 kW | 01-01-2032 | Todos os gases fluorados |
 | Split até 12 kW | 01-01-2035 | Todos os gases fluorados |
 
-- **Nota sobre o R410A:** no anexo IV, ponto 9, alínea a), o texto inglês diz «single split systems» com menos de 3 kg e PAG de 750 ou mais, proibidos desde 01-01-2025; o português diz só «sistemas em dois componentes» e omite o «single», pelo que, lido só, apanharia também multi-splits com menos de 3 kg. As duas versões valem o mesmo. Seguimos a inglesa, porque o ponto 9 trata os outros splits à parte [leitura nossa]. Para um multi-split novo com R410A, confirma com a APA.
+- **Nota sobre o R410A:** no anexo IV, ponto 9, alínea a), o texto inglês diz «single split systems» com menos de 3 kg e PAG de 750 ou mais, proibidos desde 01-01-2025; o português diz só «sistemas em dois componentes» e omite o «single», pelo que, lido só, apanharia também multi-splits com menos de 3 kg. As duas versões valem o mesmo. Seguimos a inglesa, porque o ponto 9 trata os outros splits à parte [leitura nossa]. Para um multi-split novo com R410A, confirma com a Agência para o Clima (ApC), a autoridade competente para os gases fluorados.
 - **Há exceção quando as regras de segurança do local não deixam usar a alternativa.** Nos monoblocos o limite passa então a 750.
 - **"Colocar no mercado" é a primeira venda na União.** O que já lá estava pode continuar a ser vendido; passado um ano da data, só com prova disso. Um aparelho posto no mercado ilegalmente depois da data não pode ser vendido nem usado (art. 11.º, n.º 1).
 - **O que tens em casa pode continuar a trabalhar** e a ser reparado, desde que a reparação não aumente a potência, a carga nem o PAG do gás (art. 11.º, n.º 1).
@@ -102,7 +102,8 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9 (a prime
 - **O propano também conta.** O Regulamento de Execução (UE) 2024/2215 inclui os hidrocarbonetos (arts. 2.º e 3.º): certificado A1, ou A2 abaixo de 3 kg de carga (6 kg se for hermético). Os certificados antigos continuam válidos, com atualização até 12-03-2029 (Regulamento 2024/573, art. 10.º, n.º 9). Pergunta ao instalador se já a fez.
 - **Split comprado numa loja**: por não ser hermético, só pode ser vendido ao utilizador final com prova de que o instala uma empresa certificada (Regulamento 2024/573, art. 11.º, n.º 7). "Compro online e monto eu" não é legal.
 - **Monobloco**: não se liga gás na obra. A água e a eletricidade continuam a ser para profissionais.
-- O DL 145/2017 ainda cita os regulamentos antigos da UE. A APA dava-o como em revisão em dezembro de 2025, e não encontrámos diploma que o substitua.
+- O DL 145/2017 ainda cita os regulamentos antigos da UE. A ApC dava-o como em revisão em dezembro de 2025, e não encontrámos diploma que o substitua.
+- **Certificado de outro Estado-Membro:** serve em Portugal, mas é preciso avisar a ApC pelo menos quatro semanas antes de começar a trabalhar cá. O técnico e a empresa têm requerimentos separados: se os dois certificados vierem de fora, são precisos os dois [ApC, ponto 6.1].
 
 ### Propano (R290)
 
@@ -214,7 +215,7 @@ Verificadas a 2026-12-24.
 - Exemplo de outro fabricante que exclui também ralos e esgotos (em inglês)
 - [BESA] Riscos do propano em bombas de calor (Reino Unido)
 - [APA] Certificação de empresas
-- [APA] Reconhecimento de certificados de outros países, com o estado do DL 145/2017 (dezembro de 2025)
+- [ApC] Reconhecimento de certificados de outros Estados-Membros, com o estado do DL 145/2017 (dezembro de 2025, no sítio da APA), lido a 2026-12-27
 - [Manual SCE] Versão em vigor, com as alterações de 2023
 - [IPQ e EPAL] Prevenção e controlo de Legionella nos sistemas de água, 2.ª edição (2014)
 - Tribunal da Relação do Porto, processo 1341/24.7T8GDM.P1 (13-11-2025), lido em cópia integral; a página da dgsi não respondeu
