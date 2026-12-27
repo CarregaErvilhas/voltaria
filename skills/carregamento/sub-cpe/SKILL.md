@@ -43,7 +43,7 @@ Foi criado no novo regime da mobilidade elétrica para dar livre escolha de come
 
 ## Os três modelos para separar o consumo do carro
 
-Até ao fim do período transitório, tirar um posto da MOBI.E é decisão do OPC. Depois ficam só o modelo acordado e o sub-CPE, e a escolha entre os dois é dos titulares das instalações [ERSE, relatório da CP 135, 2.2.1.2 e 2.2.2]. As três formas de o fazer:
+Até ao fim do período transitório, tirar um posto da MOBI.E é decisão do OPC, salvo se alguém criar um sub-CPE na mesma instalação: aí saem todos (Regulamento n.º 7/2026, art. 101.º, n.º 2). Depois ficam só o modelo acordado e o sub-CPE, e a escolha entre os dois é dos titulares das instalações [ERSE, relatório da CP 135, 2.2.1.2 e 2.2.2]. As três formas de o fazer:
 
 1. **Posto integrado na MOBI.E.** O carregamento passa pela plataforma e pelo cartão de um CEME. É o modelo do regime anterior, que se mantém até 31-12-2027 (DL 93/2025, art. 44.º, na redação do DL 155/2026). Só existe enquanto o período transitório durar.
 2. **Modelo acordado.** O consumo fica no contrato da instalação principal e as partes acertam entre si como se imputa o custo, muitas vezes com o contador do próprio posto. Não há contrato de eletricidade novo, nem intervenção do ORD. É o que se faz hoje em muitos condomínios e empresas. Para a ERSE, repassar assim o custo ao OPC ou ao DPC não é ceder energia a terceiros, porque não há instalações de consumo distintas (RRC, art. 71.º, n.º 2) [ERSE, relatório da CP 135, 2.3.2].

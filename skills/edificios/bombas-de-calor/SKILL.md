@@ -103,7 +103,7 @@ Regulamento (UE) 2024/573, art. 11.º, n.º 1, e anexo IV, pontos 8 e 9 (a prime
 - **Split comprado numa loja**: por não ser hermético, só pode ser vendido ao utilizador final com prova de que o instala uma empresa certificada (Regulamento 2024/573, art. 11.º, n.º 7). "Compro online e monto eu" não é legal.
 - **Monobloco**: não se liga gás na obra. A água e a eletricidade continuam a ser para profissionais.
 - O DL 145/2017 ainda cita os regulamentos antigos da UE. A ApC dava-o como em revisão em dezembro de 2025, e não encontrámos diploma que o substitua.
-- **Certificado de outro Estado-Membro:** serve em Portugal, mas o técnico ou a empresa tem de avisar a ApC pelo menos quatro semanas antes de começar a trabalhar cá [ApC, ponto 6.1].
+- **Certificado de outro Estado-Membro:** serve em Portugal, mas é preciso avisar a ApC pelo menos quatro semanas antes de começar a trabalhar cá. O técnico e a empresa têm requerimentos separados: se os dois certificados vierem de fora, são precisos os dois [ApC, ponto 6.1].
 
 ### Propano (R290)
 
