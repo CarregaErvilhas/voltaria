@@ -44,7 +44,7 @@ Muitos fabricantes e apps falam em quilómetros em vez de kW e kWh. Explica as u
 ### WLTP (Europa e outros mercados)
 
 - **O que é**: Worldwide Harmonised Light Vehicles Test Procedure, o procedimento de ensaio europeu (e de muitos outros mercados) desde 2019, que substituiu o NEDC.
-- **Como funciona**: ensaio em laboratório, num dinamómetro, a 23 °C, sem passageiros nem acessórios, sem ar condicionado nem aquecimento. O ciclo dura 30 minutos e tem quatro fases de intensidade: baixa (até 60 km/h), média (até 80), alta (até 100) e extra-alta (acima de 130). O carro é conduzido por computador até a bateria esgotar.
+- **Como funciona**: ensaio em laboratório, num dinamómetro, a 23 °C, sem passageiros nem acessórios, sem ar condicionado nem aquecimento. O ciclo dura 30 minutos e tem quatro fases de intensidade: baixa (até 60 km/h), média (até 80), alta (até 100) e extra-alta (até cerca de 130). O carro é conduzido por computador até a bateria esgotar.
 - **Variantes**: o WLTP junta as fases num único valor combinado; não publica valores separados de cidade e autoestrada, como o EPA. A autonomia anunciada é o resultado desse ensaio.
 - **Realidade**: costuma ser 10-30 % acima do uso real; com frio e autoestrada pode cair até 40 %. Serve para comparar carros, não para prever uma viagem.
 

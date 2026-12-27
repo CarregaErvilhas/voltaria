@@ -36,7 +36,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 | Energia reativa | Não | Sim |
 
 - **Potência tomada**: o maior valor da potência ativa média em qualquer período ininterrupto de 15 minutos (Regulamento Tarifário, art. 44.º). Um só quarto de hora a plena potência num mês fixa a potência contratada para os 12 meses seguintes. Uma sessão curta conta pela média desses 15 minutos, não pelo pico instantâneo.
-- **Horas de ponta**: no ciclo semanal do continente, 5 h por dia útil na hora legal de inverno e 3 h na de verão, sem ponta aos fins de semana. No ciclo diário, 4 h por dia todos os dias (Regulamento Tarifário, Quadro 8). O preço por kW da potência em horas de ponta é muito mais alto do que o da potência contratada (ver os factos).
+- **Horas de ponta**: no ciclo semanal do continente, 5 h por dia útil na hora legal de inverno e 3 h na de verão, sem ponta aos fins de semana. No ciclo diário, 4 h por dia todos os dias (Regulamento Tarifário, Quadro 8). **As horas do dia mudam** com a Diretiva n.º 3/2026: a partir de 1-4-2027 em BTE e MT, e de 1-7 a 31-12-2027 em BTN com bi ou tri-horária. O número de horas de ponta mantém-se. Os horários novos estão em `tarifas-de-eletricidade`. O preço por kW da potência em horas de ponta é muito mais alto do que o da potência contratada (ver os factos).
 - Em BTE não há escalões: pode contratar-se qualquer potência acima de 41,4 kVA. A potência contratada não pode passar a potência requisitada da ligação [E-REDES, manual de ligações].
 
 ## A TAR da mobilidade elétrica (modelo MOBI.E)
@@ -101,7 +101,8 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 
 ### Legislação
 
-- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico; arts. 44.º, 45.º, 52.º, 54.º, 57.º e 58.º, Quadro 8)
+- Regulamento n.º 1218/2025, de 7 de novembro (ERSE; Regulamento Tarifário do setor elétrico, texto original; arts. 44.º, 45.º, 52.º, 54.º, 57.º e 58.º, Quadro 8)
+- Regulamento n.º 1530/2026, de 5 de novembro (ERSE; 1.ª alteração ao Regulamento Tarifário: arts. 87.º, 114.º e 181.º)
 - Regulamento n.º 7/2026, de 6 de janeiro (ERSE; Regulamento da Mobilidade Elétrica; arts. 10.º, 98.º e 99.º)
 - Decreto-Lei n.º 93/2025, de 14 de agosto (mobilidade elétrica; arts. 9.º e 44.º)
 - Regulamento (UE) 2023/1804 (AFIR)

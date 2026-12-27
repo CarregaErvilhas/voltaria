@@ -123,7 +123,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ### Carregadores de 500 V e carros de 800 V
 
 - Muitos postos rápidos mais antigos só chegam a 500 V. Um carro de 400 V carrega neles sem problema.
-- Um carro de 800 V só carrega num posto de 500 V se tiver um conversor que eleva a tensão (às vezes chamado *boost*). A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Se não tiver, não carrega. Confirma no manual da versão exata do carro.
+- Um carro de 800 V só carrega num posto de 500 V se tiver um conversor que eleva a tensão (às vezes chamado *boost*) ou outra solução do fabricante para carregar a 400 V. A maioria tem, mas carrega mais devagar do que num posto de 800 V ou mais. Se não tiver, não carrega. Confirma no manual da versão exata do carro.
 
 ### Potência partilhada
 
@@ -140,7 +140,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 - "Um posto de 300 kW carrega o meu carro a 300 kW." Só se o carro aceitar essa potência e a tensão da bateria e a corrente do cabo a permitirem. Um carro de 400 V recebe muitas vezes bem menos.
 - "Dois carros no mesmo carregador carregam ambos à potência máxima." Na maioria dos carregadores rápidos a potência divide-se.
-- "Um carro de 800 V carrega mais depressa em qualquer posto." Num posto de 500 V carrega mais devagar do que um de 400 V, ou não carrega se não tiver conversor.
+- "Um carro de 800 V carrega mais depressa em qualquer posto." Num posto de 500 V pode carregar mais devagar do que um de 400 V, e não carrega se não tiver conversor nem outra solução do fabricante para isso.
 
 ## Fontes
 

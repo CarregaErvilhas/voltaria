@@ -60,20 +60,21 @@ Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armaze
 - Se o local estiver longe do posto de transformação de distribuição mais próximo, pode ser preciso construir um novo PT, com espaço cedido e parte dos custos suportada pelo cliente (E-REDES).
 - A ordem correta: pedir condições de ligação com e sem bateria, comparar prazos e custos, e só depois dimensionar.
 - A bateria não é uma fonte infinita: se carrega devagar, a energia diária disponível é limitada pela ligação.
+- **Horário de ponta novo a partir de 01-04-2027** em BTE e MT: passa para o fim do dia, entre as 17h00 e as 23h30 conforme o ciclo, a zona e a estação. Faz a conta com esses períodos (quadro em `tarifas-de-eletricidade`; escolha do ciclo em `bateria-na-empresa`) e com as horas em que o posto carrega mais.
 
 ## Ligação em MT e licenciamento
 
 - Processo em duas fases: **PCND** (pedido de condições) e **PLR** (pedido de ligação), no Manual de Ligações da E-REDES. Documentos: ficha eletrotécnica, planta do ponto de entrega, polígono do recinto, acessos, coordenadas, esquema unifilar e planta do PT. A E-REDES conduz o estudo, submete o processo à DGEG e o requisitante suporta vistoria e licença de exploração; antes de ligar há protocolo de exploração, ensaio das proteções de interligação e contrato com comercializador.
 - A potência requisitada não pode ser inferior a 75 % da potência dos transformadores (excluindo reserva) e a contratada não pode exceder a requisitada. Instalar um transformador grande para o BESS pode obrigar a pedir mais potência do que a bateria precisa [inferido].
-- **Atividade de armazenamento** (DL 15/2022): no armazenamento autónomo, até 1 MW registo prévio e certificado; acima de 1 MW licença; com AIA **ou avaliação de incidências ambientais**, licença. Se a bateria estiver colocalizada com uma UPAC, o procedimento da produção incorpora o armazenamento (art. 79.º, n.º 1). O carregamento da rede depende da capacidade fixada pelo operador de rede e pelo gestor global (art. 79.º, n.os 3 e 4).
+- **Atividade de armazenamento** (DL 15/2022): no armazenamento autónomo, até 1 MW registo prévio e certificado; acima de 1 MW licença; com AIA **ou avaliação de incidências ambientais**, licença. Se a bateria estiver colocalizada com uma UPAC, o procedimento da produção incorpora o armazenamento (art. 79.º, n.º 1), mas **a verificação da capacidade de carregamento continua obrigatória** (art. 79.º, n.os 3 e 4; Despacho n.º 12991-A/2026, art. 1.º, n.os 2 e 3): são o operador de rede e o gestor global que a fixam. Obrigações do titular e soma de potências a menos de 2 km: `licenciamento-de-baterias`.
 - **Instalação elétrica** (DL 96/2017): em MT é serviço particular do Tipo B, com projeto e vistoria da DGEG; em BT é Tipo C, com inspeção por EIIEL, dispensada em potências muito baixas.
-- **AIA:** a APA enquadra os BESS no Anexo II do RJAIA; o Despacho Conjunto APA/DGEG n.º 2/2025 pode dispensar AIA abaixo de 50 MW/200 MWh (20 MW/80 MWh em áreas sensíveis), com afastamento da vedação [terceiros]: confirma no texto as condições (localização e trabalhos associados). Um BESS de posto está em regra muito abaixo desses limiares [inferido], mas continua sujeito a SCIE, município e outras autorizações.
-- O DL 130/2026 presume superior interesse público do armazenamento e da ligação à rede, e admite acesso com restrições onde o reforço não seja eficiente (art. 52.º-A), com dispositivo certificado de controlo de potência.
+- **AIA:** um BESS de posto está em regra muito abaixo dos limiares de dispensa, 50 MW/200 MWh ou 20 MW/80 MWh em áreas sensíveis [inferido]; condições em `licenciamento-de-baterias`. Continua sujeito a SCIE e, até 1 MW, a notificação prévia à câmara (DL 15/2022, art. 48.º, n.º 6).
+- O DL 130/2026 admite acesso com restrições onde o reforço não seja eficiente (art. 52.º-A), com dispositivo certificado de controlo de potência.
 
 ## Segurança
 
 - Não há norma nacional dedicada a BESS. O setor usa IEC 62933-5-2, IEC 62619, UL 9540/9540A e NFPA 855 (esta última dos EUA, não lei portuguesa).
-- A SCIE aplica-se ao posto e ao BESS (compartimentação, ventilação, meios de socorro). Um contentor ao ar livre é analisado caso a caso.
+- A SCIE aplica-se ao posto e ao BESS (compartimentação, ventilação, meios de socorro). Um contentor ao ar livre é analisado caso a caso: a lei não o prevê (ver `seguranca-de-baterias`).
 - Para cargas críticas, lembra que um BESS não é uma UPS por omissão.
 - Em postos, a separação entre a bateria estacionária do edifício e a bateria do carro é uma fronteira a explicar ao utilizador.
 
@@ -103,6 +104,8 @@ Conclusão: a bateria no posto é permitida e tratada como autoconsumo ou armaze
 - Regulamento (UE) 2023/1804 (AFIR)
 - Regulamento Delegado (UE) 2025/656 (normas de comunicação veículo-posto)
 - ERSE, Regulamento n.º 7/2026 (Regulamento da Mobilidade Elétrica)
+- ERSE, Diretiva n.º 3/2026, de 19 de agosto (novos períodos horários)
+- Despacho n.º 12991-A/2026 da DGEG (controlo prévio do armazenamento)
 - ERSE, Regulamento n.º 815/2023 (autoconsumo)
 - Decreto-Lei n.º 151-B/2013, de 31 de outubro (AIA)
 

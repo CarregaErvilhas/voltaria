@@ -47,6 +47,7 @@ Os valores estão nos factos; aqui fica o que cada um quer dizer para a empresa.
 
 - Os avisos do Fundo Ambiental dizem quem pode candidatar-se em cada edição; nem todas abrangem empresas. Usa os factos da edição em causa.
 - O Plano Social para o Clima prevê apoio a microempresas dos setores mais expostos ao custo dos combustíveis para eletrificar as frotas. Está anunciado, não aberto (facto `psc-mobilidade-microempresas`; ver `incentivos`).
+- Apoios e IVA de painéis, baterias e bombas de calor para a empresa: `incentivos`, secção "Energia em casa e na empresa".
 
 ## Carregar a frota
 
