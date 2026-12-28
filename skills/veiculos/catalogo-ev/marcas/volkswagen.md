@@ -1,6 +1,6 @@
 # Volkswagen
 
-Gerado de `knowledge/vehicles/` por `scripts/sync_ev_data.py render`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
 
 ## ABT e-Caddy
 
@@ -74,11 +74,11 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ID.BUZZ PURE KR 140 KW, 140 kW, tração traseira, 344 km | NL | 2026- | ? | 344 | 199 | 140 | traseira | 145 | 4714 / 1985 / 1910 | 2989 | 5 / 5 | 2422 / 3000 | 1000 / 750 | F1 |
+| ID. BUZZ PURE KR 140 KW, 140 kW, tração traseira, 344 km | NL | 2026- | ? | 344 | 199 | 140 | traseira | 145 | 4714 / 1985 / 1910 | 2989 | 5 / 5 | 2422 / 3000 | 1000 / 750 | F1 |
 | ID. BUZZ PURE KR 125 KW, 125 kW, tração traseira, 329 km | NL | 2025- | ? | 329 | 204 | 125 | traseira | 145 | 4712 / 1985 / 1910 | 2989 | 5 / 5 | 2367 / 3000 | 1000 / 750 | F1 |
-| 210 kW, tração traseira | NL | 2025- | ? | ? | ? | 210 | traseira | 160 | 4962 / 1985 / 1920 | 3239 | 7 / 5 | 2716 / 3340 | 1000 / 750 | F1 |
+| ID. BUZZ PRO LR 210 KW, 210 kW, tração traseira | NL | 2025- | ? | ? | ? | 210 | traseira | 160 | 4962 / 1985 / 1920 | 3239 | 7 / 5 | 2716 / 3340 | 1000 / 750 | F1 |
 | ID. BUZZ GTX KR 250 KW, tração integral, 407 km | NL | 2025-2026 | ? | 407 | 213 | ? | integral | 160 | 4712 / 1985 / 1910 | 2989 | 5 / 5 | 2631 / 3125 | 1800 / 750 | F1 |
-| 210 kW, tração traseira, 433 km | NL | 2024- | ? | 433 | 204 | 210 | traseira | 160 | 4712 / 1985 / 1910 | 2989 | 5 / 5 | 2508 / 3000 | 1200 / 750 | F1 |
+| ID. BUZZ PRO KR 210 KW, 210 kW, tração traseira, 433 km | NL | 2024- | ? | 433 | 204 | 210 | traseira | 160 | 4712 / 1985 / 1910 | 2989 | 5 / 5 | 2508 / 3000 | 1200 / 750 | F1 |
 | tração integral | NL | 2024- | ? | ? | ? | ? | integral | 160 | 4962 / 1985 / 1920 | 3239 | 7 / 5 | 2828 / 3400 | 1600 / 750 | F1 |
 | ID. BUZZ PRO 150 KW, 150 kW, tração traseira, 407 km | NL | 2022-2024 | 82 | 407 | 212 | 150 | traseira | 145 | 4712 / 1985 / 1910 | 2989 | 5 / 5 | 2459 / 3000 | 1000 / 750 | F1, F3 |
 

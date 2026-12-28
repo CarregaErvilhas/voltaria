@@ -88,6 +88,11 @@ class Importer(unittest.TestCase):
         self.assertEqual([v["battery"]["statedKwh"] for v in both], [40, 62])
         self.assertTrue(all("battery" not in v for v in versions(row(name="BORN 58/62 KWH"), row(name="BORN", code="B", wltp=300))))
 
+    def test_a_name_with_a_dot_does_not_read_as_an_address(self):
+        found = versions(row(name="ID.BUZZ PRO 210 KW", kw=210), row(name="ID. BUZZ PRO 210 KW", kw=210, code="B"),
+                         row(name="EV9 L", kw=150, wltp=300, code="C"))
+        self.assertIn("ID. BUZZ PRO 210 KW, 210 kW, tração traseira, 500 km", [v["name"] for v in found])
+
     def test_supplement_needs_every_condition(self):
         [v] = versions(row())
         rule = {"where": {"powerKw": [149, 151], "wltpKm": [490, 510], "years": [2024, None]}, "source": "x"}
@@ -142,6 +147,12 @@ class Catalogue(unittest.TestCase):
         text = "".join(p.read_text(encoding="utf-8") for p in (ROOT / "knowledge/vehicles").rglob("*.json"))
         self.assertNotIn("kenteken=", text)
         self.assertFalse(re.search(r'"(?:plate|kenteken|k0|k1)"', text))
+
+    def test_generated_pages_have_nothing_shaped_like_an_address(self):
+        """Claude's plugin directory refuses it: ID.BUZZ and script names read as domains."""
+        for path in [sync.SKILL / "index.md", *sorted((sync.SKILL / "marcas").glob("*.md"))]:
+            text = re.sub(r"\]\([^)\s]*\)", "]", path.read_text(encoding="utf-8")).replace("<marca>.md", "")
+            self.assertEqual(re.findall(r"[\w-]{2,}\.[A-Za-z]{2,}", text), [], path.name)
 
     def test_every_model_in_the_map_has_its_own_file(self):
         models = json.loads((ROOT / "scripts/ev_data/models.json").read_text(encoding="utf-8"))
