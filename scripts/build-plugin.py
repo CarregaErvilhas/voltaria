@@ -65,7 +65,8 @@ DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
 # A bare host keeps its first name: "e-clearing.net" is e-clearing, "www.dgeg.gov.pt" is dgeg.
 DOMAIN = re.compile(HOST)
 
-FENCE = re.compile(r"^\s*(?:```|~~~)")
+# "```a × b```" on one line is code inside the text, not a fence.
+FENCE = re.compile(r"^\s*(?:```[^`]*$|~~~)")
 # Section numbers of the DGEG guide and of the RTIEBT with four levels or more.
 SECTION = re.compile(r"(?<![\w.])(\d+\.\d+\.\d+)\.(\d+(?:\.\d+)*)(?![\w])")
 # Names of two upper-case words, such as MOBI.DATA. "MOBI.E" and "NTS.PT.GC.0009" stay: they passed.
@@ -132,6 +133,12 @@ def _tidy(line):
     return line.rstrip()
 
 
+def _short_section(match):
+    """5.1.2.1.1 is "5.1.2, ponto 1.1": never four levels in a row, however long the number is."""
+    levels = match.group(0).split(".")
+    return ", ponto ".join(".".join(levels[i:i + 3]) for i in range(0, len(levels), 3))
+
+
 def scrub(text):
     """The text without web addresses, emails and bare domains (see the module docstring)."""
     out = []
@@ -151,7 +158,7 @@ def scrub(text):
         new = EMAIL.sub("", new)
         new = DOMAIN_IN_PARENS.sub("", new)
         new = DOMAIN.sub(r"\1", new)
-        new = SECTION.sub(r"\1, ponto \2", new)
+        new = SECTION.sub(_short_section, new)
         new = CAPS_NAME.sub(r"\1 \2", new)
         if new != line:
             new = _tidy(new)
