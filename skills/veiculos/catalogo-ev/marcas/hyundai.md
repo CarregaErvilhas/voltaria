@@ -73,7 +73,7 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | DC (kW) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 150 kW, tração dianteira, 452 km | NL | 2025- | 64 (F2) | ? | 452 | 165 | 150 | dianteira | 172 | 4385 / 1825 / 1580 | 2660 | 5 / 5 | 1773 / 2220 | 750 / 300 | F1, F2 |
+| 150 kW, tração dianteira, 452 km | NL | 2025- | ? | ? | 452 | 165 | 150 | dianteira | 172 | 4385 / 1825 / 1580 | 2660 | 5 / 5 | 1773 / 2220 | 750 / 300 | F1 |
 | 150 kW, tração dianteira, 501 km | NL | 2025- | ? | ? | 501 | 150 | 150 | dianteira | 172 | 4355 / 1825 / 1580 | 2660 | 5 / 5 | 1773 / 2220 | 750 / 300 | F1 |
 | 99 kW, tração dianteira, 380 km | NL | 2025- | ? | ? | 380 | 146 | 99 | dianteira | 162 | 4355 / 1825 / 1580 | 2660 | 5 / 5 | 1690 / 2110 | 300 / 300 | F1 |
 | 160 kW, tração dianteira, 444 km | NL | 2024- | ? | ? | 444 | 168 | 160 | dianteira | 172 | 4385 / 1825 / 1580 | 2660 | 5 / 5 | 1773 / 2220 | 750 / 300 | F1 |

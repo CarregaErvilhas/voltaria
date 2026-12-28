@@ -113,7 +113,8 @@ class Importer(unittest.TestCase):
             self.assertEqual([v["id"] for v in found], ["nl-90kw-5080mm", "nl-90kw-5480mm-110kmh", "nl-90kw-5480mm-90kmh"])
             self.assertEqual(found[1]["name"], "90 kW, 5480 mm, 110 km/h")
             twins = [van(5080, 110), van(5080, 110)]
-            self.assertEqual(sync.told_apart(twins, {id(twins[0]): 5, id(twins[1]): 50}), [twins[1]])
+            [kept] = sync.told_apart(twins, {id(twins[0]): 5, id(twins[1]): 50})
+            self.assertIs(kept, twins[1])
 
     def test_battery_only_from_a_name_that_states_one(self):
         both = versions(row(name="LEAF 40KWH", code="A", wltp=270), row(name="LEAF 62KWH", code="B", wltp=385))

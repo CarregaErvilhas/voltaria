@@ -26,158 +26,155 @@
       {"where": {"wltpKm": [340, 400], "kerbKg": [2500, 2650]}, "source": "occ", "battery": {"usableKwh": 86.5}, "charging": {"connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 155, "dcCurve": [{"soc": 0, "kw": 137}, {"soc": 70, "kw": 155}, {"soc": 72, "kw": 150}, {"soc": 78, "kw": 120}, {"soc": 82, "kw": 105}, {"soc": 100, "kw": 50}]}}
     ],
     "audi/e-tron-gt": [
-      {"where": {"layout": "integral", "wltpKm": [433, 469]}, "source": "openev", "battery": {"statedKwh": 93.4}}
+      {"where": {"layout": "integral", "wltpKm": [433, 469], "lengthMm": [4974, 5004]}, "source": "openev", "battery": {"statedKwh": 93.4}}
     ],
     "audi/e-tron-sportback": [
       {"where": {"wltpKm": [265, 310]}, "source": "occ", "battery": {"usableKwh": 65}, "charging": {"connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 125}},
       {"where": {"wltpKm": [360, 400], "kerbKg": [2500, 2650]}, "source": "occ", "battery": {"usableKwh": 86.5}, "charging": {"connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 155, "dcCurve": [{"soc": 0, "kw": 137}, {"soc": 70, "kw": 155}, {"soc": 72, "kw": 150}, {"soc": 78, "kw": 120}, {"soc": 82, "kw": 105}, {"soc": 100, "kw": 50}]}}
     ],
     "audi/q4-e-tron": [
-      {"where": {"layout": "traseira", "wltpKm": [303, 329], "powerKw": [122.5, 127.5]}, "source": "openev", "battery": {"statedKwh": 52}},
-      {"where": {"layout": "traseira", "wltpKm": [464, 502], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 77}},
-      {"where": {"layout": "integral", "wltpKm": [455, 493]}, "source": "openev", "battery": {"statedKwh": 77}}
+      {"where": {"layout": "traseira", "wltpKm": [303, 329], "powerKw": [122.5, 127.5], "lengthMm": [4576, 4606]}, "source": "openev", "battery": {"statedKwh": 52}},
+      {"where": {"layout": "traseira", "wltpKm": [464, 502], "powerKw": [147, 153], "lengthMm": [4576, 4606]}, "source": "openev", "battery": {"statedKwh": 77}},
+      {"where": {"layout": "integral", "wltpKm": [455, 493], "lengthMm": [4576, 4606]}, "source": "openev", "battery": {"statedKwh": 77}}
     ],
     "audi/q4-sportback-e-tron": [
-      {"where": {"layout": "traseira", "wltpKm": [316, 342], "powerKw": [122.5, 127.5]}, "source": "openev", "battery": {"statedKwh": 52}},
-      {"where": {"layout": "traseira", "wltpKm": [470, 510], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 77}},
-      {"where": {"layout": "integral", "wltpKm": [447, 485]}, "source": "openev", "battery": {"statedKwh": 77}}
+      {"where": {"layout": "traseira", "wltpKm": [316, 342], "powerKw": [122.5, 127.5], "lengthMm": [4576, 4606]}, "source": "openev", "battery": {"statedKwh": 52}},
+      {"where": {"layout": "traseira", "wltpKm": [470, 510], "powerKw": [147, 153], "lengthMm": [4576, 4606]}, "source": "openev", "battery": {"statedKwh": 77}},
+      {"where": {"layout": "integral", "wltpKm": [447, 485], "lengthMm": [4576, 4606]}, "source": "openev", "battery": {"statedKwh": 77}}
     ],
     "audi/q6-e-tron": [
-      {"where": {"layout": "integral", "wltpKm": [527, 571]}, "source": "openev", "battery": {"statedKwh": 100}}
+      {"where": {"layout": "integral", "wltpKm": [527, 571], "lengthMm": [4756, 4786]}, "source": "openev", "battery": {"statedKwh": 100}}
     ],
     "audi/q6-sportback-e-tron": [
-      {"where": {"layout": "integral", "wltpKm": [549, 595]}, "source": "openev", "battery": {"statedKwh": 100}}
+      {"where": {"layout": "integral", "wltpKm": [549, 595], "lengthMm": [4756, 4786]}, "source": "openev", "battery": {"statedKwh": 100}}
     ],
     "audi/q8-e-tron": [
-      {"where": {"layout": "integral", "wltpKm": [424, 460]}, "source": "openev", "battery": {"statedKwh": 95}}
+      {"where": {"layout": "integral", "wltpKm": [424, 460], "lengthMm": [4900, 4930]}, "source": "openev", "battery": {"statedKwh": 95}}
     ],
     "audi/q8-sportback-e-tron": [
-      {"where": {"layout": "integral", "wltpKm": [439, 475]}, "source": "openev", "battery": {"statedKwh": 95}}
+      {"where": {"layout": "integral", "wltpKm": [439, 475], "lengthMm": [4900, 4930]}, "source": "openev", "battery": {"statedKwh": 95}}
     ],
     "bmw/i3": [
       {"where": {"powerKw": [134, 136]}, "source": "occ", "battery": {"usableKwh": 37.9}, "charging": {"connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 50, "dcCurve": [{"soc": 0, "kw": 44}, {"soc": 85, "kw": 50}, {"soc": 100, "kw": 3}]}}
     ],
     "bmw/i4": [
-      {"where": {"layout": "traseira", "wltpKm": [528, 572], "powerKw": [245, 255]}, "source": "openev", "battery": {"statedKwh": 83.9}},
-      {"where": {"layout": "traseira", "wltpKm": [404, 438], "powerKw": [205.8, 214.2]}, "source": "openev", "battery": {"statedKwh": 70.3}},
-      {"where": {"layout": "integral", "wltpKm": [487, 527]}, "source": "openev", "battery": {"statedKwh": 83.9}}
+      {"where": {"layout": "traseira", "wltpKm": [528, 572], "powerKw": [245, 255], "lengthMm": [4768, 4798]}, "source": "openev", "battery": {"statedKwh": 83.9}},
+      {"where": {"layout": "traseira", "wltpKm": [404, 438], "powerKw": [205.8, 214.2], "lengthMm": [4768, 4798]}, "source": "openev", "battery": {"statedKwh": 70.3}},
+      {"where": {"layout": "integral", "wltpKm": [487, 527], "lengthMm": [4768, 4798]}, "source": "openev", "battery": {"statedKwh": 83.9}}
     ],
     "bmw/i5": [
-      {"where": {"layout": "traseira", "wltpKm": [478, 518], "powerKw": [245, 255]}, "source": "openev", "battery": {"statedKwh": 84.3}},
-      {"where": {"layout": "integral", "wltpKm": [434, 470]}, "source": "openev", "battery": {"statedKwh": 84.3}}
+      {"where": {"layout": "traseira", "wltpKm": [478, 518], "powerKw": [245, 255], "lengthMm": [5045, 5075]}, "source": "openev", "battery": {"statedKwh": 84.3}},
+      {"where": {"layout": "integral", "wltpKm": [434, 470], "lengthMm": [5045, 5075]}, "source": "openev", "battery": {"statedKwh": 84.3}}
     ],
     "bmw/i7": [
-      {"where": {"layout": "integral", "wltpKm": [568, 616]}, "source": "openev", "battery": {"statedKwh": 105.7}},
-      {"where": {"layout": "integral", "wltpKm": [516, 560]}, "source": "openev", "battery": {"statedKwh": 105.7}}
+      {"where": {"layout": "integral", "wltpKm": [568, 616], "lengthMm": [5376, 5406]}, "source": "openev", "battery": {"statedKwh": 105.7}},
+      {"where": {"layout": "integral", "wltpKm": [516, 560], "lengthMm": [5376, 5406]}, "source": "openev", "battery": {"statedKwh": 105.7}}
     ],
     "bmw/ix": [
-      {"where": {"layout": "integral", "wltpKm": [383, 415]}, "source": "openev", "battery": {"statedKwh": 76.6}},
-      {"where": {"layout": "integral", "wltpKm": [523, 567]}, "source": "openev", "battery": {"statedKwh": 111.5}}
+      {"where": {"layout": "integral", "wltpKm": [383, 415], "lengthMm": [4938, 4968]}, "source": "openev", "battery": {"statedKwh": 76.6}},
+      {"where": {"layout": "integral", "wltpKm": [523, 567], "lengthMm": [4938, 4968]}, "source": "openev", "battery": {"statedKwh": 111.5}}
     ],
     "bmw/ix1": [
-      {"where": {"layout": "integral", "wltpKm": [400, 434]}, "source": "openev", "battery": {"statedKwh": 66.4}}
+      {"where": {"layout": "integral", "wltpKm": [400, 434], "lengthMm": [4485, 4515]}, "source": "openev", "battery": {"statedKwh": 66.4}}
     ],
     "bmw/ix2": [
-      {"where": {"layout": "integral", "wltpKm": [401, 435]}, "source": "openev", "battery": {"statedKwh": 66.4}}
+      {"where": {"layout": "integral", "wltpKm": [401, 435], "lengthMm": [4539, 4569]}, "source": "openev", "battery": {"statedKwh": 66.4}}
     ],
     "bmw/ix3": [
-      {"where": {"layout": "traseira", "wltpKm": [432, 468], "powerKw": [205.8, 214.2]}, "source": "openev", "battery": {"statedKwh": 80}}
+      {"where": {"layout": "traseira", "wltpKm": [432, 468], "powerKw": [205.8, 214.2], "lengthMm": [4719, 4749]}, "source": "openev", "battery": {"statedKwh": 80}}
     ],
     "byd/atto-3": [
-      {"where": {"layout": "dianteira", "wltpKm": [403, 437], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 60.48}}
+      {"where": {"layout": "dianteira", "wltpKm": [403, 437], "powerKw": [147, 153], "lengthMm": [4440, 4470]}, "source": "openev", "battery": {"statedKwh": 60.48}}
     ],
     "byd/dolphin": [
-      {"where": {"layout": "dianteira", "wltpKm": [410, 444], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 60.48}}
+      {"where": {"layout": "dianteira", "wltpKm": [410, 444], "powerKw": [147, 153], "lengthMm": [4275, 4305]}, "source": "openev", "battery": {"statedKwh": 60.48}}
     ],
     "byd/han": [
-      {"where": {"layout": "integral", "wltpKm": [500, 542]}, "source": "openev", "battery": {"statedKwh": 85.4}}
+      {"where": {"layout": "integral", "wltpKm": [500, 542], "lengthMm": [4980, 5010]}, "source": "openev", "battery": {"statedKwh": 85.4}}
     ],
     "byd/seal": [
-      {"where": {"layout": "traseira", "wltpKm": [547, 593], "powerKw": [225.4, 234.6]}, "source": "openev", "battery": {"statedKwh": 82.56}},
-      {"where": {"layout": "integral", "wltpKm": [499, 541]}, "source": "openev", "battery": {"statedKwh": 82.56}}
+      {"where": {"layout": "traseira", "wltpKm": [547, 593], "powerKw": [225.4, 234.6], "lengthMm": [4785, 4815]}, "source": "openev", "battery": {"statedKwh": 82.56}},
+      {"where": {"layout": "integral", "wltpKm": [499, 541], "lengthMm": [4785, 4815]}, "source": "openev", "battery": {"statedKwh": 82.56}}
     ],
     "byd/seal-u": [
-      {"where": {"layout": "dianteira", "wltpKm": [403, 437], "powerKw": [156.8, 163.2]}, "source": "openev", "battery": {"statedKwh": 71.8}}
-    ],
-    "byd/tang": [
-      {"where": {"layout": "integral", "wltpKm": [509, 551]}, "source": "openev", "battery": {"statedKwh": 108.8}}
+      {"where": {"layout": "dianteira", "wltpKm": [403, 437], "powerKw": [156.8, 163.2], "lengthMm": [4770, 4800]}, "source": "openev", "battery": {"statedKwh": 71.8}}
     ],
     "citroen/c-zero": [
       {"where": {}, "source": "occ", "battery": {"usableKwh": 14.5}, "charging": {"connectors": ["T1", "CHADEMO"], "acKw": 3.6, "acPhases": 1, "dcKw": 50}}
     ],
     "citroen/e-berlingo": [
-      {"where": {"layout": "dianteira", "wltpKm": [257, 279], "powerKw": [98, 102]}, "source": "openev", "battery": {"statedKwh": 50}}
+      {"where": {"layout": "dianteira", "wltpKm": [257, 279], "powerKw": [98, 102], "lengthMm": [4738, 4768]}, "source": "openev", "battery": {"statedKwh": 50}}
     ],
     "citroen/e-berlingo-van": [
       {"where": {"powerKw": [48, 50]}, "source": "occ", "battery": {"statedKwh": 22.5}, "charging": {"acKw": 3.2, "acPhases": 1}}
     ],
     "citroen/e-c4": [
-      {"where": {"layout": "dianteira", "wltpKm": [311, 337], "powerKw": [98, 102]}, "source": "openev", "battery": {"statedKwh": 50}}
+      {"where": {"layout": "dianteira", "wltpKm": [311, 337], "powerKw": [98, 102], "lengthMm": [4340, 4370]}, "source": "openev", "battery": {"statedKwh": 50}}
     ],
     "citroen/e-c4-x": [
-      {"where": {"layout": "dianteira", "wltpKm": [339, 367], "powerKw": [98, 102]}, "source": "openev", "battery": {"statedKwh": 50}}
+      {"where": {"layout": "dianteira", "wltpKm": [339, 367], "powerKw": [98, 102], "lengthMm": [4585, 4615]}, "source": "openev", "battery": {"statedKwh": 50}}
     ],
     "citroen/e-jumpy": [
-      {"where": {"layout": "dianteira", "wltpKm": [209, 227], "powerKw": [98, 102]}, "source": "openev", "battery": {"statedKwh": 50}}
+      {"where": {"layout": "dianteira", "wltpKm": [209, 227], "powerKw": [98, 102], "lengthMm": [4944, 4974]}, "source": "openev", "battery": {"statedKwh": 50}}
     ],
     "citroen/e-spacetourer": [
-      {"where": {"layout": "dianteira", "wltpKm": [209, 227], "powerKw": [98, 102]}, "source": "openev", "battery": {"statedKwh": 50}}
+      {"where": {"layout": "dianteira", "wltpKm": [209, 227], "powerKw": [98, 102], "lengthMm": [4944, 4974]}, "source": "openev", "battery": {"statedKwh": 50}}
     ],
     "cupra/born": [
-      {"where": {"layout": "traseira", "wltpKm": [392, 424], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 62}},
-      {"where": {"layout": "traseira", "wltpKm": [410, 444], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 62}},
-      {"where": {"layout": "traseira", "wltpKm": [529, 573], "powerKw": [166.6, 173.4]}, "source": "openev", "battery": {"statedKwh": 82}}
+      {"where": {"layout": "traseira", "wltpKm": [392, 424], "powerKw": [147, 153], "lengthMm": [4307, 4337], "years": [2022, 2024]}, "source": "openev", "battery": {"statedKwh": 62}},
+      {"where": {"layout": "traseira", "wltpKm": [410, 444], "powerKw": [147, 153], "lengthMm": [4307, 4337]}, "source": "openev", "battery": {"statedKwh": 62}},
+      {"where": {"layout": "traseira", "wltpKm": [529, 573], "powerKw": [166.6, 173.4], "lengthMm": [4307, 4337]}, "source": "openev", "battery": {"statedKwh": 82}}
     ],
     "cupra/tavascan": [
-      {"where": {"layout": "integral", "wltpKm": [437, 473]}, "source": "openev", "battery": {"statedKwh": 82}}
+      {"where": {"layout": "integral", "wltpKm": [437, 473], "lengthMm": [4629, 4659]}, "source": "openev", "battery": {"statedKwh": 82}}
     ],
     "dacia/spring": [
-      {"where": {"layout": "dianteira", "wltpKm": [221, 239], "powerKw": [32.3, 33.7]}, "source": "openev", "battery": {"statedKwh": 26.8}},
-      {"where": {"layout": "dianteira", "wltpKm": [211, 229], "powerKw": [47, 49]}, "source": "openev", "battery": {"statedKwh": 26.8}}
+      {"where": {"layout": "dianteira", "wltpKm": [221, 239], "powerKw": [32.3, 33.7], "lengthMm": [3687, 3749]}, "source": "openev", "battery": {"statedKwh": 26.8}},
+      {"where": {"layout": "dianteira", "wltpKm": [211, 229], "powerKw": [47, 49], "lengthMm": [3687, 3749]}, "source": "openev", "battery": {"statedKwh": 26.8}}
     ],
     "ds/ds-3-e-tense": [
       {"where": {"powerKw": [99, 101]}, "source": "occ", "battery": {"usableKwh": 46}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 100}}
     ],
     "fiat/500e": [
-      {"where": {"layout": "dianteira", "wltpKm": [287, 311], "powerKw": [85.3, 88.7]}, "source": "openev", "battery": {"statedKwh": 42}}
+      {"where": {"layout": "dianteira", "wltpKm": [287, 311], "powerKw": [85.3, 88.7], "lengthMm": [3616, 3646]}, "source": "openev", "battery": {"statedKwh": 42}}
     ],
     "fiat/600e": [
-      {"where": {"layout": "dianteira", "wltpKm": [382, 414], "powerKw": [112.7, 117.3]}, "source": "openev", "battery": {"statedKwh": 54}}
+      {"where": {"layout": "dianteira", "wltpKm": [382, 414], "powerKw": [112.7, 117.3], "lengthMm": [4163, 4193]}, "source": "openev", "battery": {"statedKwh": 54}}
     ],
     "ford/capri": [
-      {"where": {"layout": "integral", "wltpKm": [531, 575]}, "source": "openev", "battery": {"statedKwh": 77}}
+      {"where": {"layout": "integral", "wltpKm": [531, 575], "lengthMm": [4619, 4649]}, "source": "openev", "battery": {"statedKwh": 77}}
     ],
     "ford/e-tourneo-courier": [
-      {"where": {"layout": "dianteira", "wltpKm": [302, 328], "powerKw": [98, 102]}, "source": "openev", "battery": {"statedKwh": 55}}
+      {"where": {"layout": "dianteira", "wltpKm": [302, 328], "powerKw": [98, 102], "lengthMm": [4328, 4358]}, "source": "openev", "battery": {"statedKwh": 55}}
     ],
     "ford/explorer": [
-      {"where": {"layout": "integral", "wltpKm": [491, 531]}, "source": "openev", "battery": {"statedKwh": 80}}
+      {"where": {"layout": "integral", "wltpKm": [491, 531], "lengthMm": [4453, 4483]}, "source": "openev", "battery": {"statedKwh": 80}}
     ],
     "ford/focus-electric": [
       {"where": {}, "source": "occ", "charging": {"acKw": 6.6, "acPhases": 1}}
     ],
     "ford/mustang-mach-e": [
-      {"where": {"layout": "integral", "wltpKm": [470, 510]}, "source": "openev", "battery": {"statedKwh": 88}}
+      {"where": {"layout": "integral", "wltpKm": [470, 510], "lengthMm": [4725, 4755]}, "source": "openev", "battery": {"statedKwh": 88}}
     ],
     "genesis/electrified-g80": [
-      {"where": {"layout": "integral", "wltpKm": [499, 541]}, "source": "openev", "battery": {"statedKwh": 87.4}}
+      {"where": {"layout": "integral", "wltpKm": [499, 541], "lengthMm": [4990, 5020]}, "source": "openev", "battery": {"statedKwh": 87.4}}
     ],
     "genesis/electrified-gv70": [
-      {"where": {"layout": "integral", "wltpKm": [437, 473]}, "source": "openev", "battery": {"statedKwh": 77.4}}
+      {"where": {"layout": "integral", "wltpKm": [437, 473], "lengthMm": [4700, 4730]}, "source": "openev", "battery": {"statedKwh": 77.4}}
     ],
     "hyundai/ioniq-5": [
-      {"where": {"layout": "integral", "wltpKm": [413, 447]}, "source": "openev", "battery": {"statedKwh": 77.4}},
-      {"where": {"layout": "traseira", "wltpKm": [457, 495], "powerKw": [164.7, 171.5]}, "source": "openev", "battery": {"statedKwh": 77.4}}
+      {"where": {"layout": "integral", "wltpKm": [413, 447], "lengthMm": [4620, 4650]}, "source": "openev", "battery": {"statedKwh": 77.4}},
+      {"where": {"layout": "traseira", "wltpKm": [457, 495], "powerKw": [164.7, 171.5], "lengthMm": [4620, 4650]}, "source": "openev", "battery": {"statedKwh": 77.4}}
     ],
     "hyundai/ioniq-6": [
-      {"where": {"layout": "traseira", "wltpKm": [412, 446], "powerKw": [109.2, 113.6]}, "source": "openev", "battery": {"statedKwh": 53}},
-      {"where": {"layout": "traseira", "wltpKm": [523, 567], "powerKw": [164.7, 171.5]}, "source": "openev", "battery": {"statedKwh": 77.4}},
-      {"where": {"layout": "traseira", "wltpKm": [589, 639], "powerKw": [164.7, 171.5]}, "source": "openev", "battery": {"statedKwh": 77.4}},
-      {"where": {"layout": "integral", "wltpKm": [498, 540]}, "source": "openev", "battery": {"statedKwh": 77.4}},
-      {"where": {"layout": "integral", "wltpKm": [560, 606]}, "source": "openev", "battery": {"statedKwh": 77.4}}
+      {"where": {"layout": "traseira", "wltpKm": [412, 446], "powerKw": [109.2, 113.6], "lengthMm": [4840, 4870]}, "source": "openev", "battery": {"statedKwh": 53}},
+      {"where": {"layout": "traseira", "wltpKm": [523, 567], "powerKw": [164.7, 171.5], "lengthMm": [4840, 4870]}, "source": "openev", "battery": {"statedKwh": 77.4}},
+      {"where": {"layout": "traseira", "wltpKm": [589, 639], "powerKw": [164.7, 171.5], "lengthMm": [4840, 4870]}, "source": "openev", "battery": {"statedKwh": 77.4}},
+      {"where": {"layout": "integral", "wltpKm": [498, 540], "lengthMm": [4840, 4870]}, "source": "openev", "battery": {"statedKwh": 77.4}},
+      {"where": {"layout": "integral", "wltpKm": [560, 606], "lengthMm": [4840, 4870]}, "source": "openev", "battery": {"statedKwh": 77.4}}
     ],
     "hyundai/ioniq-9": [
-      {"where": {"layout": "integral", "wltpKm": [576, 624]}, "source": "openev", "battery": {"statedKwh": 110.3}}
+      {"where": {"layout": "integral", "wltpKm": [576, 624], "lengthMm": [5045, 5075]}, "source": "openev", "battery": {"statedKwh": 110.3}}
     ],
     "hyundai/ioniq-electric": [
       {"where": {"powerKw": [87, 89]}, "source": "occ", "battery": {"usableKwh": 28}, "charging": {"connectors": ["T2", "CCS"], "acKw": 6.6, "acPhases": 1, "dcKw": 69, "dcCurve": [{"soc": 0, "kw": 60}, {"soc": 76, "kw": 69}, {"soc": 84, "kw": 23}, {"soc": 92, "kw": 23}, {"soc": 100, "kw": 10}]}}
@@ -185,7 +182,7 @@
     "hyundai/kauai-electric": [
       {"where": {"years": [2018, 2024], "wltpKm": [430, 460]}, "source": "occ", "battery": {"usableKwh": 64}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 77, "dcCurve": [{"soc": 0, "kw": 70}, {"soc": 40, "kw": 77}, {"soc": 42, "kw": 70}, {"soc": 53, "kw": 71}, {"soc": 55, "kw": 57}, {"soc": 71, "kw": 58}, {"soc": 72, "kw": 38}, {"soc": 76, "kw": 38}, {"soc": 78, "kw": 25}, {"soc": 88, "kw": 25}, {"soc": 100, "kw": 8}]}},
       {"where": {"years": [2018, 2023], "wltpKm": [280, 300]}, "source": "occ", "battery": {"usableKwh": 39.2}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 50}},
-      {"where": {"layout": "dianteira", "wltpKm": [434, 470], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 64}}
+      {"where": {"layout": "dianteira", "wltpKm": [434, 470], "powerKw": [147, 153], "lengthMm": [4165, 4195]}, "source": "openev", "battery": {"statedKwh": 64}}
     ],
     "jaguar/i-pace": [
       {"where": {"wltpKm": [400, 480]}, "source": "occ", "battery": {"usableKwh": 84}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 105, "dcCurve": [{"soc": 0, "kw": 100}, {"soc": 30, "kw": 105}, {"soc": 80, "kw": 55}, {"soc": 90, "kw": 37}, {"soc": 100, "kw": 12}]}}
@@ -200,10 +197,10 @@
       {"where": {"years": [2018, 2022], "wltpKm": [280, 300]}, "source": "occ", "battery": {"usableKwh": 39}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 50}}
     ],
     "lexus/rz": [
-      {"where": {"layout": "integral", "wltpKm": [387, 419]}, "source": "openev", "battery": {"statedKwh": 71.4}}
+      {"where": {"layout": "integral", "wltpKm": [387, 419], "lengthMm": [4895, 4925]}, "source": "openev", "battery": {"statedKwh": 71.4}}
     ],
     "maserati/grecale-folgore": [
-      {"where": {"layout": "integral", "wltpKm": [416, 450]}, "source": "openev", "battery": {"statedKwh": 105}}
+      {"where": {"layout": "integral", "wltpKm": [416, 450], "lengthMm": [4850, 4880]}, "source": "openev", "battery": {"statedKwh": 105}}
     ],
     "mazda/mx-30": [
       {"where": {}, "source": "occ", "charging": {"connectors": ["T2", "CCS"], "acKw": 6.6, "acPhases": 1, "dcKw": 50}}
@@ -212,30 +209,30 @@
       {"where": {}, "source": "occ", "battery": {"usableKwh": 28}, "charging": {"acKw": 11, "acPhases": 3}}
     ],
     "mercedes-benz/eqa": [
-      {"where": {"layout": "dianteira", "wltpKm": [396, 428], "powerKw": [137.2, 142.8]}, "source": "openev", "battery": {"statedKwh": 66.5}}
+      {"where": {"layout": "dianteira", "wltpKm": [396, 428], "powerKw": [137.2, 142.8], "lengthMm": [4450, 4480]}, "source": "openev", "battery": {"statedKwh": 66.5}}
     ],
     "mercedes-benz/eqb": [
-      {"where": {"layout": "integral", "wltpKm": [379, 411]}, "source": "openev", "battery": {"statedKwh": 66.5}}
+      {"where": {"layout": "integral", "wltpKm": [379, 411], "lengthMm": [4673, 4703]}, "source": "openev", "battery": {"statedKwh": 66.5}}
     ],
     "mercedes-benz/eqc": [
       {"where": {}, "source": "occ", "battery": {"usableKwh": 80}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 125, "dcCurve": [{"soc": 0, "kw": 105}, {"soc": 39, "kw": 125}, {"soc": 70, "kw": 87}, {"soc": 84, "kw": 68}, {"soc": 100, "kw": 25}]}}
     ],
     "mercedes-benz/eqe": [
-      {"where": {"layout": "traseira", "wltpKm": [525, 569], "powerKw": [176.4, 183.6]}, "source": "openev", "battery": {"statedKwh": 90.6}},
-      {"where": {"layout": "integral", "wltpKm": [446, 484]}, "source": "openev", "battery": {"statedKwh": 90.6}}
+      {"where": {"layout": "traseira", "wltpKm": [525, 569], "powerKw": [176.4, 183.6], "lengthMm": [4949, 4979]}, "source": "openev", "battery": {"statedKwh": 90.6}},
+      {"where": {"layout": "integral", "wltpKm": [446, 484], "lengthMm": [4949, 4979]}, "source": "openev", "battery": {"statedKwh": 90.6}}
     ],
     "mercedes-benz/eqe-suv": [
-      {"where": {"layout": "traseira", "wltpKm": [497, 539], "powerKw": [210.7, 219.3]}, "source": "openev", "battery": {"statedKwh": 90.6}},
-      {"where": {"layout": "integral", "wltpKm": [409, 443]}, "source": "openev", "battery": {"statedKwh": 90.6}}
+      {"where": {"layout": "traseira", "wltpKm": [497, 539], "powerKw": [210.7, 219.3], "lengthMm": [4866, 4896]}, "source": "openev", "battery": {"statedKwh": 90.6}},
+      {"where": {"layout": "integral", "wltpKm": [409, 443], "lengthMm": [4866, 4896]}, "source": "openev", "battery": {"statedKwh": 90.6}}
     ],
     "mercedes-benz/eqs": [
-      {"where": {"layout": "traseira", "wltpKm": [673, 729], "powerKw": [240.1, 249.9]}, "source": "openev", "battery": {"statedKwh": 107.8}},
-      {"where": {"layout": "integral", "wltpKm": [497, 539]}, "source": "openev", "battery": {"statedKwh": 107.8}}
+      {"where": {"layout": "traseira", "wltpKm": [673, 729], "powerKw": [240.1, 249.9], "lengthMm": [5208, 5238]}, "source": "openev", "battery": {"statedKwh": 107.8}},
+      {"where": {"layout": "integral", "wltpKm": [497, 539], "lengthMm": [5208, 5238]}, "source": "openev", "battery": {"statedKwh": 107.8}}
     ],
     "mg/mg4": [
-      {"where": {"layout": "traseira", "wltpKm": [336, 364], "powerKw": [122.5, 127.5]}, "source": "openev", "battery": {"statedKwh": 51}},
-      {"where": {"layout": "traseira", "wltpKm": [418, 452], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 64}},
-      {"where": {"layout": "integral", "wltpKm": [370, 400]}, "source": "openev", "battery": {"statedKwh": 64}}
+      {"where": {"layout": "traseira", "wltpKm": [336, 364], "powerKw": [122.5, 127.5], "lengthMm": [4272, 4302]}, "source": "openev", "battery": {"statedKwh": 51}},
+      {"where": {"layout": "traseira", "wltpKm": [418, 452], "powerKw": [147, 153], "lengthMm": [4272, 4302]}, "source": "openev", "battery": {"statedKwh": 64}},
+      {"where": {"layout": "integral", "wltpKm": [370, 400], "lengthMm": [4272, 4302]}, "source": "openev", "battery": {"statedKwh": 64}}
     ],
     "mg/zs-ev": [
       {"where": {"powerKw": [104, 106]}, "source": "occ", "battery": {"statedKwh": 44.5}, "charging": {"acKw": 6.6, "acPhases": 1}}
@@ -244,15 +241,14 @@
       {"where": {"powerKw": [134, 136], "years": [2020, 2024]}, "source": "occ", "battery": {"usableKwh": 28.9}, "charging": {"connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 50}}
     ],
     "mini/countryman-eletrico": [
-      {"where": {"layout": "dianteira", "wltpKm": [415, 449], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 66.5}},
-      {"where": {"layout": "integral", "wltpKm": [383, 415]}, "source": "openev", "battery": {"statedKwh": 66.5}}
+      {"where": {"layout": "dianteira", "wltpKm": [415, 449], "powerKw": [147, 153], "lengthMm": [4430, 4460]}, "source": "openev", "battery": {"statedKwh": 66.5}},
+      {"where": {"layout": "integral", "wltpKm": [383, 415], "lengthMm": [4430, 4460]}, "source": "openev", "battery": {"statedKwh": 66.5}}
     ],
     "mitsubishi/i-miev": [
       {"where": {}, "source": "occ", "battery": {"usableKwh": 14.5}, "charging": {"connectors": ["T1", "CHADEMO"], "acKw": 3.6, "acPhases": 1, "dcKw": 50}}
     ],
     "nissan/ariya": [
-      {"where": {"layout": "dianteira", "wltpKm": [378, 410], "powerKw": [156.8, 163.2]}, "source": "openev", "battery": {"statedKwh": 63}},
-      {"where": {"layout": "integral", "wltpKm": [400, 434]}, "source": "openev", "battery": {"statedKwh": 87}}
+      {"where": {"layout": "dianteira", "wltpKm": [378, 410], "powerKw": [156.8, 163.2], "lengthMm": [4580, 4610]}, "source": "openev", "battery": {"statedKwh": 63}}
     ],
     "nissan/e-nv200": [
       {"where": {"wltpKm": [190, 210]}, "source": "occ", "battery": {"usableKwh": 38}, "charging": {"connectors": ["T1", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 46}}
@@ -275,14 +271,14 @@
     ],
     "peugeot/e-2008": [
       {"where": {"powerKw": [99, 101]}, "source": "occ", "battery": {"usableKwh": 47.5}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 100}},
-      {"where": {"layout": "dianteira", "wltpKm": [381, 413], "powerKw": [112.7, 117.3]}, "source": "openev", "battery": {"statedKwh": 54}}
+      {"where": {"layout": "dianteira", "wltpKm": [381, 413], "powerKw": [112.7, 117.3], "lengthMm": [4285, 4315]}, "source": "openev", "battery": {"statedKwh": 54}}
     ],
     "peugeot/e-208": [
       {"where": {"powerKw": [99, 101]}, "source": "occ", "battery": {"usableKwh": 47.5}, "charging": {"connectors": ["T2", "CCS"], "dcKw": 97, "dcCurve": [{"soc": 0, "kw": 97}, {"soc": 16, "kw": 97}, {"soc": 17, "kw": 78}, {"soc": 46, "kw": 78}, {"soc": 47, "kw": 52}, {"soc": 68, "kw": 52}, {"soc": 69, "kw": 27}, {"soc": 83, "kw": 27}, {"soc": 84, "kw": 11}, {"soc": 100, "kw": 11}]}},
-      {"where": {"layout": "dianteira", "wltpKm": [382, 414], "powerKw": [112.7, 117.3]}, "source": "openev", "battery": {"statedKwh": 54}}
+      {"where": {"layout": "dianteira", "wltpKm": [382, 414], "powerKw": [112.7, 117.3], "lengthMm": [4040, 4070]}, "source": "openev", "battery": {"statedKwh": 54}}
     ],
     "peugeot/e-3008": [
-      {"where": {"layout": "integral", "wltpKm": [468, 506]}, "source": "openev", "battery": {"statedKwh": 73}}
+      {"where": {"layout": "integral", "wltpKm": [468, 506], "lengthMm": [4520, 4550]}, "source": "openev", "battery": {"statedKwh": 73}}
     ],
     "peugeot/e-partner": [
       {"where": {"powerKw": [48, 50]}, "source": "occ", "battery": {"statedKwh": 22.5}, "charging": {"acKw": 3.2, "acPhases": 1}}
@@ -292,33 +288,33 @@
     ],
     "polestar/2": [
       {"where": {"layout": "integral", "years": [2020, 2023]}, "source": "occ", "charging": {"connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 150}},
-      {"where": {"layout": "traseira", "wltpKm": [508, 550], "powerKw": [196, 204]}, "source": "openev", "battery": {"statedKwh": 78}},
-      {"where": {"layout": "integral", "wltpKm": [521, 565]}, "source": "openev", "battery": {"statedKwh": 78}}
+      {"where": {"layout": "traseira", "wltpKm": [508, 550], "powerKw": [196, 204], "lengthMm": [4591, 4621]}, "source": "openev", "battery": {"statedKwh": 78}},
+      {"where": {"layout": "integral", "wltpKm": [521, 565], "lengthMm": [4591, 4621]}, "source": "openev", "battery": {"statedKwh": 78}}
     ],
     "polestar/3": [
-      {"where": {"layout": "integral", "wltpKm": [531, 575]}, "source": "openev", "battery": {"statedKwh": 111}}
+      {"where": {"layout": "integral", "wltpKm": [531, 575], "lengthMm": [4885, 4915]}, "source": "openev", "battery": {"statedKwh": 111}}
     ],
     "polestar/4": [
-      {"where": {"layout": "traseira", "wltpKm": [576, 624], "powerKw": [196, 204]}, "source": "openev", "battery": {"statedKwh": 102}}
+      {"where": {"layout": "traseira", "wltpKm": [576, 624], "powerKw": [196, 204], "lengthMm": [4825, 4855]}, "source": "openev", "battery": {"statedKwh": 102}}
     ],
     "porsche/macan-electric": [
-      {"where": {"layout": "integral", "wltpKm": [518, 562]}, "source": "openev", "battery": {"statedKwh": 100}}
+      {"where": {"layout": "integral", "wltpKm": [518, 562], "lengthMm": [4769, 4801]}, "source": "openev", "battery": {"statedKwh": 100}}
     ],
     "porsche/taycan": [
-      {"where": {"layout": "integral", "wltpKm": [388, 420]}, "source": "openev", "battery": {"statedKwh": 93.4}}
+      {"where": {"layout": "integral", "wltpKm": [388, 420], "lengthMm": [4948, 4989]}, "source": "openev", "battery": {"statedKwh": 93.4}}
     ],
     "renault/5-e-tech": [
-      {"where": {"layout": "dianteira", "wltpKm": [388, 420], "powerKw": [107.8, 112.2]}, "source": "openev", "battery": {"statedKwh": 52}}
+      {"where": {"layout": "dianteira", "wltpKm": [388, 420], "powerKw": [107.8, 112.2], "lengthMm": [3905, 3935]}, "source": "openev", "battery": {"statedKwh": 52}}
     ],
     "renault/kangoo-z-e": [
       {"where": {"wltpKm": [205, 235]}, "source": "occ", "battery": {"statedKwh": 33}, "charging": {"acKw": 7.2, "acPhases": 1}}
     ],
     "renault/megane-e-tech": [
-      {"where": {"layout": "dianteira", "wltpKm": [416, 450], "powerKw": [156.8, 163.2]}, "source": "openev", "battery": {"statedKwh": 60}},
-      {"where": {"layout": "dianteira", "wltpKm": [281, 305], "powerKw": [94.1, 97.9]}, "source": "openev", "battery": {"statedKwh": 40}}
+      {"where": {"layout": "dianteira", "wltpKm": [416, 450], "powerKw": [156.8, 163.2], "lengthMm": [4185, 4215]}, "source": "openev", "battery": {"statedKwh": 60}},
+      {"where": {"layout": "dianteira", "wltpKm": [281, 305], "powerKw": [94.1, 97.9], "lengthMm": [4185, 4215]}, "source": "openev", "battery": {"statedKwh": 40}}
     ],
     "renault/scenic-e-tech": [
-      {"where": {"layout": "dianteira", "wltpKm": [402, 436], "powerKw": [122.5, 127.5]}, "source": "openev", "battery": {"statedKwh": 60}}
+      {"where": {"layout": "dianteira", "wltpKm": [402, 436], "powerKw": [122.5, 127.5], "lengthMm": [4455, 4485]}, "source": "openev", "battery": {"statedKwh": 60}}
     ],
     "renault/zoe": [
       {"where": {"kerbKg": [1495, 1510]}, "source": "occ", "battery": {"statedKwh": 22}},
@@ -333,16 +329,16 @@
       {"where": {}, "source": "occ", "battery": {"usableKwh": 32.3}, "charging": {"acKw": 7.2, "acPhases": 2}}
     ],
     "skoda/enyaq": [
-      {"where": {"layout": "traseira", "wltpKm": [482, 522], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 82}},
-      {"where": {"layout": "integral", "wltpKm": [449, 487]}, "source": "openev", "battery": {"statedKwh": 82}},
-      {"where": {"layout": "integral", "wltpKm": [472, 512]}, "source": "openev", "battery": {"statedKwh": 82}},
-      {"where": {"layout": "traseira", "wltpKm": [400, 434], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 62}}
+      {"where": {"layout": "traseira", "wltpKm": [482, 522], "powerKw": [147, 153], "lengthMm": [4634, 4664]}, "source": "openev", "battery": {"statedKwh": 82}},
+      {"where": {"layout": "integral", "wltpKm": [449, 487], "lengthMm": [4638, 4668]}, "source": "openev", "battery": {"statedKwh": 82}},
+      {"where": {"layout": "integral", "wltpKm": [472, 512], "lengthMm": [4638, 4668]}, "source": "openev", "battery": {"statedKwh": 82}},
+      {"where": {"layout": "traseira", "wltpKm": [400, 434], "powerKw": [147, 153], "lengthMm": [4643, 4673]}, "source": "openev", "battery": {"statedKwh": 62}}
     ],
     "smart/1": [
-      {"where": {"layout": "traseira", "wltpKm": [403, 437], "powerKw": [196, 204]}, "source": "openev", "battery": {"statedKwh": 66}}
+      {"where": {"layout": "traseira", "wltpKm": [403, 437], "powerKw": [196, 204], "lengthMm": [4255, 4285]}, "source": "openev", "battery": {"statedKwh": 66}}
     ],
     "smart/3": [
-      {"where": {"layout": "traseira", "wltpKm": [418, 452], "powerKw": [196, 204]}, "source": "openev", "battery": {"statedKwh": 66}}
+      {"where": {"layout": "traseira", "wltpKm": [418, 452], "powerKw": [196, 204], "lengthMm": [4385, 4415]}, "source": "openev", "battery": {"statedKwh": 66}}
     ],
     "smart/eq-forfour": [
       {"where": {"powerKw": [59, 61]}, "source": "occ", "battery": {"statedKwh": 17.6}}
@@ -353,24 +349,24 @@
     "tesla/model-3": [
       {"where": {"years": [2019, 2023], "wltpKm": [400, 415]}, "source": "occ", "battery": {"usableKwh": 50}, "charging": {"acKw": 11, "acPhases": 3}},
       {"where": {"years": [2019, 2020], "wltpKm": [520, 570]}, "source": "occ", "battery": {"usableKwh": 74}, "charging": {"acKw": 11, "acPhases": 3}},
-      {"where": {"layout": "traseira", "wltpKm": [492, 534], "powerKw": [203.8, 212.2]}, "source": "openev", "battery": {"statedKwh": 60}},
-      {"where": {"layout": "integral", "wltpKm": [604, 654]}, "source": "openev", "battery": {"statedKwh": 79}},
-      {"where": {"layout": "integral", "wltpKm": [507, 549]}, "source": "openev", "battery": {"statedKwh": 82}}
+      {"where": {"layout": "traseira", "wltpKm": [492, 534], "powerKw": [203.8, 212.2], "lengthMm": [4705, 4735]}, "source": "openev", "battery": {"statedKwh": 60}},
+      {"where": {"layout": "integral", "wltpKm": [604, 654], "lengthMm": [4705, 4735]}, "source": "openev", "battery": {"statedKwh": 79}},
+      {"where": {"layout": "integral", "wltpKm": [507, 549], "lengthMm": [4709, 4739]}, "source": "openev", "battery": {"statedKwh": 82}}
     ],
     "tesla/model-s": [
-      {"where": {"layout": "integral", "wltpKm": [576, 624]}, "source": "openev", "battery": {"statedKwh": 100}},
-      {"where": {"layout": "integral", "wltpKm": [609, 659]}, "source": "openev", "battery": {"statedKwh": 100}}
+      {"where": {"layout": "integral", "wltpKm": [576, 624], "lengthMm": [5006, 5036]}, "source": "openev", "battery": {"statedKwh": 100}},
+      {"where": {"layout": "integral", "wltpKm": [609, 659], "lengthMm": [5006, 5036]}, "source": "openev", "battery": {"statedKwh": 100}}
     ],
     "tesla/model-x": [
-      {"where": {"layout": "integral", "wltpKm": [521, 565]}, "source": "openev", "battery": {"statedKwh": 100}}
+      {"where": {"layout": "integral", "wltpKm": [521, 565], "lengthMm": [5042, 5072]}, "source": "openev", "battery": {"statedKwh": 100}}
     ],
     "tesla/model-y": [
-      {"where": {"layout": "integral", "wltpKm": [487, 527]}, "source": "openev", "battery": {"statedKwh": 82}}
+      {"where": {"layout": "integral", "wltpKm": [487, 527], "lengthMm": [4735, 4765]}, "source": "openev", "battery": {"statedKwh": 82}}
     ],
     "toyota/bz4x": [
-      {"where": {"layout": "dianteira", "wltpKm": [424, 460], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 72.8}},
-      {"where": {"layout": "dianteira", "wltpKm": [479, 519], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 72.8}},
-      {"where": {"layout": "integral", "wltpKm": [397, 431]}, "source": "openev", "battery": {"statedKwh": 72.8}}
+      {"where": {"layout": "dianteira", "wltpKm": [424, 460], "powerKw": [147, 153], "lengthMm": [4675, 4705]}, "source": "openev", "battery": {"statedKwh": 72.8}},
+      {"where": {"layout": "dianteira", "wltpKm": [479, 519], "powerKw": [147, 153], "lengthMm": [4675, 4705]}, "source": "openev", "battery": {"statedKwh": 72.8}},
+      {"where": {"layout": "integral", "wltpKm": [397, 431], "lengthMm": [4675, 4705]}, "source": "openev", "battery": {"statedKwh": 72.8}}
     ],
     "volkswagen/e-golf": [
       {"where": {"powerKw": [84, 86]}, "source": "occ", "battery": {"usableKwh": 21.2}, "charging": {"acKw": 3.6, "acPhases": 1}},
@@ -386,39 +382,39 @@
       {"where": {"powerKw": [149, 151], "wltpKm": [530, 560]}, "source": "occ", "battery": {"usableKwh": 77}, "charging": {"acKw": 11, "acPhases": 3}}
     ],
     "volkswagen/id-4": [
-      {"where": {"layout": "traseira", "wltpKm": [468, 506], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 82}},
-      {"where": {"layout": "integral", "wltpKm": [447, 485]}, "source": "openev", "battery": {"statedKwh": 82}}
+      {"where": {"layout": "traseira", "wltpKm": [468, 506], "powerKw": [147, 153], "lengthMm": [4569, 4599]}, "source": "openev", "battery": {"statedKwh": 82}},
+      {"where": {"layout": "integral", "wltpKm": [447, 485], "lengthMm": [4567, 4597]}, "source": "openev", "battery": {"statedKwh": 82}}
     ],
     "volkswagen/id-5": [
-      {"where": {"layout": "traseira", "wltpKm": [463, 501], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 82}},
-      {"where": {"layout": "integral", "wltpKm": [444, 480]}, "source": "openev", "battery": {"statedKwh": 82}}
+      {"where": {"layout": "traseira", "wltpKm": [463, 501], "powerKw": [147, 153], "lengthMm": [4584, 4614]}, "source": "openev", "battery": {"statedKwh": 82}},
+      {"where": {"layout": "integral", "wltpKm": [444, 480], "lengthMm": [4584, 4614]}, "source": "openev", "battery": {"statedKwh": 82}}
     ],
     "volkswagen/id-buzz": [
-      {"where": {"layout": "traseira", "wltpKm": [391, 423], "powerKw": [147, 153]}, "source": "openev", "battery": {"statedKwh": 82}}
+      {"where": {"layout": "traseira", "wltpKm": [391, 423], "powerKw": [147, 153], "lengthMm": [4697, 4727]}, "source": "openev", "battery": {"statedKwh": 82}}
     ],
     "volvo/ex30": [
-      {"where": {"layout": "integral", "wltpKm": [430, 466]}, "source": "openev", "battery": {"statedKwh": 69}},
-      {"where": {"layout": "traseira", "wltpKm": [322, 348], "powerKw": [196, 204]}, "source": "openev", "battery": {"statedKwh": 51}},
-      {"where": {"layout": "traseira", "wltpKm": [453, 491], "powerKw": [196, 204]}, "source": "openev", "battery": {"statedKwh": 69}}
+      {"where": {"layout": "integral", "wltpKm": [430, 466], "lengthMm": [4218, 4248]}, "source": "openev", "battery": {"statedKwh": 69}},
+      {"where": {"layout": "traseira", "wltpKm": [322, 348], "powerKw": [196, 204], "lengthMm": [4218, 4248]}, "source": "openev", "battery": {"statedKwh": 51}},
+      {"where": {"layout": "traseira", "wltpKm": [453, 491], "powerKw": [196, 204], "lengthMm": [4218, 4248]}, "source": "openev", "battery": {"statedKwh": 69}}
     ],
     "volvo/ex90": [
-      {"where": {"layout": "integral", "wltpKm": [573, 621]}, "source": "openev", "battery": {"statedKwh": 111}}
+      {"where": {"layout": "integral", "wltpKm": [573, 621], "lengthMm": [5022, 5052]}, "source": "openev", "battery": {"statedKwh": 111}}
     ],
     "voyah/courage": [
-      {"where": {"layout": "traseira", "wltpKm": [457, 495], "powerKw": [210.7, 219.3]}, "source": "openev", "battery": {"statedKwh": 80}},
-      {"where": {"layout": "integral", "wltpKm": [428, 464]}, "source": "openev", "battery": {"statedKwh": 80}}
+      {"where": {"layout": "traseira", "wltpKm": [457, 495], "powerKw": [210.7, 219.3], "lengthMm": [4710, 4740]}, "source": "openev", "battery": {"statedKwh": 80}},
+      {"where": {"layout": "integral", "wltpKm": [428, 464], "lengthMm": [4710, 4740]}, "source": "openev", "battery": {"statedKwh": 80}}
     ],
     "zeekr/001": [
-      {"where": {"layout": "integral", "wltpKm": [562, 608]}, "source": "openev", "battery": {"statedKwh": 100}}
+      {"where": {"layout": "integral", "wltpKm": [562, 608], "lengthMm": [4940, 4970]}, "source": "openev", "battery": {"statedKwh": 100}}
     ],
     "zeekr/7x": [
-      {"where": {"layout": "traseira", "wltpKm": [457, 495], "powerKw": [303.8, 316.2]}, "source": "openev", "battery": {"statedKwh": 75}},
-      {"where": {"layout": "traseira", "wltpKm": [582, 630], "powerKw": [303.8, 316.2]}, "source": "openev", "battery": {"statedKwh": 100}},
-      {"where": {"layout": "integral", "wltpKm": [457, 495]}, "source": "openev", "battery": {"statedKwh": 75}},
-      {"where": {"layout": "integral", "wltpKm": [582, 630]}, "source": "openev", "battery": {"statedKwh": 100}}
+      {"where": {"layout": "traseira", "wltpKm": [457, 495], "powerKw": [303.8, 316.2], "lengthMm": [4772, 4802]}, "source": "openev", "battery": {"statedKwh": 75}},
+      {"where": {"layout": "traseira", "wltpKm": [582, 630], "powerKw": [303.8, 316.2], "lengthMm": [4772, 4802]}, "source": "openev", "battery": {"statedKwh": 100}},
+      {"where": {"layout": "integral", "wltpKm": [457, 495], "lengthMm": [4772, 4802]}, "source": "openev", "battery": {"statedKwh": 75}},
+      {"where": {"layout": "integral", "wltpKm": [582, 630], "lengthMm": [4772, 4802]}, "source": "openev", "battery": {"statedKwh": 100}}
     ],
     "zeekr/x": [
-      {"where": {"layout": "integral", "wltpKm": [398, 432]}, "source": "openev", "battery": {"statedKwh": 66}}
+      {"where": {"layout": "integral", "wltpKm": [398, 432], "lengthMm": [4417, 4447]}, "source": "openev", "battery": {"statedKwh": 66}}
     ]
   }
 }

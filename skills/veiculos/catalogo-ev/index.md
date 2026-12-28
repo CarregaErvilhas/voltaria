@@ -44,7 +44,7 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | byd | Seal | P | 2024- | 460-570 | 82,6 | ? | ? | 4800 | 5 | 750-1000 | não |
 | byd | Seal U | P | 2024- | 420-500 | 71,8 | ? | ? | 4785 | 5 | 1300 | não |
 | byd | Sealion 7 | P | 2024- | 456-502 | ? | ? | ? | 4830 | 5 | 750-1500 | não |
-| byd | Tang | P | 2022-2026 | 400-530 | 108,8 | ? | ? | 4870-4970 | 7 | 1500 | não |
+| byd | Tang | P | 2022-2026 | 400-530 | ? | ? | ? | 4870-4970 | 7 | 1500 | não |
 | cadillac | Lyriq | P | 2024- | 530 | ? | ? | ? | 5005 | 5 | ? | não |
 | citroen | C-Zero | P | 2011-2020 | 100 | 14,5 | 3,6 | 50 | 3480 | 4 | ? | não |
 | citroen | E-Mehari | P | 2016-2019 | ? | ? | ? | ? | 3809 | 4 | ? | não |
@@ -195,7 +195,7 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | nio | ET5 Touring | P | 2023- | 393-506 | ? | ? | ? | 4790 | 5 | 1400 | não |
 | nio | ET7 | P | 2022-2025 | 445-580 | ? | ? | ? | 5101 | 5 | 2000 | não |
 | nio | Firefly | P | 2025- | 320 | ? | ? | ? | 4003 | 5 | ? | não |
-| nissan | Ariya | P | 2022- | 394-516 | 63-87 | ? | ? | 4595-4655 | 5 | 750-1500 | não |
+| nissan | Ariya | P | 2022- | 394-516 | 63 | ? | ? | 4595-4655 | 5 | 750-1500 | não |
 | nissan | e-NV200 | C | 2014-2022 | 200 | 38 | 6,6 | 46 | 4560 | 2 | ? | não |
 | nissan | e-NV200 Evalia | P | 2018-2022 | 200 | 38 | 6,6 | 46 | 4560 | 7 | ? | não |
 | nissan | Interstar-e | C | 2025- | 407 | ? | ? | ? | 5685 | 3 | ? | não |

@@ -654,8 +654,9 @@ def cell(text):
 
 def detail(ver, fields):
     """What a version has beyond the table: boot, equipment, plugs, the charging curve."""
-    out = []
+    parts = []
     for group, spec in fields.items():
+        out = []
         for key, x in ver.get(group, {}).items():
             if key in ("source", "fieldSources") or f"{group}.{key}" in SHOWN:
                 continue
@@ -667,7 +668,8 @@ def detail(ver, fields):
             else:
                 text = {"serie": "de série", "nao": "não"}.get(x, fmt(x)) + (f" {f['unit']}" if f.get("unit") else "")
             out.append(f"{f['pt']}: {text}")
-    return credited(ver, "charging" if "charging" in ver else "battery", "; ".join(out))
+        parts.append(credited(ver, group, "; ".join(out)))
+    return "; ".join(p for p in parts if p)
 
 
 def slug_of(path):

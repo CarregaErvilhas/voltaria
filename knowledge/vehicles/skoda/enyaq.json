@@ -86,21 +86,12 @@
           "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
           "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
           "checkedAt": "2026-12-28"
-        },
-        "openev": {
-          "kind": "base-aberta",
-          "licence": "CDLA-Permissive-2.0",
-          "market": "EU",
-          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
-          "name": "OpenEV Data, valor não confirmado na marca",
-          "checkedAt": "2026-12-28"
         }
       },
       "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
       "range": {"source": "rdw", "wltpKm": 511, "wltpWhKm": 176.3},
       "body": {"source": "rdw", "lengthMm": 4700, "widthMm": 1879, "heightMm": 1620, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 2149, "grossKg": 2649, "towBrakedKg": 1000, "towUnbrakedKg": 750},
-      "battery": {"source": "openev", "statedKwh": 82}
+      "mass": {"source": "rdw", "kerbKg": 2149, "grossKg": 2649, "towBrakedKg": 1000, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-integral-468km-2021",
@@ -144,21 +135,12 @@
           "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
           "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
           "checkedAt": "2026-12-28"
-        },
-        "openev": {
-          "kind": "base-aberta",
-          "licence": "CDLA-Permissive-2.0",
-          "market": "EU",
-          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
-          "name": "OpenEV Data, valor não confirmado na marca",
-          "checkedAt": "2026-12-28"
         }
       },
       "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
       "range": {"source": "rdw", "wltpKm": 492, "wltpWhKm": 177.5},
       "body": {"source": "rdw", "lengthMm": 4700, "widthMm": 1879, "heightMm": 1607, "wheelbaseMm": 2772, "doors": 5, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 2255, "grossKg": 2740, "towBrakedKg": 1200, "towUnbrakedKg": 750},
-      "battery": {"source": "openev", "statedKwh": 82}
+      "mass": {"source": "rdw", "kerbKg": 2255, "grossKg": 2740, "towBrakedKg": 1200, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-integral-506km-2022",

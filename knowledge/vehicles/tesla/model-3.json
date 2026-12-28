@@ -211,21 +211,13 @@
           "url": "https://github.com/OpenChargingCloud/open-ev-data",
           "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
           "checkedAt": "2026-12-28"
-        },
-        "openev": {
-          "kind": "base-aberta",
-          "licence": "CDLA-Permissive-2.0",
-          "market": "EU",
-          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
-          "name": "OpenEV Data, valor não confirmado na marca",
-          "checkedAt": "2026-12-28"
         }
       },
       "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 250},
       "range": {"source": "rdw", "wltpKm": 530, "wltpWhKm": 166},
       "body": {"source": "rdw", "lengthMm": 4694, "widthMm": 1850, "heightMm": 1443, "wheelbaseMm": 2875, "doors": 4, "seats": 5},
       "mass": {"source": "rdw", "kerbKg": 1931, "grossKg": 2305},
-      "battery": {"source": "openev", "statedKwh": 82},
+      "battery": {"source": "occ", "usableKwh": 74},
       "charging": {"source": "occ", "acKw": 11, "acPhases": 3}
     },
     {
@@ -241,21 +233,12 @@
           "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
           "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
           "checkedAt": "2026-12-28"
-        },
-        "openev": {
-          "kind": "base-aberta",
-          "licence": "CDLA-Permissive-2.0",
-          "market": "EU",
-          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
-          "name": "OpenEV Data, valor não confirmado na marca",
-          "checkedAt": "2026-12-28"
         }
       },
       "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 261},
       "range": {"source": "rdw", "wltpKm": 530, "wltpWhKm": 166},
       "body": {"source": "rdw", "lengthMm": 4694, "widthMm": 1850, "heightMm": 1443, "wheelbaseMm": 2875, "doors": 4, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 1931, "grossKg": 2305},
-      "battery": {"source": "openev", "statedKwh": 82}
+      "mass": {"source": "rdw", "kerbKg": 1931, "grossKg": 2305}
     },
     {
       "id": "nl-integral-560km-2019",
