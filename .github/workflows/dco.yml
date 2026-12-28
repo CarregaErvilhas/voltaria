@@ -1,5 +1,5 @@
 # Every commit in a PR must carry a Signed-off-by matching its author (see CONTRIBUTING.md). The
-# check lives in OCarroEletrico so the group shares one copy of the rule (its docs/shared-ci.md).
+# check lives in CarregaErvilhas/.github so the group shares one copy of the rule (its README.md).
 # CI runs that repo's script; scripts/check-dco.sh here is only for checking before a push.
 name: DCO
 on: pull_request
@@ -7,4 +7,4 @@ permissions:
   contents: read
 jobs:
   dco:
-    uses: CarregaErvilhas/OCarroEletrico/.github/workflows/dco-check.yml@8f4bca190091b5d62ce78cfacddc5231cccb39bc # main
+    uses: CarregaErvilhas/.github/.github/workflows/dco-check.yml@2f52f91a4be8f2e2abff27d71ab683c03ec5fef4 # v1.0.0
