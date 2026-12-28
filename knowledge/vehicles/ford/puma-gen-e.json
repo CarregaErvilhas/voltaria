@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Ford",
+  "model": "Puma Gen-E",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-124kw-dianteira-361km-2025",
+      "name": "124 kW, tração dianteira, 361 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 123.5, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 361, "wltpWhKm": 142},
+      "body": {"source": "rdw", "lengthMm": 4210, "widthMm": 1805, "heightMm": 1560, "wheelbaseMm": 2588, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1575, "grossKg": 2015, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

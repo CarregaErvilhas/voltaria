@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "brand": "Toyota",
+  "model": "Proace Max Electric",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-205kw-dianteira-2865kg-2025",
+      "name": "205 kW, tração dianteira",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 205, "layout": "dianteira", "topSpeedKmh": 130},
+      "body": {"source": "rdw", "lengthMm": 5998, "widthMm": 2050, "heightMm": 2612, "wheelbaseMm": 4035, "doors": 4, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2865, "grossKg": 3500, "towUnbrakedKg": 750}
+    }
+  ]
+}

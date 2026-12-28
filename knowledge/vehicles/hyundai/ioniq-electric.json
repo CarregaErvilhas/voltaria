@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "brand": "Hyundai",
+  "model": "IONIQ Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-88kw-dianteira-1495kg-2016",
+      "name": "88 kW, tração dianteira",
+      "years": {"from": 2016, "to": 2019},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 88, "layout": "dianteira", "topSpeedKmh": 165},
+      "body": {"source": "rdw", "lengthMm": 4470, "widthMm": 1820, "heightMm": 1450, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1495, "grossKg": 1880},
+      "battery": {"source": "occ", "usableKwh": 28},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "acKw": 6.6, "acPhases": 1, "dcKw": 69, "dcCurve": [{"soc": 0, "kw": 60}, {"soc": 76, "kw": 69}, {"soc": 84, "kw": 23}, {"soc": 92, "kw": 23}, {"soc": 100, "kw": 10}]}
+    },
+    {
+      "id": "nl-100kw-dianteira-311km-2019",
+      "name": "100 kW, tração dianteira, 311 km",
+      "years": {"from": 2019, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 165},
+      "range": {"source": "rdw", "wltpKm": 311, "wltpWhKm": 138},
+      "body": {"source": "rdw", "lengthMm": 4470, "widthMm": 1820, "heightMm": 1475, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1602, "grossKg": 1970}
+    }
+  ]
+}

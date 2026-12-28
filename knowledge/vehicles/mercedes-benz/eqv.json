@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "brand": "Mercedes-Benz",
+  "model": "EQV",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-331km-2020",
+      "name": "150 kW, tração dianteira, 331 km",
+      "years": {"from": 2020, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 331, "wltpWhKm": 292},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1859, "wheelbaseMm": 3200, "doors": 5, "seats": 7},
+      "mass": {"source": "rdw", "kerbKg": 2635, "grossKg": 3500}
+    },
+    {
+      "id": "nl-150kw-dianteira-334km-2020",
+      "name": "150 kW, tração dianteira, 334 km",
+      "years": {"from": 2020, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 334, "wltpWhKm": 296.2},
+      "body": {"source": "rdw", "lengthMm": 5370, "widthMm": 1928, "heightMm": 1855, "wheelbaseMm": 3430, "doors": 5, "seats": 8},
+      "mass": {"source": "rdw", "kerbKg": 2660, "grossKg": 3500}
+    },
+    {
+      "id": "nl-150kw-dianteira-339km-2020",
+      "name": "150 kW, tração dianteira, 339 km",
+      "years": {"from": 2020, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 339, "wltpWhKm": 293.5},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1859, "wheelbaseMm": 3200, "doors": 5, "seats": 7},
+      "mass": {"source": "rdw", "kerbKg": 2635, "grossKg": 3500}
+    },
+    {
+      "id": "nl-150kw-dianteira-343km-2020",
+      "name": "150 kW, tração dianteira, 343 km",
+      "years": {"from": 2020, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 343, "wltpWhKm": 290.2},
+      "body": {"source": "rdw", "lengthMm": 5370, "widthMm": 1928, "heightMm": 1855, "wheelbaseMm": 3430, "doors": 5, "seats": 8},
+      "mass": {"source": "rdw", "kerbKg": 2660, "grossKg": 3500}
+    },
+    {
+      "id": "nl-150kw-dianteira-352km-2020",
+      "name": "150 kW, tração dianteira, 352 km",
+      "years": {"from": 2020, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 140},
+      "range": {"source": "rdw", "wltpKm": 352, "wltpWhKm": 283.8},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1859, "wheelbaseMm": 3200, "seats": 6},
+      "mass": {"source": "rdw", "kerbKg": 2635, "grossKg": 3500}
+    }
+  ]
+}

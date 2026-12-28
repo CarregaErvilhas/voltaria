@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Abarth",
+  "model": "500e",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-114kw-dianteira-242km-2023",
+      "name": "114 kW, tração dianteira, 242 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 113.7, "layout": "dianteira", "topSpeedKmh": 155},
+      "range": {"source": "rdw", "wltpKm": 242, "wltpWhKm": 188},
+      "body": {"source": "rdw", "lengthMm": 3673, "widthMm": 1683, "heightMm": 1521, "wheelbaseMm": 2322, "doors": 3, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1410, "grossKg": 1720}
+    }
+  ]
+}

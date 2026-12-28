@@ -66,6 +66,86 @@
       "range": {"source": "site", "wltpKm": 757, "wltpCityKm": 863, "wltpWhKm": 129},
       "body": {"source": "site", "lengthMm": 4723, "widthMm": 1855, "widthMirrorsMm": 2021, "heightMm": 1468, "doors": 4, "seats": 5, "bootL": 405},
       "mass": {"source": "site", "kerbKg": 2135, "grossKg": 2575}
+    },
+    {
+      "id": "nl-200kw-traseira-634km-2025",
+      "name": "200 kW, tração traseira, 634 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 634, "wltpWhKm": 141},
+      "body": {"source": "rdw", "lengthMm": 4748, "widthMm": 1859, "heightMm": 1483, "wheelbaseMm": 2790, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2055, "grossKg": 2510, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-200kw-traseira-733km-2025",
+      "name": "CLA 250+, 200 kW, tração traseira, 733 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 733, "wltpWhKm": 133},
+      "body": {"source": "rdw", "lengthMm": 4843, "widthMm": 1859, "heightMm": 1466, "wheelbaseMm": 2790, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2055, "grossKg": 2510, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-165kw-traseira-497km-2026",
+      "name": "CLA 200, 165 kW, tração traseira, 497 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 165, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 497, "wltpWhKm": 136},
+      "body": {"source": "rdw", "lengthMm": 4748, "widthMm": 1859, "heightMm": 1483, "wheelbaseMm": 2790, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2045, "grossKg": 2500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-689km-2026",
+      "name": "CLA 350 4MATIC, tração integral, 689 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 689, "wltpWhKm": 144},
+      "body": {"source": "rdw", "lengthMm": 4748, "widthMm": 1859, "heightMm": 1472, "wheelbaseMm": 2790, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2135, "grossKg": 2575, "towBrakedKg": 1800, "towUnbrakedKg": 750}
     }
   ]
 }

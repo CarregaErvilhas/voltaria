@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Maxus",
+  "model": "T90 EV",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-130kw-traseira-336km-2024",
+      "name": "130 kW, tração traseira, 336 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 130, "layout": "traseira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 336, "wltpWhKm": 264},
+      "body": {"source": "rdw", "lengthMm": 5365, "widthMm": 1900, "heightMm": 1809, "wheelbaseMm": 3155, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2375, "grossKg": 3300, "towUnbrakedKg": 750}
+    }
+  ]
+}

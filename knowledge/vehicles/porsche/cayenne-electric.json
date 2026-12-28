@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "brand": "Porsche",
+  "model": "Cayenne Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-integral-2600kg-2026",
+      "name": "tração integral",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 230},
+      "body": {"source": "rdw", "lengthMm": 4985, "widthMm": 1980, "heightMm": 1644, "wheelbaseMm": 3023, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2600, "grossKg": 3170, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-2630kg-2026",
+      "name": "tração integral",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 250},
+      "body": {"source": "rdw", "lengthMm": 4991, "widthMm": 1980, "heightMm": 1644, "wheelbaseMm": 3023, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2630, "grossKg": 3205, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-2720kg-2026",
+      "name": "tração integral",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 260},
+      "body": {"source": "rdw", "lengthMm": 4985, "widthMm": 1980, "heightMm": 1644, "wheelbaseMm": 3023, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2720, "grossKg": 3270, "towUnbrakedKg": 750}
+    }
+  ]
+}

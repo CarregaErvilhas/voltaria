@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Opel",
+  "model": "Frontera Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-83kw-dianteira-303km-2025",
+      "name": "83 kW, tração dianteira, 303 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 143},
+      "range": {"source": "rdw", "wltpKm": 303, "wltpWhKm": 183},
+      "body": {"source": "rdw", "lengthMm": 4385, "widthMm": 1795, "heightMm": 1660, "wheelbaseMm": 2670, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1589, "grossKg": 2030, "towBrakedKg": 350, "towUnbrakedKg": 350}
+    },
+    {
+      "id": "nl-83kw-dianteira-400km-2025",
+      "name": "83 kW, tração dianteira, 400 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 143},
+      "range": {"source": "rdw", "wltpKm": 400, "wltpWhKm": 161},
+      "body": {"source": "rdw", "lengthMm": 4385, "widthMm": 1795, "heightMm": 1655, "wheelbaseMm": 2670, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1610, "grossKg": 2070, "towBrakedKg": 350, "towUnbrakedKg": 350}
+    }
+  ]
+}

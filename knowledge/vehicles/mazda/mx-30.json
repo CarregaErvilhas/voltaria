@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "brand": "Mazda",
+  "model": "MX-30",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-107kw-dianteira-200km-2020",
+      "name": "107 kW, tração dianteira, 200 km",
+      "years": {"from": 2020, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 107, "layout": "dianteira", "topSpeedKmh": 140},
+      "range": {"source": "rdw", "wltpKm": 200, "wltpWhKm": 190},
+      "body": {"source": "rdw", "lengthMm": 4395, "widthMm": 1795, "heightMm": 1555, "wheelbaseMm": 2655, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1720, "grossKg": 2119},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "acKw": 6.6, "acPhases": 1, "dcKw": 50}
+    }
+  ]
+}

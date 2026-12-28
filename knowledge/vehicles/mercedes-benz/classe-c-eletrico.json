@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Mercedes-Benz",
+  "model": "Classe C elétrico",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-integral-639km-2026",
+      "name": "tração integral, 639 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 639, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4940, "widthMm": 1930, "heightMm": 1500, "wheelbaseMm": 2960, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2460, "grossKg": 2965, "towBrakedKg": 1800, "towUnbrakedKg": 750}
+    }
+  ]
+}

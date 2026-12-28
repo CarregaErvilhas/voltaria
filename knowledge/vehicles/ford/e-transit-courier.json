@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Ford",
+  "model": "E-Transit Courier",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-287km-2025",
+      "name": "100 kW, tração dianteira, 287 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 145},
+      "range": {"source": "rdw", "wltpKm": 287, "wltpWhKm": 179},
+      "body": {"source": "rdw", "lengthMm": 4343, "widthMm": 1813, "heightMm": 1853, "wheelbaseMm": 2692, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1624, "grossKg": 2250, "towUnbrakedKg": 750}
+    }
+  ]
+}

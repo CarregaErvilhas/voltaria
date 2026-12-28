@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "brand": "Kia",
+  "model": "e-Soul",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-81kw-dianteira-1565kg-2014",
+      "name": "81 kW, tração dianteira",
+      "years": {"from": 2014, "to": 2019},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 81.4, "layout": "dianteira", "topSpeedKmh": 145},
+      "body": {"source": "rdw", "lengthMm": 4140, "widthMm": 1800, "heightMm": 1593, "wheelbaseMm": 2570, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1565, "grossKg": 1960},
+      "charging": {"source": "occ", "connectors": ["T2", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 50}
+    },
+    {
+      "id": "nl-100kw-dianteira-276km-2019",
+      "name": "100 kW, tração dianteira, 276 km",
+      "years": {"from": 2019, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 157},
+      "range": {"source": "rdw", "wltpKm": 276, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 4195, "widthMm": 1800, "heightMm": 1605, "wheelbaseMm": 2600, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1610, "grossKg": 2025},
+      "battery": {"source": "occ", "usableKwh": 39},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 50}
+    },
+    {
+      "id": "nl-150kw-dianteira-452km-2019",
+      "name": "150 kW, tração dianteira, 452 km",
+      "years": {"from": 2019, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 167},
+      "range": {"source": "rdw", "wltpKm": 452, "wltpWhKm": 157},
+      "body": {"source": "rdw", "lengthMm": 4195, "widthMm": 1800, "heightMm": 1605, "wheelbaseMm": 2600, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1757, "grossKg": 2180, "towBrakedKg": 300, "towUnbrakedKg": 300},
+      "battery": {"source": "occ", "usableKwh": 64},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 77, "dcCurve": [{"soc": 0, "kw": 70}, {"soc": 40, "kw": 77}, {"soc": 42, "kw": 70}, {"soc": 53, "kw": 71}, {"soc": 55, "kw": 57}, {"soc": 71, "kw": 58}, {"soc": 72, "kw": 38}, {"soc": 76, "kw": 38}, {"soc": 78, "kw": 25}, {"soc": 88, "kw": 25}, {"soc": 100, "kw": 8}]}
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+# Opens an issue when Claude's plugin directory doesn't serve the last release.
+#
+# release.yml ends when it pushes the `plugin` branch. The directory then checks that commit on its
+# side, and a refusal only shows in the developer portal, behind a login: it has no status API or
+# webhook. So this looks at what the directory serves (scripts/check-directory.py) and says when,
+# 2 hours after the push, it still isn't the head of `plugin`. The reason is in the portal.
+#
+# One issue per problem, closed by the first run where the directory is up to date. It gets a
+# comment only when the expected commit or the state changes, not on every run.
+# If the list can't be read, the run fails and the issues stay as they are.
+#
+# Two jobs, so Claude Code (third-party code) never shares a runner with a token that can write:
+#   check   read-only token. Hands over a few values as outputs.
+#   report  runs nothing from npm or from the repo, validates those values before using them, and reads
+#           the head of `plugin` itself: a release may have moved it since.
+name: Plugin directory
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: directory-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      state: ${{ steps.compare.outputs.state }}
+      expected_version: ${{ steps.compare.outputs.expected_version }}
+      expected_sha: ${{ steps.compare.outputs.expected_sha }}
+      hours: ${{ steps.compare.outputs.hours }}
+      served_version: ${{ steps.compare.outputs.served_version }}
+      served_sha: ${{ steps.compare.outputs.served_sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # No login: the directory's list is public. Pinned, and run outside the checkout.
+      - name: List the directory
+        working-directory: ${{ runner.temp }}
+        env:
+          CLAUDE_CONFIG_DIR: ${{ runner.temp }}/claude
+        run: npx -y @anthropic-ai/claude-code@2.1.358 plugin list --json --available > listing.json
+      - name: Compare with the plugin branch
+        id: compare
+        run: |
+          set -euo pipefail
+          git fetch -q --depth 1 origin plugin
+          scripts/check-directory.py "$RUNNER_TEMP/listing.json" --ref FETCH_HEAD | tee "$RUNNER_TEMP/result"
+          cat "$RUNNER_TEMP/result" >> "$GITHUB_OUTPUT"
+
+  report:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Open, update or close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          STATE: ${{ needs.check.outputs.state }}
+          EXPECTED_VERSION: ${{ needs.check.outputs.expected_version }}
+          EXPECTED_SHA: ${{ needs.check.outputs.expected_sha }}
+          HOURS: ${{ needs.check.outputs.hours }}
+          SERVED_VERSION: ${{ needs.check.outputs.served_version }}
+          SERVED_SHA: ${{ needs.check.outputs.served_sha }}
+        run: |
+          set -euo pipefail
+          valid() { [[ "$2" =~ ^($3)$ ]] || { echo "::error::unexpected $1"; exit 1; }; }
+          valid state "$STATE" 'live|waiting|behind|missing'
+          valid expected_version "$EXPECTED_VERSION" '[0-9]+\.[0-9]+\.[0-9]+'
+          valid expected_sha "$EXPECTED_SHA" '[0-9a-f]{40}'
+          valid hours "$HOURS" '[0-9]+'
+          valid served_version "$SERVED_VERSION" '[0-9]+\.[0-9]+\.[0-9]+|unknown|none'
+          valid served_sha "$SERVED_SHA" '[0-9a-f]{40}|none'
+
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/plugin" --jq .object.sha)
+          if [ "$EXPECTED_SHA" != "$head" ]; then
+            echo "the plugin branch is now at ${head:0:7}, not ${EXPECTED_SHA:0:7}: the next run compares that one"
+            exit 0
+          fi
+          if [ "$STATE" = live ] && [ "$SERVED_SHA" != "$head" ]; then
+            echo "::error::live, but the directory serves ${SERVED_SHA:0:7}"; exit 1
+          fi
+
+          title="The Claude plugin directory doesn't serve the last release"
+          run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          # Only an issue opened by github-actions with this mark is this workflow's.
+          open=$(gh issue list --state open --app github-actions --limit 100 --json number,body \
+                   --jq '[.[] | select(.body | contains("<!-- directory-check "))][0].number // empty')
+
+          if [ "$STATE" = waiting ]; then
+            echo "v$EXPECTED_VERSION was pushed less than 2 hours ago: nothing to say yet"
+            exit 0
+          fi
+          if [ "$STATE" = live ]; then
+            if [ -n "$open" ]; then
+              gh issue close "$open" --comment "The directory serves v$EXPECTED_VERSION (${EXPECTED_SHA:0:7}). Run: $run"
+            fi
+            exit 0
+          fi
+
+          if [ "$STATE" = missing ]; then
+            what="The directory no longer lists the Voltaria plugin."
+          else
+            what="v$EXPECTED_VERSION went to the \`plugin\` branch $HOURS hours ago and the directory still serves v$SERVED_VERSION."
+          fi
+          mark="<!-- directory-check $STATE $EXPECTED_SHA -->"
+          body="$RUNNER_TEMP/body.md"
+          cat > "$body" <<EOF
+          $mark
+          $what
+
+          | | Version | Commit |
+          | :- | :- | :- |
+          | \`plugin\` branch | $EXPECTED_VERSION | ${EXPECTED_SHA:0:7} |
+          | Directory | $SERVED_VERSION | ${SERVED_SHA:0:7} |
+
+          The directory may have refused it, held it for a reviewer, or be waiting for someone to publish it. The reason is in the [developer portal](https://claude.ai/directory/manage), on the plugin's Review tab.
+
+          Run: $run. The first run where the directory is up to date closes this issue.
+          EOF
+          if [ -z "$open" ]; then
+            gh issue create --title "$title" --body-file "$body"
+            exit 0
+          fi
+          last=$(gh issue view "$open" --json body,comments \
+                   --jq '([.comments[] | select(.author.login == "github-actions") | .body | select(contains("<!-- directory-check "))] | last) // .body')
+          if [[ "$last" == *"$mark"* ]]; then
+            echo "issue $open already says this"
+          else
+            gh issue comment "$open" --body-file "$body"
+          fi

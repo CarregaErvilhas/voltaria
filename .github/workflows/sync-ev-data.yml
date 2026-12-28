@@ -1,0 +1,143 @@
+name: Vehicle data (monthly sync)
+
+# On the 3rd of each month, or by hand (Actions -> Vehicle data -> Run workflow): reads the Dutch
+# vehicle register again with scripts/sync_ev_data.py and, if any car changed, opens a pull request.
+# A person merges it. Monthly because that's the pace of the data: new models reach the register
+# with their first cars, and nobody needs them the same week.
+#
+#   fetch    reads the register and runs the checks, with a read-only token and no secrets. Hands over
+#            a patch as an artifact.
+#   publish  on a fresh runner: applies the patch to the three paths it may touch and opens the PR.
+#   notify   opens an issue if either failed.
+#
+# The PR is opened with a short-lived GitHub App token, not GITHUB_TOKEN: a PR opened by GITHUB_TOKEN
+# triggers no workflow, so the required checks would never run on it. Needs the repo variable
+# SYNC_APP_CLIENT_ID and the secret SYNC_APP_PRIVATE_KEY.
+
+on:
+  schedule:
+    - cron: "23 5 3 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sync-ev-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.patch.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read the register
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/handover"
+          python3 scripts/sync_ev_data.py fetch | tee "$RUNNER_TEMP/handover/sync.log"
+      - run: scripts/check-vehicles.py
+      - run: scripts/check-skills.py
+      - name: Make the patch
+        id: patch
+        run: |
+          git add -N knowledge/vehicles skills/veiculos/catalogo-ev
+          git diff --binary -- knowledge/vehicles skills/veiculos/catalogo-ev > "$RUNNER_TEMP/handover/sync.patch"
+          if [ -s "$RUNNER_TEMP/handover/sync.patch" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sync
+          path: ${{ runner.temp }}/handover
+          retention-days: 7
+          if-no-files-found: error
+
+  publish:
+    needs: fetch
+    if: needs.fetch.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    env:
+      # One branch for every sync: a PR still open when the next one runs is updated, not repeated.
+      BRANCH: data/vehicles-sync
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: sync
+          path: ${{ runner.temp }}/sync
+      - name: Commit
+        run: |
+          git apply --index --include='knowledge/vehicles/*' --include='skills/veiculos/catalogo-ev/*' "$RUNNER_TEMP/sync/sync.patch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git commit -s -m "chore(veiculos): sync the vehicle register, $(date -u +%F)"
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        id: app
+        with:
+          client-id: ${{ vars.SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.SYNC_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Push and open the pull request
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # In a header, not in the URL, so the token never shows in a process list. Forced because the
+          # branch may have the last sync, merged or not: each one starts again from main.
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $AUTH" push --force \
+            "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$BRANCH"
+          {
+            echo "Monthly read of the Dutch vehicle register."
+            echo
+            echo '```'
+            head -c 20000 "$RUNNER_TEMP/sync/sync.log" | tr -d '`'
+            echo '```'
+            echo
+            echo "Look for versions that disappeared and for values that changed a lot. A name under \"Not in"
+            echo "scripts/ev_data/models.json\" is a model we don't have yet: add it there and run the sync again."
+            echo "Don't commit to this branch: the next sync overwrites it."
+          } > body.md
+          title="chore(veiculos): sync the vehicle register, $(date -u +%F)"
+          # Looked up after the push: one merged or closed meanwhile needs a new PR.
+          pr=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file body.md
+          else
+            gh pr create --head "$BRANCH" --title "$title" --body-file body.md
+          fi
+
+  notify:
+    needs: [fetch, publish]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FETCH: ${{ needs.fetch.result }}
+        run: |
+          if [ "$FETCH" != success ]; then
+            what="The register couldn't be read, or what came out of it failed the checks."
+          else
+            what="The data was read, but the pull request couldn't be opened (is the App key set and valid?). The patch is in the run's artifact."
+          fi
+          gh issue create --title "Vehicle data sync failed (run $GITHUB_RUN_ID)" \
+            --body "$what The catalogue stays as it was. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

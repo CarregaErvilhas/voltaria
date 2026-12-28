@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "brand": "BYD",
+  "model": "Atto 3",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-420km-2022",
+      "name": "150 kW, tração dianteira, 420 km",
+      "years": {"from": 2022, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 420, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4455, "widthMm": 1875, "heightMm": 1615, "wheelbaseMm": 2720, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1825, "grossKg": 2160},
+      "battery": {"source": "openev", "statedKwh": 60.48}
+    }
+  ]
+}

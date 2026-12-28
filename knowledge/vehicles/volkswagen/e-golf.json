@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "e-Golf",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-85kw-dianteira-1585kg-2014",
+      "name": "85 kW, tração dianteira",
+      "years": {"from": 2014, "to": 2017},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 140},
+      "body": {"source": "rdw", "lengthMm": 4270, "widthMm": 1799, "heightMm": 1450, "wheelbaseMm": 2629, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1585, "grossKg": 1980},
+      "battery": {"source": "occ", "usableKwh": 21.2},
+      "charging": {"source": "occ", "acKw": 3.6, "acPhases": 1}
+    },
+    {
+      "id": "nl-100kw-dianteira-223km-2017",
+      "name": "100 kW, tração dianteira, 223 km",
+      "years": {"from": 2017, "to": 2020},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 223, "wltpWhKm": 159.42},
+      "body": {"source": "rdw", "lengthMm": 4270, "widthMm": 1799, "heightMm": 1450, "wheelbaseMm": 2629, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1615, "grossKg": 2020},
+      "battery": {"source": "occ", "usableKwh": 31.5},
+      "charging": {"source": "occ", "acKw": 7.2, "acPhases": 2}
+    }
+  ]
+}

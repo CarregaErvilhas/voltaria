@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "brand": "Aiways",
+  "model": "U5",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-125kw-dianteira-1825kg-2020",
+      "name": "125 kW, tração dianteira",
+      "years": {"from": 2020, "to": 2020},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 125, "layout": "dianteira", "topSpeedKmh": 160},
+      "body": {"source": "rdw", "lengthMm": 4680, "widthMm": 1865, "heightMm": 1700, "wheelbaseMm": 2800, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1825, "grossKg": 2135},
+      "battery": {"source": "occ", "statedKwh": 63},
+      "charging": {"source": "occ", "acKw": 6.6, "acPhases": 1}
+    },
+    {
+      "id": "nl-150kw-dianteira-400km-2020",
+      "name": "150 kW, tração dianteira, 400 km",
+      "years": {"from": 2020, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 400, "wltpWhKm": 170},
+      "body": {"source": "rdw", "lengthMm": 4680, "widthMm": 1865, "heightMm": 1700, "wheelbaseMm": 2800, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1845, "grossKg": 2155},
+      "battery": {"source": "occ", "statedKwh": 63},
+      "charging": {"source": "occ", "acKw": 6.6, "acPhases": 1}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Leapmotor",
+  "model": "B03X",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-145kw-dianteira-382km-2026",
+      "name": "145 kW, tração dianteira, 382 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 145, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 382, "wltpWhKm": 157},
+      "body": {"source": "rdw", "lengthMm": 4270, "widthMm": 1810, "heightMm": 1640, "wheelbaseMm": 2610, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "grossKg": 2020}
+    }
+  ]
+}

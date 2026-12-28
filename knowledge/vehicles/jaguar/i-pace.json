@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "brand": "Jaguar",
+  "model": "I-Pace",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-466km-2018",
+      "name": "466 km",
+      "years": {"from": 2018, "to": 2019},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "topSpeedKmh": 193},
+      "range": {"source": "rdw", "wltpKm": 466, "wltpWhKm": 222},
+      "body": {"source": "rdw", "lengthMm": 4694, "widthMm": 1895, "heightMm": 1567, "wheelbaseMm": 2990, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "grossKg": 2670, "towBrakedKg": 750, "towUnbrakedKg": 750},
+      "battery": {"source": "occ", "usableKwh": 84},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 105, "dcCurve": [{"soc": 0, "kw": 100}, {"soc": 30, "kw": 105}, {"soc": 80, "kw": 55}, {"soc": 90, "kw": 37}, {"soc": 100, "kw": 12}]}
+    },
+    {
+      "id": "nl-integral-2018",
+      "name": "tração integral",
+      "years": {"from": 2018, "to": 2019},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 193},
+      "body": {"source": "rdw", "lengthMm": 4694, "widthMm": 1895, "heightMm": 1567, "wheelbaseMm": 2990, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "grossKg": 2670}
+    },
+    {
+      "id": "nl-integral-415km-2018",
+      "name": "tração integral, 415 km",
+      "years": {"from": 2018, "to": 2021},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 415, "wltpWhKm": 248},
+      "body": {"source": "rdw", "lengthMm": 4694, "widthMm": 1895, "heightMm": 1567, "wheelbaseMm": 2990, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2244, "grossKg": 2670, "towBrakedKg": 750, "towUnbrakedKg": 750},
+      "battery": {"source": "occ", "usableKwh": 84},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 105, "dcCurve": [{"soc": 0, "kw": 100}, {"soc": 30, "kw": 105}, {"soc": 80, "kw": 55}, {"soc": 90, "kw": 37}, {"soc": 100, "kw": 12}]}
+    },
+    {
+      "id": "nl-integral-449km-2020",
+      "name": "tração integral, 449 km",
+      "years": {"from": 2020, "to": 2021},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 449, "wltpWhKm": 231},
+      "body": {"source": "rdw", "lengthMm": 4694, "widthMm": 1895, "heightMm": 1566, "wheelbaseMm": 2990, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2244, "grossKg": 2670, "towBrakedKg": 750, "towUnbrakedKg": 750},
+      "battery": {"source": "occ", "usableKwh": 84},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 105, "dcCurve": [{"soc": 0, "kw": 100}, {"soc": 30, "kw": 105}, {"soc": 80, "kw": 55}, {"soc": 90, "kw": 37}, {"soc": 100, "kw": 12}]}
+    }
+  ]
+}
