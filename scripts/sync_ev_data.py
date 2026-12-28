@@ -323,6 +323,7 @@ def year_span(rows, today):
 def title(name, names, power, model):
     """The register's own name, when it tells versions of the model apart ("NISSAN LEAF 62KWH")."""
     name = re.sub(r"\s+", " ", name or "").strip()
+    name = re.sub(r"(?<=[A-Z]{2})\.(?=[A-Z]{2})", ". ", name)  # "ID.BUZZ" reads as a web address
     stated = re.search(r"(\d+) ?KW\b", name, re.I)
     plain = [re.sub(r"\W", "", x).upper() for x in (name, model)]
     if (len(names) < 2 or not re.search(r"\d", name) or plain[0] in plain[1]
@@ -672,7 +673,7 @@ def rendered():
             legend.append(f"- F{n}: [{name}]({url}). Mercado: {where}. Lida em {checked}.")
         files[f"marcas/{slug}.md"] = "\n".join([
             f"# {brand}", "",
-            "Gerado de `knowledge/vehicles/` por `scripts/sync_ev_data.py render`: não se edita à mão. `?` quer dizer que o valor"
+            "Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor"
             " não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.",
             "", "\n\n".join(blocks), "", "## Fontes", "", *legend, ""])
     files["index.md"] = "\n".join([

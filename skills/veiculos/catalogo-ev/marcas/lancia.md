@@ -1,6 +1,6 @@
 # Lancia
 
-Gerado de `knowledge/vehicles/` por `scripts/sync_ev_data.py render`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
 
 ## Ypsilon
 
