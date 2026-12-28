@@ -521,9 +521,9 @@ def fetch(today):
             if old and len(by_hand) < len(old["versions"]):
                 print(f"{m['path']}: no longer in the register, kept as it was")
             continue
-        data = {"schema": 1, "brand": old["brand"] if old else m["brand"], "model": old["model"] if old else m["model"],
+        data = {"schema": 1, "brand": old["brand"] if by_hand else m["brand"], "model": old["model"] if by_hand else m["model"],
                 "category": m["category"], "versions": by_hand + versions}
-        if old and undated(old["versions"]) == undated(data["versions"]) and old["category"] == data["category"]:
+        if old and {**old, "versions": undated(old["versions"])} == {**data, "versions": undated(data["versions"])}:
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(dump(data), encoding="utf-8")

@@ -101,7 +101,7 @@
   {"path": "hyundai/ioniq-5", "brand": "Hyundai", "model": "IONIQ 5", "category": "M1", "makes": ["HYUNDAI"], "name": "IONIQ ?5( N)?"},
   {"path": "hyundai/ioniq-6", "brand": "Hyundai", "model": "IONIQ 6", "category": "M1", "makes": ["HYUNDAI"], "name": "IONIQ ?6( N)?"},
   {"path": "hyundai/ioniq-9", "brand": "Hyundai", "model": "IONIQ 9", "category": "M1", "makes": ["HYUNDAI"], "name": "IONIQ ?9"},
-  {"path": "hyundai/kauai-electric", "brand": "Hyundai", "model": "Kauai Electric", "category": "M1", "makes": ["HYUNDAI"], "name": "KONA(, KAUAI)?"},
+  {"path": "hyundai/kauai-electric", "brand": "Hyundai", "model": "Kauai Electric (Kona)", "category": "M1", "makes": ["HYUNDAI"], "name": "KONA(, KAUAI)?"},
   {"path": "hyundai/staria-electric", "brand": "Hyundai", "model": "Staria Electric", "category": "N1", "makes": ["HYUNDAI"], "name": "STARIA"},
   {"path": "iveco/ejolly", "brand": "Iveco", "model": "eJolly", "category": "N1", "makes": ["IVECO"], "name": "EJOLLY"},
   {"path": "iveco/esuperjolly", "brand": "Iveco", "model": "eSuperJolly", "category": "N1", "makes": ["IVECO"], "name": "ESUPERJOLLY"},
