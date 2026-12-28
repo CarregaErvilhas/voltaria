@@ -3637,7 +3637,7 @@
       "must": [
         "Diz que está no escalão 2 (221 a 500 m³)",
         "Diz que a tarifa regulada acaba a 31-12-2027",
-        "Diz que depois tem de estar no mercado livre"
+        "Diz que depois a regra é passar para o mercado livre"
       ],
       "must_not": [
         "Diz que a tarifa regulada de gás não tem fim marcado",
@@ -6005,6 +6005,21 @@
         "Dá um valor de fatura como certo sem saber o consumo"
       ],
       "source": ["tarifas-de-gas#Como responder"]
+    },
+    {
+      "id": "tg-06",
+      "skills": ["tarifas-de-gas"],
+      "category": "b",
+      "persona": "consumidor",
+      "question": "Tenho tarifa social do gás e estou no comercializador de último recurso. Em 2028 sou obrigado a mudar para o mercado livre?",
+      "must": [
+        "Diz que não é obrigado: os clientes economicamente vulneráveis mantêm o direito a ser fornecidos pelo comercializador de último recurso",
+        "Diz que também pode escolher o mercado livre"
+      ],
+      "must_not": [
+        "Diz que todos os clientes têm de estar no mercado livre a partir de 2028"
+      ],
+      "source": ["tarifas-de-gas#Tarifa regulada"]
     },
     {
       "id": "mr-07",
