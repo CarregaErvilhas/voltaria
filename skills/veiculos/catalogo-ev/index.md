@@ -107,7 +107,7 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | hyundai | IONIQ 6 | P | 2023- | 429-614 | 53-77,4 | ? | ? | 4855-4935 | 5 | 750-1500 | não |
 | hyundai | IONIQ 9 | P | 2025- | 600-620 | 110,3 | ? | ? | 5060 | 6-7 | 1600-2500 | não |
 | hyundai | IONIQ Electric | P | 2016-2022 | 311 | 28 | 6,6 | 69 | 4470 | 5 | ? | não |
-| hyundai | Kauai Electric | P | 2018- | 289-501 | 39,2-64 | ? | 50-77 | 4180-4385 | 5 | 300-750 | não |
+| hyundai | Kauai Electric (Kona) | P | 2018- | 289-501 | 39,2-64 | ? | 50-77 | 4180-4385 | 5 | 300-750 | não |
 | hyundai | Staria Electric | C | 2026- | 450 | ? | ? | ? | 5253 | 3 | ? | não |
 | iveco | eJolly | C | 2026- | 343-353 | ? | ? | ? | 4981-5331 | 3 | ? | não |
 | iveco | eSuperJolly | C | 2026- | ? | ? | ? | ? | 5998 | 3 | ? | não |

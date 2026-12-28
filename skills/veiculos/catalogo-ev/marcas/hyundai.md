@@ -67,7 +67,7 @@ Ligeiro de passageiros.
 
 - **88 kW, tração dianteira** (NL, 2016-2019): Fichas: T2, CCS; Fases em AC: 1; Curva de carga em DC: 0 % 60 kW, 76 % 69 kW, 84 % 23 kW, 92 % 23 kW, 100 % 10 kW.
 
-## Kauai Electric
+## Kauai Electric (Kona)
 
 Ligeiro de passageiros.
 
