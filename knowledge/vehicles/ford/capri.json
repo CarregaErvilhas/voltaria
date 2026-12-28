@@ -126,21 +126,12 @@
           "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
           "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
           "checkedAt": "2026-12-28"
-        },
-        "openev": {
-          "kind": "base-aberta",
-          "licence": "CDLA-Permissive-2.0",
-          "market": "EU",
-          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
-          "name": "OpenEV Data, valor não confirmado na marca",
-          "checkedAt": "2026-12-28"
         }
       },
       "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
       "range": {"source": "rdw", "wltpKm": 547, "wltpWhKm": 164},
       "body": {"source": "rdw", "lengthMm": 4690, "widthMm": 1871, "heightMm": 1639, "wheelbaseMm": 2767, "doors": 4, "seats": 5},
-      "mass": {"source": "rdw", "grossKg": 2745, "towBrakedKg": 1800, "towUnbrakedKg": 750},
-      "battery": {"source": "openev", "statedKwh": 77}
+      "mass": {"source": "rdw", "grossKg": 2745, "towBrakedKg": 1800, "towUnbrakedKg": 750}
     }
   ]
 }

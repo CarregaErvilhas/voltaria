@@ -46,21 +46,12 @@
           "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
           "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
           "checkedAt": "2026-12-28"
-        },
-        "openev": {
-          "kind": "base-aberta",
-          "licence": "CDLA-Permissive-2.0",
-          "market": "EU",
-          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
-          "name": "OpenEV Data, valor não confirmado na marca",
-          "checkedAt": "2026-12-28"
         }
       },
       "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 130},
       "range": {"source": "rdw", "wltpKm": 217, "wltpWhKm": 256},
       "body": {"source": "rdw", "lengthMm": 5309, "widthMm": 1920, "heightMm": 1900, "wheelbaseMm": 3275, "doors": 4, "seats": 8},
-      "mass": {"source": "rdw", "kerbKg": 1989, "grossKg": 2965, "towBrakedKg": 1000, "towUnbrakedKg": 750},
-      "battery": {"source": "openev", "statedKwh": 50}
+      "mass": {"source": "rdw", "kerbKg": 1989, "grossKg": 2965, "towBrakedKg": 1000, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-dianteira-304km-2021",

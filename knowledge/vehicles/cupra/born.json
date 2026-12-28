@@ -17,21 +17,12 @@
           "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
           "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
           "checkedAt": "2026-12-28"
-        },
-        "openev": {
-          "kind": "base-aberta",
-          "licence": "CDLA-Permissive-2.0",
-          "market": "EU",
-          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
-          "name": "OpenEV Data, valor não confirmado na marca",
-          "checkedAt": "2026-12-28"
         }
       },
       "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
       "range": {"source": "rdw", "wltpKm": 406, "wltpWhKm": 155.5},
       "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1540, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 1811, "grossKg": 2260},
-      "battery": {"source": "openev", "statedKwh": 62}
+      "mass": {"source": "rdw", "kerbKg": 1811, "grossKg": 2260}
     },
     {
       "id": "nl-150kw-traseira-408km-2022",

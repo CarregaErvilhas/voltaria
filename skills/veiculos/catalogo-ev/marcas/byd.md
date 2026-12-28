@@ -95,10 +95,10 @@ Ligeiro de passageiros.
 
 Ligeiro de passageiros.
 
-| Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| tração integral, 530 km | NL | 2024-2026 | 108,8 (F2) | 530 | 240 | integral | 190 | 4970 / 1955 / 1745 | 2820 | 7 / 5 | 2705 / 3204 | 1500 / 750 | F1, F2 |
-| tração integral, 400 km | NL | 2022-2024 | ? | 400 | 238 | integral | 180 | 4870 / 1950 / 1725 | 2820 | 7 / 5 | 2564 / 3060 | 1500 / 750 | F1 |
+| Versão | Mercado | Anos | WLTP (km) | Wh/km | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| tração integral, 530 km | NL | 2024-2026 | 530 | 240 | integral | 190 | 4970 / 1955 / 1745 | 2820 | 7 / 5 | 2705 / 3204 | 1500 / 750 | F1 |
+| tração integral, 400 km | NL | 2022-2024 | 400 | 238 | integral | 180 | 4870 / 1950 / 1725 | 2820 | 7 / 5 | 2564 / 3060 | 1500 / 750 | F1 |
 
 ## Fontes
 
