@@ -4,7 +4,7 @@ Agent Skills com conhecimento atual e fiável sobre mobilidade elétrica e energ
 
 - `skills/<área>/<nome>/SKILL.md`: uma skill por tema, arrumada por área. As áreas estão em `areas.json`.
 - `knowledge/`: factos com fonte e data de verificação.
-- `knowledge/vehicles/`: as especificações de cada modelo de veículo elétrico.
+- `knowledge/vehicles/`: as especificações de cada modelo de veículo elétrico. A skill `catalogo-ev` leva-as em tabelas.
 - `glossario.md`: os termos a usar.
 - `site/`: o site para pessoas, [voltaria.ocarroeletrico.com](https://voltaria.ocarroeletrico.com), que explica o que é o Voltaria e como o usar através do [ohmigo](https://ohmigo.ocarroeletrico.com).
 

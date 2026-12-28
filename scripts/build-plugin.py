@@ -196,7 +196,7 @@ def main():
 
     for name, path in skill_files().items():
         shutil.copytree(path.parent, os.path.join(out, "skills", name))
-    # Only the facts the skills point to. knowledge/vehicles/ stays out until a skill reads it.
+    # Only the facts the skills point to. knowledge/vehicles/ stays out: catalogo-ev has it, rendered.
     os.makedirs(os.path.join(out, "knowledge"))
     for name in sorted(os.listdir("knowledge")):
         if name.endswith(".json"):
