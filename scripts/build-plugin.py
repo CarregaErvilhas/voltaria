@@ -66,7 +66,9 @@ DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
 DOMAIN = re.compile(HOST)
 
 # "```a × b```" on one line is code inside the text, not a fence.
-FENCE = re.compile(r"^\s*(?:`{3,}[^`]*$|~~~)")
+FENCE = re.compile(r"^\s*(?:(`{3,})[^`]*|(~{3,}).*)$")
+# A fence inside a quote or a list item isn't turned into a list: the build refuses it.
+NESTED_FENCE = re.compile(r"^\s*(?:(?:>|[-*+]|\d+[.)])\s*)*(?:`{3,}[^`]*|~{3,}.*)$")
 # Section numbers of the DGEG guide and of the RTIEBT with four levels or more.
 SECTION = re.compile(r"(?<![\w.])(\d+\.\d+\.\d+)\.(\d+(?:\.\d+)*)(?![\w])")
 # Names of two upper-case words, such as MOBI.DATA. "MOBI.E" and "NTS.PT.GC.0009" stay: they passed.
@@ -78,7 +80,7 @@ FORBIDDEN = [
     (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "email address"),
     (DOMAIN, "bare domain"),
     (re.compile(r"\]\("), "link"),
-    (FENCE, "code block"),
+    (NESTED_FENCE, "code block"),
     (re.compile(r"\d+(?:\.\d+){3}"), "number like an IP address"),
     (CAPS_NAME, "name like an address"),
     (re.compile(r"\bdocs/"), "repo path"),
@@ -142,12 +144,15 @@ def _short_section(match):
 def scrub(text):
     """The text without web addresses, emails and bare domains (see the module docstring)."""
     out = []
-    in_code = False
+    fence = None  # the marks that opened the block: only the same ones, as many or more, close it
     for line in text.split("\n"):
-        if FENCE.match(line):
-            in_code = not in_code
+        if fence and re.fullmatch(rf"\s*{fence}{fence[0]}*\s*", line):
+            fence = None
             continue
-        if in_code and line.strip():
+        if not fence and (opening := FENCE.match(line)):
+            fence = opening[1] or opening[2]
+            continue
+        if fence and line.strip():
             line = "- " + line.strip()
         new = MD_LINK.sub(r"\1", line)
         new = REPO_PATH.sub("", new)

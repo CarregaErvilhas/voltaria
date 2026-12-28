@@ -11,7 +11,8 @@
 #
 # Two jobs, so Claude Code (third-party code) never shares a runner with a token that can write:
 #   check   read-only token. Hands over a few values as outputs.
-#   report  runs nothing from npm or from the repo, and validates those values before using them.
+#   report  runs nothing from npm or from the repo, validates those values before using them, and reads
+#           the head of `plugin` itself: a release may have moved it since.
 name: Plugin directory
 on:
   schedule:
@@ -57,6 +58,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
+      contents: read
       issues: write
     steps:
       - name: Open, update or close the issue
@@ -78,6 +80,15 @@ jobs:
           valid hours "$HOURS" '[0-9]+'
           valid served_version "$SERVED_VERSION" '[0-9]+\.[0-9]+\.[0-9]+|unknown|none'
           valid served_sha "$SERVED_SHA" '[0-9a-f]{40}|none'
+
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/plugin" --jq .object.sha)
+          if [ "$EXPECTED_SHA" != "$head" ]; then
+            echo "the plugin branch is now at ${head:0:7}, not ${EXPECTED_SHA:0:7}: the next run compares that one"
+            exit 0
+          fi
+          if [ "$STATE" = live ] && [ "$SERVED_SHA" != "$head" ]; then
+            echo "::error::live, but the directory serves ${SERVED_SHA:0:7}"; exit 1
+          fi
 
           title="The Claude plugin directory doesn't serve the last release"
           run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
