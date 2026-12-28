@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brand": "Mercedes-Benz",
+  "model": "GLB elétrico",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-165kw-traseira-401km-2026",
+      "name": "GLB 200, 165 kW, tração traseira, 401 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 165, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 401, "wltpWhKm": 167},
+      "body": {"source": "rdw", "lengthMm": 4739, "widthMm": 1861, "heightMm": 1690, "wheelbaseMm": 2889, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2185, "grossKg": 2690, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-200kw-traseira-494km-2026",
+      "name": "GLB 250, 200 kW, tração traseira, 494 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 494, "wltpWhKm": 165},
+      "body": {"source": "rdw", "lengthMm": 4740, "widthMm": 1860, "heightMm": 1690, "wheelbaseMm": 2890, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2195, "grossKg": 2700, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-200kw-traseira-582km-2026",
+      "name": "GLB 250+, 200 kW, tração traseira, 582 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 582, "wltpWhKm": 172},
+      "body": {"source": "rdw", "lengthMm": 4739, "widthMm": 1861, "heightMm": 1690, "wheelbaseMm": 2889, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2195, "grossKg": 2700, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-575km-2026",
+      "name": "GLB 350 4MATIC, tração integral, 575 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 575, "wltpWhKm": 170},
+      "body": {"source": "rdw", "lengthMm": 4739, "widthMm": 1861, "heightMm": 1689, "wheelbaseMm": 2889, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2275, "grossKg": 2780, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Nissan",
+  "model": "Micra",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-110kw-dianteira-413km-2025",
+      "name": "110 kW, tração dianteira, 413 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 110, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 413, "wltpWhKm": 149},
+      "body": {"source": "rdw", "lengthMm": 3974, "widthMm": 1774, "heightMm": 1490, "wheelbaseMm": 2541, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1527, "grossKg": 1930, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    },
+    {
+      "id": "nl-90kw-dianteira-314km-2025",
+      "name": "90 kW, tração dianteira, 314 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 314, "wltpWhKm": 144},
+      "body": {"source": "rdw", "lengthMm": 3974, "widthMm": 1774, "heightMm": 1490, "wheelbaseMm": 2541, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1452, "grossKg": 1860, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Mini",
+  "model": "Aceman",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-135kw-dianteira-301km-2024",
+      "name": "135 kW, tração dianteira, 301 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 135, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 301, "wltpWhKm": 146},
+      "body": {"source": "rdw", "lengthMm": 4079, "widthMm": 1754, "heightMm": 1514, "wheelbaseMm": 2606, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1720, "grossKg": 2170, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-160kw-dianteira-383km-2024",
+      "name": "160 kW, tração dianteira, 383 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 160, "layout": "dianteira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 383, "wltpWhKm": 147},
+      "body": {"source": "rdw", "lengthMm": 4079, "widthMm": 1754, "heightMm": 1514, "wheelbaseMm": 2606, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1785, "grossKg": 2235, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-190kw-dianteira-345km-2025",
+      "name": "190 kW, tração dianteira, 345 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 190, "layout": "dianteira", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 345, "wltpWhKm": 164},
+      "body": {"source": "rdw", "lengthMm": 4079, "widthMm": 1754, "heightMm": 1514, "wheelbaseMm": 2606, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1825, "grossKg": 2280, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

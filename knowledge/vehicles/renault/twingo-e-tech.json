@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Renault",
+  "model": "Twingo E-Tech elétrico",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-60kw-dianteira-253km-2026",
+      "name": "60 kW, tração dianteira, 253 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 60, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 253, "wltpWhKm": 135},
+      "body": {"source": "rdw", "lengthMm": 3788, "widthMm": 1737, "heightMm": 1490, "wheelbaseMm": 2492, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1275, "grossKg": 1595}
+    }
+  ]
+}

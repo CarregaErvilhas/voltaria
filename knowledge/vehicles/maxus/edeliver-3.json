@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "brand": "Maxus",
+  "model": "eDeliver 3",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-90kw-dianteira-150km-2020",
+      "name": "MAXUS MAXUS EDELIVER3, 90 kW, tração dianteira, 150 km",
+      "years": {"from": 2020, "to": 2021},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 150, "wltpWhKm": 261.5},
+      "body": {"source": "rdw", "lengthMm": 5145, "widthMm": 1780, "heightMm": 1900, "wheelbaseMm": 3285, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1650, "grossKg": 2550, "towUnbrakedKg": 200}
+    },
+    {
+      "id": "nl-90kw-dianteira-232km-2020",
+      "name": "MAXUS E-DELIVER 3, 90 kW, tração dianteira, 232 km",
+      "years": {"from": 2020, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 232, "wltpWhKm": 241},
+      "body": {"source": "rdw", "lengthMm": 5145, "widthMm": 1780, "heightMm": 1900, "wheelbaseMm": 3285, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1715, "grossKg": 2630, "towBrakedKg": 120, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-90kw-dianteira-238km-2021",
+      "name": "MAXUS E-DELIVER 3, 90 kW, tração dianteira, 238 km",
+      "years": {"from": 2021, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 238, "wltpWhKm": 225},
+      "body": {"source": "rdw", "lengthMm": 4555, "widthMm": 1780, "heightMm": 1900, "wheelbaseMm": 2910, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1630, "grossKg": 2525, "towBrakedKg": 1025, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-118kw-dianteira-228km-2022",
+      "name": "118 kW, tração dianteira, 228 km",
+      "years": {"from": 2022, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 118, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 228, "wltpWhKm": 236},
+      "body": {"source": "rdw", "lengthMm": 5145, "widthMm": 1780, "heightMm": 1915, "wheelbaseMm": 3285, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1770, "grossKg": 2630, "towBrakedKg": 950, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-118kw-dianteira-259km-2023",
+      "name": "MAXUS E-DELIVER 3, 118 kW, tração dianteira, 259 km",
+      "years": {"from": 2023, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 118, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 259, "wltpWhKm": 209},
+      "body": {"source": "rdw", "lengthMm": 4555, "widthMm": 1780, "heightMm": 1900, "wheelbaseMm": 2910, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1690, "grossKg": 2525, "towBrakedKg": 1030, "towUnbrakedKg": 750}
+    }
+  ]
+}

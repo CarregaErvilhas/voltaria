@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "brand": "Mitsubishi",
+  "model": "i-MiEV",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-35kw-traseira-1185kg-2010",
+      "name": "35 kW, tração traseira",
+      "years": {"from": 2010, "to": 2013},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 35, "layout": "traseira", "topSpeedKmh": 130},
+      "body": {"source": "rdw", "lengthMm": 3475, "widthMm": 1475, "heightMm": 1610, "wheelbaseMm": 2550, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1185, "grossKg": 1450},
+      "battery": {"source": "occ", "usableKwh": 14.5},
+      "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "acKw": 3.6, "acPhases": 1, "dcKw": 50}
+    },
+    {
+      "id": "nl-traseira-1160kg-2013",
+      "name": "tração traseira",
+      "years": {"from": 2013, "to": 2017},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "traseira", "topSpeedKmh": 130},
+      "body": {"source": "rdw", "lengthMm": 3475, "widthMm": 1475, "heightMm": 1610, "wheelbaseMm": 2550, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1160, "grossKg": 1450},
+      "battery": {"source": "occ", "usableKwh": 14.5},
+      "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "acKw": 3.6, "acPhases": 1, "dcKw": 50}
+    }
+  ]
+}

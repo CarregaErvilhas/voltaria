@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "brand": "Porsche",
+  "model": "Macan Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-250kw-traseira-581km-2024",
+      "name": "250 kW, tração traseira, 581 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 250, "layout": "traseira", "topSpeedKmh": 220},
+      "range": {"source": "rdw", "wltpKm": 581, "wltpWhKm": 184},
+      "body": {"source": "rdw", "lengthMm": 4786, "widthMm": 1938, "heightMm": 1594, "wheelbaseMm": 2893, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2295, "grossKg": 2810, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-540km-2024",
+      "name": "tração integral, 540 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 260},
+      "range": {"source": "rdw", "wltpKm": 540, "wltpWhKm": 202},
+      "body": {"source": "rdw", "lengthMm": 4786, "widthMm": 1938, "heightMm": 1592, "wheelbaseMm": 2893, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2480, "grossKg": 2950, "towBrakedKg": 2000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 100}
+    },
+    {
+      "id": "nl-integral-544km-2024",
+      "name": "MACAN 4S, tração integral, 544 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 240},
+      "range": {"source": "rdw", "wltpKm": 544, "wltpWhKm": 198},
+      "body": {"source": "rdw", "lengthMm": 4786, "widthMm": 1938, "heightMm": 1593, "wheelbaseMm": 2893, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2420, "grossKg": 2930, "towBrakedKg": 2000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 100}
+    },
+    {
+      "id": "nl-integral-545km-2024",
+      "name": "MACAN 4, tração integral, 545 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 220},
+      "range": {"source": "rdw", "wltpKm": 545, "wltpWhKm": 199},
+      "body": {"source": "rdw", "lengthMm": 4786, "widthMm": 1938, "heightMm": 1593, "wheelbaseMm": 2893, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2405, "grossKg": 2920, "towBrakedKg": 2000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 100}
+    },
+    {
+      "id": "nl-integral-542km-2026",
+      "name": "tração integral, 542 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 250},
+      "range": {"source": "rdw", "wltpKm": 542, "wltpWhKm": 201},
+      "body": {"source": "rdw", "lengthMm": 4784, "widthMm": 1952, "heightMm": 1593, "wheelbaseMm": 2893, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2470, "grossKg": 2940, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 100}
+    }
+  ]
+}

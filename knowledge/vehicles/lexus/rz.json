@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "brand": "Lexus",
+  "model": "RZ",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-integral-403km-2023",
+      "name": "LEXUS RZ450E, tração integral, 403 km",
+      "years": {"from": 2023, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 403, "wltpWhKm": 184},
+      "body": {"source": "rdw", "lengthMm": 4910, "widthMm": 1895, "heightMm": 1635, "wheelbaseMm": 2850, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2175, "grossKg": 2640, "towBrakedKg": 750, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 71.4}
+    },
+    {
+      "id": "nl-150kw-dianteira-429km-2024",
+      "name": "LEXUS RZ300E, 150 kW, tração dianteira, 429 km",
+      "years": {"from": 2024, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 429, "wltpWhKm": 167},
+      "body": {"source": "rdw", "lengthMm": 4910, "widthMm": 1895, "heightMm": 1635, "wheelbaseMm": 2850, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2050, "grossKg": 2520, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-dianteira-478km-2025",
+      "name": "LEXUS RZ300E, 150 kW, tração dianteira, 478 km",
+      "years": {"from": 2025, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 478, "wltpWhKm": 149},
+      "body": {"source": "rdw", "lengthMm": 4910, "widthMm": 1895, "heightMm": 1635, "wheelbaseMm": 2850, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2030, "grossKg": 2520, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-167kw-dianteira-507km-2026",
+      "name": "LEXUS RZ350E, 167 kW, tração dianteira, 507 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 167, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 507, "wltpWhKm": 162},
+      "body": {"source": "rdw", "lengthMm": 4805, "widthMm": 1895, "heightMm": 1635, "wheelbaseMm": 2850, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2070, "grossKg": 2520, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-457km-2026",
+      "name": "tração integral, 457 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 457, "wltpWhKm": 181},
+      "body": {"source": "rdw", "lengthMm": 4805, "widthMm": 1895, "heightMm": 1640, "wheelbaseMm": 2850, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2195, "grossKg": 2640, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

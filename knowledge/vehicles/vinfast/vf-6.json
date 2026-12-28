@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "VinFast",
+  "model": "VF 6",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-379km-2024",
+      "name": "150 kW, tração dianteira, 379 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 379, "wltpWhKm": 204},
+      "body": {"source": "rdw", "lengthMm": 4241, "widthMm": 1834, "heightMm": 1565, "wheelbaseMm": 2730, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2113, "grossKg": 2473}
+    },
+    {
+      "id": "nl-130kw-dianteira-410km-2026",
+      "name": "130 kW, tração dianteira, 410 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 130, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 410, "wltpWhKm": 195},
+      "body": {"source": "rdw", "lengthMm": 4241, "widthMm": 1834, "heightMm": 1562, "wheelbaseMm": 2730, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2050, "grossKg": 2402}
+    }
+  ]
+}

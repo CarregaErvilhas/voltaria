@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "brand": "Fiat",
+  "model": "600e",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-115kw-dianteira-398km-2023",
+      "name": "115 kW, tração dianteira, 398 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 398, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 4178, "widthMm": 1779, "heightMm": 1525, "wheelbaseMm": 2557, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1595, "grossKg": 2025},
+      "battery": {"source": "openev", "statedKwh": 54}
+    }
+  ]
+}

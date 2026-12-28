@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Toyota",
+  "model": "Proace City Verso Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-281km-2022",
+      "name": "100 kW, tração dianteira, 281 km",
+      "years": {"from": 2022, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 281, "wltpWhKm": 197},
+      "body": {"source": "rdw", "lengthMm": 4753, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2975, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1813, "grossKg": 2320, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-284km-2022",
+      "name": "100 kW, tração dianteira, 284 km",
+      "years": {"from": 2022, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 284, "wltpWhKm": 194},
+      "body": {"source": "rdw", "lengthMm": 4403, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2785, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1739, "grossKg": 2290, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

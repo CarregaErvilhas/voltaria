@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Farizon",
+  "model": "V7E",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-110kw-dianteira-328km-2026",
+      "name": "110 kW, tração dianteira, 328 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 110, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 328, "wltpWhKm": 224},
+      "body": {"source": "rdw", "lengthMm": 4995, "widthMm": 1820, "heightMm": 1985, "wheelbaseMm": 3200, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2010, "grossKg": 3150, "towUnbrakedKg": 750}
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "schema": 1,
+  "brand": "Škoda",
+  "model": "Enyaq",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-traseira-502km-2020",
+      "name": "ENYAQ 80, 150 kW, tração traseira, 502 km",
+      "years": {"from": 2020, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 502, "wltpWhKm": 179.6},
+      "body": {"source": "rdw", "lengthMm": 4649, "widthMm": 1879, "heightMm": 1621, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2111, "grossKg": 2600, "towBrakedKg": 1000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 82}
+    },
+    {
+      "id": "nl-132kw-traseira-383km-2021",
+      "name": "ENYAQ 60, 132 kW, tração traseira, 383 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 132, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 383, "wltpWhKm": 166},
+      "body": {"source": "rdw", "lengthMm": 4649, "widthMm": 1879, "heightMm": 1621, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1992, "grossKg": 2500, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-132kw-traseira-396km-2021",
+      "name": "ENYAQ 60, 132 kW, tração traseira, 396 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 132, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 396, "wltpWhKm": 162.6},
+      "body": {"source": "rdw", "lengthMm": 4700, "widthMm": 1879, "heightMm": 1606, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1992, "grossKg": 2500, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-traseira-511km-2021",
+      "name": "ENYAQ 80, 150 kW, tração traseira, 511 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 511, "wltpWhKm": 176.3},
+      "body": {"source": "rdw", "lengthMm": 4700, "widthMm": 1879, "heightMm": 1620, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2149, "grossKg": 2649, "towBrakedKg": 1000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 82}
+    },
+    {
+      "id": "nl-integral-468km-2021",
+      "name": "ENYAQ 80X, tração integral, 468 km",
+      "years": {"from": 2021, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 468, "wltpWhKm": 186},
+      "body": {"source": "rdw", "lengthMm": 4653, "widthMm": 1879, "heightMm": 1620, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2205, "grossKg": 2750, "towBrakedKg": 1200, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 82}
+    },
+    {
+      "id": "nl-integral-492km-2022",
+      "name": "tração integral, 492 km",
+      "years": {"from": 2022, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 492, "wltpWhKm": 177.5},
+      "body": {"source": "rdw", "lengthMm": 4700, "widthMm": 1879, "heightMm": 1607, "wheelbaseMm": 2772, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2255, "grossKg": 2740, "towBrakedKg": 1200, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 82}
+    },
+    {
+      "id": "nl-integral-506km-2022",
+      "name": "tração integral, 506 km",
+      "years": {"from": 2022, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 506, "wltpWhKm": 173},
+      "body": {"source": "rdw", "lengthMm": 4653, "widthMm": 1879, "heightMm": 1618, "wheelbaseMm": 2772, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2264, "grossKg": 2750, "towBrakedKg": 1200, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 82}
+    },
+    {
+      "id": "nl-125kw-traseira-368km-2024",
+      "name": "ENYAQ 50, 125 kW, tração traseira, 368 km",
+      "years": {"from": 2024, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 125, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 368, "wltpWhKm": 161},
+      "body": {"source": "rdw", "lengthMm": 4649, "widthMm": 1879, "heightMm": 1606, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1976, "grossKg": 2456, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-210kw-traseira-547km-2024",
+      "name": "ENYAQ 85, 210 kW, tração traseira, 547 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 210, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 547, "wltpWhKm": 157},
+      "body": {"source": "rdw", "lengthMm": 4658, "widthMm": 1879, "heightMm": 1624, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2144, "grossKg": 2650, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-traseira-417km-2025",
+      "name": "ENYAQ 60, 150 kW, tração traseira, 417 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 417, "wltpWhKm": 163},
+      "body": {"source": "rdw", "lengthMm": 4658, "widthMm": 1879, "heightMm": 1625, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2002, "grossKg": 2504, "towBrakedKg": 1000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 62}
+    },
+    {
+      "id": "nl-140kw-traseira-438km-2026",
+      "name": "ENYAQ 60, 140 kW, tração traseira, 438 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 140, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 438, "wltpWhKm": 157},
+      "body": {"source": "rdw", "lengthMm": 4658, "widthMm": 1879, "heightMm": 1624, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2064, "grossKg": 2600, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    }
+  ]
+}

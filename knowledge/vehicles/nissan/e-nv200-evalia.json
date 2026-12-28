@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "brand": "Nissan",
+  "model": "e-NV200 Evalia",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-80kw-dianteira-200km-2018",
+      "name": "80 kW, tração dianteira, 200 km",
+      "years": {"from": 2018, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 80, "layout": "dianteira", "topSpeedKmh": 123},
+      "range": {"source": "rdw", "wltpKm": 200, "wltpWhKm": 259},
+      "body": {"source": "rdw", "lengthMm": 4560, "widthMm": 1755, "heightMm": 1845, "wheelbaseMm": 2725, "doors": 4, "seats": 7},
+      "mass": {"source": "rdw", "kerbKg": 1694, "grossKg": 2250, "towBrakedKg": 150, "towUnbrakedKg": 150},
+      "battery": {"source": "occ", "usableKwh": 38},
+      "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 46}
+    }
+  ]
+}

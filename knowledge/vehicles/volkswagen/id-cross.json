@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "ID. Cross",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-155kw-dianteira-416km-2026",
+      "name": "155 kW, tração dianteira, 416 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 155, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 416, "wltpWhKm": 147},
+      "body": {"source": "rdw", "lengthMm": 4150, "widthMm": 1790, "heightMm": 1580, "wheelbaseMm": 2600, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1631, "grossKg": 2080, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    }
+  ]
+}

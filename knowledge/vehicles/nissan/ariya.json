@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "brand": "Nissan",
+  "model": "Ariya",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-160kw-dianteira-394km-2022",
+      "name": "160 kW, tração dianteira, 394 km",
+      "years": {"from": 2022, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 160, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 394, "wltpWhKm": 179},
+      "body": {"source": "rdw", "lengthMm": 4595, "widthMm": 1850, "heightMm": 1650, "wheelbaseMm": 2775, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1980, "grossKg": 2400, "towBrakedKg": 750, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 63}
+    },
+    {
+      "id": "nl-178kw-dianteira-516km-2022",
+      "name": "178 kW, tração dianteira, 516 km",
+      "years": {"from": 2022, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 178, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 516, "wltpWhKm": 187},
+      "body": {"source": "rdw", "lengthMm": 4595, "widthMm": 1850, "heightMm": 1650, "wheelbaseMm": 2775, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2121, "grossKg": 2530, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-498km-2023",
+      "name": "tração integral, 498 km",
+      "years": {"from": 2023, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 498, "wltpWhKm": 204},
+      "body": {"source": "rdw", "lengthMm": 4595, "widthMm": 1850, "heightMm": 1650, "wheelbaseMm": 2775, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2293, "grossKg": 2665, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-417km-2025",
+      "name": "tração integral, 417 km",
+      "years": {"from": 2025, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 417, "wltpWhKm": 245},
+      "body": {"source": "rdw", "lengthMm": 4655, "widthMm": 1850, "heightMm": 1650, "wheelbaseMm": 2775, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2277, "grossKg": 2640},
+      "battery": {"source": "openev", "statedKwh": 87}
+    }
+  ]
+}

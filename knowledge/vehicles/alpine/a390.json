@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Alpine",
+  "model": "A390",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-integral-498km-2026",
+      "name": "tração integral, 498 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 498, "wltpWhKm": 207},
+      "body": {"source": "rdw", "lengthMm": 4615, "widthMm": 1885, "heightMm": 1525, "wheelbaseMm": 2708, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2199, "grossKg": 2605, "towBrakedKg": 1350, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-501km-2026",
+      "name": "tração integral, 501 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 220},
+      "range": {"source": "rdw", "wltpKm": 501, "wltpWhKm": 206},
+      "body": {"source": "rdw", "lengthMm": 4615, "widthMm": 1885, "heightMm": 1525, "wheelbaseMm": 2708, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2196, "grossKg": 2605, "towBrakedKg": 1350, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-554km-2026",
+      "name": "tração integral, 554 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 554, "wltpWhKm": 188},
+      "body": {"source": "rdw", "lengthMm": 4615, "widthMm": 1885, "heightMm": 1525, "wheelbaseMm": 2708, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2199, "grossKg": 2605, "towBrakedKg": 1350, "towUnbrakedKg": 750}
+    }
+  ]
+}

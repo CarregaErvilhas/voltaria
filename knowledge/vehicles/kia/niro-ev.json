@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brand": "Kia",
+  "model": "Niro EV",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-455km-2019",
+      "name": "150 kW, tração dianteira, 455 km",
+      "years": {"from": 2019, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 167},
+      "range": {"source": "rdw", "wltpKm": 455, "wltpWhKm": 159},
+      "body": {"source": "rdw", "lengthMm": 4375, "widthMm": 1805, "heightMm": 1570, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1812, "grossKg": 2230, "towBrakedKg": 300, "towUnbrakedKg": 300},
+      "battery": {"source": "occ", "usableKwh": 64},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 77, "dcCurve": [{"soc": 0, "kw": 70}, {"soc": 40, "kw": 77}, {"soc": 42, "kw": 70}, {"soc": 53, "kw": 71}, {"soc": 55, "kw": 57}, {"soc": 71, "kw": 58}, {"soc": 72, "kw": 38}, {"soc": 76, "kw": 38}, {"soc": 78, "kw": 25}, {"soc": 88, "kw": 25}, {"soc": 100, "kw": 8}]}
+    },
+    {
+      "id": "nl-100kw-dianteira-289km-2020",
+      "name": "100 kW, tração dianteira, 289 km",
+      "years": {"from": 2020, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 155},
+      "range": {"source": "rdw", "wltpKm": 289, "wltpWhKm": 153},
+      "body": {"source": "rdw", "lengthMm": 4375, "widthMm": 1805, "heightMm": 1570, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1667, "grossKg": 2080},
+      "battery": {"source": "occ", "usableKwh": 39},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 50}
+    },
+    {
+      "id": "nl-150kw-dianteira-460km-2022",
+      "name": "150 kW, tração dianteira, 460 km",
+      "years": {"from": 2022, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 167},
+      "range": {"source": "rdw", "wltpKm": 460, "wltpWhKm": 162},
+      "body": {"source": "rdw", "lengthMm": 4420, "widthMm": 1825, "heightMm": 1570, "wheelbaseMm": 2720, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1757, "grossKg": 2200, "towBrakedKg": 750, "towUnbrakedKg": 300}
+    }
+  ]
+}

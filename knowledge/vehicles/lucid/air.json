@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Lucid",
+  "model": "Air",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-integral-783km-2022",
+      "name": "tração integral, 783 km",
+      "years": {"from": 2022, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 270},
+      "range": {"source": "rdw", "wltpKm": 783, "wltpWhKm": 176},
+      "body": {"source": "rdw", "lengthMm": 4975, "widthMm": 1936, "heightMm": 1417, "wheelbaseMm": 2960, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2435, "grossKg": 2850}
+    },
+    {
+      "id": "nl-integral-648km-2023",
+      "name": "tração integral, 648 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 225},
+      "range": {"source": "rdw", "wltpKm": 648, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4975, "widthMm": 1936, "heightMm": 1417, "wheelbaseMm": 2960, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2337, "grossKg": 2850}
+    },
+    {
+      "id": "nl-325kw-traseira-708km-2025",
+      "name": "325 kW, tração traseira, 708 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 325, "layout": "traseira", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 708, "wltpWhKm": 137},
+      "body": {"source": "rdw", "lengthMm": 4975, "widthMm": 1936, "heightMm": 1417, "wheelbaseMm": 2960, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2145, "grossKg": 2550}
+    }
+  ]
+}

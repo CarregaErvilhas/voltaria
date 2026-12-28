@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "brand": "Mercedes-Benz",
+  "model": "Classe B Electric Drive",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-132kw-dianteira-1725kg-2016",
+      "name": "B 250 E, 132 kW, tração dianteira",
+      "years": {"from": 2016, "to": 2018},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 132, "layout": "dianteira", "topSpeedKmh": 160},
+      "body": {"source": "rdw", "lengthMm": 4358, "widthMm": 1812, "heightMm": 1599, "wheelbaseMm": 2699, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1725, "grossKg": 2170},
+      "battery": {"source": "occ", "usableKwh": 28},
+      "charging": {"source": "occ", "acKw": 11, "acPhases": 3}
+    }
+  ]
+}

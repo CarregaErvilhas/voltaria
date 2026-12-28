@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Lexus",
+  "model": "UX 300e",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-306km-2020",
+      "name": "150 kW, tração dianteira, 306 km",
+      "years": {"from": 2020, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 306, "wltpWhKm": 170},
+      "body": {"source": "rdw", "lengthMm": 4495, "widthMm": 1840, "heightMm": 1545, "wheelbaseMm": 2640, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1860, "grossKg": 2245}
+    },
+    {
+      "id": "nl-150kw-dianteira-450km-2025",
+      "name": "150 kW, tração dianteira, 450 km",
+      "years": {"from": 2025, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 450, "wltpWhKm": 167},
+      "body": {"source": "rdw", "lengthMm": 4495, "widthMm": 1840, "heightMm": 1545, "wheelbaseMm": 2640, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1850, "grossKg": 2245}
+    }
+  ]
+}

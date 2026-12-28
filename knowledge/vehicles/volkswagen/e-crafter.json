@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "e-Crafter",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-114km-2019",
+      "name": "100 kW, tração dianteira, 114 km",
+      "years": {"from": 2019, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 90},
+      "range": {"source": "rdw", "wltpKm": 114, "wltpWhKm": 293},
+      "body": {"source": "rdw", "lengthMm": 5986, "widthMm": 2040, "heightMm": 2570, "wheelbaseMm": 3640, "doors": 5, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2502, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

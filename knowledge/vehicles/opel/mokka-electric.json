@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Opel",
+  "model": "Mokka Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-318km-2021",
+      "name": "100 kW, tração dianteira, 318 km",
+      "years": {"from": 2021, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 318, "wltpWhKm": 162},
+      "body": {"source": "rdw", "lengthMm": 4150, "widthMm": 1790, "heightMm": 1535, "wheelbaseMm": 2561, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1598, "grossKg": 2015}
+    },
+    {
+      "id": "nl-115kw-dianteira-398km-2024",
+      "name": "115 kW, tração dianteira, 398 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 398, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 4150, "widthMm": 1790, "heightMm": 1540, "wheelbaseMm": 2561, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1615, "grossKg": 2015}
+    },
+    {
+      "id": "nl-207kw-dianteira-324km-2026",
+      "name": "207 kW, tração dianteira, 324 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 207, "layout": "dianteira", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 324, "wltpWhKm": 185},
+      "body": {"source": "rdw", "lengthMm": 4150, "widthMm": 1790, "heightMm": 1535, "wheelbaseMm": 2561, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1672, "grossKg": 2060}
+    }
+  ]
+}

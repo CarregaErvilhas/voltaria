@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Nissan",
+  "model": "Interstar-e",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-105kw-dianteira-407km-2025",
+      "name": "105 kW, tração dianteira, 407 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 105, "layout": "dianteira", "topSpeedKmh": 115},
+      "range": {"source": "rdw", "wltpKm": 407, "wltpWhKm": 252},
+      "body": {"source": "rdw", "lengthMm": 5685, "widthMm": 2080, "heightMm": 2500, "wheelbaseMm": 3585, "doors": 2, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2378, "grossKg": 3500, "towUnbrakedKg": 750}
+    }
+  ]
+}

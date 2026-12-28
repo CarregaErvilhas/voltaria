@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "ABT e-Transporter",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-83kw-dianteira-2252kg-2020",
+      "name": "83 kW, tração dianteira",
+      "years": {"from": 2020, "to": 2021},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpWhKm": 326},
+      "body": {"source": "rdw", "lengthMm": 5406, "widthMm": 1904, "heightMm": 1990, "wheelbaseMm": 3400, "doors": 4, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2252, "grossKg": 3200, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-83kw-dianteira-2021",
+      "name": "83 kW, tração dianteira",
+      "years": {"from": 2021, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 90},
+      "body": {"source": "rdw", "lengthMm": 5304, "widthMm": 1904, "heightMm": 1990, "wheelbaseMm": 3400, "doors": 4, "seats": 3},
+      "mass": {"source": "rdw", "grossKg": 2800, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

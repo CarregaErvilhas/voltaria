@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "DS",
+  "model": "N°8",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-190kw-dianteira-523km-2025",
+      "name": "190 kW, tração dianteira, 523 km",
+      "years": {"from": 2025, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 190, "layout": "dianteira", "topSpeedKmh": 190},
+      "range": {"source": "rdw", "wltpKm": 523, "wltpWhKm": 166},
+      "body": {"source": "rdw", "lengthMm": 4835, "widthMm": 1895, "heightMm": 1575, "wheelbaseMm": 2905, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2207, "grossKg": 2640, "towBrakedKg": 1260, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-207kw-dianteira-710km-2025",
+      "name": "207 kW, tração dianteira, 710 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 207, "layout": "dianteira", "topSpeedKmh": 190},
+      "range": {"source": "rdw", "wltpKm": 710, "wltpWhKm": 169},
+      "body": {"source": "rdw", "lengthMm": 4835, "widthMm": 1895, "heightMm": 1575, "wheelbaseMm": 2905, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2255, "grossKg": 2700, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-290kw-dianteira-646km-2026",
+      "name": "290 kW, tração dianteira, 646 km",
+      "years": {"from": 2026, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 290, "layout": "dianteira", "topSpeedKmh": 190},
+      "range": {"source": "rdw", "wltpKm": 646, "wltpWhKm": 180},
+      "body": {"source": "rdw", "lengthMm": 4835, "widthMm": 1895, "heightMm": 1575, "wheelbaseMm": 2905, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2364, "grossKg": 2800, "towBrakedKg": 1400, "towUnbrakedKg": 750}
+    }
+  ]
+}

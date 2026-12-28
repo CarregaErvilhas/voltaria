@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Lexus",
+  "model": "ES",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-167kw-dianteira-524km-2026",
+      "name": "167 kW, tração dianteira, 524 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 167, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 524, "wltpWhKm": 162},
+      "body": {"source": "rdw", "lengthMm": 5150, "widthMm": 1920, "heightMm": 1560, "wheelbaseMm": 2950, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2225, "grossKg": 2695}
+    },
+    {
+      "id": "nl-167kw-dianteira-581km-2026",
+      "name": "167 kW, tração dianteira, 581 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 167, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 581, "wltpWhKm": 146},
+      "body": {"source": "rdw", "lengthMm": 5145, "widthMm": 1920, "heightMm": 1560, "wheelbaseMm": 2950, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2225, "grossKg": 2695}
+    }
+  ]
+}

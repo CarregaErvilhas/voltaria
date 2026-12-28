@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Mazda",
+  "model": "6e",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-180kw-traseira-552km-2025",
+      "name": "180 kW, tração traseira, 552 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 180, "layout": "traseira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 552, "wltpWhKm": 165},
+      "body": {"source": "rdw", "lengthMm": 4921, "widthMm": 1890, "heightMm": 1485, "wheelbaseMm": 2895, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2037, "grossKg": 2387, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-190kw-traseira-479km-2025",
+      "name": "190 kW, tração traseira, 479 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 190, "layout": "traseira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 479, "wltpWhKm": 166},
+      "body": {"source": "rdw", "lengthMm": 4921, "widthMm": 1890, "heightMm": 1485, "wheelbaseMm": 2895, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2037, "grossKg": 2387, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-190kw-traseira-560km-2026",
+      "name": "190 kW, tração traseira, 560 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 190, "layout": "traseira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 560, "wltpWhKm": 161},
+      "body": {"source": "rdw", "lengthMm": 4921, "widthMm": 1890, "heightMm": 1485, "wheelbaseMm": 2895, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2090, "grossKg": 2440, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

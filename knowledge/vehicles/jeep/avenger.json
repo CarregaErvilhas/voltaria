@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Jeep",
+  "model": "Avenger",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-115kw-dianteira-389km-2023",
+      "name": "115 kW, tração dianteira, 389 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 389, "wltpWhKm": 159},
+      "body": {"source": "rdw", "lengthMm": 4084, "widthMm": 1797, "heightMm": 1534, "wheelbaseMm": 2557, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1595, "grossKg": 2015, "towBrakedKg": 1100, "towUnbrakedKg": 500}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "BYD",
+  "model": "ETP3",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-238km-2022",
+      "name": "100 kW, tração dianteira, 238 km",
+      "years": {"from": 2022, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 100},
+      "range": {"source": "rdw", "wltpKm": 238, "wltpWhKm": 210},
+      "body": {"source": "rdw", "lengthMm": 4460, "widthMm": 1720, "heightMm": 1875, "wheelbaseMm": 2725, "doors": 5, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1715, "grossKg": 2420}
+    }
+  ]
+}

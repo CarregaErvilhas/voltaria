@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Deepal",
+  "model": "S05",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-200kw-traseira-458km-2026",
+      "name": "200 kW, tração traseira, 458 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 458, "wltpWhKm": 159},
+      "body": {"source": "rdw", "lengthMm": 4598, "widthMm": 1900, "heightMm": 1600, "wheelbaseMm": 2880, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2015, "grossKg": 2370, "towBrakedKg": 1600, "towUnbrakedKg": 750}
+    }
+  ]
+}
