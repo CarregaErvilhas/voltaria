@@ -30,7 +30,7 @@
       "drive": {"source": "rdw", "powerKw": 80, "layout": "dianteira", "topSpeedKmh": 123},
       "range": {"source": "rdw", "wltpKm": 200, "wltpWhKm": 259},
       "body": {"source": "rdw", "lengthMm": 4560, "widthMm": 1755, "heightMm": 1845, "wheelbaseMm": 2725, "doors": 4, "seats": 7},
-      "mass": {"source": "rdw", "kerbKg": 1694, "grossKg": 2250, "towBrakedKg": 150, "towUnbrakedKg": 150},
+      "mass": {"source": "rdw", "kerbKg": 1694, "grossKg": 2250},
       "battery": {"source": "occ", "usableKwh": 38},
       "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 46}
     }

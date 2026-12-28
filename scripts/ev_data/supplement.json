@@ -262,7 +262,7 @@
     ],
     "nissan/leaf": [
       {"where": {"years": [2011, 2013]}, "source": "occ", "battery": {"statedKwh": 24}, "charging": {"connectors": ["T1", "CHADEMO"], "dcKw": 46, "dcCurve": [{"soc": 0, "kw": 40}, {"soc": 22, "kw": 46}, {"soc": 100, "kw": 10}]}},
-      {"where": {"name": "40KWH"}, "source": "occ", "battery": {"usableKwh": 38}, "charging": {"connectors": ["T2", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 45, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 62, "kw": 45}, {"soc": 65, "kw": 36}, {"soc": 100, "kw": 15}]}},
+      {"where": {"name": "40KWH"}, "source": "occ", "battery": {"usableKwh": 38}, "charging": {"connectors": ["T2", "CHADEMO"], "dcKw": 45, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 62, "kw": 45}, {"soc": 65, "kw": 36}, {"soc": 100, "kw": 15}]}},
       {"where": {"name": "62KWH"}, "source": "occ", "charging": {"connectors": ["T2", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 100}},
       {"where": {"name": "30KWH"}, "source": "occ", "charging": {"connectors": ["T1", "CHADEMO"], "dcKw": 47, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 80, "kw": 47}, {"soc": 90, "kw": 30}, {"soc": 100, "kw": 10}]}},
       {"where": {"name": "24KWH"}, "source": "occ", "charging": {"connectors": ["T1", "CHADEMO"], "dcKw": 46, "dcCurve": [{"soc": 0, "kw": 40}, {"soc": 22, "kw": 46}, {"soc": 100, "kw": 10}]}}

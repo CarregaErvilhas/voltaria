@@ -22,11 +22,11 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 120},
       "range": {"source": "rdw", "wltpKm": 311, "wltpWhKm": 271},
       "body": {"source": "rdw", "lengthMm": 5364, "widthMm": 2030, "heightMm": 1990, "wheelbaseMm": 3366, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2440, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2440, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
-      "id": "nl-150kw-dianteira-319km-2024",
-      "name": "MAXUS EDELIVER 7, 150 kW, tração dianteira, 319 km",
+      "id": "nl-150kw-dianteira-319km-2024-4998mm",
+      "name": "MAXUS EDELIVER 7, 150 kW, tração dianteira, 319 km, 4998 mm",
       "years": {"from": 2024, "to": 2026},
       "market": "NL",
       "sources": {
@@ -42,7 +42,27 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 120},
       "range": {"source": "rdw", "wltpKm": 319, "wltpWhKm": 275},
       "body": {"source": "rdw", "lengthMm": 4998, "widthMm": 2030, "heightMm": 1990, "wheelbaseMm": 3000, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "grossKg": 3500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-dianteira-319km-2024-5079mm",
+      "name": "MAXUS EDELIVER 7, 150 kW, tração dianteira, 319 km, 5079 mm",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 319, "wltpWhKm": 275},
+      "body": {"source": "rdw", "lengthMm": 5079, "widthMm": 2030, "heightMm": 1990, "wheelbaseMm": 3000, "doors": 2, "seats": 3},
+      "mass": {"source": "rdw", "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-150kw-dianteira-329km-2024",
@@ -65,8 +85,8 @@
       "mass": {"source": "rdw", "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
-      "id": "nl-150kw-dianteira-364km-2024",
-      "name": "MAXUS EDELIVER 7, 150 kW, tração dianteira, 364 km",
+      "id": "nl-150kw-dianteira-364km-2024-5364mm",
+      "name": "MAXUS EDELIVER 7, 150 kW, tração dianteira, 364 km, 5364 mm",
       "years": {"from": 2024, "to": 2026},
       "market": "NL",
       "sources": {
@@ -82,7 +102,27 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 120},
       "range": {"source": "rdw", "wltpKm": 364, "wltpWhKm": 280},
       "body": {"source": "rdw", "lengthMm": 5364, "widthMm": 2030, "heightMm": 1990, "wheelbaseMm": 3366, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2520, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2520, "grossKg": 3500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-dianteira-364km-2024-5445mm",
+      "name": "MAXUS EDELIVER 7, 150 kW, tração dianteira, 364 km, 5445 mm",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 364, "wltpWhKm": 280},
+      "body": {"source": "rdw", "lengthMm": 5445, "widthMm": 2030, "heightMm": 1990, "wheelbaseMm": 3366, "doors": 2, "seats": 3},
+      "mass": {"source": "rdw", "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-150kw-dianteira-381km-2024",

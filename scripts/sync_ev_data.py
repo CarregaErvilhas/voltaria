@@ -24,6 +24,7 @@ memory, to look up the fuel table, which has no other key.
 import collections
 import concurrent.futures
 import datetime as dt
+import http.client
 import json
 import re
 import sys
@@ -62,12 +63,17 @@ def query(dataset, **params):
         try:
             request = urllib.request.Request(url, headers={"User-Agent": "voltaria-sync"})
             with urllib.request.urlopen(request, timeout=60) as r:
-                return json.load(r)
-        except (OSError, ValueError) as ex:
+                rows = json.load(r)
+            break
+        except (OSError, ValueError, http.client.HTTPException) as ex:
             error = ex
             time.sleep(1 + 2 * attempt)
+    else:
+        raise SystemExit(f"{dataset}: {error}")
     # A partial read would look like models that stopped existing.
-    raise SystemExit(f"{dataset}: {error}")
+    if len(rows) >= params["limit"]:
+        raise SystemExit(f"{dataset}: a query filled its limit of {params['limit']} rows, cut it into smaller ones")
+    return rows
 
 
 def in_parallel(jobs):
@@ -93,6 +99,8 @@ def read_register():
                          "seats": "aantal_zitplaatsen", "doors": "aantal_deuren",
                          "vmax": "maximale_constructiesnelheid"}.items():
         columns += [f"min({column}) as {name}0", f"max({column}) as {name}1", f"avg({column}) as {name}a"]
+        if name in ("towb", "towu"):
+            columns.append(f"count({column}) as {name}c")
     # No cylinders and no displacement is the only sign of an electric car in this table. Fuel-cell cars
     # pass too; the fuel table tells them apart.
     electric = (f"cilinderinhoud IS NULL AND aantal_cilinders IS NULL AND datum_eerste_toelating > {SINCE}"
@@ -177,6 +185,13 @@ def typical(rows, get):
         if value is not None:
             count[value] += r["n"]
     return max(count, key=lambda v: (count[v], v)) if count else None
+
+
+def towing(rows, name):
+    """The towing capacity, if most cars have one. The register leaves it blank when the car can't tow or was
+    sold without a hitch: 925 Zoes out of 14 700 have 750 kg, and Renault says that the Zoe doesn't tow."""
+    having = sum(int(r.get(name + "c") or 0) for r in rows)
+    return typical(rows, lambda r: agreed(r, name)) if 2 * having >= sum(r["n"] for r in rows) else None
 
 
 def millimetres(row, name, column):
@@ -306,7 +321,7 @@ def clusters(rows):
 def main_rows(rows, share=0.02):
     """Without the versions almost nobody bought: their options would set the range of all the others."""
     total = sum(r["n"] for r in rows)
-    return [r for r in rows if r["n"] >= share * total]
+    return [r for r in rows if r["n"] >= share * total] or rows
 
 
 def year_span(rows, today):
@@ -332,7 +347,7 @@ def title(name, names, power, model):
     return name
 
 
-def version(rows, model, names, today):
+def version(rows, model, names, today, fields):
     top = main_rows(rows)
     layout = typical(top, lambda r: r["layout"])
     kw = typical(top, lambda r: r["kw"])
@@ -349,7 +364,7 @@ def version(rows, model, names, today):
             "heightMm": max(heights, default=None), "wheelbaseMm": typical(top, lambda r: millimetres(r, "wb", "wielbasis")),
             "doors": typical(top, lambda r: agreed(r, "doors")), "seats": typical(top, lambda r: agreed(r, "seats"))}
     mass = {"kerbKg": typical(top, lambda r: r["kerb"]), "grossKg": typical(top, lambda r: agreed(r, "gross")),
-            "towBrakedKg": typical(top, lambda r: agreed(r, "towb")), "towUnbrakedKg": typical(top, lambda r: agreed(r, "towu"))}
+            "towBrakedKg": towing(top, "towb"), "towUnbrakedKg": towing(top, "towu")}
     if mass["kerbKg"] and mass["grossKg"] and mass["kerbKg"] > mass["grossKg"]:
         mass["kerbKg"] = mass["grossKg"] = None
     # Some makes were registered with the mass of the car, or of car and trailer, as the towing capacity.
@@ -358,21 +373,21 @@ def version(rows, model, names, today):
 
     labels = {title(r.get("handelsbenaming"), names, kw, model) for r in top}
     label = labels.pop() if len(labels) == 1 else ""
-    facts = [f"{round(power)} kW" if power else "", {"integral": "tração integral", "dianteira": "tração dianteira",
-             "traseira": "tração traseira"}.get(layout, ""), f"{wltp['wltpKm']} km" if wltp["wltpKm"] else ""]
-    name = ", ".join(x for x in [label, *facts] if x)
-    ident = "-".join(str(x) for x in ["nl", f"{round(power)}kw" if power else None, layout,
-                                      f"{wltp['wltpKm']}km" if wltp["wltpKm"] else mass["kerbKg"] and f"{mass['kerbKg']}kg",
-                                      years["from"]] if x)
-    out = {"id": ident, "name": name[:80] or model, "years": years, "market": "NL", "sources": {"rdw": None}}
     stated = re.fullmatch(r"[^/]*?\b(\d+) ?KWH", label, re.I)
-    if stated:
-        out["battery"] = {"source": "rdw", "statedKwh": int(stated[1])}
-    for group, values in (("drive", drive), ("range", wltp), ("body", body), ("mass", mass)):
-        values = {k: v for k, v in values.items() if v is not None}
-        if values:
-            out[group] = {"source": "rdw", **values}
-    return out
+    groups = {"battery": {"statedKwh": int(stated[1]) if stated else None}, "drive": drive, "range": wltp, "body": body, "mass": mass}
+    groups = {g: {"source": "rdw", **{k: v for k, v in values.items() if v is not None}} for g, values in groups.items()}
+    # Before the name and the id: a value the limits refuse must not show there either.
+    groups = within_limits(groups, fields)
+    if stated and "battery" not in groups:
+        label = ""
+    power, wltp_km = value(groups, "drive", "powerKw"), value(groups, "range", "wltpKm")
+    facts = [f"{round(power)} kW" if power else "", {"integral": "tração integral", "dianteira": "tração dianteira",
+             "traseira": "tração traseira"}.get(layout, ""), f"{wltp_km} km" if wltp_km else ""]
+    name = ", ".join(x for x in [label, *facts] if x)
+    kerb = value(groups, "mass", "kerbKg")
+    ident = "-".join(str(x) for x in ["nl", f"{round(power)}kw" if power else None, layout,
+                                      f"{wltp_km}km" if wltp_km else kerb and f"{kerb}kg", years["from"]] if x)
+    return {"id": ident, "name": name[:80] or model, "years": years, "market": "NL", "sources": {"rdw": None}, **groups}
 
 
 def within_limits(ver, fields):
@@ -401,6 +416,29 @@ def without_repeats(versions):
         if not any(all(k in theirs and same(x, theirs[k]) for k, x in mine.items()) for theirs in map(facts, kept)):
             kept.append(v)
     return kept
+
+
+def told_apart(versions, cars):
+    """Versions with the same power, layout, range and first year get what does differ, in the id and in the
+    name: a van's two lengths, or two top speeds. `cars` has how many of each were registered."""
+    def repeated():
+        ids = collections.defaultdict(list)
+        for v in versions:
+            ids[v["id"]].append(v)
+        return [same for same in ids.values() if len(same) > 1]
+
+    for group, field, unit in (("body", "lengthMm", "mm"), ("drive", "topSpeedKmh", "km/h"), ("mass", "kerbKg", "kg")):
+        for same in repeated():
+            if len({value(v, group, field) for v in same}) > 1:
+                for v in same:
+                    if value(v, group, field):
+                        v["id"] += f"-{value(v, group, field)}{unit.replace('/', '')}"
+                        v["name"] += f", {value(v, group, field)} {unit}"
+    for same in repeated():
+        for v in sorted(same, key=lambda v: -cars[id(v)])[1:]:
+            print(f"dropped, nothing tells it from another version: {v['id']} ({cars[id(v)]} cars)")
+            versions = [x for x in versions if x is not v]
+    return versions
 
 
 def matches(entry, row):
@@ -500,24 +538,21 @@ def fetch(today):
         old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
         by_hand = [v for v in old["versions"] if "rdw" not in v["sources"]] if old else []
         total = sum(r["n"] for r in found)
-        versions = []
+        versions, cars = [], {}
         if total >= MIN_MODEL:
             for r in found:
                 prepare(r)
             names = {re.sub(r"\W", "", r.get("handelsbenaming") or "").upper() for r in found}
             for group in clusters(found):
                 if sum(r["n"] for r in group) >= max(MIN_CARS, MIN_SHARE * total):
-                    v = version(group, m["model"], names, today)
+                    v = version(group, m["model"], names, today, fields)
                     if v:
-                        versions.append(within_limits(v, fields))
-        # Two groups can round to the same id: the one with more cars came from the same car, keep the first.
-        unique = {}
-        for v in sorted(without_repeats(versions), key=lambda v: (v["years"]["from"], v["id"], json.dumps(v))):
-            unique.setdefault(v["id"], v)
-        versions = []
-        for v in unique.values():
+                        versions.append(v)
+                        cars[id(v)] = sum(r["n"] for r in group)
+        versions = sorted(told_apart(without_repeats(versions), cars), key=lambda v: (v["years"]["from"], v["id"]))
+        for v in versions:
             v["sources"]["rdw"] = {**RDW, "checkedAt": today.isoformat()}
-            versions.append(add_supplement(v, supplement["models"].get(m["path"], []), supplement["sources"]))
+            add_supplement(v, supplement["models"].get(m["path"], []), supplement["sources"])
         if not versions:
             if old and len(by_hand) < len(old["versions"]):
                 print(f"{m['path']}: no longer in the register, kept as it was")
@@ -580,13 +615,21 @@ def joined(ver, group, *fields):
     return " / ".join("?" if v is None else fmt(v) for v in values) if any(v is not None for v in values) else ""
 
 
+def credited(ver, group, text):
+    """The value with its source, in a version from the register whose battery or charging came from elsewhere."""
+    source = value(ver, group, "source")
+    if not text or "rdw" not in ver["sources"] or source == "rdw":
+        return text
+    return f"{text} ({ver['letters'][list(ver['sources']).index(source)]})"
+
+
 # Columns of the version table: header, how to read it, and the fields it shows (the rest go in a list).
 COLUMNS = [
     ("Mercado", lambda v: v["market"], []),
     ("Anos", years_text, []),
-    ("Bateria (kWh)", battery, ["battery.usableKwh", "battery.grossKwh", "battery.statedKwh"]),
-    ("AC (kW)", lambda v: joined(v, "charging", "acKw"), ["charging.acKw"]),
-    ("DC (kW)", lambda v: joined(v, "charging", "dcKw"), ["charging.dcKw"]),
+    ("Bateria (kWh)", lambda v: credited(v, "battery", battery(v)), ["battery.usableKwh", "battery.grossKwh", "battery.statedKwh"]),
+    ("AC (kW)", lambda v: credited(v, "charging", joined(v, "charging", "acKw")), ["charging.acKw"]),
+    ("DC (kW)", lambda v: credited(v, "charging", joined(v, "charging", "dcKw")), ["charging.dcKw"]),
     ("10-80 % (min)", lambda v: joined(v, "charging", "dcMinutes10to80"), ["charging.dcMinutes10to80"]),
     ("WLTP (km)", lambda v: joined(v, "range", "wltpKm"), ["range.wltpKm"]),
     ("Wh/km", lambda v: joined(v, "range", "wltpWhKm"), ["range.wltpWhKm"]),
@@ -624,7 +667,7 @@ def detail(ver, fields):
             else:
                 text = {"serie": "de série", "nao": "não"}.get(x, fmt(x)) + (f" {f['unit']}" if f.get("unit") else "")
             out.append(f"{f['pt']}: {text}")
-    return "; ".join(out)
+    return credited(ver, "charging" if "charging" in ver else "battery", "; ".join(out))
 
 
 def slug_of(path):
@@ -674,14 +717,17 @@ def rendered():
         files[f"marcas/{slug}.md"] = "\n".join([
             f"# {brand}", "",
             "Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor"
-            " não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.",
+            " não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos"
+            " nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL,"
+            " o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).",
             "", "\n\n".join(blocks), "", "## Fontes", "", *legend, ""])
     files["index.md"] = "\n".join([
         "# Índice do catálogo de veículos elétricos", "",
         "Um modelo por linha, com o mínimo e o máximo de todas as versões. Serve para escolher modelos: para responder sobre uma"
         " versão, abre `marcas/<marca>.md`, com a marca tal como está na primeira coluna.", "",
         "Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que nenhuma fonte deu. PT diz se há uma versão com"
-        " fonte portuguesa. Anos com o fim em aberto: ainda se vende.", "",
+        " fonte portuguesa. Anos com o fim em aberto: ainda havia carros novos quando a fonte foi lida, o que não garante que hoje"
+        " se possa encomendar.", "",
         "| Marca | Modelo | Tipo | Anos | WLTP (km) | Bateria (kWh) | AC (kW) | DC (kW) | Comp. (mm) | Lugares | Reboque (kg) | PT |",
         "|" + "---|" * 12, *index, ""])
     return files

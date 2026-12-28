@@ -2,7 +2,9 @@
 
 import collections
 import datetime as dt
+import http.client
 import importlib.util
+import io
 import json
 import os
 import re
@@ -16,6 +18,7 @@ SPEC = importlib.util.spec_from_file_location("sync_ev_data", ROOT / "scripts/sy
 sync = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(sync)
 TODAY = dt.date(2026, 12, 28)
+FIELDS = json.loads((ROOT / "knowledge/vehicles/fields.json").read_text(encoding="utf-8"))["groups"]
 
 
 def row(*, name="EV9", kw=150, wltp=500, use=160, kerb=1900, layout="traseira", n=100, code="A", approval=None, **over):
@@ -27,6 +30,7 @@ def row(*, name="EV9", kw=150, wltp=500, use=160, kerb=1900, layout="traseira", 
     for key, x in {"len": 430, "wid": 185, "hei": 156, "wb": 268, "kerb": kerb, "gross": 2355, "towb": 1000, "towu": 750,
                    "seats": 5, "doors": 5, "vmax": 170, **over}.items():
         r[key + "0"], r[key + "1"], r[key + "a"] = x if isinstance(x, tuple) else (x, x, x)
+    r["towbc"], r["towuc"] = (n if r[key] else 0 for key in ("towb0", "towu0"))
     return r
 
 
@@ -34,7 +38,8 @@ def versions(*rows):
     rows = list(rows)
     for r in rows:
         sync.prepare(r)
-    found = [sync.version(g, "EV9", {r["handelsbenaming"] for r in rows}, TODAY) for g in sync.clusters(rows)]
+    found = [sync.version(g, "EV9", {r["handelsbenaming"] for r in rows}, TODAY, FIELDS)
+             for g in sync.clusters(rows)]
     return sorted((v for v in found if v), key=lambda v: v["id"])
 
 
@@ -83,6 +88,33 @@ class Importer(unittest.TestCase):
         [v] = versions(row(towb=3303))
         self.assertNotIn("towBrakedKg", v["mass"])
 
+    def test_towing_capacity_of_a_few_cars_is_not_the_version_s(self):
+        [v] = versions(row(n=900, towb=None, towu=None), row(n=100, code="B"))
+        self.assertNotIn("towBrakedKg", v["mass"])
+        some = row(n=100)
+        some["towbc"] = 6  # min, max and average say 1000 for all, but only six cars have it
+        [v] = versions(some)
+        self.assertEqual((v["mass"].get("towBrakedKg"), v["mass"]["towUnbrakedKg"]), (None, 750))
+
+    def test_a_value_outside_the_limits_is_not_in_the_name_either(self):
+        [v] = versions(row(wltp=5000, use=160))
+        self.assertNotIn("wltpKm", v["range"])
+        self.assertNotIn("5000", v["name"] + v["id"])
+
+    def test_many_small_rows_are_still_a_version(self):
+        self.assertEqual(len(versions(*(row(n=10, code=f"V{i}") for i in range(60)))), 1)
+
+    def test_versions_with_the_same_id_are_told_apart_or_the_larger_stays(self):
+        def van(length, speed, kerb=2000):
+            return {"id": "nl-90kw", "name": "90 kW", "body": {"lengthMm": length}, "drive": {"topSpeedKmh": speed}, "mass": {"kerbKg": kerb}}
+        with patch("builtins.print"):
+            vans = [van(5080, 110), van(5480, 110), van(5480, 90)]
+            found = sync.told_apart(vans, {id(v): 10 for v in vans})
+            self.assertEqual([v["id"] for v in found], ["nl-90kw-5080mm", "nl-90kw-5480mm-110kmh", "nl-90kw-5480mm-90kmh"])
+            self.assertEqual(found[1]["name"], "90 kW, 5480 mm, 110 km/h")
+            twins = [van(5080, 110), van(5080, 110)]
+            self.assertEqual(sync.told_apart(twins, {id(twins[0]): 5, id(twins[1]): 50}), [twins[1]])
+
     def test_battery_only_from_a_name_that_states_one(self):
         both = versions(row(name="LEAF 40KWH", code="A", wltp=270), row(name="LEAF 62KWH", code="B", wltp=385))
         self.assertEqual([v["battery"]["statedKwh"] for v in both], [40, 62])
@@ -99,6 +131,27 @@ class Importer(unittest.TestCase):
         self.assertTrue(sync.applies(rule, v))
         self.assertFalse(sync.applies({**rule, "where": {**rule["where"], "layout": "integral"}}, v))
         self.assertFalse(sync.applies({**rule, "where": {"years": [2024, 2025]}}, v))
+
+
+class Query(unittest.TestCase):
+    """A read that isn't whole must stop the sync."""
+
+    def answer(self, *answers):
+        def urlopen(*_, **__):
+            a = next(it)
+            if isinstance(a, Exception):
+                raise a
+            return io.BytesIO(json.dumps(a).encode())
+        it = iter(answers)
+        with patch.object(sync.urllib.request, "urlopen", urlopen), patch.object(sync.time, "sleep"):
+            return sync.query("x", limit=2)
+
+    def test_a_connection_cut_halfway_is_tried_again(self):
+        self.assertEqual(self.answer(http.client.IncompleteRead(b"["), [{"a": 1}]), [{"a": 1}])
+
+    def test_a_full_page_may_have_left_rows_out(self):
+        with self.assertRaises(SystemExit):
+            self.answer([{"a": 1}, {"a": 2}])
 
 
 class Fetch(unittest.TestCase):

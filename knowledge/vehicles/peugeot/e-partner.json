@@ -81,7 +81,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
       "range": {"source": "rdw", "wltpKm": 269, "wltpWhKm": 210},
       "body": {"source": "rdw", "lengthMm": 4753, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2975, "doors": 3, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1707, "grossKg": 2385, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1707, "grossKg": 2385, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-dianteira-271km-2021",
@@ -101,7 +101,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
       "range": {"source": "rdw", "wltpKm": 271, "wltpWhKm": 207},
       "body": {"source": "rdw", "lengthMm": 4403, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2785, "doors": 3, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1665, "grossKg": 2390, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1665, "grossKg": 2390, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-dianteira-321km-2024",
@@ -121,7 +121,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
       "range": {"source": "rdw", "wltpKm": 321, "wltpWhKm": 195},
       "body": {"source": "rdw", "lengthMm": 4753, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2975, "doors": 3, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1816, "grossKg": 2450, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1816, "grossKg": 2450, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-dianteira-331km-2024",
@@ -161,7 +161,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
       "range": {"source": "rdw", "wltpKm": 333, "wltpWhKm": 187},
       "body": {"source": "rdw", "lengthMm": 4403, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2785, "doors": 3, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1749, "grossKg": 2455, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1749, "grossKg": 2455, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-dianteira-335km-2024",

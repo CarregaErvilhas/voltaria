@@ -1,6 +1,6 @@
 # BYD
 
-Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL, o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).
 
 ## Atto 2
 
@@ -15,9 +15,9 @@ Ligeiro de passageiros.
 
 Ligeiro de passageiros.
 
-| Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 150 kW, tração dianteira, 420 km | NL | 2022-2026 | 60,5 | 420 | 160 | 150 | dianteira | 160 | 4455 / 1875 / 1615 | 2720 | 5 / 5 | 1825 / 2160 | 750 / 750 | F1, F2 |
+| Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Fontes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 150 kW, tração dianteira, 420 km | NL | 2022-2026 | 60,5 (F2) | 420 | 160 | 150 | dianteira | 160 | 4455 / 1875 / 1615 | 2720 | 5 / 5 | 1825 / 2160 | F1, F2 |
 
 ## Atto 3 Evo
 
@@ -34,7 +34,7 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 150 kW, tração dianteira, 427 km | NL | 2023- | 60,5 | 427 | 159 | 150 | dianteira | 160 | 4290 / 1770 / 1570 | 2700 | 5 / 5 | 1733 / 2068 | F1, F2 |
+| 150 kW, tração dianteira, 427 km | NL | 2023- | 60,5 (F2) | 427 | 159 | 150 | dianteira | 160 | 4290 / 1770 / 1570 | 2700 | 5 / 5 | 1733 / 2068 | F1, F2 |
 
 ## Dolphin Surf
 
@@ -60,7 +60,7 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| tração integral, 521 km | NL | 2022- | 85,4 | 521 | 185 | integral | 180 | 4995 / 1910 / 1495 | 2920 | 5 / 4 | 2325 / 2660 | F1, F2 |
+| tração integral, 521 km | NL | 2022- | 85,4 (F2) | 521 | 185 | integral | 180 | 4995 / 1910 / 1495 | 2920 | 5 / 4 | 2325 / 2660 | F1, F2 |
 
 ## Seal
 
@@ -69,8 +69,8 @@ Ligeiro de passageiros.
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 170 kW, tração traseira, 460 km | NL | 2025- | ? | 460 | 154 | 170 | traseira | 220 | 4800 / 1875 / 1460 | 2920 | 5 / 4 | 2045 / 2380 | 750 / 750 | F1 |
-| 230 kW, tração traseira, 570 km | NL | 2024- | 82,6 | 570 | 166 | 230 | traseira | 180 | 4800 / 1875 / 1460 | 2920 | 5 / 4 | 2130 / 2501 | 1000 / 750 | F1, F2 |
-| tração integral, 520 km | NL | 2024- | 82,6 | 520 | 182 | ? | integral | 180 | 4800 / 1875 / 1460 | 2920 | 5 / 4 | 2130 / 2501 | 1500 / 750 | F1, F2 |
+| 230 kW, tração traseira, 570 km | NL | 2024- | 82,6 (F2) | 570 | 166 | 230 | traseira | 180 | 4800 / 1875 / 1460 | 2920 | 5 / 4 | 2130 / 2501 | 1000 / 750 | F1, F2 |
+| tração integral, 520 km | NL | 2024- | 82,6 (F2) | 520 | 182 | ? | integral | 180 | 4800 / 1875 / 1460 | 2920 | 5 / 4 | 2130 / 2501 | ? | F1, F2 |
 
 ## Seal U
 
@@ -78,7 +78,7 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 160 kW, tração dianteira, 420 km | NL | 2024- | 71,8 | 420 | 199 | 160 | dianteira | 175 | 4785 / 1890 / 1668 | 2765 | 5 / 5 | 2095 / 2430 | 1300 / 750 | F1, F2 |
+| 160 kW, tração dianteira, 420 km | NL | 2024- | 71,8 (F2) | 420 | 199 | 160 | dianteira | 175 | 4785 / 1890 / 1668 | 2765 | 5 / 5 | 2095 / 2430 | 1300 / 750 | F1, F2 |
 | 160 kW, tração dianteira, 500 km | NL | 2024- | ? | 500 | 205 | 160 | dianteira | 175 | 4785 / 1890 / 1668 | 2765 | 5 / 5 | 2222 / 2557 | 1300 / 750 | F1 |
 
 ## Sealion 7
@@ -97,7 +97,7 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| tração integral, 530 km | NL | 2024-2026 | 108,8 | 530 | 240 | integral | 190 | 4970 / 1955 / 1745 | 2820 | 7 / 5 | 2705 / 3204 | 1500 / 750 | F1, F2 |
+| tração integral, 530 km | NL | 2024-2026 | 108,8 (F2) | 530 | 240 | integral | 190 | 4970 / 1955 / 1745 | 2820 | 7 / 5 | 2705 / 3204 | 1500 / 750 | F1, F2 |
 | tração integral, 400 km | NL | 2022-2024 | ? | 400 | 238 | integral | 180 | 4870 / 1950 / 1725 | 2820 | 7 / 5 | 2564 / 3060 | 1500 / 750 | F1 |
 
 ## Fontes

@@ -22,7 +22,7 @@
       "drive": {"source": "rdw", "powerKw": 170, "layout": "dianteira", "topSpeedKmh": 135},
       "range": {"source": "rdw", "wltpKm": 319, "wltpWhKm": 291},
       "body": {"source": "rdw", "lengthMm": 5490, "widthMm": 1980, "heightMm": 2500, "wheelbaseMm": 3600, "doors": 4, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2375, "grossKg": 3500, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2375, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-170kw-dianteira-328km-2025",

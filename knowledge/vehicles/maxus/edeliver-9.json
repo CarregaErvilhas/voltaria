@@ -22,7 +22,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 100},
       "range": {"source": "rdw", "wltpKm": 186, "wltpWhKm": 302},
       "body": {"source": "rdw", "lengthMm": 5546, "widthMm": 2062, "heightMm": 2525, "wheelbaseMm": 3366, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2375, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2375, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-150kw-dianteira-236km-2021",
@@ -43,6 +43,26 @@
       "range": {"source": "rdw", "wltpKm": 236, "wltpWhKm": 324},
       "body": {"source": "rdw", "lengthMm": 5940, "widthMm": 2062, "heightMm": 2535, "wheelbaseMm": 3760, "doors": 4, "seats": 3},
       "mass": {"source": "rdw", "kerbKg": 2595, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-dianteira-236km-2021-100kmh",
+      "name": "MAXUS EDELIVER 9, 150 kW, tração dianteira, 236 km, 100 km/h",
+      "years": {"from": 2021, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 100},
+      "range": {"source": "rdw", "wltpKm": 236, "wltpWhKm": 324},
+      "body": {"source": "rdw", "lengthMm": 5940, "widthMm": 2062, "heightMm": 2730, "wheelbaseMm": 3760, "doors": 2, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2595, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-150kw-dianteira-281km-2022",
@@ -102,11 +122,31 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 100},
       "range": {"source": "rdw", "wltpKm": 236, "wltpWhKm": 324},
       "body": {"source": "rdw", "lengthMm": 5546, "widthMm": 2062, "heightMm": 2535, "wheelbaseMm": 3366, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2535, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2535, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
-      "id": "nl-150kw-dianteira-289km-2024",
-      "name": "150 kW, tração dianteira, 289 km",
+      "id": "nl-150kw-dianteira-289km-2024-5546mm",
+      "name": "MAXUS EDELIVER 9, 150 kW, tração dianteira, 289 km, 5546 mm",
+      "years": {"from": 2024, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 289, "wltpWhKm": 271},
+      "body": {"source": "rdw", "lengthMm": 5546, "widthMm": 2062, "heightMm": 2535, "wheelbaseMm": 3366, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2535, "grossKg": 3500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-dianteira-289km-2024-5546mm-100kmh",
+      "name": "150 kW, tração dianteira, 289 km, 5546 mm, 100 km/h",
       "years": {"from": 2024, "to": 2025},
       "market": "NL",
       "sources": {
@@ -123,6 +163,26 @@
       "range": {"source": "rdw", "wltpKm": 289, "wltpWhKm": 271},
       "body": {"source": "rdw", "lengthMm": 5546, "widthMm": 2062, "wheelbaseMm": 3366, "doors": 4, "seats": 3},
       "mass": {"source": "rdw", "kerbKg": 2535, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-dianteira-289km-2024-5940mm",
+      "name": "MAXUS EDELIVER 9, 150 kW, tração dianteira, 289 km, 5940 mm",
+      "years": {"from": 2024, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 289, "wltpWhKm": 271},
+      "body": {"source": "rdw", "lengthMm": 5940, "widthMm": 2062, "heightMm": 2535, "wheelbaseMm": 3760, "doors": 2, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2595, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-150kw-dianteira-359km-2024",
@@ -142,7 +202,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira"},
       "range": {"source": "rdw", "wltpKm": 359, "wltpWhKm": 263},
       "body": {"source": "rdw", "lengthMm": 5940, "widthMm": 2062, "heightMm": 2535, "wheelbaseMm": 3760, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2715, "grossKg": 3500, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2715, "grossKg": 3500, "towUnbrakedKg": 750}
     }
   ]
 }

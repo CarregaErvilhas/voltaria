@@ -62,7 +62,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira"},
       "range": {"source": "rdw", "wltpKm": 339, "wltpWhKm": 293.5},
       "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1859, "wheelbaseMm": 3200, "doors": 5, "seats": 7},
-      "mass": {"source": "rdw", "kerbKg": 2635, "grossKg": 3500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2635, "grossKg": 3500}
     },
     {
       "id": "nl-150kw-dianteira-343km-2020",

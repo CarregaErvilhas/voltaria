@@ -42,7 +42,7 @@
       "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 100},
       "range": {"source": "rdw", "wltpKm": 166, "wltpWhKm": 311},
       "body": {"source": "rdw", "lengthMm": 5413, "widthMm": 2050, "heightMm": 2567, "wheelbaseMm": 3450, "doors": 3, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2440, "grossKg": 3500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2440, "grossKg": 3500}
     },
     {
       "id": "nl-90kw-dianteira-269km-2021",
@@ -141,7 +141,7 @@
       },
       "drive": {"source": "rdw", "powerKw": 205, "layout": "dianteira", "topSpeedKmh": 130},
       "body": {"source": "rdw", "lengthMm": 5998, "widthMm": 2050, "heightMm": 2612, "wheelbaseMm": 4035, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2865, "grossKg": 3500, "towBrakedKg": 2400, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2865, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-205kw-dianteira-2890kg-2024",

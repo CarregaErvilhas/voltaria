@@ -1,6 +1,6 @@
 # Mazda
 
-Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL, o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).
 
 ## 6e
 
@@ -26,9 +26,9 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | AC (kW) | DC (kW) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 107 kW, tração dianteira, 200 km | NL | 2020-2024 | 6,6 | 50 | 200 | 190 | 107 | dianteira | 140 | 4395 / 1795 / 1555 | 2655 | 5 / 4 | 1720 / 2119 | F1, F2 |
+| 107 kW, tração dianteira, 200 km | NL | 2020-2024 | 6,6 (F2) | 50 (F2) | 200 | 190 | 107 | dianteira | 140 | 4395 / 1795 / 1555 | 2655 | 5 / 4 | 1720 / 2119 | F1, F2 |
 
-- **107 kW, tração dianteira, 200 km** (NL, 2020-2024): Fichas: T2, CCS; Fases em AC: 1.
+- **107 kW, tração dianteira, 200 km** (NL, 2020-2024): Fichas: T2, CCS; Fases em AC: 1 (F2).
 
 ## Fontes
 

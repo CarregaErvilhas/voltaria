@@ -48,7 +48,7 @@
       },
       "drive": {"source": "rdw", "layout": "dianteira", "topSpeedKmh": 135},
       "body": {"source": "rdw", "lengthMm": 4085, "widthMm": 1730, "heightMm": 1562, "wheelbaseMm": 2588, "doors": 4, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 1503, "grossKg": 1943, "towBrakedKg": 750},
+      "mass": {"source": "rdw", "kerbKg": 1503, "grossKg": 1943},
       "battery": {"source": "occ", "statedKwh": 22}
     },
     {
@@ -155,7 +155,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 140},
       "range": {"source": "rdw", "wltpKm": 349, "wltpWhKm": 182},
       "body": {"source": "rdw", "lengthMm": 4085, "widthMm": 1730, "heightMm": 1562, "wheelbaseMm": 2588, "doors": 5, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 1577, "grossKg": 1988, "towBrakedKg": 750, "towUnbrakedKg": 750},
+      "mass": {"source": "rdw", "kerbKg": 1577, "grossKg": 1988},
       "battery": {"source": "occ", "usableKwh": 52},
       "charging": {"source": "occ", "connectors": ["T2", "CCS"], "acKw": 22, "acPhases": 3, "dcKw": 46, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 52, "kw": 46}, {"soc": 80, "kw": 27}, {"soc": 100, "kw": 22}]}
     },

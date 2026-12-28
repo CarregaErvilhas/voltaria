@@ -10,7 +10,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Regras
 
 - Não digas de memória uma característica de um carro. Procura-a aqui e diz de que versão e de que anos é.
-- **Diz sempre de que mercado vem o valor e quando foi lido.** Está na coluna "Mercado" e na secção "Fontes" do ficheiro da marca.
+- **Diz sempre de que mercado vem o valor e quando foi lido.** Está na secção "Fontes" do ficheiro da marca. Numa versão `NL`, o valor com uma fonte entre parênteses, como `64 útil (F2)`, vem dessa fonte e tem o mercado e a data dela; os outros vêm do registo holandês.
 - **`?` quer dizer que não sabemos.** Não o completes nem digas que o carro não tem. Diz que falta e procura na ficha da marca em Portugal.
 - Uma versão do mercado `NL` não prova que o carro se vende ou vendeu em Portugal, nem com esse equipamento. Diz isso quando a pergunta é sobre comprar.
 - Se houver uma versão `PT` igual, usa essa.
@@ -55,10 +55,11 @@ Traduz o que a pessoa quer em colunas, e diz que critério usaste:
 
 - **WLTP:** a autonomia mais baixa e o consumo mais alto entre as opções da versão (jantes, equipamento). A marca costuma anunciar o valor mais alto. Um carro anterior a 2018 pode não ter WLTP: não lhe dês o valor do NEDC como se fosse.
 - **Bateria:** "útil" é o que o carro usa e "total" inclui a reserva. Sem indicação, a fonte não disse qual é.
-- **AC:** a potência de série. Pode haver um carregador de bordo mais potente como opção.
+- **AC:** a potência de série nas versões `PT`. Nas `NL` vem de uma base aberta, que pode ter guardado a do carregador de bordo opcional: diz para confirmar no carro.
 - **Potência com tração integral:** falta na maioria das versões `NL`, porque o registo mistura a de um motor com a do conjunto.
+- **Reboque:** nas versões `NL` só aparece quando a maioria dos carros o tem registado. Um `?` pode ser um carro que não reboca ou um que só reboca com o gancho de origem.
 - **Massa em ordem de marcha:** inclui 75 kg de condutor. A diferença para a massa máxima é o que o carro pode levar, passageiros incluídos.
-- **Anos:** quando se matricularam carros novos dessa versão nesse mercado. Pode não coincidir com Portugal.
+- **Anos:** quando se matricularam carros novos dessa versão nesse mercado. Pode não coincidir com Portugal. Sem ano final, ainda havia carros novos quando a fonte foi lida: não prova que hoje se possa encomendar.
 - **"Valor não confirmado na marca":** vem de uma base aberta feita por voluntários. Só está aqui se for coerente com o consumo e a autonomia homologados. Diz que falta confirmar.
 
 ## Confusões a corrigir

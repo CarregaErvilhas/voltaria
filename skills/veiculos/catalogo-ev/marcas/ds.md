@@ -1,6 +1,6 @@
 # DS
 
-Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL, o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).
 
 ## DS 3 E-Tense
 
@@ -9,9 +9,9 @@ Ligeiro de passageiros.
 | Versão | Mercado | Anos | Bateria (kWh) | DC (kW) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 115 kW, tração dianteira, 394 km | NL | 2023-2025 | ? | ? | 394 | 156 | 115 | dianteira | 150 | 4118 / 1791 / 1536 | 2558 | 5 / 4 | 1625 / 2008 | F1 |
-| 100 kW, tração dianteira, 317 km | NL | 2019-2023 | 46 útil | 100 | 317 | 178 | 100 | dianteira | 150 | 4118 / 1791 / 1536 | 2558 | 5 / 4 | 1598 / 1975 | F1, F2 |
+| 100 kW, tração dianteira, 317 km | NL | 2019-2023 | 46 útil (F2) | 100 (F2) | 317 | 178 | 100 | dianteira | 150 | 4118 / 1791 / 1536 | 2558 | 5 / 4 | 1598 / 1975 | F1, F2 |
 
-- **100 kW, tração dianteira, 317 km** (NL, 2019-2023): Fichas: T2, CCS.
+- **100 kW, tração dianteira, 317 km** (NL, 2019-2023): Fichas: T2, CCS (F2).
 
 ## N°4
 

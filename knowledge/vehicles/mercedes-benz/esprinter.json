@@ -65,26 +65,6 @@
       "mass": {"source": "rdw", "grossKg": 3500}
     },
     {
-      "id": "nl-100kw-traseira-179km-2024",
-      "name": "100 kW, tração traseira, 179 km",
-      "years": {"from": 2024, "to": 2026},
-      "market": "NL",
-      "sources": {
-        "rdw": {
-          "kind": "base-aberta",
-          "licence": "CC0-1.0",
-          "market": "NL",
-          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
-          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
-          "checkedAt": "2026-12-28"
-        }
-      },
-      "drive": {"source": "rdw", "powerKw": 100, "layout": "traseira"},
-      "range": {"source": "rdw", "wltpKm": 179, "wltpWhKm": 347.1},
-      "body": {"source": "rdw", "lengthMm": 6967, "widthMm": 2020, "heightMm": 2616, "wheelbaseMm": 4325, "doors": 6, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 2665, "grossKg": 3500, "towBrakedKg": 2000, "towUnbrakedKg": 750}
-    },
-    {
       "id": "nl-100kw-traseira-201km-2024",
       "name": "100 kW, tração traseira, 201 km",
       "years": {"from": 2024, "to": null},
@@ -102,7 +82,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "traseira"},
       "range": {"source": "rdw", "wltpKm": 201, "wltpWhKm": 305.1},
       "body": {"source": "rdw", "lengthMm": 5932, "widthMm": 2020, "heightMm": 2620, "wheelbaseMm": 3665, "doors": 6, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2520, "grossKg": 3500, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2520, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-traseira-253km-2024",
@@ -122,7 +102,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "traseira", "topSpeedKmh": 120},
       "range": {"source": "rdw", "wltpKm": 253, "wltpWhKm": 352.9},
       "body": {"source": "rdw", "lengthMm": 6967, "widthMm": 2020, "heightMm": 2616, "wheelbaseMm": 4325, "doors": 6, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 2790, "grossKg": 3500, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2790, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-traseira-254km-2024",
@@ -142,7 +122,7 @@
       "drive": {"source": "rdw", "powerKw": 100, "layout": "traseira"},
       "range": {"source": "rdw", "wltpKm": 254, "wltpWhKm": 351.4},
       "body": {"source": "rdw", "lengthMm": 5932, "widthMm": 2020, "heightMm": 2620, "wheelbaseMm": 3665, "doors": 6, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2705, "grossKg": 3500, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2705, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-100kw-traseira-262km-2024",
@@ -202,7 +182,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 120},
       "range": {"source": "rdw", "wltpKm": 243, "wltpWhKm": 364.2},
       "body": {"source": "rdw", "lengthMm": 6967, "widthMm": 2020, "heightMm": 2616, "wheelbaseMm": 4325, "doors": 6, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2790, "grossKg": 3500, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2790, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-150kw-traseira-256km-2024",
@@ -222,7 +202,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 120},
       "range": {"source": "rdw", "wltpKm": 256, "wltpWhKm": 348.2},
       "body": {"source": "rdw", "lengthMm": 5932, "widthMm": 2020, "heightMm": 2620, "wheelbaseMm": 3665, "doors": 6, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2705, "grossKg": 3500, "towBrakedKg": 2000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2705, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-150kw-traseira-262km-2024",

@@ -30,7 +30,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 167},
       "range": {"source": "rdw", "wltpKm": 455, "wltpWhKm": 159},
       "body": {"source": "rdw", "lengthMm": 4375, "widthMm": 1805, "heightMm": 1570, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 1812, "grossKg": 2230, "towBrakedKg": 300, "towUnbrakedKg": 300},
+      "mass": {"source": "rdw", "kerbKg": 1812, "grossKg": 2230},
       "battery": {"source": "occ", "usableKwh": 64},
       "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 77, "dcCurve": [{"soc": 0, "kw": 70}, {"soc": 40, "kw": 77}, {"soc": 42, "kw": 70}, {"soc": 53, "kw": 71}, {"soc": 55, "kw": 57}, {"soc": 71, "kw": 58}, {"soc": 72, "kw": 38}, {"soc": 76, "kw": 38}, {"soc": 78, "kw": 25}, {"soc": 88, "kw": 25}, {"soc": 100, "kw": 8}]}
     },

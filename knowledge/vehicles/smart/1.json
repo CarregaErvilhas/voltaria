@@ -71,7 +71,7 @@
       "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 180},
       "range": {"source": "rdw", "wltpKm": 310, "wltpWhKm": 181},
       "body": {"source": "rdw", "lengthMm": 4270, "widthMm": 1822, "heightMm": 1636, "wheelbaseMm": 2750, "doors": 5, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 1855, "grossKg": 2205, "towBrakedKg": 1600, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1855, "grossKg": 2205}
     }
   ]
 }

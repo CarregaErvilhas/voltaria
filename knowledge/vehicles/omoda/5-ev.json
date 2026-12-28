@@ -22,7 +22,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 172},
       "range": {"source": "rdw", "wltpKm": 402, "wltpWhKm": 169},
       "body": {"source": "rdw", "lengthMm": 4424, "widthMm": 1830, "heightMm": 1588, "wheelbaseMm": 2630, "doors": 5, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 1785, "grossKg": 2246, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1785, "grossKg": 2246, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-155kw-dianteira-430km-2026",

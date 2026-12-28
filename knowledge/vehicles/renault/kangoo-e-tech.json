@@ -22,7 +22,7 @@
       "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
       "range": {"source": "rdw", "wltpKm": 276, "wltpWhKm": 197},
       "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1859, "heightMm": 1812, "wheelbaseMm": 2716, "doors": 5, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1683, "grossKg": 2220, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1683, "grossKg": 2220, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-90kw-dianteira-255km-2023",
@@ -42,7 +42,7 @@
       "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
       "range": {"source": "rdw", "wltpKm": 255, "wltpWhKm": 217},
       "body": {"source": "rdw", "lengthMm": 4910, "widthMm": 1859, "heightMm": 1810, "wheelbaseMm": 3100, "doors": 5, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1804, "grossKg": 2510, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 1804, "grossKg": 2510, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-90kw-dianteira-239km-2024",
