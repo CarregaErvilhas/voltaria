@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brand": "Audi",
+  "model": "A6 Avant e-tron",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-210kw-traseira-532km-2025",
+      "name": "A6 AV E-TRON, 210 kW, tração traseira, 532 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 210, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 532, "wltpWhKm": 162},
+      "body": {"source": "rdw", "lengthMm": 4928, "widthMm": 1923, "heightMm": 1530, "wheelbaseMm": 2950, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2185, "grossKg": 2685, "towBrakedKg": 2100, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-270kw-traseira-640km-2025",
+      "name": "A6 AV E-TRON PERFORMANCE, 270 kW, tração traseira, 640 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 270, "layout": "traseira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 640, "wltpWhKm": 167},
+      "body": {"source": "rdw", "lengthMm": 4928, "widthMm": 1923, "heightMm": 1530, "wheelbaseMm": 2950, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2260, "grossKg": 2760, "towBrakedKg": 2100, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-612km-2025",
+      "name": "A6 AV E-TRON QUATTRO, tração integral, 612 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 612, "wltpWhKm": 174},
+      "body": {"source": "rdw", "lengthMm": 4928, "widthMm": 1923, "heightMm": 1530, "wheelbaseMm": 2951, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2370, "grossKg": 2870, "towBrakedKg": 2100, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-616km-2025",
+      "name": "S6 AV E-TRON, tração integral, 616 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 240},
+      "range": {"source": "rdw", "wltpKm": 616, "wltpWhKm": 173},
+      "body": {"source": "rdw", "lengthMm": 4928, "widthMm": 1923, "heightMm": 1517, "wheelbaseMm": 2951, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2410, "grossKg": 2880, "towBrakedKg": 2100, "towUnbrakedKg": 750}
+    }
+  ]
+}

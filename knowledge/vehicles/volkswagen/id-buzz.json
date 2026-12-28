@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "ID. Buzz",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-traseira-407km-2022",
+      "name": "ID. BUZZ PRO 150 KW, 150 kW, tração traseira, 407 km",
+      "years": {"from": 2022, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 145},
+      "range": {"source": "rdw", "wltpKm": 407, "wltpWhKm": 212},
+      "body": {"source": "rdw", "lengthMm": 4712, "widthMm": 1985, "heightMm": 1910, "wheelbaseMm": 2989, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2459, "grossKg": 3000, "towBrakedKg": 1000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 82}
+    },
+    {
+      "id": "nl-210kw-traseira-433km-2024",
+      "name": "ID. BUZZ PRO KR 210 KW, 210 kW, tração traseira, 433 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 210, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 433, "wltpWhKm": 204},
+      "body": {"source": "rdw", "lengthMm": 4712, "widthMm": 1985, "heightMm": 1910, "wheelbaseMm": 2989, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2508, "grossKg": 3000, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-2828kg-2024",
+      "name": "tração integral",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 160},
+      "body": {"source": "rdw", "lengthMm": 4962, "widthMm": 1985, "heightMm": 1920, "wheelbaseMm": 3239, "doors": 5, "seats": 7},
+      "mass": {"source": "rdw", "kerbKg": 2828, "grossKg": 3400, "towBrakedKg": 1600, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-125kw-traseira-329km-2025",
+      "name": "ID. BUZZ PURE KR 125 KW, 125 kW, tração traseira, 329 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 125, "layout": "traseira", "topSpeedKmh": 145},
+      "range": {"source": "rdw", "wltpKm": 329, "wltpWhKm": 204},
+      "body": {"source": "rdw", "lengthMm": 4712, "widthMm": 1985, "heightMm": 1910, "wheelbaseMm": 2989, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2367, "grossKg": 3000, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-210kw-traseira-2716kg-2025",
+      "name": "ID. BUZZ PRO LR 210 KW, 210 kW, tração traseira",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 210, "layout": "traseira", "topSpeedKmh": 160},
+      "body": {"source": "rdw", "lengthMm": 4962, "widthMm": 1985, "heightMm": 1920, "wheelbaseMm": 3239, "doors": 5, "seats": 7},
+      "mass": {"source": "rdw", "kerbKg": 2716, "grossKg": 3340, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-407km-2025",
+      "name": "ID. BUZZ GTX KR 250 KW, tração integral, 407 km",
+      "years": {"from": 2025, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 407, "wltpWhKm": 213},
+      "body": {"source": "rdw", "lengthMm": 4712, "widthMm": 1985, "heightMm": 1910, "wheelbaseMm": 2989, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2631, "grossKg": 3125, "towBrakedKg": 1800, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-140kw-traseira-344km-2026",
+      "name": "ID. BUZZ PURE KR 140 KW, 140 kW, tração traseira, 344 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 140, "layout": "traseira", "topSpeedKmh": 145},
+      "range": {"source": "rdw", "wltpKm": 344, "wltpWhKm": 199},
+      "body": {"source": "rdw", "lengthMm": 4714, "widthMm": 1985, "heightMm": 1910, "wheelbaseMm": 2989, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2422, "grossKg": 3000, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    }
+  ]
+}

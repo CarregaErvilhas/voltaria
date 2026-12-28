@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brand": "Fiat",
+  "model": "E-Doblò",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-259km-2022",
+      "name": "100 kW, tração dianteira, 259 km",
+      "years": {"from": 2022, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 259, "wltpWhKm": 215},
+      "body": {"source": "rdw", "lengthMm": 4403, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2785, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1665, "grossKg": 2390, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-271km-2023",
+      "name": "100 kW, tração dianteira, 271 km",
+      "years": {"from": 2023, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 271, "wltpWhKm": 206},
+      "body": {"source": "rdw", "lengthMm": 4753, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2975, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1707, "grossKg": 2385, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-305km-2024",
+      "name": "100 kW, tração dianteira, 305 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 305, "wltpWhKm": 206},
+      "body": {"source": "rdw", "lengthMm": 4403, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2785, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1749, "grossKg": 2455, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-324km-2024",
+      "name": "100 kW, tração dianteira, 324 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 324, "wltpWhKm": 193},
+      "body": {"source": "rdw", "lengthMm": 4753, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2975, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1816, "grossKg": 2450, "towUnbrakedKg": 750}
+    }
+  ]
+}

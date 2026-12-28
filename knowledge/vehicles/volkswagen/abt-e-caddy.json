@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "ABT e-Caddy",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-83kw-dianteira-1779kg-2020",
+      "name": "83 kW, tração dianteira",
+      "years": {"from": 2020, "to": 2020},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 120},
+      "body": {"source": "rdw", "lengthMm": 4878, "widthMm": 1793, "heightMm": 1830, "wheelbaseMm": 3006, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1779, "grossKg": 2290, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

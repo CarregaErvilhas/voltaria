@@ -29,7 +29,9 @@ MARKET_RE = re.compile(r"^[A-Z]{2}$")  # ISO 3166-1 country, or EU for a Europe-
 CATEGORIES = ("M1", "N1", "M2", "M3", "N2", "N3", "L1e", "L2e", "L3e", "L4e", "L5e", "L6e", "L7e", "EPAC")
 # Who says it. The last one is never presented as official.
 KINDS = ("fabricante", "homologacao", "manual", "medicao", "base-aberta", "terceiro")
-OPEN_LICENCES = ("CC0-1.0", "CC-BY-4.0", "CC-BY-3.0")
+# MIT and CDLA-Permissive-2.0 let us relicense the values as long as their text goes along: it is in
+# skills/veiculos/catalogo-ev/licencas.md, which ships with the catalogue.
+OPEN_LICENCES = ("CC0-1.0", "CC-BY-4.0", "CC-BY-3.0", "MIT", "CDLA-Permissive-2.0")
 # Databases whose terms don't let us copy values into a CC-BY-4.0 file. To unblock one, get written
 # permission, record it in docs/fontes/<name>.md and remove it from here in the same PR.
 BLOCKED = re.compile(r"(^|\.)(ev-database\.[a-z.]+|evkx\.net)$")

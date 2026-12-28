@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Kia",
+  "model": "PV5 Cargo",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-120kw-dianteira-416km-2025",
+      "name": "120 kW, tração dianteira, 416 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 120, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 416, "wltpWhKm": 191},
+      "body": {"source": "rdw", "lengthMm": 4695, "widthMm": 1895, "heightMm": 1899, "wheelbaseMm": 2995, "doors": 5, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1960, "grossKg": 2650, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-89kw-dianteira-297km-2025",
+      "name": "89 kW, tração dianteira, 297 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 89.4, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 297, "wltpWhKm": 190},
+      "body": {"source": "rdw", "lengthMm": 4695, "widthMm": 1895, "heightMm": 1900, "wheelbaseMm": 2995, "doors": 5, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1860, "grossKg": 2650, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-120kw-dianteira-404km-2026",
+      "name": "120 kW, tração dianteira, 404 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 120, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 404, "wltpWhKm": 195},
+      "body": {"source": "rdw", "lengthMm": 4500, "widthMm": 1900, "heightMm": 1900, "wheelbaseMm": 3000, "doors": 5, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1950, "grossKg": 2650, "towUnbrakedKg": 750}
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "brand": "Toyota",
+  "model": "Proace Electric",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-214km-2020",
+      "name": "100 kW, tração dianteira, 214 km",
+      "years": {"from": 2020, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 214, "wltpWhKm": 259},
+      "body": {"source": "rdw", "lengthMm": 5309, "widthMm": 1920, "heightMm": 1948, "wheelbaseMm": 3275, "doors": 3, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 1977, "grossKg": 3100, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-220km-2020",
+      "name": "100 kW, tração dianteira, 220 km",
+      "years": {"from": 2020, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 220, "wltpWhKm": 253},
+      "body": {"source": "rdw", "lengthMm": 4959, "widthMm": 1920, "heightMm": 1910, "wheelbaseMm": 3275, "doors": 3, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 1949, "grossKg": 2875, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-309km-2020",
+      "name": "100 kW, tração dianteira, 309 km",
+      "years": {"from": 2020, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 309, "wltpWhKm": 274},
+      "body": {"source": "rdw", "lengthMm": 5309, "widthMm": 1920, "heightMm": 1955, "wheelbaseMm": 3275, "doors": 4, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2128, "grossKg": 3055, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-315km-2020",
+      "name": "100 kW, tração dianteira, 315 km",
+      "years": {"from": 2020, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 315, "wltpWhKm": 268},
+      "body": {"source": "rdw", "lengthMm": 4959, "widthMm": 1920, "heightMm": 1955, "wheelbaseMm": 3275, "doors": 3, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2100, "grossKg": 3025, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-221km-2021",
+      "name": "100 kW, tração dianteira, 221 km",
+      "years": {"from": 2021, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 221, "wltpWhKm": 251},
+      "body": {"source": "rdw", "lengthMm": 4609, "widthMm": 1920, "heightMm": 1910, "wheelbaseMm": 2925, "doors": 3, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 1913, "grossKg": 2840, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-339km-2025",
+      "name": "100 kW, tração dianteira, 339 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 339, "wltpWhKm": 246},
+      "body": {"source": "rdw", "lengthMm": 5331, "widthMm": 1924, "heightMm": 1955, "wheelbaseMm": 3275, "doors": 3, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2127, "grossKg": 3190, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-341km-2025",
+      "name": "100 kW, tração dianteira, 341 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 341, "wltpWhKm": 244},
+      "body": {"source": "rdw", "lengthMm": 4981, "widthMm": 1924, "heightMm": 1960, "wheelbaseMm": 3275, "doors": 3, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2095, "grossKg": 3230, "towUnbrakedKg": 750}
+    }
+  ]
+}

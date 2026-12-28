@@ -171,7 +171,8 @@ A lei não é clara ou não encontrámos posição oficial. A skill diz que a le
 
 ## Veículos e carregamento
 
-- **Dados da Agência Europeia do Ambiente:** licença do conjunto por confirmar ([bases-de-veiculos.md](fontes/bases-de-veiculos.md)).
+- **Dados da Agência Europeia do Ambiente:** a licença está confirmada (CC BY 4.0); faltam os campos e as matrículas de Portugal, porque o serviço estava em baixo em 2026-12-28 ([bases-de-veiculos.md](fontes/bases-de-veiculos.md)).
+- **Largura do Renault 5 e do Peugeot e-2008:** as fichas portuguesas dão 1808 e 1815 mm sem espelhos, o registo holandês 1774 e 1770 mm. Pode ser a largura com os espelhos recolhidos.
 - **evkx e ev-database:** sem autorização escrita, não se usam.
 - **ISO, UNECE e MOBI.E** recusam programas ou não respondem (tabela acima): estas ligações têm de ser vistas num browser.
 - **Garantias de origem:** que regras do Despacho n.º 6560-B/2021 ficam depois do DL 219-A/2026. Perguntar à DGEG.

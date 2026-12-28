@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "ID. Polo",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-155kw-dianteira-441km-2026",
+      "name": "ID. POLO 155KW, 155 kW, tração dianteira, 441 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 155, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 441, "wltpWhKm": 138},
+      "body": {"source": "rdw", "lengthMm": 4053, "widthMm": 1816, "heightMm": 1530, "wheelbaseMm": 2592, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1576, "grossKg": 2020, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-85kw-dianteira-321km-2026",
+      "name": "ID. POLO 85KW, 85 kW, tração dianteira, 321 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 321, "wltpWhKm": 140},
+      "body": {"source": "rdw", "lengthMm": 4050, "widthMm": 1820, "heightMm": 1530, "wheelbaseMm": 2590, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1569, "grossKg": 2000, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    },
+    {
+      "id": "nl-99kw-dianteira-329km-2026",
+      "name": "ID. POLO 99KW, 99 kW, tração dianteira, 329 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 99, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 329, "wltpWhKm": 137},
+      "body": {"source": "rdw", "lengthMm": 4053, "widthMm": 1816, "heightMm": 1530, "wheelbaseMm": 2592, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1575, "grossKg": 2020, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Škoda",
+  "model": "Epiq",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-155kw-dianteira-433km-2026",
+      "name": "EPIQ 155KW, 155 kW, tração dianteira, 433 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 155, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 433, "wltpWhKm": 140},
+      "body": {"source": "rdw", "lengthMm": 4171, "widthMm": 1798, "heightMm": 1581, "wheelbaseMm": 2597, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1618, "grossKg": 2080, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-85kw-dianteira-325km-2026",
+      "name": "EPIQ 85KW, 85 kW, tração dianteira, 325 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 325, "wltpWhKm": 137},
+      "body": {"source": "rdw", "lengthMm": 4170, "widthMm": 1800, "heightMm": 1580, "wheelbaseMm": 2600, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1602, "grossKg": 2070, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

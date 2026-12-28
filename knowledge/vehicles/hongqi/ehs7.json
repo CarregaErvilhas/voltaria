@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Hongqi",
+  "model": "EHS7",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-253kw-traseira-600km-2025",
+      "name": "253 kW, tração traseira, 600 km",
+      "years": {"from": 2025, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 253, "layout": "traseira", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 600, "wltpWhKm": 198},
+      "body": {"source": "rdw", "lengthMm": 4925, "widthMm": 1950, "heightMm": 1685, "wheelbaseMm": 3000, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2458, "grossKg": 2918, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

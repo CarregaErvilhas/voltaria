@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "KG Mobility",
+  "model": "Musso EV",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-152kw-dianteira-420km-2025",
+      "name": "152 kW, tração dianteira, 420 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 152.2, "layout": "dianteira", "topSpeedKmh": 162},
+      "range": {"source": "rdw", "wltpKm": 420, "wltpWhKm": 230},
+      "body": {"source": "rdw", "lengthMm": 5160, "widthMm": 1920, "heightMm": 1750, "wheelbaseMm": 3150, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2240, "grossKg": 3070, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-379km-2025",
+      "name": "tração integral, 379 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 177},
+      "range": {"source": "rdw", "wltpKm": 379, "wltpWhKm": 259.8},
+      "body": {"source": "rdw", "lengthMm": 5160, "widthMm": 1920, "heightMm": 1750, "wheelbaseMm": 3150, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2360, "grossKg": 3090, "towUnbrakedKg": 750}
+    }
+  ]
+}

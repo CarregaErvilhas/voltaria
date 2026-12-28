@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "brand": "Ford",
+  "model": "Focus Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-dianteira-1700kg-2013",
+      "name": "tração dianteira",
+      "years": {"from": 2013, "to": 2015},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "dianteira", "topSpeedKmh": 137},
+      "body": {"source": "rdw", "lengthMm": 4391, "widthMm": 1823, "wheelbaseMm": 2648, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1700, "grossKg": 2085},
+      "charging": {"source": "occ", "acKw": 6.6, "acPhases": 1}
+    }
+  ]
+}

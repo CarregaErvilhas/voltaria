@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "brand": "Dacia",
+  "model": "Spring",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-33kw-dianteira-230km-2021",
+      "name": "33 kW, tração dianteira, 230 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 33, "layout": "dianteira", "topSpeedKmh": 125},
+      "range": {"source": "rdw", "wltpKm": 230, "wltpWhKm": 139},
+      "body": {"source": "rdw", "lengthMm": 3734, "widthMm": 1579, "heightMm": 1513, "wheelbaseMm": 2423, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1012, "grossKg": 1300},
+      "battery": {"source": "openev", "statedKwh": 26.8}
+    },
+    {
+      "id": "nl-48kw-dianteira-220km-2023",
+      "name": "48 kW, tração dianteira, 220 km",
+      "years": {"from": 2023, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 48, "layout": "dianteira", "topSpeedKmh": 125},
+      "range": {"source": "rdw", "wltpKm": 220, "wltpWhKm": 145},
+      "body": {"source": "rdw", "lengthMm": 3734, "widthMm": 1579, "heightMm": 1485, "wheelbaseMm": 2423, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1035, "grossKg": 1300},
+      "battery": {"source": "openev", "statedKwh": 26.8}
+    },
+    {
+      "id": "nl-33kw-dianteira-225km-2024",
+      "name": "33 kW, tração dianteira, 225 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 33, "layout": "dianteira", "topSpeedKmh": 125},
+      "range": {"source": "rdw", "wltpKm": 225, "wltpWhKm": 141},
+      "body": {"source": "rdw", "lengthMm": 3702, "widthMm": 1587, "heightMm": 1478, "wheelbaseMm": 2423, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1009, "grossKg": 1315},
+      "battery": {"source": "openev", "statedKwh": 26.8}
+    },
+    {
+      "id": "nl-48kw-dianteira-228km-2024",
+      "name": "48 kW, tração dianteira, 228 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 48, "layout": "dianteira", "topSpeedKmh": 125},
+      "range": {"source": "rdw", "wltpKm": 228, "wltpWhKm": 133},
+      "body": {"source": "rdw", "lengthMm": 3702, "widthMm": 1587, "heightMm": 1485, "wheelbaseMm": 2423, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1049, "grossKg": 1315},
+      "battery": {"source": "openev", "statedKwh": 26.8}
+    },
+    {
+      "id": "nl-52kw-dianteira-226km-2026",
+      "name": "52 kW, tração dianteira, 226 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 52, "layout": "dianteira", "topSpeedKmh": 125},
+      "range": {"source": "rdw", "wltpKm": 226, "wltpWhKm": 124},
+      "body": {"source": "rdw", "lengthMm": 3702, "widthMm": 1587, "heightMm": 1478, "wheelbaseMm": 2423, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1070, "grossKg": 1344}
+    },
+    {
+      "id": "nl-75kw-dianteira-225km-2026",
+      "name": "75 kW, tração dianteira, 225 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 75, "layout": "dianteira", "topSpeedKmh": 125},
+      "range": {"source": "rdw", "wltpKm": 225, "wltpWhKm": 124},
+      "body": {"source": "rdw", "lengthMm": 3702, "widthMm": 1587, "heightMm": 1478, "wheelbaseMm": 2423, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1070, "grossKg": 1344}
+    }
+  ]
+}

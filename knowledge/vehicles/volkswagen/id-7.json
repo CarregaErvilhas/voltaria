@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "ID.7",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-210kw-traseira-547km-2023",
+      "name": "210 kW, tração traseira, 547 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 210, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 547, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4961, "widthMm": 1862, "heightMm": 1536, "wheelbaseMm": 2971, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2172, "grossKg": 2640, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-traseira-448km-2026",
+      "name": "ID.7 PURE, 150 kW, tração traseira, 448 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 448, "wltpWhKm": 152},
+      "body": {"source": "rdw", "lengthMm": 4961, "widthMm": 1862, "heightMm": 1536, "wheelbaseMm": 2971, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2062, "grossKg": 2530, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-541km-2026",
+      "name": "ID.7 GTX, tração integral, 541 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 541, "wltpWhKm": 180},
+      "body": {"source": "rdw", "lengthMm": 4961, "widthMm": 1862, "heightMm": 1535, "wheelbaseMm": 2971, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2328, "grossKg": 2790, "towBrakedKg": 1800, "towUnbrakedKg": 750}
+    }
+  ]
+}

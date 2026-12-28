@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "KG Mobility",
+  "model": "Torres EVX",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-152kw-dianteira-462km-2024",
+      "name": "152 kW, tração dianteira, 462 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 152.2, "layout": "dianteira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 462, "wltpWhKm": 193},
+      "body": {"source": "rdw", "lengthMm": 4715, "widthMm": 1890, "heightMm": 1740, "wheelbaseMm": 2680, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1990, "grossKg": 2410, "towBrakedKg": 1500, "towUnbrakedKg": 500}
+    }
+  ]
+}

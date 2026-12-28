@@ -66,6 +66,133 @@
       "range": {"source": "site", "wltpKm": 450, "wltpCityKm": 590, "wltpWhKm": 175},
       "body": {"source": "site", "lengthMm": 4233, "widthMm": 1838, "widthMirrorsMm": 2032, "heightMm": 1550, "wheelbaseMm": 2650, "seats": 5, "frunkL": 7},
       "mass": {"source": "site", "tareKg": 1960, "grossKg": 2335, "towBrakedKg": 1600, "roofKg": 75}
+    },
+    {
+      "id": "nl-integral-448km-2023",
+      "name": "tração integral, 448 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 448, "wltpWhKm": 176},
+      "body": {"source": "rdw", "lengthMm": 4233, "widthMm": 1838, "heightMm": 1550, "wheelbaseMm": 2650, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1960, "grossKg": 2335, "towBrakedKg": 1600, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 69}
+    },
+    {
+      "id": "nl-200kw-traseira-335km-2024",
+      "name": "200 kW, tração traseira, 335 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 335, "wltpWhKm": 172},
+      "body": {"source": "rdw", "lengthMm": 4233, "widthMm": 1838, "heightMm": 1550, "wheelbaseMm": 2650, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1840, "grossKg": 2210, "towBrakedKg": 1000, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 51}
+    },
+    {
+      "id": "nl-200kw-traseira-472km-2024",
+      "name": "200 kW, tração traseira, 472 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 200, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 472, "wltpWhKm": 171},
+      "body": {"source": "rdw", "lengthMm": 4233, "widthMm": 1838, "heightMm": 1550, "wheelbaseMm": 2650, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1850, "grossKg": 2240, "towBrakedKg": 1600, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 69}
+    },
+    {
+      "id": "nl-110kw-traseira-335km-2026",
+      "name": "110 kW, tração traseira, 335 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 110, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 335, "wltpWhKm": 172},
+      "body": {"source": "rdw", "lengthMm": 4233, "widthMm": 1838, "heightMm": 1550, "wheelbaseMm": 2650, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1840, "grossKg": 2210, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-110kw-traseira-475km-2026",
+      "name": "110 kW, tração traseira, 475 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 110, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 475, "wltpWhKm": 170},
+      "body": {"source": "rdw", "lengthMm": 4233, "widthMm": 1838, "heightMm": 1550, "wheelbaseMm": 2650, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1850, "grossKg": 2240, "towBrakedKg": 1200, "towUnbrakedKg": 750}
     }
   ]
 }

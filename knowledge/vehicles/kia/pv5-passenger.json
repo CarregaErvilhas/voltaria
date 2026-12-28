@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Kia",
+  "model": "PV5 Passenger",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-120kw-dianteira-412km-2025",
+      "name": "120 kW, tração dianteira, 412 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 120, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 412, "wltpWhKm": 193},
+      "body": {"source": "rdw", "lengthMm": 4695, "widthMm": 1895, "heightMm": 1899, "wheelbaseMm": 2995, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2145, "grossKg": 2600, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-89kw-dianteira-295km-2026",
+      "name": "89 kW, tração dianteira, 295 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 89.4, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 295, "wltpWhKm": 192},
+      "body": {"source": "rdw", "lengthMm": 4695, "widthMm": 1895, "heightMm": 1899, "wheelbaseMm": 2995, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2065, "grossKg": 2600, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Maxus",
+  "model": "EV80",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-92kw-dianteira-152km-2019",
+      "name": "92 kW, tração dianteira, 152 km",
+      "years": {"from": 2019, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 92, "layout": "dianteira", "topSpeedKmh": 100},
+      "range": {"source": "rdw", "wltpKm": 152, "wltpWhKm": 342},
+      "body": {"source": "rdw", "lengthMm": 5700, "widthMm": 1998, "heightMm": 2552, "wheelbaseMm": 3850, "doors": 4, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2615, "grossKg": 3500, "towUnbrakedKg": 750}
+    }
+  ]
+}

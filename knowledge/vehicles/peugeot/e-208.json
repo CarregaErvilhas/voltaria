@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "brand": "Peugeot",
+  "model": "e-208",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-336km-2020",
+      "name": "100 kW, tração dianteira, 336 km",
+      "years": {"from": 2020, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 336, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4055, "widthMm": 1745, "heightMm": 1465, "wheelbaseMm": 2540, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1530, "grossKg": 1910},
+      "battery": {"source": "occ", "usableKwh": 47.5},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 97, "dcCurve": [{"soc": 0, "kw": 97}, {"soc": 16, "kw": 97}, {"soc": 17, "kw": 78}, {"soc": 46, "kw": 78}, {"soc": 47, "kw": 52}, {"soc": 68, "kw": 52}, {"soc": 69, "kw": 27}, {"soc": 83, "kw": 27}, {"soc": 84, "kw": 11}, {"soc": 100, "kw": 11}]}
+    },
+    {
+      "id": "nl-115kw-dianteira-398km-2024",
+      "name": "115 kW, tração dianteira, 398 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 398, "wltpWhKm": 145},
+      "body": {"source": "rdw", "lengthMm": 4055, "widthMm": 1745, "heightMm": 1465, "wheelbaseMm": 2540, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1530, "grossKg": 1910},
+      "battery": {"source": "openev", "statedKwh": 54}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Goupil",
+  "model": "G6",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-33kw-dianteira-124km-2022",
+      "name": "33 kW, tração dianteira, 124 km",
+      "years": {"from": 2022, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 32.8, "layout": "dianteira", "topSpeedKmh": 80},
+      "range": {"source": "rdw", "wltpKm": 124, "wltpWhKm": 259},
+      "body": {"source": "rdw", "lengthMm": 5500, "widthMm": 1840, "heightMm": 2600, "wheelbaseMm": 3450, "doors": 2, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2115, "grossKg": 2600, "towUnbrakedKg": 750}
+    }
+  ]
+}

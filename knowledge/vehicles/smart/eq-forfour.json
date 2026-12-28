@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "brand": "smart",
+  "model": "EQ forfour",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-60kw-traseira-108km-2017",
+      "name": "60 kW, tração traseira, 108 km",
+      "years": {"from": 2017, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 60, "layout": "traseira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 108, "wltpWhKm": 258},
+      "body": {"source": "rdw", "lengthMm": 3525, "widthMm": 1667, "heightMm": 1554, "wheelbaseMm": 2494, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1200, "grossKg": 1560},
+      "battery": {"source": "occ", "statedKwh": 17.6}
+    },
+    {
+      "id": "nl-60kw-traseira-122km-2018",
+      "name": "60 kW, tração traseira, 122 km",
+      "years": {"from": 2018, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 60, "layout": "traseira"},
+      "range": {"source": "rdw", "wltpKm": 122, "wltpWhKm": 230},
+      "body": {"source": "rdw", "lengthMm": 3525, "widthMm": 1667, "heightMm": 1554, "wheelbaseMm": 2494, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1200, "grossKg": 1560},
+      "battery": {"source": "occ", "statedKwh": 17.6}
+    }
+  ]
+}

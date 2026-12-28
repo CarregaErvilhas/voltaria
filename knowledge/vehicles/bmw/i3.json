@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "brand": "BMW",
+  "model": "i3",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-traseira-1320kg-2013",
+      "name": "tração traseira",
+      "years": {"from": 2013, "to": 2017},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "traseira", "topSpeedKmh": 150},
+      "body": {"source": "rdw", "lengthMm": 3999, "widthMm": 1775, "heightMm": 1578, "wheelbaseMm": 2570, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1320, "grossKg": 1670}
+    },
+    {
+      "id": "nl-125kw-traseira-288km-2017",
+      "name": "125 kW, tração traseira, 288 km",
+      "years": {"from": 2017, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 125, "layout": "traseira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 288, "wltpWhKm": 162},
+      "body": {"source": "rdw", "lengthMm": 4011, "widthMm": 1775, "heightMm": 1598, "wheelbaseMm": 2570, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1345, "grossKg": 1710}
+    },
+    {
+      "id": "nl-traseira-1340kg-2017",
+      "name": "I3S, tração traseira",
+      "years": {"from": 2017, "to": 2018},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "traseira", "topSpeedKmh": 160},
+      "body": {"source": "rdw", "lengthMm": 4006, "widthMm": 1791, "heightMm": 1590, "wheelbaseMm": 2570, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1340, "grossKg": 1700}
+    },
+    {
+      "id": "nl-135kw-traseira-279km-2018",
+      "name": "135 kW, tração traseira, 279 km",
+      "years": {"from": 2018, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 135, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 279, "wltpWhKm": 165},
+      "body": {"source": "rdw", "lengthMm": 4006, "widthMm": 1791, "heightMm": 1590, "wheelbaseMm": 2570, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1365, "grossKg": 1730},
+      "battery": {"source": "occ", "usableKwh": 37.9},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 50, "dcCurve": [{"soc": 0, "kw": 44}, {"soc": 85, "kw": 50}, {"soc": 100, "kw": 3}]}
+    },
+    {
+      "id": "nl-135kw-traseira-345km-2018",
+      "name": "I3S, 135 kW, tração traseira, 345 km",
+      "years": {"from": 2018, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 135, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 345, "wltpWhKm": 140},
+      "body": {"source": "rdw", "lengthMm": 4006, "widthMm": 1791, "heightMm": 1590, "wheelbaseMm": 2570, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1365, "grossKg": 1730},
+      "battery": {"source": "occ", "usableKwh": 37.9},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "acKw": 11, "acPhases": 3, "dcKw": 50, "dcCurve": [{"soc": 0, "kw": 44}, {"soc": 85, "kw": 50}, {"soc": 100, "kw": 3}]}
+    }
+  ]
+}

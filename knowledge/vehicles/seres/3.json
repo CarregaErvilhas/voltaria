@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Seres",
+  "model": "3",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-120kw-dianteira-301km-2021",
+      "name": "120 kW, tração dianteira, 301 km",
+      "years": {"from": 2021, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 120, "layout": "dianteira", "topSpeedKmh": 155},
+      "range": {"source": "rdw", "wltpKm": 301, "wltpWhKm": 180},
+      "body": {"source": "rdw", "lengthMm": 4385, "widthMm": 1850, "heightMm": 1650, "wheelbaseMm": 2655, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1765, "grossKg": 2065}
+    }
+  ]
+}

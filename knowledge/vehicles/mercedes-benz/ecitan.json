@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Mercedes-Benz",
+  "model": "eCitan",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-90kw-dianteira-266km-2023",
+      "name": "90 kW, tração dianteira, 266 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 266, "wltpWhKm": 206.1},
+      "body": {"source": "rdw", "lengthMm": 4910, "widthMm": 1859, "heightMm": 1808, "wheelbaseMm": 3100, "doors": 6, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1780, "grossKg": 2490, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-90kw-dianteira-274km-2023",
+      "name": "90 kW, tração dianteira, 274 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 274, "wltpWhKm": 198.3},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1859, "heightMm": 1808, "wheelbaseMm": 2716, "doors": 6, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1695, "grossKg": 2230, "towUnbrakedKg": 750}
+    }
+  ]
+}

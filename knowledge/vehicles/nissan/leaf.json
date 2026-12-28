@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "brand": "Nissan",
+  "model": "Leaf",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-80kw-dianteira-1600kg-2011",
+      "name": "80 kW, tração dianteira",
+      "years": {"from": 2011, "to": 2013},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 80, "layout": "dianteira", "topSpeedKmh": 145},
+      "body": {"source": "rdw", "lengthMm": 4445, "widthMm": 1770, "heightMm": 1545, "wheelbaseMm": 2690, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1600, "grossKg": 1965},
+      "battery": {"source": "occ", "statedKwh": 24},
+      "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "dcKw": 46, "dcCurve": [{"soc": 0, "kw": 40}, {"soc": 22, "kw": 46}, {"soc": 100, "kw": 10}]}
+    },
+    {
+      "id": "nl-80kw-dianteira-1505kg-2013",
+      "name": "80 kW, tração dianteira",
+      "years": {"from": 2013, "to": 2016},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 80, "layout": "dianteira", "topSpeedKmh": 144},
+      "body": {"source": "rdw", "lengthMm": 4445, "widthMm": 1770, "heightMm": 1550, "wheelbaseMm": 2700, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1505, "grossKg": 1945}
+    },
+    {
+      "id": "nl-1525kg-2016",
+      "name": "NISSAN LEAF 30KWH",
+      "years": {"from": 2016, "to": 2018},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "battery": {"source": "rdw", "statedKwh": 30},
+      "drive": {"source": "rdw", "topSpeedKmh": 144},
+      "body": {"source": "rdw", "lengthMm": 4445, "widthMm": 1770, "heightMm": 1550, "wheelbaseMm": 2700, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1525, "grossKg": 1970},
+      "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "dcKw": 47, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 80, "kw": 47}, {"soc": 90, "kw": 30}, {"soc": 100, "kw": 10}]}
+    },
+    {
+      "id": "nl-dianteira-1545kg-2016",
+      "name": "NISSAN LEAF 30KWH, tração dianteira",
+      "years": {"from": 2016, "to": 2018},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "battery": {"source": "rdw", "statedKwh": 30},
+      "drive": {"source": "rdw", "layout": "dianteira", "topSpeedKmh": 144},
+      "body": {"source": "rdw", "lengthMm": 4445, "widthMm": 1770, "heightMm": 1550, "wheelbaseMm": 2700, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1545, "grossKg": 1970},
+      "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "dcKw": 47, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 80, "kw": 47}, {"soc": 90, "kw": 30}, {"soc": 100, "kw": 10}]}
+    },
+    {
+      "id": "nl-dianteira-2016",
+      "name": "NISSAN LEAF 24KWH, tração dianteira",
+      "years": {"from": 2016, "to": 2017},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "battery": {"source": "rdw", "statedKwh": 24},
+      "drive": {"source": "rdw", "layout": "dianteira", "topSpeedKmh": 144},
+      "body": {"source": "rdw", "lengthMm": 4445, "widthMm": 1770, "heightMm": 1550, "wheelbaseMm": 2700, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "grossKg": 1945},
+      "charging": {"source": "occ", "connectors": ["T1", "CHADEMO"], "dcKw": 46, "dcCurve": [{"soc": 0, "kw": 40}, {"soc": 22, "kw": 46}, {"soc": 100, "kw": 10}]}
+    },
+    {
+      "id": "nl-110kw-dianteira-270km-2018",
+      "name": "NISSAN LEAF 40KWH, 110 kW, tração dianteira, 270 km",
+      "years": {"from": 2018, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "battery": {"source": "occ", "usableKwh": 38},
+      "drive": {"source": "rdw", "powerKw": 110, "layout": "dianteira", "topSpeedKmh": 144},
+      "range": {"source": "rdw", "wltpKm": 270, "wltpWhKm": 206},
+      "body": {"source": "rdw", "lengthMm": 4490, "widthMm": 1788, "heightMm": 1540, "wheelbaseMm": 2700, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1580, "grossKg": 1995},
+      "charging": {"source": "occ", "connectors": ["T2", "CHADEMO"], "dcKw": 45, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 62, "kw": 45}, {"soc": 65, "kw": 36}, {"soc": 100, "kw": 15}]}
+    },
+    {
+      "id": "nl-160kw-dianteira-385km-2019",
+      "name": "NISSAN LEAF 62KWH, 160 kW, tração dianteira, 385 km",
+      "years": {"from": 2019, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "battery": {"source": "rdw", "statedKwh": 62},
+      "drive": {"source": "rdw", "powerKw": 160, "layout": "dianteira", "topSpeedKmh": 157},
+      "range": {"source": "rdw", "wltpKm": 385, "wltpWhKm": 185},
+      "body": {"source": "rdw", "lengthMm": 4490, "widthMm": 1788, "heightMm": 1540, "wheelbaseMm": 2700, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1756, "grossKg": 2140},
+      "charging": {"source": "occ", "connectors": ["T2", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 100}
+    },
+    {
+      "id": "nl-130kw-dianteira-431km-2026",
+      "name": "130 kW, tração dianteira, 431 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 130, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 431, "wltpWhKm": 141},
+      "body": {"source": "rdw", "lengthMm": 4350, "widthMm": 1810, "heightMm": 1550, "wheelbaseMm": 2690, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1864, "grossKg": 2305, "towBrakedKg": 975, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-160kw-dianteira-585km-2026",
+      "name": "160 kW, tração dianteira, 585 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 160, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 585, "wltpWhKm": 147},
+      "body": {"source": "rdw", "lengthMm": 4350, "widthMm": 1810, "heightMm": 1550, "wheelbaseMm": 2690, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1956, "grossKg": 2400, "towBrakedKg": 975, "towUnbrakedKg": 750}
+    }
+  ]
+}

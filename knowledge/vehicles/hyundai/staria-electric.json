@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Hyundai",
+  "model": "Staria Electric",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-160kw-dianteira-450km-2026",
+      "name": "160 kW, tração dianteira, 450 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 160, "layout": "dianteira", "topSpeedKmh": 184},
+      "range": {"source": "rdw", "wltpKm": 450, "wltpWhKm": 207},
+      "body": {"source": "rdw", "lengthMm": 5253, "widthMm": 1997, "heightMm": 2000, "wheelbaseMm": 3273, "doors": 5, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2348, "grossKg": 3450, "towUnbrakedKg": 750}
+    }
+  ]
+}

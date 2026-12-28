@@ -59,6 +59,46 @@
       "range": {"source": "configurador", "wltpKm": 307, "wltpWhKm": 175},
       "body": {"source": "configurador", "lengthMm": 4015, "heightMm": 1590, "wheelbaseMm": 2540, "clearanceMm": 163, "seats": 5, "bootL": 310, "bootMaxL": 1200, "fieldSources": {"clearanceMm": "site", "seats": "site", "bootL": "site", "bootMaxL": "site"}},
       "mass": {"source": "configurador", "tareKg": 1491, "grossKg": 1910, "towBrakedKg": 550, "towUnbrakedKg": 550}
+    },
+    {
+      "id": "nl-83kw-dianteira-320km-2024",
+      "name": "83 kW, tração dianteira, 320 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 320, "wltpWhKm": 174},
+      "body": {"source": "rdw", "lengthMm": 4015, "widthMm": 1755, "heightMm": 1590, "wheelbaseMm": 2540, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1491, "grossKg": 1910, "towBrakedKg": 550, "towUnbrakedKg": 550}
+    },
+    {
+      "id": "nl-83kw-dianteira-204km-2025",
+      "name": "83 kW, tração dianteira, 204 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 125},
+      "range": {"source": "rdw", "wltpKm": 204, "wltpWhKm": 173},
+      "body": {"source": "rdw", "lengthMm": 4015, "widthMm": 1755, "heightMm": 1590, "wheelbaseMm": 2540, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1413, "grossKg": 1810}
     }
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Kia",
+  "model": "EV4",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-425km-2025",
+      "name": "150 kW, tração dianteira, 425 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 425, "wltpWhKm": 153},
+      "body": {"source": "rdw", "lengthMm": 4430, "widthMm": 1860, "heightMm": 1495, "wheelbaseMm": 2820, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1811, "grossKg": 2270, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    },
+    {
+      "id": "nl-150kw-dianteira-584km-2025",
+      "name": "150 kW, tração dianteira, 584 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 584, "wltpWhKm": 158},
+      "body": {"source": "rdw", "lengthMm": 4450, "widthMm": 1860, "heightMm": 1495, "wheelbaseMm": 2820, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1910, "grossKg": 2355, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-dianteira-612km-2025",
+      "name": "150 kW, tração dianteira, 612 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 612, "wltpWhKm": 149},
+      "body": {"source": "rdw", "lengthMm": 4730, "widthMm": 1860, "heightMm": 1480, "wheelbaseMm": 2820, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1914, "grossKg": 2355, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    }
+  ]
+}

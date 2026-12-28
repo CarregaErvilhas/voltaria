@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "brand": "Volkswagen",
+  "model": "ID.3",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-traseira-414km-2020",
+      "name": "ID.3 PRO 150 KW, 150 kW, tração traseira, 414 km",
+      "years": {"from": 2020, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 414, "wltpWhKm": 154},
+      "body": {"source": "rdw", "lengthMm": 4261, "widthMm": 1809, "heightMm": 1564, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1794, "grossKg": 2260},
+      "battery": {"source": "occ", "usableKwh": 58},
+      "charging": {"source": "occ", "acKw": 11, "acPhases": 3}
+    },
+    {
+      "id": "nl-107kw-traseira-417km-2021",
+      "name": "ID.3 PRO 107 KW, 107 kW, tração traseira, 417 km",
+      "years": {"from": 2021, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 107, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 417, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 4264, "widthMm": 1809, "heightMm": 1550, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1812, "grossKg": 2270},
+      "battery": {"source": "occ", "usableKwh": 58},
+      "charging": {"source": "occ", "acKw": 11, "acPhases": 3}
+    },
+    {
+      "id": "nl-110kw-traseira-333km-2021",
+      "name": "ID.3 PURE 110 KW, 110 kW, tração traseira, 333 km",
+      "years": {"from": 2021, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 110, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 333, "wltpWhKm": 150.96},
+      "body": {"source": "rdw", "lengthMm": 4264, "widthMm": 1809, "heightMm": 1550, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1781, "grossKg": 2250},
+      "battery": {"source": "occ", "usableKwh": 45}
+    },
+    {
+      "id": "nl-150kw-traseira-548km-2021",
+      "name": "ID.3 PRO S 150 KW, 150 kW, tração traseira, 548 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 548, "wltpWhKm": 159.46},
+      "body": {"source": "rdw", "lengthMm": 4264, "widthMm": 1809, "heightMm": 1564, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1928, "grossKg": 2300},
+      "battery": {"source": "occ", "usableKwh": 77},
+      "charging": {"source": "occ", "acKw": 11, "acPhases": 3}
+    },
+    {
+      "id": "nl-125kw-traseira-375km-2024",
+      "name": "125 kW, tração traseira, 375 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 125, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 375, "wltpWhKm": 158},
+      "body": {"source": "rdw", "lengthMm": 4265, "widthMm": 1809, "heightMm": 1550, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1787, "grossKg": 2260}
+    },
+    {
+      "id": "nl-170kw-traseira-419km-2024",
+      "name": "170 kW, tração traseira, 419 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 419, "wltpWhKm": 159},
+      "body": {"source": "rdw", "lengthMm": 4265, "widthMm": 1809, "heightMm": 1550, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1815, "grossKg": 2280}
+    },
+    {
+      "id": "nl-170kw-traseira-548km-2024",
+      "name": "170 kW, tração traseira, 548 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 548, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4265, "widthMm": 1809, "heightMm": 1550, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1957, "grossKg": 2420}
+    },
+    {
+      "id": "nl-240kw-traseira-582km-2024",
+      "name": "ID.3 GTX PERF. 240 KW, 240 kW, tração traseira, 582 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 240, "layout": "traseira", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 582, "wltpWhKm": 152},
+      "body": {"source": "rdw", "lengthMm": 4265, "widthMm": 1809, "heightMm": 1550, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1993, "grossKg": 2430}
+    },
+    {
+      "id": "nl-140kw-traseira-470km-2026",
+      "name": "ID.3 NEO 140KW, 140 kW, tração traseira, 470 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 140, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 470, "wltpWhKm": 147},
+      "body": {"source": "rdw", "lengthMm": 4265, "widthMm": 1809, "heightMm": 1547, "wheelbaseMm": 2769, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1888, "grossKg": 2310}
+    }
+  ]
+}
