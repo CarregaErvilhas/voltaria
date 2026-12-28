@@ -66,7 +66,7 @@ DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
 DOMAIN = re.compile(HOST)
 
 # "```a × b```" on one line is code inside the text, not a fence.
-FENCE = re.compile(r"^\s*(?:```[^`]*$|~~~)")
+FENCE = re.compile(r"^\s*(?:`{3,}[^`]*$|~~~)")
 # Section numbers of the DGEG guide and of the RTIEBT with four levels or more.
 SECTION = re.compile(r"(?<![\w.])(\d+\.\d+\.\d+)\.(\d+(?:\.\d+)*)(?![\w])")
 # Names of two upper-case words, such as MOBI.DATA. "MOBI.E" and "NTS.PT.GC.0009" stay: they passed.

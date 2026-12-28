@@ -36,6 +36,9 @@ class Scrub(unittest.TestCase):
     def test_code_blocks_become_lists(self):
         self.check("Contas:\n\n```\na = b × c\nd ≥ e\n```\n\nFim.", "Contas:\n\n- a = b × c\n- d ≥ e\n\nFim.")
 
+    def test_a_longer_fence_is_still_a_fence(self):
+        self.check("````text\na = b\n````", "- a = b")
+
     def test_code_on_one_line_is_not_a_fence(self):
         self.assertEqual(plugin.scrub("```a × b```\nFim."), "```a × b```\nFim.")
 
