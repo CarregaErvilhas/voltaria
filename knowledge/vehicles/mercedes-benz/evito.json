@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "brand": "Mercedes-Benz",
+  "model": "eVito",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-85kw-dianteira-133km-2019",
+      "name": "85 kW, tração dianteira, 133 km",
+      "years": {"from": 2019, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 133, "wltpWhKm": 301.5},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1909, "wheelbaseMm": 3200, "doors": 6, "seats": 3},
+      "mass": {"source": "rdw", "grossKg": 3200}
+    },
+    {
+      "id": "nl-85kw-dianteira-133km-2019-120kmh",
+      "name": "85 kW, tração dianteira, 133 km, 120 km/h",
+      "years": {"from": 2019, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 133, "wltpWhKm": 305.1},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1909, "wheelbaseMm": 3200, "doors": 6, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2258, "grossKg": 3200}
+    },
+    {
+      "id": "nl-85kw-dianteira-135km-2019",
+      "name": "85 kW, tração dianteira, 135 km",
+      "years": {"from": 2019, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 135, "wltpWhKm": 299.6},
+      "body": {"source": "rdw", "lengthMm": 5370, "widthMm": 1928, "heightMm": 1910, "wheelbaseMm": 3430, "doors": 6, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2261, "grossKg": 3200}
+    },
+    {
+      "id": "nl-85kw-dianteira-261km-2022",
+      "name": "85 kW, tração dianteira, 261 km",
+      "years": {"from": 2022, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 261, "wltpWhKm": 256.5},
+      "body": {"source": "rdw", "lengthMm": 5370, "widthMm": 1928, "heightMm": 1910, "wheelbaseMm": 3430, "doors": 6, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2313, "grossKg": 3200}
+    },
+    {
+      "id": "nl-85kw-dianteira-257km-2024",
+      "name": "85 kW, tração dianteira, 257 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 257, "wltpWhKm": 263.9},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1909, "wheelbaseMm": 3200, "doors": 6, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2285, "grossKg": 3200}
+    },
+    {
+      "id": "nl-85kw-dianteira-275km-2024",
+      "name": "85 kW, tração dianteira, 275 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 100},
+      "range": {"source": "rdw", "wltpKm": 275, "wltpWhKm": 245.4},
+      "body": {"source": "rdw", "lengthMm": 5370, "widthMm": 1928, "heightMm": 1910, "wheelbaseMm": 3430, "doors": 6, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2313, "grossKg": 3200}
+    },
+    {
+      "id": "nl-150kw-dianteira-366km-2025",
+      "name": "150 kW, tração dianteira, 366 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 366, "wltpWhKm": 276.4},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1909, "wheelbaseMm": 3200, "doors": 6, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2454, "grossKg": 3200}
+    },
+    {
+      "id": "nl-85kw-dianteira-379km-2025",
+      "name": "85 kW, tração dianteira, 379 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 379, "wltpWhKm": 265.2},
+      "body": {"source": "rdw", "lengthMm": 5140, "widthMm": 1928, "heightMm": 1909, "wheelbaseMm": 3200, "doors": 6, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2454, "grossKg": 3200}
+    },
+    {
+      "id": "nl-85kw-dianteira-393km-2025",
+      "name": "85 kW, tração dianteira, 393 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira"},
+      "range": {"source": "rdw", "wltpKm": 393, "wltpWhKm": 257.3},
+      "body": {"source": "rdw", "lengthMm": 5370, "widthMm": 1928, "heightMm": 1910, "wheelbaseMm": 3430, "doors": 6, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2486, "grossKg": 3100}
+    }
+  ]
+}

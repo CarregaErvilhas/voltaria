@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Renault",
+  "model": "4 E-Tech elétrico",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-110kw-dianteira-392km-2025",
+      "name": "110 kW, tração dianteira, 392 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 110, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 392, "wltpWhKm": 158},
+      "body": {"source": "rdw", "lengthMm": 4144, "widthMm": 1796, "heightMm": 1550, "wheelbaseMm": 2624, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1537, "grossKg": 1980, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-90kw-dianteira-305km-2025",
+      "name": "90 kW, tração dianteira, 305 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 305, "wltpWhKm": 149},
+      "body": {"source": "rdw", "lengthMm": 4144, "widthMm": 1796, "heightMm": 1550, "wheelbaseMm": 2624, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1485, "grossKg": 1895, "towBrakedKg": 750, "towUnbrakedKg": 740}
+    }
+  ]
+}

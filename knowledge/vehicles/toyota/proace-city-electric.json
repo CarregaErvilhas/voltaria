@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brand": "Toyota",
+  "model": "Proace City Electric",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-272km-2022",
+      "name": "100 kW, tração dianteira, 272 km",
+      "years": {"from": 2022, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 272, "wltpWhKm": 206},
+      "body": {"source": "rdw", "lengthMm": 4753, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2975, "doors": 3, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1707, "grossKg": 2385, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-273km-2022",
+      "name": "100 kW, tração dianteira, 273 km",
+      "years": {"from": 2022, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 273, "wltpWhKm": 207},
+      "body": {"source": "rdw", "lengthMm": 4403, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2785, "doors": 3, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1665, "grossKg": 2390, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-329km-2024",
+      "name": "100 kW, tração dianteira, 329 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 329, "wltpWhKm": 190},
+      "body": {"source": "rdw", "lengthMm": 4753, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2975, "doors": 3, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1816, "grossKg": 2450, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-333km-2024",
+      "name": "100 kW, tração dianteira, 333 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 333, "wltpWhKm": 187},
+      "body": {"source": "rdw", "lengthMm": 4403, "widthMm": 1848, "heightMm": 1880, "wheelbaseMm": 2785, "doors": 3, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1749, "grossKg": 2455, "towUnbrakedKg": 750}
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Jeep",
+  "model": "Compass",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-157kw-dianteira-467km-2026",
+      "name": "157 kW, tração dianteira, 467 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 157, "layout": "dianteira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 467, "wltpWhKm": 186},
+      "body": {"source": "rdw", "lengthMm": 4548, "widthMm": 1904, "heightMm": 1680, "wheelbaseMm": 2795, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2185, "grossKg": 2670, "towBrakedKg": 1000, "towUnbrakedKg": 600}
+    },
+    {
+      "id": "nl-157kw-dianteira-468km-2026",
+      "name": "157 kW, tração dianteira, 468 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 157, "layout": "dianteira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 468, "wltpWhKm": 186},
+      "body": {"source": "rdw", "lengthMm": 4587, "widthMm": 1904, "heightMm": 1688, "wheelbaseMm": 2795, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2185, "grossKg": 2670, "towBrakedKg": 1230, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-579km-2026",
+      "name": "tração integral, 579 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 579, "wltpWhKm": 204},
+      "body": {"source": "rdw", "lengthMm": 4587, "widthMm": 1904, "heightMm": 1688, "wheelbaseMm": 2795, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2315, "grossKg": 2800, "towBrakedKg": 1300, "towUnbrakedKg": 750}
+    }
+  ]
+}

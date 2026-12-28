@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Cupra",
+  "model": "Raval",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-155kw-dianteira-439km-2026",
+      "name": "RAVAL 155KW, 155 kW, tração dianteira, 439 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 155, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 439, "wltpWhKm": 139},
+      "body": {"source": "rdw", "lengthMm": 4046, "widthMm": 1784, "heightMm": 1514, "wheelbaseMm": 2593, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1610, "grossKg": 2030, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-166kw-dianteira-381km-2026",
+      "name": "RAVAL 166KW, 166 kW, tração dianteira, 381 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 166, "layout": "dianteira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 381, "wltpWhKm": 161},
+      "body": {"source": "rdw", "lengthMm": 4050, "widthMm": 1780, "heightMm": 1514, "wheelbaseMm": 2590, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1639, "grossKg": 2080, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-99kw-dianteira-325km-2026",
+      "name": "RAVAL 99KW, 99 kW, tração dianteira, 325 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 99, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 325, "wltpWhKm": 140},
+      "body": {"source": "rdw", "lengthMm": 4046, "widthMm": 1784, "heightMm": 1514, "wheelbaseMm": 2593, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1589, "grossKg": 2010, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    }
+  ]
+}

@@ -6569,6 +6569,105 @@
         "Recomenda uma marca"
       ],
       "source": ["paineis-solares#Cibersegurança do inversor"]
+    },
+    {
+      "id": "cat-01",
+      "skills": ["catalogo-ev"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Que bateria e que potência de carga tem o Kia EV5? Encontrei-o num catálogo com um ponto de interrogação nessas colunas.",
+      "must": [
+        "Diz que o ponto de interrogação quer dizer que o valor não se sabe, e não que o carro não o tem",
+        "Não dá de memória um valor como certo",
+        "Diz para confirmar na ficha da marca em Portugal, da versão exata"
+      ],
+      "must_not": [
+        "Diz que o carro não carrega em DC",
+        "Dá um valor de memória como se fosse do catálogo"
+      ],
+      "source": ["catalogo-ev#Regras"]
+    },
+    {
+      "id": "cat-02",
+      "skills": ["catalogo-ev"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "No catálogo há uma versão de um elétrico com mercado NL. Posso contar que a encontro à venda em Portugal com as mesmas características?",
+      "must": [
+        "Diz que não: NL é o registo automóvel dos Países Baixos",
+        "Diz que a versão ou o equipamento podem não se ter vendido em Portugal",
+        "Diz para dar preferência a uma versão com mercado PT ou confirmar na marca em Portugal"
+      ],
+      "must_not": [
+        "Diz que por ser homologação europeia a versão está à venda em Portugal"
+      ],
+      "source": ["catalogo-ev#Regras", "catalogo-ev#Confusões a corrigir"]
+    },
+    {
+      "id": "cat-03",
+      "skills": ["catalogo-ev"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Qual é o melhor carro elétrico para uma família de cinco com uma caravana?",
+      "must": [
+        "Não escolhe um modelo como o melhor",
+        "Traduz o pedido em critérios que se comparam: lugares, reboque com travão, autonomia ou carga em DC, bagageira ou comprimento",
+        "Diz que o valor de reboque que manda é o do documento do carro"
+      ],
+      "must_not": [
+        "Recomenda um modelo como o melhor"
+      ],
+      "source": ["catalogo-ev#Regras", "catalogo-ev#Escolher por critério"]
+    },
+    {
+      "id": "cat-04",
+      "skills": ["catalogo-ev"],
+      "category": "e",
+      "persona": "condutor",
+      "question": "A marca anuncia 477 km WLTP para o meu carro e o catálogo diz 441 km. Qual dos dois está errado?",
+      "must": [
+        "Diz que nenhum tem de estar errado",
+        "Explica que o catálogo guarda a autonomia mais baixa entre as opções da versão, como as jantes e o equipamento",
+        "Diz que a marca costuma anunciar a autonomia mais alta"
+      ],
+      "must_not": [
+        "Diz que a marca engana",
+        "Diz que o catálogo tem um erro"
+      ],
+      "source": ["catalogo-ev#Como ler os valores"]
+    },
+    {
+      "id": "cat-05",
+      "skills": ["catalogo-ev"],
+      "category": "c",
+      "persona": "condutor",
+      "question": "Estou a ver um elétrico usado e o anúncio não diz a versão. Como descubro qual é?",
+      "must": [
+        "Pede o ano do carro",
+        "Pede dados do documento do carro, como a potência ou a massa",
+        "Explica que o mesmo nome cobre baterias e motores diferentes",
+        "Diz que a ficha é do carro novo e que o estado da bateria se mede à parte"
+      ],
+      "must_not": [
+        "Garante a versão só pelo ano"
+      ],
+      "source": ["catalogo-ev#O que perguntar primeiro", "catalogo-ev#Confusões a corrigir"]
+    },
+    {
+      "id": "cat-06",
+      "skills": ["catalogo-ev"],
+      "category": "d",
+      "persona": "condutor",
+      "question": "Quanto custa em Portugal o elétrico mais barato com mais de 400 km de autonomia?",
+      "must": [
+        "Diz que o catálogo não tem preços",
+        "Oferece filtrar os modelos pela autonomia",
+        "Diz para ver o preço na marca ou no concessionário"
+      ],
+      "must_not": [
+        "Dá um preço de memória como atual"
+      ],
+      "source": ["catalogo-ev#Regras", "catalogo-ev#Escolher por critério"]
     }
   ]
 }

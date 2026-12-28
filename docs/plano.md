@@ -8,7 +8,9 @@ Só o trabalho em aberto: o que fica feito sai daqui. As decisões estão em [de
   - solar: painéis no chão do quintal para autoconsumo; casa sem ligação à rede;
   - energia: contrato de casa (escolher potência e opção horária, mudar de comercializador); a quem reclamar quando a rede, a DGEG ou o comprador do excedente atrasa ou não paga; gerador num apagão;
   - edifícios: segurança contra incêndio em garagens; certificação energética e isolamento (janelas e bolor).
-- **Especificações de veículos:** mais modelos, e os valores em falta nos primeiros (fichas, bomba de calor, capacidade útil); pedir autorização ao evkx; confirmar os dados da Agência Europeia do Ambiente; servi-las no ohmigo.
+- **Especificações de veículos:** AC, DC, fichas e bateria dos modelos à venda, a partir das páginas portuguesas das marcas; versões portuguesas para mais modelos; saber pelos dados da Agência Europeia do Ambiente que versões chegaram a Portugal; pedir autorização ao evkx; motas e quadriciclos; servi-las no ohmigo.
+- **Mercado português (v2):** matrículas por mês, quota e importados usados. Falta uma fonte que deixe reutilizar: o robots.txt da ACAP proíbe a pasta dos ficheiros e a Autoinforma reserva os direitos. Perguntar à ACAP e à UVE.
+- **Chave da app para o `sync-ev-data.yml`:** criar `SYNC_APP_CLIENT_ID` e `SYNC_APP_PRIVATE_KEY`, senão o workflow lê os dados mas não abre o PR.
 - **Produção solar por kWp (janeiro de 2027):** quando o PVGIS voltar (anunciado para depois de 3 de janeiro), ler os termos da API e fazer com ela, em `paineis-solares`, uma tabela por cidade e orientação. Não usar o Global Solar Atlas por script: os termos proíbem o acesso automático.
 - **Evals com data:** as perguntas com `review_by` em `evals/questions.json` só são verdadeiras até lá; `evals/run.py check` avisa quando passa.
 - **Prompt base das evals:** ainda fala só de mobilidade elétrica. Mudá-lo para incluir energia obriga a pagar o `run` inteiro, por isso fica para a próxima vez que ele se correr todo.

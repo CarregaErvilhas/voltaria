@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Honda",
+  "model": "e:Ny1",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-412km-2023",
+      "name": "150 kW, tração dianteira, 412 km",
+      "years": {"from": 2023, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 412, "wltpWhKm": 182},
+      "body": {"source": "rdw", "lengthMm": 4387, "widthMm": 1790, "heightMm": 1584, "wheelbaseMm": 2607, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1730, "grossKg": 2080}
+    }
+  ]
+}

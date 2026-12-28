@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "brand": "Škoda",
+  "model": "Elroq",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-125kw-traseira-374km-2025",
+      "name": "ELROQ 50, 125 kW, tração traseira, 374 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 125, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 374, "wltpWhKm": 158},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1884, "heightMm": 1630, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1949, "grossKg": 2427, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-150kw-traseira-422km-2025",
+      "name": "ELROQ 60, 150 kW, tração traseira, 422 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 422, "wltpWhKm": 161},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1884, "heightMm": 1630, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1975, "grossKg": 2457, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-210kw-traseira-552km-2025",
+      "name": "ELROQ 85, 210 kW, tração traseira, 552 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 210, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 552, "wltpWhKm": 159},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1884, "heightMm": 1630, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2119, "grossKg": 2650, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-523km-2025",
+      "name": "tração integral, 523 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 523, "wltpWhKm": 173},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1884, "heightMm": 1630, "wheelbaseMm": 2773, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2229, "grossKg": 2736, "towBrakedKg": 1800, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-140kw-traseira-438km-2026",
+      "name": "ELROQ 60, 140 kW, tração traseira, 438 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 140, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 438, "wltpWhKm": 157},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1884, "heightMm": 1630, "wheelbaseMm": 2770, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2032, "grossKg": 2585, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+    }
+  ]
+}

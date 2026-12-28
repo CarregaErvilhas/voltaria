@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Maxus",
+  "model": "eDeliver 5",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-120kw-dianteira-339km-2024",
+      "name": "120 kW, tração dianteira, 339 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 120, "layout": "dianteira", "topSpeedKmh": 120},
+      "range": {"source": "rdw", "wltpKm": 339, "wltpWhKm": 206},
+      "body": {"source": "rdw", "lengthMm": 4800, "widthMm": 1874, "heightMm": 1960, "wheelbaseMm": 3100, "doors": 5, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 1925, "grossKg": 3050, "towUnbrakedKg": 750}
+    }
+  ]
+}

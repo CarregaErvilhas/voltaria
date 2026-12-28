@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "brand": "Voyah",
+  "model": "Courage",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-215kw-traseira-476km-2025",
+      "name": "215 kW, tração traseira, 476 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 215, "layout": "traseira", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 476, "wltpWhKm": 183},
+      "body": {"source": "rdw", "lengthMm": 4725, "widthMm": 1900, "heightMm": 1653, "wheelbaseMm": 2900, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2174, "grossKg": 2654, "towBrakedKg": 1700, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 80}
+    },
+    {
+      "id": "nl-integral-446km-2025",
+      "name": "tração integral, 446 km",
+      "years": {"from": 2025, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 446, "wltpWhKm": 195},
+      "body": {"source": "rdw", "lengthMm": 4725, "widthMm": 1900, "heightMm": 1653, "wheelbaseMm": 2900, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2302, "grossKg": 2782, "towBrakedKg": 1700, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 80}
+    }
+  ]
+}

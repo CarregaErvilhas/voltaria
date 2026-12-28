@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "brand": "Rolls-Royce",
+  "model": "Spectre",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-integral-2965kg-2023",
+      "name": "tração integral",
+      "years": {"from": 2023, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 250},
+      "body": {"source": "rdw", "lengthMm": 5490, "widthMm": 2015, "heightMm": 1575, "wheelbaseMm": 3210, "doors": 2, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 2965, "grossKg": 3400}
+    }
+  ]
+}

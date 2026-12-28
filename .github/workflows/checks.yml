@@ -17,6 +17,8 @@ jobs:
       - run: scripts/check-knowledge.py
       # The template people copy must stay valid too.
       - run: scripts/check-vehicles.py && scripts/check-vehicles.py docs/modelos/veiculo.json
+      # The catalogue in the skill is built from knowledge/vehicles/: a change there needs a render.
+      - run: scripts/sync_ev_data.py render --check
       - run: scripts/check-sources.sh
       - run: python3 evals/run.py check
       - run: scripts/build-site.py --check

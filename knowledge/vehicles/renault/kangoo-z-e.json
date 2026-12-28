@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "brand": "Renault",
+  "model": "Kangoo Z.E.",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-44kw-dianteira-2012",
+      "name": "44 kW, tração dianteira",
+      "years": {"from": 2012, "to": 2016},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 44, "layout": "dianteira", "topSpeedKmh": 130},
+      "body": {"source": "rdw", "lengthMm": 4213, "widthMm": 1829, "heightMm": 1844, "wheelbaseMm": 2697, "seats": 2},
+      "mass": {"source": "rdw", "grossKg": 2126, "towUnbrakedKg": 374}
+    },
+    {
+      "id": "nl-dianteira-2012",
+      "name": "tração dianteira",
+      "years": {"from": 2012, "to": 2016},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "dianteira", "topSpeedKmh": 130},
+      "body": {"source": "rdw", "lengthMm": 4597, "widthMm": 1829, "heightMm": 1810, "wheelbaseMm": 3081, "seats": 2},
+      "mass": {"source": "rdw", "grossKg": 2175, "towUnbrakedKg": 322}
+    },
+    {
+      "id": "nl-44kw-dianteira-222km-2016",
+      "name": "44 kW, tração dianteira, 222 km",
+      "years": {"from": 2016, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 44, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 222, "wltpWhKm": 184},
+      "body": {"source": "rdw", "lengthMm": 4282, "widthMm": 1829, "heightMm": 1805, "wheelbaseMm": 2697, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1512, "grossKg": 2130, "towUnbrakedKg": 375},
+      "battery": {"source": "occ", "statedKwh": 33},
+      "charging": {"source": "occ", "acKw": 7.2, "acPhases": 1}
+    },
+    {
+      "id": "nl-44kw-dianteira-128km-2017",
+      "name": "44 kW, tração dianteira, 128 km",
+      "years": {"from": 2017, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 44, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 128, "wltpWhKm": 291},
+      "body": {"source": "rdw", "lengthMm": 4666, "widthMm": 1829, "heightMm": 1810, "wheelbaseMm": 3081, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1585, "grossKg": 2190, "towUnbrakedKg": 322}
+    },
+    {
+      "id": "nl-44kw-dianteira-215km-2018",
+      "name": "44 kW, tração dianteira, 215 km",
+      "years": {"from": 2018, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 44, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 215, "wltpWhKm": 187},
+      "body": {"source": "rdw", "lengthMm": 4666, "widthMm": 1829, "heightMm": 1810, "wheelbaseMm": 3081, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1593, "grossKg": 2180, "towUnbrakedKg": 322},
+      "battery": {"source": "occ", "statedKwh": 33},
+      "charging": {"source": "occ", "acKw": 7.2, "acPhases": 1}
+    }
+  ]
+}

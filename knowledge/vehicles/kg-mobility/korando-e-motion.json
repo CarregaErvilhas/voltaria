@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "KG Mobility",
+  "model": "Korando e-Motion",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-140kw-dianteira-339km-2021",
+      "name": "140 kW, tração dianteira, 339 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 140, "layout": "dianteira", "topSpeedKmh": 156},
+      "range": {"source": "rdw", "wltpKm": 339, "wltpWhKm": 194},
+      "body": {"source": "rdw", "lengthMm": 4465, "widthMm": 1870, "heightMm": 1650, "wheelbaseMm": 2675, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1840, "grossKg": 2250, "towBrakedKg": 1500, "towUnbrakedKg": 500}
+    }
+  ]
+}
