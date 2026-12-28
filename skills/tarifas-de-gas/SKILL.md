@@ -19,7 +19,9 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Tarifa regulada
 
 - Só existe para consumos até 10 000 m³ por ano, e é aplicada pelo comercializador de último recurso (CUR). Acima disso está extinta.
-- **Tem fim marcado: 31 de dezembro de 2027** (Portaria n.º 121-B/2025/1, citada pela ERSE). Depois, o cliente tem de estar no mercado livre. Se a lei mudar o prazo, vale a lei.
+- **Tem fim marcado: 31 de dezembro de 2027** (Portaria n.º 121-B/2025/1). Depois, a regra é o mercado livre. Se a lei mudar o prazo, vale a lei.
+- **Exceção: os clientes economicamente vulneráveis**, os que têm tarifa social. Mantêm o direito a ser fornecidos pelo CUR depois dessa data, sem deixarem de poder escolher o mercado livre (DL 62/2020, art. 61.º, n.º 3; DL 74/2012, arts. 2.º, n.º 3, e 5.º, n.º 1). Nunca lhes digas que são obrigados a mudar.
+- O CUR fornece também quem ficou sem comercializador, porque este foi impedido de exercer a atividade, e os locais onde não há oferta em mercado livre (DL 62/2020, art. 61.º, n.º 4).
 - Para comparar ofertas do mercado livre, manda o utilizador ao simulador da ERSE
 
 ## Como se paga
@@ -43,15 +45,19 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 1. Pergunta o consumo anual em m³ (está na fatura), se está na tarifa regulada ou no mercado livre, e de que mês é o consumo.
 2. Dá o preço ou a variação dos factos, com as datas e o aviso do IVA.
-3. Na tarifa regulada, lembra que acaba no fim de 2027.
+3. Na tarifa regulada, lembra que acaba no fim de 2027, e pergunta se tem tarifa social: nesse caso pode ficar no CUR.
 
 ## Fontes
 
 ### Legislação
 
-- Decreto-Lei n.º 62/2020, de 28 de agosto (Sistema Nacional de Gás)
+- Decreto-Lei n.º 62/2020, de 28 de agosto (Sistema Nacional de Gás; art. 61.º, comercializadores de último recurso; texto original, lido a 2026-12-28)
+- Decreto-Lei n.º 74/2012, de 26 de março (fim das tarifas reguladas de gás e salvaguarda dos clientes vulneráveis; texto original, lido a 2026-12-28)
+- Portaria n.º 121-B/2025/1, de 20 de março (prazo de 31-12-2027; lida a 2026-12-28)
 
 ### Outras fontes
+
+- ERSE, comercialização de gás (o CUR garante o fornecimento aos clientes economicamente vulneráveis; lida a 2026-12-28)
 
 Verificadas a 2026-12-23:
 
