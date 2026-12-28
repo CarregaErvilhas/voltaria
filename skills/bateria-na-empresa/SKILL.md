@@ -97,9 +97,7 @@ O que o peak shaving **não** faz:
 
 Receita aproximada por ciclo:
 
-```
-(preço de descarga − preço de carga ÷ rendimento) × energia descarregada − custo de degradação
-```
+- (preço de descarga − preço de carga ÷ rendimento) × energia descarregada − custo de degradação
 
 - A componente de energia da TAR explica pouco do spread; o grosso vem do preço de energia do comercializador (fixo ou indexado ao OMIE).
 - O spread varia muito de ano para ano e de hora para hora; um plano de negócio tem de ser testado num ano fraco, não só no melhor.

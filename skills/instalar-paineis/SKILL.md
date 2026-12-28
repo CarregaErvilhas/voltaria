@@ -82,7 +82,7 @@ São duas perguntas diferentes (DL 15/2022, na redação do DL 130/2026, em vigo
 
 ## Lado AC: diferencial, descarregadores e terra
 
-- **Diferencial: o que manda em Portugal.** As RTIEBT não falam do tipo B para painéis. Mandam que as correntes contínuas de um equipamento a jusante, em caso de defeito, não perturbem o diferencial nem comprometam a segurança (531.2.1.4), e que as componentes contínuas do conversor não perturbem as proteções (551.4.3.2). Quem diz que diferencial cumpre isto é o **fabricante do inversor**, por escrito, no manual ou na declaração. O técnico escolhe a partir daí.
+- **Diferencial: o que manda em Portugal.** As RTIEBT não falam do tipo B para painéis. Mandam que as correntes contínuas de um equipamento a jusante, em caso de defeito, não perturbem o diferencial nem comprometam a segurança (531.2.1, ponto 4), e que as componentes contínuas do conversor não perturbem as proteções (551.4.3, ponto 2). Quem diz que diferencial cumpre isto é o **fabricante do inversor**, por escrito, no manual ou na declaração. O técnico escolhe a partir daí.
 - **Sem essa declaração, não digas que um tipo A chega.** A corrente contínua pode cegar o diferencial, que deixa de disparar quando devia [IET]. Como referência estrangeira, a norma britânica BS 7671 pede tipo B, salvo se houver separação simples entre AC e DC ou o fabricante do inversor o dispensar [IET]. Não é regra portuguesa.
 - Não confundas com o carro: as regras do diferencial da wallbox estão em `instalacao-eletrica` e não servem para o inversor.
 - O diferencial e os disjuntores-diferenciais do circuito do inversor têm de aceitar energia nos **dois sentidos**; se têm bornes marcados "linha" e "carga" ou setas, não servem sem confirmação do fabricante [IET].

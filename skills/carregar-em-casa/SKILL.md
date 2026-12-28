@@ -33,8 +33,8 @@ Pergunta só o que não souberes, uma coisa de cada vez:
 - É a opção mais lenta. Chega quando o carro fica ligado muitas horas e os quilómetros por dia são poucos.
 - Recomenda que um eletricista verifique o circuito antes do primeiro uso: um carregamento longo puxa muita corrente durante horas. Nada de extensões nem fichas múltiplas.
 - O cabo que vem com o carro para a tomada doméstica é um carregador ocasional: serve como recurso, não como forma habitual de carregar durante muito tempo. Se a tomada for a solução de todos os dias, recomenda uma tomada reforçada e a instalação revista por um eletricista certificado [UVE, tomada ou wallbox].
-- Numa tomada doméstica comum (Schuko) a corrente de carregamento não deve passar de **10 A**. Só uma tomada marcada de fábrica para carregar veículos aguenta mais. Muitos cabos de carregamento ocasional deixam escolher a corrente: diz ao utilizador para a pôr em 10 A ou menos numa Schuko que não seja própria para carregar. O guia da DGEG recomenda usar tomadas domésticas só em instalações existentes e, numa obra na instalação, pôr uma tomada própria para carregar [DGEG, guia técnico, 5.1.2.5.1].
-- Regras do guia técnico que o eletricista deve cumprir, para o utilizador saber o que pedir [DGEG, guia técnico, 3.1.5, 4.3, 5.1.2.1.1]: um **circuito dedicado** para cada carro, para pelo menos 16 A e com cabos de 2,5 mm² ou mais; e um **diferencial próprio** (DR) de 30 mA ou menos, no mínimo do tipo A, para cada ponto de ligação.
+- Numa tomada doméstica comum (Schuko) a corrente de carregamento não deve passar de **10 A**. Só uma tomada marcada de fábrica para carregar veículos aguenta mais. Muitos cabos de carregamento ocasional deixam escolher a corrente: diz ao utilizador para a pôr em 10 A ou menos numa Schuko que não seja própria para carregar. O guia da DGEG recomenda usar tomadas domésticas só em instalações existentes e, numa obra na instalação, pôr uma tomada própria para carregar [DGEG, guia técnico, 5.1.2, ponto 5.1].
+- Regras do guia técnico que o eletricista deve cumprir, para o utilizador saber o que pedir [DGEG, guia técnico, 3.1.5, 4.3, 5.1.2, ponto 1.1]: um **circuito dedicado** para cada carro, para pelo menos 16 A e com cabos de 2,5 mm² ou mais; e um **diferencial próprio** (DR) de 30 mA ou menos, no mínimo do tipo A, para cada ponto de ligação.
 - Nada de extensões nem de um segundo cabo. Adaptadores só os feitos para carregar veículos, marcados para isso e aprovados pelos fabricantes do carro e do equipamento [DGEG, guia técnico, 2.2.1 e 2.2.2].
 
 ### Wallbox
@@ -44,7 +44,7 @@ Pergunta só o que não souberes, uma coisa de cada vez:
 - O carregador de bordo depende do modelo e da versão: vai de 3,7 kW, comum nos híbridos plug-in, até 22 kW [UVE, tomada ou wallbox]. Procura o da versão exata do carro antes de recomendar uma wallbox: uma wallbox mais potente do que o carregador de bordo não carrega mais depressa.
 - Aumentar a potência contratada aumenta o custo fixo da eletricidade. Diz isso, sem inventar valores. Se o ramal da casa ou do prédio tiver potência disponível, basta pedir ao comercializador de eletricidade. Se não tiver, o reforço do ramal é feito pela E-REDES, com obra e um custo que pode ser alto; num prédio, quem o paga é o condómino que o pede, salvo acordo com o condomínio [UVE, tomada ou wallbox] [UVE, casa ou condomínio].
 - **Instalada ou renovada a partir de 1-1-2027, a wallbox (modo 3) tem de cumprir a EN ISO 15118-20:2022** (AFIR, anexo II, ponto 2.1.3, na redação do Regulamento Delegado (UE) 2025/656). O carregamento em modo 2, pela tomada, só tem de cumprir a EN IEC 61851-1:2019. Conta a data de instalação ou de renovação, não a da compra; as que já estão instaladas não têm de ser trocadas. O pormenor está em `afir`, "Normas obrigatórias dos pontos de carregamento".
-- Uma wallbox com tomada ou cabo Tipo 2 precisa também de proteção contra correntes de defeito contínuas: um diferencial do tipo B, ou um do tipo A ou F com um detetor de corrente contínua, salvo se a própria wallbox já a tiver. Diz ao utilizador para confirmar isto com o instalador [DGEG, guia técnico, 5.1.2.1.1].
+- Uma wallbox com tomada ou cabo Tipo 2 precisa também de proteção contra correntes de defeito contínuas: um diferencial do tipo B, ou um do tipo A ou F com um detetor de corrente contínua, salvo se a própria wallbox já a tiver. Diz ao utilizador para confirmar isto com o instalador [DGEG, guia técnico, 5.1.2, ponto 1.1].
 
 ### Quem instala e que papéis pedir
 
@@ -70,7 +70,7 @@ Pergunta só o que não souberes, uma coisa de cada vez:
 
 ### Tomada doméstica
 
-- A tomada doméstica habitual em Portugal é a **Schuko (Tipo F)**, 230 V, 16 A. Para carregar um carro, o guia da DGEG limita a corrente a 10 A (cerca de 2,3 kW) numa Schuko comum; os 16 A (3,7 kW) só numa tomada marcada de fábrica para carregar veículos, num circuito dedicado [DGEG, guia técnico, 5.1.2.5.1].
+- A tomada doméstica habitual em Portugal é a **Schuko (Tipo F)**, 230 V, 16 A. Para carregar um carro, o guia da DGEG limita a corrente a 10 A (cerca de 2,3 kW) numa Schuko comum; os 16 A (3,7 kW) só numa tomada marcada de fábrica para carregar veículos, num circuito dedicado [DGEG, guia técnico, 5.1.2, ponto 5.1].
 - Não usar extensões nem fichas múltiplas. Um carregamento longo exige um circuito dedicado verificado por eletricista.
 
 ### Ficha do carro (AC)
@@ -137,7 +137,7 @@ A regra antiga, para licenciamentos desde 1-7-2010, pedia também que cada lugar
 | De uso partilhado | O quadro de colunas ou o dos serviços comuns | O condomínio, ou um OPC contratado por ele |
 
 - Ligado à fração, tem de sair do **quadro de entrada** da fração, não de um quadro parcial (por exemplo, o do segundo piso de um duplex) [DGEG, FAQ 2.1.15]. Vale também para frações de comércio ou serviços no mesmo prédio [DGEG, FAQ 2.1.16].
-- Os cabos só podem passar pelas zonas comuns e pelos espaços da própria fração, nunca por dentro do lugar de outro condómino [DGEG, guia técnico, 3.1.5]. **Não podem passar pelo poço do elevador** nem por condutas ou tubos de outras instalações [DGEG, FAQ 2.1.17]. É a posição da DGEG, que cita a secção 803.4.1 das RTIEBT; o texto dessa secção só fala de onde ficam as colunas. Se o percurso proposto passar por aí, diz que a DGEG não o permite. No ducto das colunas podem passar, com condições (RTIEBT, secção 803.2.3.2.3; ver `instalacao-eletrica`).
+- Os cabos só podem passar pelas zonas comuns e pelos espaços da própria fração, nunca por dentro do lugar de outro condómino [DGEG, guia técnico, 3.1.5]. **Não podem passar pelo poço do elevador** nem por condutas ou tubos de outras instalações [DGEG, FAQ 2.1.17]. É a posição da DGEG, que cita a secção 803.4.1 das RTIEBT; o texto dessa secção só fala de onde ficam as colunas. Se o percurso proposto passar por aí, diz que a DGEG não o permite. No ducto das colunas podem passar, com condições (RTIEBT, secção 803.2.3, ponto 2.3; ver `instalacao-eletrica`).
 - Num lugar marcado no chão, o circuito sai de um quadro próprio do lugar, que só abre com ferramenta, com um corte geral junto ao acesso [DGEG, guia técnico, 3.1.5].
 - Os esquemas-tipo do guia para cada caso (fração, quadro de colunas, serviços comuns, zona partilhada), e porque a DGEG prefere o quadro de colunas aos serviços comuns, estão na skill `instalacao-eletrica`.
 

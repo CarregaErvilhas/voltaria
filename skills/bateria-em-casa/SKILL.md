@@ -69,12 +69,10 @@ Método:
 
 Contas úteis:
 
-```
-energia AC noite = capacidade nominal × DoD × eficiência de descarga × (1 − reserva de backup)
-potência contínua ≥ soma das cargas simultâneas do backup
-potência de pico ≥ outras cargas em funcionamento + maior arranque
-ciclos/ano = energia descarregada por dia / (nominal × DoD) × 365
-```
+- energia AC noite = capacidade nominal × DoD × eficiência de descarga × (1 − reserva de backup)
+- potência contínua ≥ soma das cargas simultâneas do backup
+- potência de pico ≥ outras cargas em funcionamento + maior arranque
+- ciclos/ano = energia descarregada por dia / (nominal × DoD) × 365
 
 Exemplo aritmético, sem preços: 10 kWh, DoD 90 %, eficiência 90 %, reserva 20 % → 6,48 kWh AC numa noite. Para consumos de referência, a ERSE publica consumidores-tipo (casal sem filhos e casal com dois filhos) e a fração em vazio que usa nas contas tarifárias: é uma hipótese de referência, não a tua casa.
 

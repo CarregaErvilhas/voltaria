@@ -44,9 +44,9 @@ O modo diz como o carro se liga à instalação [DGEG, guia técnico, 2.1.8]:
 - **Um circuito dedicado por carro.** O circuito só alimenta o ponto de ligação e os consumos auxiliares dele, e não deve ser afetado pela falha de outros circuitos [DGEG, guia técnico, 3.1.5].
 - **Cabos de 2,5 mm² ou mais**, dimensionados para pelo menos 16 A [DGEG, guia técnico, 3.1.5 e 4.3].
 - **Queda de tensão** até 5 % entre a origem da instalação e o ponto de ligação [DGEG, guia técnico, 3.1.5].
-- **Disjuntor próprio** em cada circuito final, de curva C ou D, escolhido para o tipo de carga [DGEG, guia técnico, 4.3 e 5.1.2.2]. A proteção não pode ter rearme automático [DGEG, guia técnico, 4.2].
+- **Disjuntor próprio** em cada circuito final, de curva C ou D, escolhido para o tipo de carga [DGEG, guia técnico, 4.3 e 5.1.2, ponto 2]. A proteção não pode ter rearme automático [DGEG, guia técnico, 4.2].
 - **Fator de simultaneidade 1**: cada ponto conta como se estivesse sempre à corrente máxima. Só pode ser menor num circuito com vários pontos se houver um sistema de controlo da carga [DGEG, guia técnico, 3.1.3].
-- **Descarregador de sobretensões** recomendado, perto da origem da instalação [DGEG, guia técnico, 4.4 e 5.1.2.3].
+- **Descarregador de sobretensões** recomendado, perto da origem da instalação [DGEG, guia técnico, 4.4 e 5.1.2, ponto 3].
 - Se ainda não se sabe que carro vai carregar, o circuito pode terminar numa caixa de derivação, pronta para ligar depois uma tomada ou um posto [DGEG, guia técnico, 3.1.6].
 - **Esquema de terra**: em regra TT. Se a rede for TN, o circuito final tem de ser TN-S, sem condutor PEN [DGEG, guia técnico, 3.1.4].
 
@@ -67,15 +67,15 @@ O guia dá a potência máxima de cada circuito conforme o disjuntor [DGEG, guia
 
 ## O diferencial
 
-- **Um diferencial (DR) próprio por ponto de ligação**, no mínimo do tipo A, de 30 mA ou menos, que corte todos os condutores ativos, incluindo o neutro [DGEG, guia técnico, 5.1.2.1.1].
-- **Num posto com tomada ou cabo Tipo 2 (EN 62196)**, é preciso também proteção contra correntes de defeito com componente contínua, salvo se o próprio posto já a tiver. Serve uma de três [DGEG, guia técnico, 5.1.2.1.1]:
+- **Um diferencial (DR) próprio por ponto de ligação**, no mínimo do tipo A, de 30 mA ou menos, que corte todos os condutores ativos, incluindo o neutro [DGEG, guia técnico, 5.1.2, ponto 1.1].
+- **Num posto com tomada ou cabo Tipo 2 (EN 62196)**, é preciso também proteção contra correntes de defeito com componente contínua, salvo se o próprio posto já a tiver. Serve uma de três [DGEG, guia técnico, 5.1.2, ponto 1.1]
 - um diferencial do tipo B;
 - um do tipo A com um detetor de corrente contínua (IEC 62955);
 - um do tipo F com um detetor de corrente contínua (IEC 62955).
-- Se ainda não se sabe o que vai carregar, pode ficar um diferencial do tipo A, um do tipo A ou F com detetor, ou um do tipo B. Quando se instalar o posto, o técnico tem de confirmar que o diferencial serve [DGEG, guia técnico, 5.1.2.1.1, nota 1].
+- Se ainda não se sabe o que vai carregar, pode ficar um diferencial do tipo A, um do tipo A ou F com detetor, ou um do tipo B. Quando se instalar o posto, o técnico tem de confirmar que o diferencial serve [DGEG, guia técnico, 5.1.2, ponto 1.1, nota 1].
 - Diz ao utilizador para confirmar na ficha técnica da wallbox se a deteção de corrente contínua já vem integrada: muda o diferencial que é preciso pôr no quadro.
-- O guia é mais exigente do que o texto da secção 722 das RTIEBT, porque a normalização internacional mudou depois de 2015 [DGEG, guia técnico, 5.1.2.1.1, nota 2]. Segue o guia.
-- Deve haver seletividade entre este diferencial e os que estão a montante, para uma falha no carro não cortar a casa toda [DGEG, guia técnico, 5.1.2.1.1].
+- O guia é mais exigente do que o texto da secção 722 das RTIEBT, porque a normalização internacional mudou depois de 2015 [DGEG, guia técnico, 5.1.2, ponto 1.1, nota 2]. Segue o guia.
+- Deve haver seletividade entre este diferencial e os que estão a montante, para uma falha no carro não cortar a casa toda [DGEG, guia técnico, 5.1.2, ponto 1.1].
 
 ## Tomadas e fichas
 
@@ -86,10 +86,10 @@ O guia dá a potência máxima de cada circuito conforme o disjuntor [DGEG, guia
 | Tipo 2 | EN 62196-2 | 3 | Só num posto (wallbox), que controla o carregamento com o carro. |
 | CCS (Combo 2) e CHAdeMO | EN 62196-3 | 4 | Cabo preso ao posto DC. |
 
-[DGEG, guia técnico, 5.1.2.5.1 e quadro 3]
+[DGEG, guia técnico, 5.1.2, ponto 5.1 e quadro 3]
 
-- A tomada doméstica é recomendada só em instalações existentes. Numa remodelação, instala-se uma tomada própria para carregar [DGEG, guia técnico, 5.1.2.5.1].
-- As tomadas ficam fixas a uma parede ou num quadro, nunca soltas, o mais perto possível do lugar, com o bordo de baixo entre **0,5 m e 1,5 m** do chão. Cada tomada ou ficha alimenta só um carro [DGEG, guia técnico, 5.1.2.5.1].
+- A tomada doméstica é recomendada só em instalações existentes. Numa remodelação, instala-se uma tomada própria para carregar [DGEG, guia técnico, 5.1.2, ponto 5.1].
+- As tomadas ficam fixas a uma parede ou num quadro, nunca soltas, o mais perto possível do lugar, com o bordo de baixo entre **0,5 m e 1,5 m** do chão. Cada tomada ou ficha alimenta só um carro [DGEG, guia técnico, 5.1.2, ponto 5.1].
 - Junto da tomada tem de haver um interruptor ou outro dispositivo que corte o circuito à plena carga. A ficha não serve para cortar [DGEG, guia técnico, 3.1.6 e 4.5]. Nas soluções com o corte no quadro, fica junto da tomada o aviso "Desligar o interruptor antes de retirar a ficha" [DGEG, guia técnico, figura 5].
 - Uma tomada Tipo 2 solta, sem posto, não se usa: sem posto o carro só carrega em modo 1 ou 2 [DGEG, guia técnico, figura 5, nota].
 - Cada ponto de ligação fica identificado com o lugar a que pertence, e o circuito no quadro tem a mesma identificação [DGEG, guia técnico, 3.1.6]. A aparelhagem é marcada, por exemplo com "VE" [DGEG, guia técnico, 5.1.1].
@@ -127,7 +127,7 @@ O guia tem esquemas-tipo para cada caso, nas figuras 6 a 19 [DGEG, guia técnico
 - O circuito de um lugar alimentado da fração só passa pelas zonas comuns e pelos espaços da própria fração. Nunca atravessa a boxe ou o lugar de outro condómino [DGEG, guia técnico, 3.1.5].
 - Num lugar marcado no chão, o circuito sai de um quadro próprio do lugar, que só abre com chave ou ferramenta, e junto ao acesso há um corte geral de todos os circuitos desse lugar [DGEG, guia técnico, 3.1.5].
 - Os cabos ficam marcados ou etiquetados com a habitação e o lugar que ligam, para se saber de quem são numa reparação [DGEG, guia técnico, 3.1.5].
-- **No ducto das colunas** (onde sobem os cabos dos contadores) podem passar os circuitos dos anexos das habitações, com condições: o ducto tem de ter espaço a mais para isso, os cabos ficam identificados e separados dos da coluna, não podem atrapalhar a manutenção, ficam a pelo menos 10 cm do quadro de colunas e das caixas de coluna e a 5 cm dos contadores, e no ducto não se põe aparelhagem nenhuma (RTIEBT, secção 803.2.3.2.3).
+- **No ducto das colunas** (onde sobem os cabos dos contadores) podem passar os circuitos dos anexos das habitações, com condições: o ducto tem de ter espaço a mais para isso, os cabos ficam identificados e separados dos da coluna, não podem atrapalhar a manutenção, ficam a pelo menos 10 cm do quadro de colunas e das caixas de coluna e a 5 cm dos contadores, e no ducto não se põe aparelhagem nenhuma (RTIEBT, secção 803.2.3, ponto 2.3).
 - **Não pelo poço do elevador** nem por condutas ou tubos de outras instalações. É a posição da DGEG [DGEG, FAQ 2.1.17], que cita a secção 803.4.1 das RTIEBT. O texto dessa secção só diz que as colunas ficam nas zonas comuns, em local de fácil acesso: apresenta a proibição como leitura da DGEG.
 
 ### Corte de emergência
@@ -160,7 +160,7 @@ O guia tem esquemas-tipo para cada caso, nas figuras 6 a 19 [DGEG, guia técnico
 
 ## Carro a alimentar a casa (V2H)
 
-- Nos modos 1 e 2 é proibido o carro alimentar a instalação. No modo 3, o posto tem de impedir que aconteça sem querer. Em 2023 as regras para o carro alimentar a casa de propósito ainda estavam em estudo no CENELEC [DGEG, guia técnico, 5.1.2.6]. Para o estado atual do V2H, ver `carregar-em-casa`.
+- Nos modos 1 e 2 é proibido o carro alimentar a instalação. No modo 3, o posto tem de impedir que aconteça sem querer. Em 2023 as regras para o carro alimentar a casa de propósito ainda estavam em estudo no CENELEC [DGEG, guia técnico, 5.1.2, ponto 6]. Para o estado atual do V2H, ver `carregar-em-casa`.
 
 ## Postos acessíveis ao público
 
@@ -175,18 +175,18 @@ Para OPC e projetistas; o condutor raramente precisa disto.
 A secção 722 das RTIEBT (Portaria n.º 252/2015) é a regra; o guia aplica-a e, nalguns pontos, é mais exigente. O que a secção 722 diz e o guia não repete, ou diz de outra forma:
 
 - **Também para motas.** Para as RTIEBT, veículo elétrico inclui motociclos, ciclomotores, triciclos, quadriciclos e híbridos que carregam na rede (722.3.1). As regras do circuito valem para uma tomada de carregar uma mota.
-- **Bloqueio da ficha.** Nos modos 3 e 4, um sistema elétrico ou mecânico impede ligar ou tirar a ficha enquanto a tomada ou o conector tiver tensão (722.55.101.4).
-- **Diferencial.** A secção 722 pede no mínimo o tipo A e, numa alimentação trifásica cuja carga não se conhece, proteção contra correntes com componente contínua, por exemplo um tipo B (722.531.2.101). O guia vai mais longe e pede essa proteção em qualquer posto com Tipo 2, salvo se o posto a tiver (ver "O diferencial").
-- **Choques mecânicos.** Em zonas públicas e parques de estacionamento, o equipamento fica protegido contra impactos médios (AG2): pela localização, por uma proteção mecânica, ou por um código IK07 ou mais (722.512.2.103). O guia pede IK08 ou IK10 nas garagens interiores dos prédios e no exterior.
-- **Exterior.** IPX4 e IP4X no mínimo (722.512.2.101 e 722.512.2.102).
-- **Corte de emergência**, quando é exigido: corta à plena carga e corta todos os condutores ativos, incluindo o neutro (722.536.4.101).
-- **Tomadas.** EN 60309 ou EN 62196, e também tomadas domésticas NP 1260 até 16 A (722.55.101.1). O guia limita a Schuko a 10 A de corrente de carga, salvo se marcada para carregar.
+- **Bloqueio da ficha.** Nos modos 3 e 4, um sistema elétrico ou mecânico impede ligar ou tirar a ficha enquanto a tomada ou o conector tiver tensão (722.55.101, ponto 4).
+- **Diferencial.** A secção 722 pede no mínimo o tipo A e, numa alimentação trifásica cuja carga não se conhece, proteção contra correntes com componente contínua, por exemplo um tipo B (722.531.2, ponto 101). O guia vai mais longe e pede essa proteção em qualquer posto com Tipo 2, salvo se o posto a tiver (ver "O diferencial").
+- **Choques mecânicos.** Em zonas públicas e parques de estacionamento, o equipamento fica protegido contra impactos médios (AG2): pela localização, por uma proteção mecânica, ou por um código IK07 ou mais (722.512.2, ponto 103). O guia pede IK08 ou IK10 nas garagens interiores dos prédios e no exterior.
+- **Exterior.** IPX4 e IP4X no mínimo (722.512.2, ponto 101 e 722.512.2, ponto 102).
+- **Corte de emergência**, quando é exigido: corta à plena carga e corta todos os condutores ativos, incluindo o neutro (722.536.4, ponto 101).
+- **Tomadas.** EN 60309 ou EN 62196, e também tomadas domésticas NP 1260 até 16 A (722.55.101, ponto 1). O guia limita a Schuko a 10 A de corrente de carga, salvo se marcada para carregar.
 
 Das regras gerais dos edifícios, as que mais contam para carregar num prédio:
 
 - **Anexos das habitações** (garagem, boxe, lugar) com acesso só pelas zonas comuns são alimentados do quadro de entrada da habitação, por circuitos próprios que só passam pelas zonas comuns e pelos espaços dessa habitação, com um corte de todos os condutores junto ao acesso do anexo (803.6.4). É a regra de onde vem o "a partir do quadro de entrada da fração" da DGEG.
 - **Os circuitos dos serviços comuns** passam só pelas zonas comuns (803.6.3).
-- **Potência mínima de uma habitação** para dimensionar a instalação: 3,45 kVA (um compartimento), 6,90 kVA (dois a seis) ou 10,35 kVA (mais de seis), em monofásico (801.5.2.2). Com um carro a carregar da fração, pode ser preciso mais do que estes mínimos [DGEG, guia técnico, 3.1.2].
+- **Potência mínima de uma habitação** para dimensionar a instalação: 3,45 kVA (um compartimento), 6,90 kVA (dois a seis) ou 10,35 kVA (mais de seis), em monofásico (801.5.2, ponto 2). Com um carro a carregar da fração, pode ser preciso mais do que estes mínimos [DGEG, guia técnico, 3.1.2].
 
 ## O que pedir ao eletricista
 

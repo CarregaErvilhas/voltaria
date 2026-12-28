@@ -83,7 +83,7 @@ Contra um aquecedor elétrico, qualquer rendimento acima de 1 gasta menos: 10 kW
 Antes de dar a resposta:
 
 - **Usa o preço por kWh com taxas e impostos.** O termo fixo do gás só conta se o contrato for mesmo cancelado, e isso obriga a resolver também a água quente e o fogão. Conta a subida de potência contratada, se houver.
-- **Usa a mesma base.** O kWh da fatura do gás natural é calculado em poder calorífico superior (PCS) [APA, plano ECO.AP], e os rendimentos medidos no Reino Unido também estão em PCS. Se a ficha da caldeira der o rendimento em PCI, multiplica-o por cerca de 0,92 (conta nossa, com os poderes caloríficos desse plano).
+- **Usa a mesma base.** O kWh da fatura do gás natural é calculado em poder calorífico superior (PCS) [APA, plano ECO AP], e os rendimentos medidos no Reino Unido também estão em PCS. Se a ficha da caldeira der o rendimento em PCI, multiplica-o por cerca de 0,92 (conta nossa, com os poderes caloríficos desse plano).
 - **Junta o investimento.** Poupança anual = calor útil por ano × diferença entre os dois custos. Com poucas horas de uso, pode nunca pagar a máquina.
 - **Conta com mais conforto.** Quem passa frio tende a aquecer mais quando o calor fica barato: a fatura desce menos do que a conta diz.
 - Tarifa bi-horária e painéis solares mudam o preço do kWh elétrico, não o rendimento.
@@ -147,7 +147,7 @@ Para fogões, o mínimo sazonal é também 65 %.
 ## Emissões
 
 - **Eletricidade produzida** [APA, edição 2025, dados de 2023, a mais recente na página da APA]: 0,092 kgCO2eq por kWh **produzido** no continente, 0,452 nos Açores e 0,511 na Madeira; média de cinco anos (2019-2023) no continente, 0,156. É emissão direta de combustão nas centrais: não é um fator por kWh consumido ajustado a importações e perdas de rede, nem conta emissões a montante do combustível.
-- **Gás**: perto de 0,23 kg por kWh útil com gás natural e 0,26 com GPL, numa caldeira que rende 0,825 em PCS. São contas nossas com os fatores do plano ECO.AP [APA].
+- **Gás**: perto de 0,23 kg por kWh útil com gás natural e 0,26 com GPL, numa caldeira que rende 0,825 em PCS. São contas nossas com os fatores do plano ECO AP [APA].
 - **No continente**, até um aquecedor elétrico emite menos do que o gás, e uma bomba de calor muito menos (cerca de 0,03 por kWh útil com rendimento 2,8).
 - **Nos Açores e na Madeira é diferente**: uma resistência emite entre 1,7 e 2,2 vezes o que emite o gás. Uma bomba de calor só fica abaixo se render mais do que cerca de 2; com 2,8 emite 0,16 nos Açores e 0,18 na Madeira.
 - São médias anuais de produção. Não contam as perdas da rede nem dizem o que emite uma noite fria de janeiro.
@@ -197,7 +197,7 @@ Verificadas a 2026-12-24.
 ### Outras fontes
 
 - [APA] Fator de emissão da eletricidade, edição 2025
-- [APA] Plano ECO.AP 2030, fatores dos combustíveis e PCS do gás natural
+- [APA] Plano ECO AP 2030, fatores dos combustíveis e PCS do gás natural
 - [SCE] Manual SCE, aprovado em 2021 e alterado até 2024
 - [DGS] Frio, recomendações gerais
 - [DGS] Tempo frio e seco, recomendações

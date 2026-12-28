@@ -109,9 +109,9 @@ As indicações desta lista são da NHBC Foundation (Reino Unido, 2016), exceto 
 
 As regras estão nas RTIEBT (Portaria n.º 949-A/2006), secção **801.6.2**. As RTIEBT não têm uma parte 753; essa é da norma internacional IEC 60364-7-753:2014, mais recente.
 
-- **Cabo com bainha ou malha metálica ligada à terra**: diferencial até 500 mA (801.6.2.1.1), com a bainha ligada ao condutor de proteção nas duas pontas (801.6.2.1.4).
-- **Cabo sem revestimento metálico**: diferencial até **30 mA** (801.6.2.1.2).
-- **Tapetes, películas e outros elementos embebidos**: tensão reduzida de segurança ou diferencial até 30 mA (801.6.2.2).
+- **Cabo com bainha ou malha metálica ligada à terra**: diferencial até 500 mA (801.6.2, ponto 1.1), com a bainha ligada ao condutor de proteção nas duas pontas (801.6.2, ponto 1.4).
+- **Cabo sem revestimento metálico**: diferencial até **30 mA** (801.6.2, ponto 1.2).
+- **Tapetes, películas e outros elementos embebidos**: tensão reduzida de segurança ou diferencial até 30 mA (801.6.2, ponto 2).
 - **Na prática, pede 30 mA em todos** e o que o manual exigir, sobretudo em zonas molhadas [raciocínio nosso].
 - **Na casa de banho**: só coberto por uma grelha metálica ou com blindagem metálica própria, ligadas à terra e à ligação equipotencial (701.55.05). Um tapete sem metal não serve aí, mesmo com 30 mA, a não ser em tensão reduzida de segurança (701.55.01).
 - **Circuito próprio**, separado dos outros usos (801.5.3). Potência, secção e quadro são do técnico que faz a obra elétrica: `instalacao-eletrica` só trata do carregamento do carro.

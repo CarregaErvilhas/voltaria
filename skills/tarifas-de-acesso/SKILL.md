@@ -45,7 +45,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 - A ERSE converte os preços de potência da TAR em BTN em preços por kWh, por período horário, com base no perfil de consumo da rede de mobilidade elétrica. Justifica-o por a carga (os carros) variar no tempo e no espaço. Há quatro variantes, conforme o nível de tensão da ligação do posto (BT, MT, AT, MAT): todas partem da TAR em BTN, e as de tensão mais alta tiram o uso das redes que não usam [ERSE, estrutura tarifária 2027].
 - O ORD fatura a TAR ME ao comercializador que abastece o CEME (Regulamento n.º 7/2026, art. 10.º), e o CEME repercute-a na fatura do condutor, à parte da tarifa do OPC.
 - **O que isto dá ao OPC**: o custo fixo da rede de um posto MOBI.E é pago pelo condutor, por kWh. Um posto rápido que quase não é usado não paga a potência que tem. O custo da rede só existe quando há carregamentos.
-- A TAR ME só se aplica durante o período transitório e só às entregas dos CEME em postos que continuem integrados na MOBI.E [ERSE, estrutura tarifária 2027]. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E, e a ERSE recusou criá-la em dezembro de 2025, quando vários operadores a pediram: podia ser discriminatória e pôr uns utilizadores a pagar por outros, e os postos com pouco uso devem ser apoiados por políticas públicas, não pela TAR [ERSE, relatório da CP 135, 2.2.3.3]. Se o utilizador falar de uma proposta mais recente, pede a fonte.
+- A TAR ME só se aplica durante o período transitório e só às entregas dos CEME em postos que continuem integrados na MOBI.E [ERSE, estrutura tarifária 2027]. O DL 93/2025 não prevê uma TAR própria para os postos fora da MOBI.E, e a ERSE recusou criá-la em dezembro de 2025, quando vários operadores a pediram: podia ser discriminatória e pôr uns utilizadores a pagar por outros, e os postos com pouco uso devem ser apoiados por políticas públicas, não pela TAR [ERSE, relatório da CP 135, 2.2.3, ponto 3]. Se o utilizador falar de uma proposta mais recente, pede a fonte.
 
 ## Fora da MOBI.E e depois de 2027
 
@@ -87,7 +87,7 @@ Diz o que cada uma faz, sem recomendar uma em concreto:
 
 - O ponto de entrega interno paga **todos os termos da TAR**, menos a energia reativa, ao nível de tensão da instalação onde está (Regulamento n.º 7/2026, art. 99.º). Em BTE e MT, a potência contratada é a máxima potência tomada medida no ponto interno; em BTN, é o escalão contratado com o comercializador do sub-CPE, que não pode ser superior ao da instalação principal.
 - A instalação principal paga a TAR sobre o consumo por diferença (ponto de medição virtual). Em BTN, a instalação principal fica no escalão igual ou logo acima da máxima potência tomada desse ponto virtual nos últimos 12 meses (art. 98.º).
-- Ou seja: o sub-CPE não foge ao termo de potência. A proposta da ERSE de 2025 previa que o ponto interno pagasse só a energia e a potência em horas de ponta, mas o texto aprovado não ficou assim [ERSE, relatório da CP 135, 2.2.3.1]. Se alguém citar a proposta, corrige.
+- Ou seja: o sub-CPE não foge ao termo de potência. A proposta da ERSE de 2025 previa que o ponto interno pagasse só a energia e a potência em horas de ponta, mas o texto aprovado não ficou assim [ERSE, relatório da CP 135, 2.2.3, ponto 1]. Se alguém citar a proposta, corrige.
 - Para o processo do sub-CPE, usa `sub-cpe`.
 
 ## Como responder

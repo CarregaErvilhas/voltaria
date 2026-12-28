@@ -52,7 +52,7 @@ O AFIR exige que cada Estado-membro nomeie uma **Organização de Registo de Ide
 - **DL 93/2025**: novo modelo de mercado (contrato direto com o OPC ou com um eMSP). **DL 155/2026**: prorroga o período transitório até 31-12-2027, mantendo a coexistência com o modelo antigo (CEME + MOBI.E).
 - A MOBI.E continua a gerir a plataforma da rede até 31-12-2027, como EGME, e a cobrar a tarifa da EGME, fixada pela ERSE. Não confundas com a TAR, a tarifa de acesso às redes elétricas.
 - A atividade da MOBI.E como EADME é supervisionada pela AMT (Autoridade da Mobilidade e dos Transportes) [MOBI.E, EADME 2026].
-- Desde setembro de 2026, a área MOBI.DATA da MOBI.E mostra a disponibilidade em tempo real de postos de toda a rede pública, incluindo OPC que não estavam ligados à MOBI.E, à medida que estes concluem a integração com a EADME [MOBI.E, EADME 2026].
+- Desde setembro de 2026, a área MOBI DATA da MOBI.E mostra a disponibilidade em tempo real de postos de toda a rede pública, incluindo OPC que não estavam ligados à MOBI.E, à medida que estes concluem a integração com a EADME [MOBI.E, EADME 2026].
 
 ### Como os OPC enviam os dados à EADME
 
@@ -116,7 +116,7 @@ As classes de potência do AFIR (Anexo III) são as usadas para reporte: até 22
 ### Outras fontes
 
 - [EADME, regra técnica 1/2026] Regra Técnica n.º 1/EADME/2026, requisitos para a comunicação de dados dos OPC à EADME (aprovada a 18-05-2026; o ficheiro mantém o nome da proposta), verificada a 2026-11-06
-- [MOBI.E, EADME 2026] MOBI.E, notícia de 10-09-2026 sobre a integração de novos OPC na EADME e o MOBI.DATA
+- [MOBI.E, EADME 2026] MOBI.E, notícia de 10-09-2026 sobre a integração de novos OPC na EADME e o MOBI DATA
 - NAP português
 - Endpoints da MOBI.E (XML DATEX II 3.3)
 - CEAP / EAFO
