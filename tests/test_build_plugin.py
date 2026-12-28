@@ -28,12 +28,16 @@ class Scrub(unittest.TestCase):
                    "- Nota [DGEG, guia técnico, 5.1.2, ponto 1.1, nota 1].")
         self.check("(4.4 e 5.1.2.3)", "(4.4 e 5.1.2, ponto 3)")
         self.check("RTIEBT, 722.531.2.101.", "RTIEBT, 722.531.2, ponto 101.")
+        self.check("ver 1.2.3.4.5.6.7", "ver 1.2.3, ponto 4.5.6, ponto 7")
 
     def test_names_do_not_read_as_domains(self):
         self.check("a área MOBI.DATA da MOBI.E", "a área MOBI DATA da MOBI.E")
 
     def test_code_blocks_become_lists(self):
         self.check("Contas:\n\n```\na = b × c\nd ≥ e\n```\n\nFim.", "Contas:\n\n- a = b × c\n- d ≥ e\n\nFim.")
+
+    def test_code_on_one_line_is_not_a_fence(self):
+        self.assertEqual(plugin.scrub("```a × b```\nFim."), "```a × b```\nFim.")
 
     def test_leaves_the_rest_alone(self):
         for text in ("n.º 3 do art. 5.1.2", "NTS.PT.GC.0009", "v2.3.0", "Regra da MOBI.E.", "10.09.2026", "`a × b`"):
