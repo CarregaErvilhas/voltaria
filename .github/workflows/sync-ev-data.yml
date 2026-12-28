@@ -8,11 +8,15 @@ name: Vehicle data (monthly sync)
 #   fetch    reads the register and runs the checks, with a read-only token and no secrets. Hands over
 #            a patch as an artifact.
 #   publish  on a fresh runner: applies the patch to the three paths it may touch and opens the PR.
-#   notify   opens an issue if either failed.
+#   app      signs in as the GitHub App on every run, so a broken setup shows even in a month with no
+#            changes.
+#   notify   opens an issue if any of them failed.
 #
 # The PR is opened with a short-lived GitHub App token, not GITHUB_TOKEN: a PR opened by GITHUB_TOKEN
-# triggers no workflow, so the required checks would never run on it. Needs the repo variable
-# SYNC_APP_CLIENT_ID and the secret SYNC_APP_PRIVATE_KEY.
+# triggers no workflow, so the required checks would never run on it. There is no private key: the
+# App (private, owned by this organisation) has a workload federation policy that trusts this file, on
+# main, for schedule and workflow_dispatch. Renaming the file or adding a trigger means changing the
+# policy too. Needs the repo variable SYNC_APP_CLIENT_ID.
 
 on:
   schedule:
@@ -58,6 +62,19 @@ jobs:
           retention-days: 7
           if-no-files-found: error
 
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write # to sign in as the App
+    steps:
+      # The same permissions publish asks for. The token is revoked when the job ends.
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.SYNC_APP_CLIENT_ID }}
+          permission-contents: write
+          permission-pull-requests: write
+
   publish:
     needs: fetch
     if: needs.fetch.outputs.changed == 'true'
@@ -65,6 +82,7 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: read
+      id-token: write # to sign in as the App
     env:
       # One branch for every sync: a PR still open when the next one runs is updated, not repeated.
       BRANCH: data/vehicles-sync
@@ -83,11 +101,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$BRANCH"
           git commit -s -m "chore(veiculos): sync the vehicle register, $(date -u +%F)"
-      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         id: app
         with:
           client-id: ${{ vars.SYNC_APP_CLIENT_ID }}
-          private-key: ${{ secrets.SYNC_APP_PRIVATE_KEY }}
           permission-contents: write
           permission-pull-requests: write
       - name: Push and open the pull request
@@ -121,7 +138,7 @@ jobs:
           fi
 
   notify:
-    needs: [fetch, publish]
+    needs: [fetch, app, publish]
     if: failure()
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -137,7 +154,7 @@ jobs:
           if [ "$FETCH" != success ]; then
             what="The register couldn't be read, or what came out of it failed the checks."
           else
-            what="The data was read, but the pull request couldn't be opened (is the App key set and valid?). The patch is in the run's artifact."
+            what="The data was read, but the GitHub App couldn't sign in or the pull request couldn't be opened (check the App's workload federation policy and SYNC_APP_CLIENT_ID). The patch, if any car changed, is in the run's artifact."
           fi
           gh issue create --title "Vehicle data sync failed (run $GITHUB_RUN_ID)" \
             --body "$what The catalogue stays as it was. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
