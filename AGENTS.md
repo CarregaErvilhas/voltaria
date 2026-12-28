@@ -17,12 +17,14 @@ The one page for people is the website in `site/` (https://voltaria.ocarroeletri
 
 ## Commands
 
-Run from the repo root, with the `brand/` submodule checked out (`git submodule update --init`). The checks need only `sh` and `python3` (stdlib). CI runs the four content checks, `evals/run.py check` and `build-site.py --check` in `checks.yml` on every PR and on `main`:
+Run from the repo root, with the `brand/` submodule checked out (`git submodule update --init`). The checks need only `sh` and `python3` (stdlib). CI runs the four content checks, the catalogue check and its tests, `evals/run.py check` and `build-site.py --check` in `checks.yml` on every PR and on `main`:
 
 ```sh
 scripts/check-skills.py                  # layout, frontmatter, name = folder, "## Imagens", no prices, glossary "Evitar" terms
 scripts/check-knowledge.py               # knowledge/incentives.json structure and dates
 scripts/check-vehicles.py                # knowledge/vehicles/: fields, limits, sources per value
+scripts/sync_ev_data.py render --check   # the catalogue in skills/veiculos/catalogo-ev/ matches knowledge/vehicles/
+scripts/sync_ev_data.py fetch            # read the Dutch register again and rewrite the versions it owns (network, 1-2 min)
 scripts/check-sources.sh                 # every skill's "## Fontes" has legislation, plus a standard where its area needs one
 scripts/check-sources.sh --check-links   # also requests every URL (slow, network)
 scripts/check-dco.sh origin/main..HEAD   # every commit signed off by its author (DCO), local check before a push
@@ -80,7 +82,8 @@ The default backend `cli` runs a nested `claude -p` (no tools, no MCP, no CLAUDE
 - Closed entries stay as history and are never presented as open.
 - `status: "anunciado"` marks a support the government announced that has no notice yet. It doesn't count as in force, and any `validFrom` it has must be in the future.
 - Bump `checkedAt` only when the source was actually re-read.
-- **`knowledge/vehicles/<brand>/<model>.json`** (`schema: 1`) has the specifications of each vehicle, and `fields.json` next to it lists every field allowed, with type, unit, limits and labels. Every value has a source with a market and a date, and a missing value stays missing: never fill one from memory. ev-database and evkx are blocked in `check-vehicles.py` until there is written permission (`docs/fontes/bases-de-veiculos.md`). ohmigo and the plugin don't read this folder yet.
+- **`knowledge/vehicles/<brand>/<model>.json`** (`schema: 1`) has the specifications of each vehicle, and `fields.json` next to it lists every field allowed, with type, unit, limits and labels. Every value has a source with a market and a date, and a missing value stays missing: never fill one from memory. ev-database and evkx are blocked in `check-vehicles.py` until there is written permission (`docs/fontes/bases-de-veiculos.md`). `scripts/sync_ev_data.py` owns the versions whose sources include `rdw`: don't edit them by hand, the next sync overwrites them. Battery and charging for those go in `scripts/ev_data/supplement.json`, a new model or alias in `scripts/ev_data/models.json`, and a version for the Portuguese market is written by hand in the model's file, where the sync leaves it alone.
+- **`skills/veiculos/catalogo-ev/index.md` and `marcas/`** are generated from that folder, so the zip and the plugin carry the data. After any change in `knowledge/vehicles/`, run `scripts/sync_ev_data.py render`.
 
 ## Workflow
 
