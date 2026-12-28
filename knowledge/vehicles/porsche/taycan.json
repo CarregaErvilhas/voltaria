@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "brand": "Porsche",
+  "model": "Taycan",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-integral-369km-2020",
+      "name": "tração integral, 369 km",
+      "years": {"from": 2020, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 250},
+      "range": {"source": "rdw", "wltpKm": 369, "wltpWhKm": 244},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1391, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2295, "grossKg": 2880}
+    },
+    {
+      "id": "nl-integral-404km-2020",
+      "name": "tração integral, 404 km",
+      "years": {"from": 2020, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 260},
+      "range": {"source": "rdw", "wltpKm": 404, "wltpWhKm": 253},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1388, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2380, "grossKg": 2870},
+      "battery": {"source": "openev", "statedKwh": 93.4}
+    },
+    {
+      "id": "nl-240kw-traseira-394km-2021",
+      "name": "240 kW, tração traseira, 394 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 240, "layout": "traseira", "topSpeedKmh": 230},
+      "range": {"source": "rdw", "wltpKm": 394, "wltpWhKm": 222},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1390, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2125, "grossKg": 2795}
+    },
+    {
+      "id": "nl-280kw-traseira-434km-2021",
+      "name": "280 kW, tração traseira, 434 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 280, "layout": "traseira", "topSpeedKmh": 230},
+      "range": {"source": "rdw", "wltpKm": 434, "wltpWhKm": 287},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1390, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2205, "grossKg": 2795}
+    },
+    {
+      "id": "nl-320kw-traseira-396km-2021",
+      "name": "320 kW, tração traseira, 396 km",
+      "years": {"from": 2021, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 320, "layout": "traseira"},
+      "range": {"source": "rdw", "wltpKm": 396, "wltpWhKm": 223},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1379, "wheelbaseMm": 2900, "doors": 4, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 2125, "grossKg": 2795}
+    },
+    {
+      "id": "nl-integral-408km-2021",
+      "name": "tração integral, 408 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 240},
+      "range": {"source": "rdw", "wltpKm": 408, "wltpWhKm": 250},
+      "body": {"source": "rdw", "lengthMm": 4974, "widthMm": 1972, "heightMm": 1409, "wheelbaseMm": 2904, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2320, "grossKg": 2885},
+      "battery": {"source": "openev", "statedKwh": 93.4}
+    },
+    {
+      "id": "nl-integral-416km-2021",
+      "name": "tração integral, 416 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 220},
+      "range": {"source": "rdw", "wltpKm": 416, "wltpWhKm": 248},
+      "body": {"source": "rdw", "lengthMm": 4974, "widthMm": 1972, "heightMm": 1409, "wheelbaseMm": 2904, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2320, "grossKg": 2885},
+      "battery": {"source": "openev", "statedKwh": 93.4}
+    },
+    {
+      "id": "nl-integral-436km-2021",
+      "name": "TAYCAN 4S, tração integral, 436 km",
+      "years": {"from": 2021, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral"},
+      "range": {"source": "rdw", "wltpKm": 436, "wltpWhKm": 281},
+      "body": {"source": "rdw", "lengthMm": 4974, "widthMm": 1972, "heightMm": 1409, "wheelbaseMm": 2904, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2320, "grossKg": 2885}
+    },
+    {
+      "id": "nl-300kw-traseira-541km-2024",
+      "name": "300 kW, tração traseira, 541 km",
+      "years": {"from": 2024, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 300, "layout": "traseira", "topSpeedKmh": 230},
+      "range": {"source": "rdw", "wltpKm": 541, "wltpWhKm": 184},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1368, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2165, "grossKg": 2795}
+    },
+    {
+      "id": "nl-320kw-traseira-595km-2024",
+      "name": "320 kW, tração traseira, 595 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 320, "layout": "traseira", "topSpeedKmh": 230},
+      "range": {"source": "rdw", "wltpKm": 595, "wltpWhKm": 195},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1368, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2245, "grossKg": 2795}
+    },
+    {
+      "id": "nl-integral-554km-2024",
+      "name": "tração integral, 554 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 250},
+      "range": {"source": "rdw", "wltpKm": 554, "wltpWhKm": 206},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1370, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2325, "grossKg": 2880}
+    },
+    {
+      "id": "nl-integral-585km-2024",
+      "name": "TAYCAN 4S, tração integral, 585 km",
+      "years": {"from": 2024, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 240},
+      "range": {"source": "rdw", "wltpKm": 585, "wltpWhKm": 197},
+      "body": {"source": "rdw", "lengthMm": 4974, "widthMm": 1972, "heightMm": 1387, "wheelbaseMm": 2904, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2355, "grossKg": 2885}
+    },
+    {
+      "id": "nl-integral-613km-2024",
+      "name": "tração integral, 613 km",
+      "years": {"from": 2024, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 260},
+      "range": {"source": "rdw", "wltpKm": 613, "wltpWhKm": 186},
+      "body": {"source": "rdw", "lengthMm": 4962, "widthMm": 1966, "heightMm": 1356, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2370, "grossKg": 2870}
+    },
+    {
+      "id": "nl-integral-625km-2025",
+      "name": "TAYCAN 4, tração integral, 625 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 230},
+      "range": {"source": "rdw", "wltpKm": 625, "wltpWhKm": 183},
+      "body": {"source": "rdw", "lengthMm": 4963, "widthMm": 1966, "heightMm": 1357, "wheelbaseMm": 2900, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2325, "grossKg": 2880}
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "brand": "Citroën",
+  "model": "ë-C4",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-324km-2020",
+      "name": "100 kW, tração dianteira, 324 km",
+      "years": {"from": 2020, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 324, "wltpWhKm": 166.7},
+      "body": {"source": "rdw", "lengthMm": 4355, "widthMm": 1800, "heightMm": 1525, "wheelbaseMm": 2670, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1636, "grossKg": 2020},
+      "battery": {"source": "openev", "statedKwh": 50}
+    },
+    {
+      "id": "nl-100kw-dianteira-351km-2020",
+      "name": "100 kW, tração dianteira, 351 km",
+      "years": {"from": 2020, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 210},
+      "range": {"source": "rdw", "wltpKm": 351, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4355, "widthMm": 1800, "heightMm": 1525, "wheelbaseMm": 2670, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1616, "grossKg": 2000}
+    },
+    {
+      "id": "nl-115kw-dianteira-411km-2023",
+      "name": "115 kW, tração dianteira, 411 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 411, "wltpWhKm": 151},
+      "body": {"source": "rdw", "lengthMm": 4350, "widthMm": 1800, "heightMm": 1525, "wheelbaseMm": 2670, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1646, "grossKg": 2025}
+    }
+  ]
+}

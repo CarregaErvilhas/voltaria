@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "brand": "Cupra",
+  "model": "Born",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-traseira-406km-2021",
+      "name": "150 kW, tração traseira, 406 km",
+      "years": {"from": 2021, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 406, "wltpWhKm": 155.5},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1540, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1811, "grossKg": 2260},
+      "battery": {"source": "openev", "statedKwh": 62}
+    },
+    {
+      "id": "nl-150kw-traseira-408km-2022",
+      "name": "BORN 150 KW 58/62 KWH, 150 kW, tração traseira, 408 km",
+      "years": {"from": 2022, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 408, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1540, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1818, "grossKg": 2270},
+      "battery": {"source": "openev", "statedKwh": 62}
+    },
+    {
+      "id": "nl-170kw-traseira-382km-2022",
+      "name": "BORN 170 KW 58/62 KWH, 170 kW, tração traseira, 382 km",
+      "years": {"from": 2022, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 382, "wltpWhKm": 171.1},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1540, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1838, "grossKg": 2280}
+    },
+    {
+      "id": "nl-170kw-traseira-497km-2022",
+      "name": "BORN 170 KW 77/82 KWH, 170 kW, tração traseira, 497 km",
+      "years": {"from": 2022, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 497, "wltpWhKm": 163},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1540, "wheelbaseMm": 2771, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1950, "grossKg": 2300}
+    },
+    {
+      "id": "nl-170kw-traseira-412km-2024",
+      "name": "BORN 170 KW 60/63 KWH, 170 kW, tração traseira, 412 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 412, "wltpWhKm": 162},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1540, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1841, "grossKg": 2290}
+    },
+    {
+      "id": "nl-240kw-traseira-530km-2024",
+      "name": "BORN 240 KW 79/84 KWH, 240 kW, tração traseira, 530 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 240, "layout": "traseira", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 530, "wltpWhKm": 167},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1543, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1999, "grossKg": 2430}
+    },
+    {
+      "id": "nl-150kw-traseira-427km-2025",
+      "name": "BORN 150 KW 60/63 KWH, 150 kW, tração traseira, 427 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 427, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1540, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1842, "grossKg": 2290},
+      "battery": {"source": "openev", "statedKwh": 62}
+    },
+    {
+      "id": "nl-170kw-traseira-551km-2025",
+      "name": "BORN 170 KW 79/84 KWH, 170 kW, tração traseira, 551 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 551, "wltpWhKm": 161},
+      "body": {"source": "rdw", "lengthMm": 4322, "widthMm": 1809, "heightMm": 1543, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1977, "grossKg": 2420},
+      "battery": {"source": "openev", "statedKwh": 82}
+    },
+    {
+      "id": "nl-140kw-traseira-477km-2026",
+      "name": "BORN 140 KW 58/61 KWH, 140 kW, tração traseira, 477 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 140, "layout": "traseira", "topSpeedKmh": 160},
+      "range": {"source": "rdw", "wltpKm": 477, "wltpWhKm": 145},
+      "body": {"source": "rdw", "lengthMm": 4336, "widthMm": 1809, "heightMm": 1543, "wheelbaseMm": 2771, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1899, "grossKg": 2360}
+    }
+  ]
+}

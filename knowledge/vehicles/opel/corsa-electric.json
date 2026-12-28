@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "brand": "Opel",
+  "model": "Corsa Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-334km-2020",
+      "name": "100 kW, tração dianteira, 334 km",
+      "years": {"from": 2020, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 334, "wltpWhKm": 165},
+      "body": {"source": "rdw", "lengthMm": 4055, "widthMm": 1745, "heightMm": 1435, "wheelbaseMm": 2540, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1530, "grossKg": 1920},
+      "battery": {"source": "occ", "usableKwh": 47.5},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 97, "dcCurve": [{"soc": 0, "kw": 97}, {"soc": 16, "kw": 97}, {"soc": 17, "kw": 78}, {"soc": 46, "kw": 78}, {"soc": 47, "kw": 52}, {"soc": 68, "kw": 52}, {"soc": 69, "kw": 27}, {"soc": 83, "kw": 27}, {"soc": 84, "kw": 11}, {"soc": 100, "kw": 11}]}
+    },
+    {
+      "id": "nl-115kw-dianteira-400km-2024",
+      "name": "115 kW, tração dianteira, 400 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 400, "wltpWhKm": 144},
+      "body": {"source": "rdw", "lengthMm": 4055, "widthMm": 1745, "heightMm": 1435, "wheelbaseMm": 2540, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1544, "grossKg": 1920}
+    }
+  ]
+}

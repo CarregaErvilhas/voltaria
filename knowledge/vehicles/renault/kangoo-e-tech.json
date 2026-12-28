@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Renault",
+  "model": "Kangoo E-Tech",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-90kw-dianteira-276km-2022",
+      "name": "90 kW, tração dianteira, 276 km",
+      "years": {"from": 2022, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 276, "wltpWhKm": 197},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1859, "heightMm": 1812, "wheelbaseMm": 2716, "doors": 5, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1683, "grossKg": 2220, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-90kw-dianteira-255km-2023",
+      "name": "90 kW, tração dianteira, 255 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 255, "wltpWhKm": 217},
+      "body": {"source": "rdw", "lengthMm": 4910, "widthMm": 1859, "heightMm": 1810, "wheelbaseMm": 3100, "doors": 5, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1804, "grossKg": 2510, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-90kw-dianteira-239km-2024",
+      "name": "90 kW, tração dianteira, 239 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 239, "wltpWhKm": 232},
+      "body": {"source": "rdw", "lengthMm": 4950, "widthMm": 1830, "heightMm": 1870, "wheelbaseMm": 3100, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2055, "grossKg": 2510, "towUnbrakedKg": 750}
+    }
+  ]
+}

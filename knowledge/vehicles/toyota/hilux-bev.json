@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Toyota",
+  "model": "Hilux BEV",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-integral-254km-2026",
+      "name": "tração integral, 254 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 140},
+      "range": {"source": "rdw", "wltpKm": 254, "wltpWhKm": 246},
+      "body": {"source": "rdw", "lengthMm": 5320, "widthMm": 1855, "heightMm": 1845, "wheelbaseMm": 3085, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2530, "grossKg": 3165, "towBrakedKg": 1600, "towUnbrakedKg": 750}
+    }
+  ]
+}

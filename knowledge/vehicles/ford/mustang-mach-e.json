@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "brand": "Ford",
+  "model": "Mustang Mach-E",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-221kw-traseira-440km-2021",
+      "name": "221 kW, tração traseira, 440 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 221, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 440, "wltpWhKm": 172},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1634, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2044, "grossKg": 2555, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-221kw-traseira-600km-2021",
+      "name": "221 kW, tração traseira, 600 km",
+      "years": {"from": 2021, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 221, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 600, "wltpWhKm": 173},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1634, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2160, "grossKg": 2605, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-400km-2021",
+      "name": "tração integral, 400 km",
+      "years": {"from": 2021, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 400, "wltpWhKm": 195},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1634, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2138, "grossKg": 2640, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-490km-2021",
+      "name": "tração integral, 490 km",
+      "years": {"from": 2021, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
+      "range": {"source": "rdw", "wltpKm": 490, "wltpWhKm": 212},
+      "body": {"source": "rdw", "lengthMm": 4740, "widthMm": 1881, "heightMm": 1620, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2348, "grossKg": 2717, "towBrakedKg": 750, "towUnbrakedKg": 750},
+      "battery": {"source": "openev", "statedKwh": 88}
+    },
+    {
+      "id": "nl-integral-540km-2021",
+      "name": "tração integral, 540 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 540, "wltpWhKm": 188},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1634, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2257, "grossKg": 2690, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-212kw-traseira-470km-2024",
+      "name": "212 kW, tração traseira, 470 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 212, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 470, "wltpWhKm": 186},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1634, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2166, "grossKg": 2595, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-215kw-traseira-470km-2024",
+      "name": "215 kW, tração traseira, 470 km",
+      "years": {"from": 2024, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 215, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 470, "wltpWhKm": 178},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1634, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2179, "grossKg": 2605, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-225kw-traseira-600km-2024",
+      "name": "225 kW, tração traseira, 600 km",
+      "years": {"from": 2024, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 225, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 600, "wltpWhKm": 173},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1634, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2161, "grossKg": 2595, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-212kw-traseira-600km-2025",
+      "name": "212 kW, tração traseira, 600 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 212, "layout": "traseira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 600, "wltpWhKm": 177},
+      "body": {"source": "rdw", "lengthMm": 4728, "widthMm": 1881, "heightMm": 1630, "wheelbaseMm": 2984, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2161, "grossKg": 2595, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Nissan",
+  "model": "Townstar EV",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-90kw-dianteira-285km-2022",
+      "name": "90 kW, tração dianteira, 285 km",
+      "years": {"from": 2022, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 285, "wltpWhKm": 189},
+      "body": {"source": "rdw", "lengthMm": 4488, "widthMm": 1859, "heightMm": 1808, "wheelbaseMm": 2716, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1683, "grossKg": 2220, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-90kw-dianteira-254km-2023",
+      "name": "90 kW, tração dianteira, 254 km",
+      "years": {"from": 2023, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 254, "wltpWhKm": 218},
+      "body": {"source": "rdw", "lengthMm": 4950, "widthMm": 1830, "heightMm": 2100, "wheelbaseMm": 3100, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2092, "grossKg": 2510, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-90kw-dianteira-265km-2023",
+      "name": "90 kW, tração dianteira, 265 km",
+      "years": {"from": 2023, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 90, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 265, "wltpWhKm": 207},
+      "body": {"source": "rdw", "lengthMm": 4910, "widthMm": 1859, "heightMm": 1808, "wheelbaseMm": 3100, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1804, "grossKg": 2510, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

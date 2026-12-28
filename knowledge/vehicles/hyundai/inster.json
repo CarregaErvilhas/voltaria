@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Hyundai",
+  "model": "Inster",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-71kw-dianteira-303km-2025",
+      "name": "71 kW, tração dianteira, 303 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 71.1, "layout": "dianteira", "topSpeedKmh": 140},
+      "range": {"source": "rdw", "wltpKm": 303, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 3825, "widthMm": 1610, "heightMm": 1575, "wheelbaseMm": 2580, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1380, "grossKg": 1730}
+    },
+    {
+      "id": "nl-84kw-dianteira-360km-2025",
+      "name": "84 kW, tração dianteira, 360 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 84.5, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 360, "wltpWhKm": 151},
+      "body": {"source": "rdw", "lengthMm": 3825, "widthMm": 1610, "heightMm": 1575, "wheelbaseMm": 2580, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1410, "grossKg": 1745}
+    }
+  ]
+}

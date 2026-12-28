@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Citroën",
+  "model": "ë-C3 Van",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-83kw-dianteira-317km-2026",
+      "name": "83 kW, tração dianteira, 317 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 317, "wltpWhKm": 175},
+      "body": {"source": "rdw", "lengthMm": 4020, "widthMm": 1760, "heightMm": 1590, "wheelbaseMm": 2540, "doors": 4, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1551, "grossKg": 1775, "towUnbrakedKg": 550}
+    }
+  ]
+}

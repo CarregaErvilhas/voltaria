@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "brand": "Goupil",
+  "model": "G4",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-17kw-traseira-1003kg-2018",
+      "name": "17 kW, tração traseira",
+      "years": {"from": 2018, "to": 2019},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 16.6, "layout": "traseira", "topSpeedKmh": 50},
+      "body": {"source": "rdw", "lengthMm": 3675, "widthMm": 1306, "heightMm": 1893, "wheelbaseMm": 2022, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1003, "grossKg": 2100, "towUnbrakedKg": 501}
+    },
+    {
+      "id": "nl-17kw-traseira-1274kg-2018",
+      "name": "17 kW, tração traseira",
+      "years": {"from": 2018, "to": 2018},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 16.6, "layout": "traseira"},
+      "body": {"source": "rdw", "lengthMm": 3579, "widthMm": 1306, "heightMm": 1893, "wheelbaseMm": 2022, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1274, "grossKg": 2100, "towUnbrakedKg": 637}
+    },
+    {
+      "id": "nl-16kw-traseira-128km-2019",
+      "name": "G4L, 16 kW, tração traseira, 128 km",
+      "years": {"from": 2019, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 16.5, "layout": "traseira", "topSpeedKmh": 45},
+      "range": {"source": "rdw", "wltpKm": 128, "wltpWhKm": 139},
+      "body": {"source": "rdw", "lengthMm": 4225, "widthMm": 1298, "heightMm": 1893, "wheelbaseMm": 2572, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 944, "grossKg": 2100, "towUnbrakedKg": 472}
+    },
+    {
+      "id": "nl-16kw-traseira-134km-2019",
+      "name": "16 kW, tração traseira, 134 km",
+      "years": {"from": 2019, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 16.5, "layout": "traseira", "topSpeedKmh": 45},
+      "range": {"source": "rdw", "wltpKm": 134, "wltpWhKm": 133},
+      "body": {"source": "rdw", "lengthMm": 3675, "widthMm": 1298, "heightMm": 1893, "wheelbaseMm": 2022, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 914, "grossKg": 2100, "towUnbrakedKg": 457}
+    },
+    {
+      "id": "nl-16kw-traseira-87km-2021",
+      "name": "G4L, 16 kW, tração traseira, 87 km",
+      "years": {"from": 2021, "to": 2024},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 16.5, "layout": "traseira", "topSpeedKmh": 45},
+      "range": {"source": "rdw", "wltpKm": 87, "wltpWhKm": 143},
+      "body": {"source": "rdw", "lengthMm": 4225, "widthMm": 1306, "heightMm": 1893, "wheelbaseMm": 2572, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1012, "grossKg": 2100, "towUnbrakedKg": 506}
+    },
+    {
+      "id": "nl-16kw-traseira-110km-2023",
+      "name": "16 kW, tração traseira, 110 km",
+      "years": {"from": 2023, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 16.5, "layout": "traseira", "topSpeedKmh": 45},
+      "range": {"source": "rdw", "wltpKm": 110, "wltpWhKm": 159},
+      "body": {"source": "rdw", "lengthMm": 4174, "widthMm": 1305, "heightMm": 2480, "wheelbaseMm": 2022, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1250, "grossKg": 2100, "towUnbrakedKg": 625}
+    },
+    {
+      "id": "nl-30kw-traseira-159km-2026",
+      "name": "30 kW, tração traseira, 159 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 29.6, "layout": "traseira", "topSpeedKmh": 70},
+      "range": {"source": "rdw", "wltpKm": 159, "wltpWhKm": 211},
+      "body": {"source": "rdw", "lengthMm": 4235, "widthMm": 1486, "heightMm": 2400, "wheelbaseMm": 2261, "doors": 2, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 1221, "grossKg": 2300, "towUnbrakedKg": 610}
+    }
+  ]
+}

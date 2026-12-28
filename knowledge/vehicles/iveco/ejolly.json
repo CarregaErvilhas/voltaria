@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Iveco",
+  "model": "eJolly",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-343km-2026",
+      "name": "100 kW, tração dianteira, 343 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 343, "wltpWhKm": 243},
+      "body": {"source": "rdw", "lengthMm": 5331, "widthMm": 1924, "heightMm": 1960, "wheelbaseMm": 3275, "doors": 5, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2127, "grossKg": 3053, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-100kw-dianteira-353km-2026",
+      "name": "100 kW, tração dianteira, 353 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 353, "wltpWhKm": 236},
+      "body": {"source": "rdw", "lengthMm": 4981, "widthMm": 1924, "heightMm": 1955, "wheelbaseMm": 3275, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2095, "grossKg": 3021, "towUnbrakedKg": 750}
+    }
+  ]
+}

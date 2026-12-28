@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "BYD",
+  "model": "Dolphin Surf",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-115kw-dianteira-310km-2025",
+      "name": "115 kW, tração dianteira, 310 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 310, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 3990, "widthMm": 1720, "heightMm": 1590, "wheelbaseMm": 2500, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1465, "grossKg": 1734}
+    },
+    {
+      "id": "nl-65kw-dianteira-322km-2025",
+      "name": "65 kW, tração dianteira, 322 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 65, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 322, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 3990, "widthMm": 1720, "heightMm": 1590, "wheelbaseMm": 2500, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1445, "grossKg": 1714}
+    },
+    {
+      "id": "nl-65kw-dianteira-220km-2026",
+      "name": "65 kW, tração dianteira, 220 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 65, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 220, "wltpWhKm": 155},
+      "body": {"source": "rdw", "lengthMm": 3990, "widthMm": 1720, "heightMm": 1590, "wheelbaseMm": 2500, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1369, "grossKg": 1638}
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brand": "Opel",
+  "model": "Grandland Electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-157kw-dianteira-506km-2024",
+      "name": "157 kW, tração dianteira, 506 km",
+      "years": {"from": 2024, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 157, "layout": "dianteira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 506, "wltpWhKm": 176},
+      "body": {"source": "rdw", "lengthMm": 4650, "widthMm": 1905, "heightMm": 1661, "wheelbaseMm": 2794, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2207, "grossKg": 2700, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-157kw-dianteira-571km-2025",
+      "name": "157 kW, tração dianteira, 571 km",
+      "years": {"from": 2025, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 157, "layout": "dianteira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 571, "wltpWhKm": 182},
+      "body": {"source": "rdw", "lengthMm": 4650, "widthMm": 1905, "heightMm": 1661, "wheelbaseMm": 2794, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2195, "grossKg": 2700, "towBrakedKg": 1200, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-170kw-dianteira-661km-2025",
+      "name": "170 kW, tração dianteira, 661 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "dianteira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 661, "wltpWhKm": 184},
+      "body": {"source": "rdw", "lengthMm": 4650, "widthMm": 1905, "heightMm": 1661, "wheelbaseMm": 2794, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2255, "grossKg": 2740, "towBrakedKg": 1150, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-240kw-dianteira-482km-2025",
+      "name": "240 kW, tração dianteira, 482 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 240, "layout": "dianteira", "topSpeedKmh": 180},
+      "range": {"source": "rdw", "wltpKm": 482, "wltpWhKm": 181},
+      "body": {"source": "rdw", "lengthMm": 4650, "widthMm": 1905, "heightMm": 1661, "wheelbaseMm": 2794, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2290, "grossKg": 2750, "towBrakedKg": 1350, "towUnbrakedKg": 750}
+    }
+  ]
+}

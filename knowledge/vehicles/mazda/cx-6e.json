@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Mazda",
+  "model": "CX-6e",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-190kw-traseira-468km-2026",
+      "name": "190 kW, tração traseira, 468 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 190, "layout": "traseira", "topSpeedKmh": 185},
+      "range": {"source": "rdw", "wltpKm": 468, "wltpWhKm": 194},
+      "body": {"source": "rdw", "lengthMm": 4850, "widthMm": 1940, "heightMm": 1620, "wheelbaseMm": 2900, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2205, "grossKg": 2590, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+    }
+  ]
+}

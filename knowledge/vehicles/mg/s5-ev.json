@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "MG",
+  "model": "S5 EV",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-125kw-traseira-340km-2025",
+      "name": "125 kW, tração traseira, 340 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 125, "layout": "traseira", "topSpeedKmh": 170},
+      "range": {"source": "rdw", "wltpKm": 340, "wltpWhKm": 166},
+      "body": {"source": "rdw", "lengthMm": 4476, "widthMm": 1849, "heightMm": 1621, "wheelbaseMm": 2734, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1710, "grossKg": 2080, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-170kw-traseira-465km-2025",
+      "name": "170 kW, tração traseira, 465 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 170, "layout": "traseira", "topSpeedKmh": 190},
+      "range": {"source": "rdw", "wltpKm": 465, "wltpWhKm": 160},
+      "body": {"source": "rdw", "lengthMm": 4476, "widthMm": 1849, "heightMm": 1633, "wheelbaseMm": 2734, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1800, "grossKg": 2170, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

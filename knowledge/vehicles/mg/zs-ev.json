@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "brand": "MG",
+  "model": "ZS EV",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-105kw-dianteira-263km-2019",
+      "name": "105 kW, tração dianteira, 263 km",
+      "years": {"from": 2019, "to": 2021},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 105, "layout": "dianteira", "topSpeedKmh": 140},
+      "range": {"source": "rdw", "wltpKm": 263, "wltpWhKm": 186},
+      "body": {"source": "rdw", "lengthMm": 4314, "widthMm": 1809, "heightMm": 1644, "wheelbaseMm": 2579, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1607, "grossKg": 1966},
+      "battery": {"source": "occ", "statedKwh": 44.5},
+      "charging": {"source": "occ", "acKw": 6.6, "acPhases": 1}
+    },
+    {
+      "id": "nl-115kw-dianteira-440km-2021",
+      "name": "115 kW, tração dianteira, 440 km",
+      "years": {"from": 2021, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 440, "wltpWhKm": 178},
+      "body": {"source": "rdw", "lengthMm": 4323, "widthMm": 1809, "heightMm": 1649, "wheelbaseMm": 2581, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1695, "grossKg": 2070, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    },
+    {
+      "id": "nl-130kw-dianteira-320km-2022",
+      "name": "130 kW, tração dianteira, 320 km",
+      "years": {"from": 2022, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 130, "layout": "dianteira", "topSpeedKmh": 175},
+      "range": {"source": "rdw", "wltpKm": 320, "wltpWhKm": 173},
+      "body": {"source": "rdw", "lengthMm": 4323, "widthMm": 1809, "heightMm": 1649, "wheelbaseMm": 2581, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "grossKg": 2060, "towBrakedKg": 500, "towUnbrakedKg": 500}
+    }
+  ]
+}

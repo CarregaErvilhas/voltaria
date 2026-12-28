@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "brand": "Toyota",
+  "model": "Urban Cruiser",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-106kw-dianteira-344km-2026",
+      "name": "106 kW, tração dianteira, 344 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 105.8, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 344, "wltpWhKm": 149},
+      "body": {"source": "rdw", "lengthMm": 4285, "widthMm": 1800, "heightMm": 1635, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1775, "grossKg": 2180, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-128kw-dianteira-426km-2026",
+      "name": "128 kW, tração dianteira, 426 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 128, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 426, "wltpWhKm": 151},
+      "body": {"source": "rdw", "lengthMm": 4285, "widthMm": 1800, "heightMm": 1635, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1835, "grossKg": 2250, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-395km-2026",
+      "name": "tração integral, 395 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 395, "wltpWhKm": 166},
+      "body": {"source": "rdw", "lengthMm": 4285, "widthMm": 1800, "heightMm": 1635, "wheelbaseMm": 2700, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1935, "grossKg": 2360, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

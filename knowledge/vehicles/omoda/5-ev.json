@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Omoda",
+  "model": "5 EV",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-150kw-dianteira-402km-2025",
+      "name": "150 kW, tração dianteira, 402 km",
+      "years": {"from": 2025, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 150, "layout": "dianteira", "topSpeedKmh": 172},
+      "range": {"source": "rdw", "wltpKm": 402, "wltpWhKm": 169},
+      "body": {"source": "rdw", "lengthMm": 4424, "widthMm": 1830, "heightMm": 1588, "wheelbaseMm": 2630, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1785, "grossKg": 2246, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-155kw-dianteira-430km-2026",
+      "name": "155 kW, tração dianteira, 430 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 155, "layout": "dianteira", "topSpeedKmh": 171},
+      "range": {"source": "rdw", "wltpKm": 430, "wltpWhKm": 159},
+      "body": {"source": "rdw", "lengthMm": 4424, "widthMm": 1830, "heightMm": 1588, "wheelbaseMm": 2630, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1785, "grossKg": 2246, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}

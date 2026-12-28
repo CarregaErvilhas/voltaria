@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "brand": "Fiat",
+  "model": "500e",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-87kw-dianteira-299km-2020",
+      "name": "87 kW, tração dianteira, 299 km",
+      "years": {"from": 2020, "to": 2026},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "openev": {
+          "kind": "base-aberta",
+          "licence": "CDLA-Permissive-2.0",
+          "market": "EU",
+          "url": "https://github.com/open-ev-data/open-ev-data-dataset/releases/tag/v1.24.0",
+          "name": "OpenEV Data, valor não confirmado na marca",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 87, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 299, "wltpWhKm": 148},
+      "body": {"source": "rdw", "lengthMm": 3631, "widthMm": 1683, "heightMm": 1529, "wheelbaseMm": 2322, "doors": 3, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1365, "grossKg": 1690},
+      "battery": {"source": "openev", "statedKwh": 42}
+    },
+    {
+      "id": "nl-70kw-dianteira-190km-2021",
+      "name": "70 kW, tração dianteira, 190 km",
+      "years": {"from": 2021, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 70, "layout": "dianteira", "topSpeedKmh": 135},
+      "range": {"source": "rdw", "wltpKm": 190, "wltpWhKm": 130},
+      "body": {"source": "rdw", "lengthMm": 3631, "widthMm": 1683, "heightMm": 1529, "wheelbaseMm": 2322, "doors": 3, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1255, "grossKg": 1580}
+    }
+  ]
+}

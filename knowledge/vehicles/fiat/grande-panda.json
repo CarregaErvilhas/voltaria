@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "brand": "Fiat",
+  "model": "Grande Panda",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-83kw-dianteira-314km-2025",
+      "name": "83 kW, tração dianteira, 314 km",
+      "years": {"from": 2025, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 83, "layout": "dianteira", "topSpeedKmh": 132},
+      "range": {"source": "rdw", "wltpKm": 314, "wltpWhKm": 171},
+      "body": {"source": "rdw", "lengthMm": 3999, "widthMm": 1763, "heightMm": 1570, "wheelbaseMm": 2540, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1515, "grossKg": 1910, "towBrakedKg": 550, "towUnbrakedKg": 550}
+    }
+  ]
+}

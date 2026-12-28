@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "brand": "JAC",
+  "model": "iEV7S",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-85kw-dianteira-1535kg-2021",
+      "name": "85 kW, tração dianteira",
+      "years": {"from": 2021, "to": 2022},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 85, "layout": "dianteira", "topSpeedKmh": 130},
+      "body": {"source": "rdw", "lengthMm": 4135, "widthMm": 1750, "heightMm": 1565, "wheelbaseMm": 2490, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1535, "grossKg": 1870}
+    }
+  ]
+}

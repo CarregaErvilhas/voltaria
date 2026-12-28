@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "brand": "Renault",
+  "model": "Master Z.E.",
+  "category": "N1",
+  "versions": [
+    {
+      "id": "nl-57kw-dianteira-108km-2018",
+      "name": "57 kW, tração dianteira, 108 km",
+      "years": {"from": 2018, "to": 2021},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 57, "layout": "dianteira", "topSpeedKmh": 100},
+      "range": {"source": "rdw", "wltpKm": 108, "wltpWhKm": 358.4},
+      "body": {"source": "rdw", "lengthMm": 6198, "widthMm": 2070, "heightMm": 2549, "wheelbaseMm": 4332, "doors": 3, "seats": 2},
+      "mass": {"source": "rdw", "kerbKg": 2125, "grossKg": 3100}
+    },
+    {
+      "id": "nl-2044kg-2019",
+      "name": "Master Z.E.",
+      "years": {"from": 2019, "to": 2019},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "topSpeedKmh": 100},
+      "body": {"source": "rdw", "lengthMm": 5548, "widthMm": 2070, "wheelbaseMm": 3682, "seats": 3},
+      "mass": {"source": "rdw", "kerbKg": 2044, "grossKg": 3100}
+    }
+  ]
+}

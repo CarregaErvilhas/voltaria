@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "brand": "SEAT",
+  "model": "Mii electric",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-61kw-dianteira-251km-2020",
+      "name": "61 kW, tração dianteira, 251 km",
+      "years": {"from": 2020, "to": 2021},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 61, "layout": "dianteira", "topSpeedKmh": 130},
+      "range": {"source": "rdw", "wltpKm": 251, "wltpWhKm": 144.59},
+      "body": {"source": "rdw", "lengthMm": 3600, "widthMm": 1645, "heightMm": 1466, "wheelbaseMm": 2417, "doors": 5, "seats": 4},
+      "mass": {"source": "rdw", "kerbKg": 1235, "grossKg": 1530},
+      "battery": {"source": "occ", "usableKwh": 32.3},
+      "charging": {"source": "occ", "acKw": 7.2, "acPhases": 2}
+    }
+  ]
+}

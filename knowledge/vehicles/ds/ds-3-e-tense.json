@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "brand": "DS",
+  "model": "DS 3 E-Tense",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-317km-2019",
+      "name": "100 kW, tração dianteira, 317 km",
+      "years": {"from": 2019, "to": 2023},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        },
+        "occ": {
+          "kind": "base-aberta",
+          "licence": "MIT",
+          "market": "EU",
+          "url": "https://github.com/OpenChargingCloud/open-ev-data",
+          "name": "Open EV Data, da Chargeprice e OpenChargingCloud, dados de 2020",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 100, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 317, "wltpWhKm": 178},
+      "body": {"source": "rdw", "lengthMm": 4118, "widthMm": 1791, "heightMm": 1536, "wheelbaseMm": 2558, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1598, "grossKg": 1975},
+      "battery": {"source": "occ", "usableKwh": 46},
+      "charging": {"source": "occ", "connectors": ["T2", "CCS"], "dcKw": 100}
+    },
+    {
+      "id": "nl-115kw-dianteira-394km-2023",
+      "name": "115 kW, tração dianteira, 394 km",
+      "years": {"from": 2023, "to": 2025},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 115, "layout": "dianteira", "topSpeedKmh": 150},
+      "range": {"source": "rdw", "wltpKm": 394, "wltpWhKm": 156},
+      "body": {"source": "rdw", "lengthMm": 4118, "widthMm": 1791, "heightMm": 1536, "wheelbaseMm": 2558, "doors": 4, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1625, "grossKg": 2008}
+    }
+  ]
+}

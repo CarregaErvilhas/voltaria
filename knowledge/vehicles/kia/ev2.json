@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "brand": "Kia",
+  "model": "EV2",
+  "category": "M1",
+  "versions": [
+    {
+      "id": "nl-100kw-dianteira-421km-2026",
+      "name": "100 kW, tração dianteira, 421 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 99.5, "layout": "dianteira", "topSpeedKmh": 161},
+      "range": {"source": "rdw", "wltpKm": 421, "wltpWhKm": 161},
+      "body": {"source": "rdw", "lengthMm": 4060, "widthMm": 1800, "heightMm": 1590, "wheelbaseMm": 2565, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1630, "grossKg": 2100, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-108kw-dianteira-312km-2026",
+      "name": "108 kW, tração dianteira, 312 km",
+      "years": {"from": 2026, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "powerKw": 107.8, "layout": "dianteira", "topSpeedKmh": 161},
+      "range": {"source": "rdw", "wltpKm": 312, "wltpWhKm": 154},
+      "body": {"source": "rdw", "lengthMm": 4060, "widthMm": 1800, "heightMm": 1575, "wheelbaseMm": 2565, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 1645, "grossKg": 2090, "towBrakedKg": 750, "towUnbrakedKg": 750}
+    }
+  ]
+}
