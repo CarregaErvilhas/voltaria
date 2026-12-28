@@ -45,8 +45,8 @@
       "mass": {"source": "rdw", "kerbKg": 1985, "grossKg": 2425, "towBrakedKg": 1600, "towUnbrakedKg": 750}
     },
     {
-      "id": "nl-integral-484km-2021",
-      "name": "tração integral, 484 km",
+      "id": "nl-integral-484km-2021-185kmh",
+      "name": "tração integral, 484 km, 185 km/h",
       "years": {"from": 2021, "to": 2026},
       "market": "NL",
       "sources": {
@@ -61,6 +61,26 @@
       },
       "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 185},
       "range": {"source": "rdw", "wltpKm": 484},
+      "body": {"source": "rdw", "lengthMm": 4680, "widthMm": 1890, "heightMm": 1550, "wheelbaseMm": 2900, "doors": 5, "seats": 5},
+      "mass": {"source": "rdw", "kerbKg": 2090, "grossKg": 2530, "towBrakedKg": 1600, "towUnbrakedKg": 750}
+    },
+    {
+      "id": "nl-integral-484km-2021-188kmh",
+      "name": "tração integral, 484 km, 188 km/h",
+      "years": {"from": 2021, "to": null},
+      "market": "NL",
+      "sources": {
+        "rdw": {
+          "kind": "base-aberta",
+          "licence": "CC0-1.0",
+          "market": "NL",
+          "url": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+          "name": "RDW, registo automóvel dos Países Baixos, dados de homologação",
+          "checkedAt": "2026-12-28"
+        }
+      },
+      "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 188},
+      "range": {"source": "rdw", "wltpKm": 484, "wltpWhKm": 180},
       "body": {"source": "rdw", "lengthMm": 4680, "widthMm": 1890, "heightMm": 1550, "wheelbaseMm": 2900, "doors": 5, "seats": 5},
       "mass": {"source": "rdw", "kerbKg": 2090, "grossKg": 2530, "towBrakedKg": 1600, "towUnbrakedKg": 750}
     },

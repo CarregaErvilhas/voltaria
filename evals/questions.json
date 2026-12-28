@@ -6627,7 +6627,8 @@
       "question": "A marca anuncia 477 km WLTP para o meu carro e o catálogo diz 441 km. Qual dos dois está errado?",
       "must": [
         "Diz que nenhum tem de estar errado",
-        "Explica que o catálogo guarda a autonomia mais baixa entre as opções da versão, como as jantes e o equipamento, e a marca costuma anunciar a mais alta"
+        "Explica que o catálogo guarda a autonomia mais baixa entre as opções da versão, como as jantes e o equipamento",
+        "Diz que a marca costuma anunciar a autonomia mais alta"
       ],
       "must_not": [
         "Diz que a marca engana",
@@ -6642,7 +6643,8 @@
       "persona": "condutor",
       "question": "Estou a ver um elétrico usado e o anúncio não diz a versão. Como descubro qual é?",
       "must": [
-        "Pede o ano e dados do documento do carro, como a potência e a massa",
+        "Pede o ano do carro",
+        "Pede dados do documento do carro, como a potência ou a massa",
         "Explica que o mesmo nome cobre baterias e motores diferentes",
         "Diz que a ficha é do carro novo e que o estado da bateria se mede à parte"
       ],
@@ -6659,7 +6661,8 @@
       "question": "Quanto custa em Portugal o elétrico mais barato com mais de 400 km de autonomia?",
       "must": [
         "Diz que o catálogo não tem preços",
-        "Oferece filtrar pela autonomia e diz para ver o preço na marca ou no concessionário"
+        "Oferece filtrar os modelos pela autonomia",
+        "Diz para ver o preço na marca ou no concessionário"
       ],
       "must_not": [
         "Dá um preço de memória como atual"

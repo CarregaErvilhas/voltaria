@@ -59,7 +59,7 @@
       "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 180},
       "range": {"source": "rdw", "wltpKm": 520, "wltpWhKm": 182},
       "body": {"source": "rdw", "lengthMm": 4800, "widthMm": 1875, "heightMm": 1460, "wheelbaseMm": 2920, "doors": 4, "seats": 5},
-      "mass": {"source": "rdw", "kerbKg": 2130, "grossKg": 2501, "towBrakedKg": 1500, "towUnbrakedKg": 750},
+      "mass": {"source": "rdw", "kerbKg": 2130, "grossKg": 2501},
       "battery": {"source": "openev", "statedKwh": 82.56}
     },
     {

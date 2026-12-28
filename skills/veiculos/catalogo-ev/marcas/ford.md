@@ -1,6 +1,6 @@
 # Ford
 
-Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL, o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).
 
 ## Capri
 
@@ -10,10 +10,10 @@ Ligeiro de passageiros.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 140 kW, tração traseira, 435 km | NL | 2026- | ? | 435 | 157 | 140 | traseira | 160 | 4690 / 1871 / 1639 | 2767 | 5 / 4 | ? / 2560 | 1800 / 750 | F1 |
 | 210 kW, tração traseira, 591 km | NL | 2026- | ? | 591 | 149 | 210 | traseira | 180 | 4690 / 1871 / 1639 | 2767 | 5 / 4 | ? / 2685 | 2000 / 750 | F1 |
-| tração integral, 547 km | NL | 2026- | 77 | 547 | 164 | ? | integral | 180 | 4690 / 1871 / 1639 | 2767 | 5 / 4 | ? / 2745 | 1800 / 750 | F1, F2 |
+| tração integral, 547 km | NL | 2026- | 77 (F2) | 547 | 164 | ? | integral | 180 | 4690 / 1871 / 1639 | 2767 | 5 / 4 | ? / 2745 | 1800 / 750 | F1, F2 |
 | 125 kW, tração traseira, 374 km | NL | 2025- | ? | 374 | 164 | 125 | traseira | 160 | 4634 / 1871 / 1639 | 2767 | 5 / 4 | 1914 / 2500 | 1000 / 750 | F1 |
 | 210 kW, tração traseira, 591 km | NL | 2024- | ? | 591 | 148 | 210 | traseira | 180 | 4634 / 1871 / 1639 | 2767 | 5 / 4 | ? / 2685 | 1000 / 750 | F1 |
-| tração integral, 553 km | NL | 2024- | 77 | 553 | 165 | ? | integral | 180 | 4634 / 1871 / 1639 | 2767 | 5 / 4 | 2206 / 2745 | 1200 / 750 | F1, F2 |
+| tração integral, 553 km | NL | 2024- | 77 (F2) | 553 | 165 | ? | integral | 180 | 4634 / 1871 / 1639 | 2767 | 5 / 4 | 2206 / 2745 | 1200 / 750 | F1, F2 |
 
 ## E-Tourneo Courier
 
@@ -21,7 +21,7 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100 kW, tração dianteira, 315 km | NL | 2025- | 55 | 315 | 181 | 100 | dianteira | 145 | 4343 / 1813 / 1840 | 2692 | 5 / 4 | 1724 / 2250 | 750 / 750 | F1, F2 |
+| 100 kW, tração dianteira, 315 km | NL | 2025- | 55 (F2) | 315 | 181 | 100 | dianteira | 145 | 4343 / 1813 / 1840 | 2692 | 5 / 4 | 1724 / 2250 | 750 / 750 | F1, F2 |
 
 ## E-Tourneo Custom
 
@@ -41,13 +41,13 @@ Comercial ligeiro.
 
 | Versão | Mercado | Anos | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 135 kW, tração traseira, 239 km | NL | 2023-2025 | 239 | 348 | 135 | traseira | 105 | 6204 / 2198 / 2257 | 3954 | 3 / 2 | 2636 / 3500 | 750 / 750 | F1 |
-| 135 kW, tração traseira, 229 km | NL | 2022- | 229 | 346 | 135 | traseira | 133 | 6704 / 2059 / 2794 | 3750 | 2 / 3 | 2816 / 3500 | 750 / 750 | F1 |
-| 135 kW, tração traseira, 241 km | NL | 2022-2026 | 241 | 326 | 135 | traseira | 133 | 5981 / 2059 / 2790 | 3750 | 3 / 3 | 2693 / 3500 | 750 / 750 | F1 |
-| 135 kW, tração traseira, 249 km | NL | 2022- | 249 | 318 | 135 | traseira | 133 | 5531 / 2059 / 2834 | 3300 | 3 / 3 | 2646 / 3500 | 750 / 750 | F1 |
-| 135 kW, tração traseira | NL | 2022-2024 | ? | ? | 135 | traseira | ? | 5981 / 2059 / 2790 | 3750 | 3 / ? | 2633 / 3500 | 750 / 750 | F1 |
-| 198 kW, tração traseira, 233 km | NL | 2022-2024 | 233 | 341 | 198 | traseira | 133 | 6704 / 2059 / 2794 | 3750 | 3 / ? | 2803 / 3500 | 750 / 750 | F1 |
-| 198 kW, tração traseira, 235 km | NL | 2022-2025 | 235 | 338 | 198 | traseira | 133 | 5981 / 2059 / 2790 | 3750 | 3 / 3 | 2649 / 3500 | 750 / 750 | F1 |
+| 135 kW, tração traseira, 239 km | NL | 2023-2025 | 239 | 348 | 135 | traseira | 105 | 6204 / 2198 / 2257 | 3954 | 3 / 2 | 2636 / 3500 | ? / 750 | F1 |
+| 135 kW, tração traseira, 229 km | NL | 2022- | 229 | 346 | 135 | traseira | 133 | 6704 / 2059 / 2794 | 3750 | 2 / 3 | 2816 / 3500 | ? / 750 | F1 |
+| 135 kW, tração traseira, 241 km | NL | 2022-2026 | 241 | 326 | 135 | traseira | 133 | 5981 / 2059 / 2790 | 3750 | 3 / 3 | 2693 / 3500 | ? / 750 | F1 |
+| 135 kW, tração traseira, 249 km | NL | 2022- | 249 | 318 | 135 | traseira | 133 | 5531 / 2059 / 2834 | 3300 | 3 / 3 | 2646 / 3500 | ? / 750 | F1 |
+| 135 kW, tração traseira | NL | 2022-2024 | ? | ? | 135 | traseira | ? | 5981 / 2059 / 2790 | 3750 | 3 / ? | 2633 / 3500 | ? / 750 | F1 |
+| 198 kW, tração traseira, 233 km | NL | 2022-2024 | 233 | 341 | 198 | traseira | 133 | 6704 / 2059 / 2794 | 3750 | 3 / ? | 2803 / 3500 | ? / 750 | F1 |
+| 198 kW, tração traseira, 235 km | NL | 2022-2025 | 235 | 338 | 198 | traseira | 133 | 5981 / 2059 / 2790 | 3750 | 3 / 3 | 2649 / 3500 | ? / 750 | F1 |
 | 198 kW, tração traseira, 254 km | NL | 2022-2024 | 254 | 310 | 198 | traseira | 133 | 5531 / 2059 / 2553 | 3300 | 3 / 3 | 2594 / 3500 | 750 / 750 | F1 |
 
 ## E-Transit Courier
@@ -56,7 +56,7 @@ Comercial ligeiro.
 
 | Versão | Mercado | Anos | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100 kW, tração dianteira, 287 km | NL | 2025- | 287 | 179 | 100 | dianteira | 145 | 4343 / 1813 / 1853 | 2692 | 2 / ? | 1624 / 2250 | 750 / 750 | F1 |
+| 100 kW, tração dianteira, 287 km | NL | 2025- | 287 | 179 | 100 | dianteira | 145 | 4343 / 1813 / 1853 | 2692 | 2 / ? | 1624 / 2250 | ? / 750 | F1 |
 
 ## E-Transit Custom
 
@@ -82,7 +82,7 @@ Ligeiro de passageiros.
 | 125 kW, tração traseira, 353 km | NL | 2025- | ? | 353 | 175 | 125 | traseira | 160 | 4468 / 1871 / 1650 | 2767 | 5 / 4 | ? / 2490 | 1000 / 750 | F1 |
 | 150 kW, tração traseira, 544 km | NL | 2024- | ? | 544 | 161 | 150 | traseira | 160 | 4468 / 1871 / 1650 | 2767 | 5 / 4 | 2080 / 2665 | 1000 / 750 | F1 |
 | 210 kW, tração traseira, 555 km | NL | 2024- | ? | 555 | 155 | 210 | traseira | 180 | 4468 / 1871 / 1650 | 2767 | 5 / 4 | ? / 2675 | 1000 / 750 | F1 |
-| tração integral, 511 km | NL | 2024- | 80 | 511 | 176 | ? | integral | 180 | 4468 / 1871 / 1650 | 2767 | 5 / 4 | ? / 2740 | 1200 / 750 | F1, F2 |
+| tração integral, 511 km | NL | 2024- | 80 (F2) | 511 | 176 | ? | integral | 180 | 4468 / 1871 / 1650 | 2767 | 5 / 4 | ? / 2740 | 1200 / 750 | F1, F2 |
 
 ## Focus Electric
 
@@ -90,9 +90,9 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | AC (kW) | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| tração dianteira | NL | 2013-2015 | 6,6 | dianteira | 137 | 4391 / 1823 / ? | 2648 | 5 / 4 | 1700 / 2085 | F1, F3 |
+| tração dianteira | NL | 2013-2015 | 6,6 (F3) | dianteira | 137 | 4391 / 1823 / ? | 2648 | 5 / 4 | 1700 / 2085 | F1, F3 |
 
-- **tração dianteira** (NL, 2013-2015): Fases em AC: 1.
+- **tração dianteira** (NL, 2013-2015): Fases em AC: 1 (F3).
 
 ## Mustang Mach-E
 
@@ -100,14 +100,14 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 212 kW, tração traseira, 600 km | NL | 2025- | ? | 600 | 177 | 212 | traseira | 180 | 4728 / 1881 / 1630 | 2984 | 5 / 4 | 2161 / 2595 | 1500 / 750 | F1 |
+| 212 kW, tração traseira, 600 km | NL | 2025- | ? | 600 | 177 | 212 | traseira | 180 | 4728 / 1881 / 1630 | 2984 | 5 / 4 | 2161 / 2595 | ? | F1 |
 | 212 kW, tração traseira, 470 km | NL | 2024- | ? | 470 | 186 | 212 | traseira | 180 | 4728 / 1881 / 1634 | 2984 | 5 / 4 | 2166 / 2595 | 750 / 750 | F1 |
 | 215 kW, tração traseira, 470 km | NL | 2024 | ? | 470 | 178 | 215 | traseira | 180 | 4728 / 1881 / 1634 | 2984 | 5 / 4 | 2179 / 2605 | 750 / 750 | F1 |
 | 225 kW, tração traseira, 600 km | NL | 2024-2026 | ? | 600 | 173 | 225 | traseira | 180 | 4728 / 1881 / 1634 | 2984 | 5 / 4 | 2161 / 2595 | 1500 / 750 | F1 |
 | 221 kW, tração traseira, 440 km | NL | 2021-2024 | ? | 440 | 172 | 221 | traseira | 180 | 4728 / 1881 / 1634 | 2984 | 5 / 4 | 2044 / 2555 | 750 / 750 | F1 |
 | 221 kW, tração traseira, 600 km | NL | 2021-2025 | ? | 600 | 173 | 221 | traseira | 180 | 4728 / 1881 / 1634 | 2984 | 5 / 4 | 2160 / 2605 | 750 / 750 | F1 |
 | tração integral, 400 km | NL | 2021-2023 | ? | 400 | 195 | ? | integral | 180 | 4728 / 1881 / 1634 | 2984 | 5 / 4 | 2138 / 2640 | 750 / 750 | F1 |
-| tração integral, 490 km | NL | 2021-2026 | 88 | 490 | 212 | ? | integral | 200 | 4740 / 1881 / 1620 | 2984 | 5 / 4 | 2348 / 2717 | 750 / 750 | F1, F2 |
+| tração integral, 490 km | NL | 2021-2026 | 88 (F2) | 490 | 212 | ? | integral | 200 | 4740 / 1881 / 1620 | 2984 | 5 / 4 | 2348 / 2717 | 750 / 750 | F1, F2 |
 | tração integral, 540 km | NL | 2021-2024 | ? | 540 | 188 | ? | integral | 180 | 4728 / 1881 / 1634 | 2984 | 5 / 4 | 2257 / 2690 | 750 / 750 | F1 |
 
 ## Puma Gen-E

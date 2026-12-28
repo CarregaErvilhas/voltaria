@@ -68,7 +68,7 @@
       "drive": {"source": "rdw", "powerKw": 44, "layout": "dianteira", "topSpeedKmh": 130},
       "range": {"source": "rdw", "wltpKm": 222, "wltpWhKm": 184},
       "body": {"source": "rdw", "lengthMm": 4282, "widthMm": 1829, "heightMm": 1805, "wheelbaseMm": 2697, "doors": 4, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1512, "grossKg": 2130, "towBrakedKg": 375, "towUnbrakedKg": 375},
+      "mass": {"source": "rdw", "kerbKg": 1512, "grossKg": 2130, "towUnbrakedKg": 375},
       "battery": {"source": "occ", "statedKwh": 33},
       "charging": {"source": "occ", "acKw": 7.2, "acPhases": 1}
     },
@@ -90,7 +90,7 @@
       "drive": {"source": "rdw", "powerKw": 44, "layout": "dianteira", "topSpeedKmh": 130},
       "range": {"source": "rdw", "wltpKm": 128, "wltpWhKm": 291},
       "body": {"source": "rdw", "lengthMm": 4666, "widthMm": 1829, "heightMm": 1810, "wheelbaseMm": 3081, "doors": 4, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1585, "grossKg": 2190, "towBrakedKg": 322, "towUnbrakedKg": 322}
+      "mass": {"source": "rdw", "kerbKg": 1585, "grossKg": 2190, "towUnbrakedKg": 322}
     },
     {
       "id": "nl-44kw-dianteira-215km-2018",
@@ -118,7 +118,7 @@
       "drive": {"source": "rdw", "powerKw": 44, "layout": "dianteira", "topSpeedKmh": 130},
       "range": {"source": "rdw", "wltpKm": 215, "wltpWhKm": 187},
       "body": {"source": "rdw", "lengthMm": 4666, "widthMm": 1829, "heightMm": 1810, "wheelbaseMm": 3081, "doors": 4, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 1593, "grossKg": 2180, "towBrakedKg": 322, "towUnbrakedKg": 322},
+      "mass": {"source": "rdw", "kerbKg": 1593, "grossKg": 2180, "towUnbrakedKg": 322},
       "battery": {"source": "occ", "statedKwh": 33},
       "charging": {"source": "occ", "acKw": 7.2, "acPhases": 1}
     }

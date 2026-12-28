@@ -1,6 +1,6 @@
 # Lexus
 
-Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL, o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).
 
 ## ES
 
@@ -21,7 +21,7 @@ Ligeiro de passageiros.
 | tração integral, 457 km | NL | 2026- | ? | 457 | 181 | ? | integral | 180 | 4805 / 1895 / 1640 | 2850 | 5 / 4 | 2195 / 2640 | 1500 / 750 | F1 |
 | LEXUS RZ300E, 150 kW, tração dianteira, 478 km | NL | 2025 | ? | 478 | 149 | 150 | dianteira | 160 | 4910 / 1895 / 1635 | 2850 | 5 / 4 | 2030 / 2520 | 750 / 750 | F1 |
 | LEXUS RZ300E, 150 kW, tração dianteira, 429 km | NL | 2024-2025 | ? | 429 | 167 | 150 | dianteira | 160 | 4910 / 1895 / 1635 | 2850 | 5 / 4 | 2050 / 2520 | 750 / 750 | F1 |
-| LEXUS RZ450E, tração integral, 403 km | NL | 2023-2025 | 71,4 | 403 | 184 | ? | integral | 160 | 4910 / 1895 / 1635 | 2850 | 5 / 4 | 2175 / 2640 | 750 / 750 | F1, F2 |
+| LEXUS RZ450E, tração integral, 403 km | NL | 2023-2025 | 71,4 (F2) | 403 | 184 | ? | integral | 160 | 4910 / 1895 / 1635 | 2850 | 5 / 4 | 2175 / 2640 | 750 / 750 | F1, F2 |
 
 ## UX 300e
 

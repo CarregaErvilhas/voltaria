@@ -42,7 +42,7 @@
       "drive": {"source": "rdw", "layout": "integral", "topSpeedKmh": 200},
       "range": {"source": "rdw", "wltpKm": 396, "wltpWhKm": 216},
       "body": {"source": "rdw", "lengthMm": 5209, "widthMm": 2010, "heightMm": 1731, "wheelbaseMm": 3110, "doors": 5, "seats": 7},
-      "mass": {"source": "rdw", "kerbKg": 2580, "grossKg": 3130, "towBrakedKg": 1500, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2580, "grossKg": 3130, "towBrakedKg": 1500}
     },
     {
       "id": "nl-integral-515km-2023",

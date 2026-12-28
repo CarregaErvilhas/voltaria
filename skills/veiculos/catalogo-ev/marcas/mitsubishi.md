@@ -1,6 +1,6 @@
 # Mitsubishi
 
-Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL, o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).
 
 ## Eclipse Cross EV
 
@@ -16,11 +16,11 @@ Ligeiro de passageiros.
 
 | Versão | Mercado | Anos | Bateria (kWh) | AC (kW) | DC (kW) | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| tração traseira | NL | 2013-2017 | 14,5 útil | 3,6 | 50 | ? | traseira | 130 | 3475 / 1475 / 1610 | 2550 | 4 / 4 | 1160 / 1450 | F1, F2 |
-| 35 kW, tração traseira | NL | 2010-2013 | 14,5 útil | 3,6 | 50 | 35 | traseira | 130 | 3475 / 1475 / 1610 | 2550 | 4 / 4 | 1185 / 1450 | F1, F2 |
+| tração traseira | NL | 2013-2017 | 14,5 útil (F2) | 3,6 (F2) | 50 (F2) | ? | traseira | 130 | 3475 / 1475 / 1610 | 2550 | 4 / 4 | 1160 / 1450 | F1, F2 |
+| 35 kW, tração traseira | NL | 2010-2013 | 14,5 útil (F2) | 3,6 (F2) | 50 (F2) | 35 | traseira | 130 | 3475 / 1475 / 1610 | 2550 | 4 / 4 | 1185 / 1450 | F1, F2 |
 
-- **tração traseira** (NL, 2013-2017): Fichas: T1, CHADEMO; Fases em AC: 1.
-- **35 kW, tração traseira** (NL, 2010-2013): Fichas: T1, CHADEMO; Fases em AC: 1.
+- **tração traseira** (NL, 2013-2017): Fichas: T1, CHADEMO; Fases em AC: 1 (F2).
+- **35 kW, tração traseira** (NL, 2010-2013): Fichas: T1, CHADEMO; Fases em AC: 1 (F2).
 
 ## Fontes
 

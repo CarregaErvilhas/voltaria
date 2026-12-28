@@ -81,11 +81,9 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           git apply --index --include='knowledge/vehicles/*' --include='skills/veiculos/catalogo-ev/*' "$RUNNER_TEMP/sync/sync.patch"
-          # Named after the content: a re-run with the last PR still open adds nothing.
-          branch="data/vehicles-$(git write-tree | cut -c1-12)"
-          if [ "$(gh pr list --head "$branch" --state open --json number --jq length)" != 0 ]; then
-            echo "an open PR already has this content: $branch"; exit 0
-          fi
+          # One branch for every sync: a PR still open when the next one runs is updated, not repeated.
+          branch=data/vehicles-sync
+          echo "pr=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
@@ -93,21 +91,20 @@ jobs:
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
       - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: app
-        if: steps.commit.outputs.branch != ''
         with:
           client-id: ${{ vars.SYNC_APP_CLIENT_ID }}
           private-key: ${{ secrets.SYNC_APP_PRIVATE_KEY }}
           permission-contents: write
           permission-pull-requests: write
       - name: Push and open the pull request
-        if: steps.commit.outputs.branch != ''
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
           GH_REPO: ${{ github.repository }}
           BRANCH: ${{ steps.commit.outputs.branch }}
+          PR: ${{ steps.commit.outputs.pr }}
         run: |
           # In a header, not in the URL, so the token never shows in a process list. Forced because the
-          # branch may be left over from a closed PR: it is named after this same content.
+          # branch may have the last sync, merged or not: each one starts again from main.
           AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $AUTH" push --force \
             "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$BRANCH"
@@ -120,8 +117,14 @@ jobs:
             echo
             echo "Look for versions that disappeared and for values that changed a lot. A name under \"Not in"
             echo "scripts/ev_data/models.json\" is a model we don't have yet: add it there and run the sync again."
+            echo "Don't commit to this branch: the next sync overwrites it."
           } > body.md
-          gh pr create --head "$BRANCH" --title "chore(veiculos): sync the vehicle register, $(date -u +%F)" --body-file body.md
+          title="chore(veiculos): sync the vehicle register, $(date -u +%F)"
+          if [ -n "$PR" ]; then
+            gh pr edit "$PR" --title "$title" --body-file body.md
+          else
+            gh pr create --head "$BRANCH" --title "$title" --body-file body.md
+          fi
 
   notify:
     needs: [fetch, publish]

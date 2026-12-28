@@ -21,7 +21,7 @@
       },
       "drive": {"source": "rdw", "layout": "traseira", "topSpeedKmh": 150},
       "body": {"source": "rdw", "lengthMm": 3999, "widthMm": 1775, "heightMm": 1578, "wheelbaseMm": 2570, "doors": 4, "seats": 4},
-      "mass": {"source": "rdw", "kerbKg": 1320, "grossKg": 1670, "towUnbrakedKg": 635}
+      "mass": {"source": "rdw", "kerbKg": 1320, "grossKg": 1670}
     },
     {
       "id": "nl-125kw-traseira-288km-2017",

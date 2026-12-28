@@ -22,7 +22,7 @@
       "drive": {"source": "rdw", "powerKw": 135, "layout": "traseira", "topSpeedKmh": 133},
       "range": {"source": "rdw", "wltpKm": 229, "wltpWhKm": 346},
       "body": {"source": "rdw", "lengthMm": 6704, "widthMm": 2059, "heightMm": 2794, "wheelbaseMm": 3750, "doors": 3, "seats": 2},
-      "mass": {"source": "rdw", "kerbKg": 2816, "grossKg": 3500, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2816, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-135kw-traseira-241km-2022",
@@ -42,7 +42,7 @@
       "drive": {"source": "rdw", "powerKw": 135, "layout": "traseira", "topSpeedKmh": 133},
       "range": {"source": "rdw", "wltpKm": 241, "wltpWhKm": 326},
       "body": {"source": "rdw", "lengthMm": 5981, "widthMm": 2059, "heightMm": 2790, "wheelbaseMm": 3750, "doors": 3, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2693, "grossKg": 3500, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2693, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-135kw-traseira-249km-2022",
@@ -62,7 +62,7 @@
       "drive": {"source": "rdw", "powerKw": 135, "layout": "traseira", "topSpeedKmh": 133},
       "range": {"source": "rdw", "wltpKm": 249, "wltpWhKm": 318},
       "body": {"source": "rdw", "lengthMm": 5531, "widthMm": 2059, "heightMm": 2834, "wheelbaseMm": 3300, "doors": 3, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2646, "grossKg": 3500, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2646, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-135kw-traseira-2633kg-2022",
@@ -81,7 +81,7 @@
       },
       "drive": {"source": "rdw", "powerKw": 135, "layout": "traseira"},
       "body": {"source": "rdw", "lengthMm": 5981, "widthMm": 2059, "heightMm": 2790, "wheelbaseMm": 3750, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2633, "grossKg": 3500, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2633, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-198kw-traseira-233km-2022",
@@ -101,7 +101,7 @@
       "drive": {"source": "rdw", "powerKw": 198, "layout": "traseira", "topSpeedKmh": 133},
       "range": {"source": "rdw", "wltpKm": 233, "wltpWhKm": 341},
       "body": {"source": "rdw", "lengthMm": 6704, "widthMm": 2059, "heightMm": 2794, "wheelbaseMm": 3750, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2803, "grossKg": 3500, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2803, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-198kw-traseira-235km-2022",
@@ -121,7 +121,7 @@
       "drive": {"source": "rdw", "powerKw": 198, "layout": "traseira", "topSpeedKmh": 133},
       "range": {"source": "rdw", "wltpKm": 235, "wltpWhKm": 338},
       "body": {"source": "rdw", "lengthMm": 5981, "widthMm": 2059, "heightMm": 2790, "wheelbaseMm": 3750, "doors": 3, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2649, "grossKg": 3500, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2649, "grossKg": 3500, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-198kw-traseira-254km-2022",
@@ -161,7 +161,7 @@
       "drive": {"source": "rdw", "powerKw": 135, "layout": "traseira", "topSpeedKmh": 105},
       "range": {"source": "rdw", "wltpKm": 239, "wltpWhKm": 348},
       "body": {"source": "rdw", "lengthMm": 6204, "widthMm": 2198, "heightMm": 2257, "wheelbaseMm": 3954, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2636, "grossKg": 3500, "towBrakedKg": 750, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2636, "grossKg": 3500, "towUnbrakedKg": 750}
     }
   ]
 }

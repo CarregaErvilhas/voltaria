@@ -2,13 +2,13 @@
 
 Um modelo por linha, com o mínimo e o máximo de todas as versões. Serve para escolher modelos: para responder sobre uma versão, abre `marcas/<marca>.md`, com a marca tal como está na primeira coluna.
 
-Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que nenhuma fonte deu. PT diz se há uma versão com fonte portuguesa. Anos com o fim em aberto: ainda se vende.
+Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que nenhuma fonte deu. PT diz se há uma versão com fonte portuguesa. Anos com o fim em aberto: ainda havia carros novos quando a fonte foi lida, o que não garante que hoje se possa encomendar.
 
 | Marca | Modelo | Tipo | Anos | WLTP (km) | Bateria (kWh) | AC (kW) | DC (kW) | Comp. (mm) | Lugares | Reboque (kg) | PT |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | abarth | 500e | P | 2023- | 242 | ? | ? | ? | 3673 | 4 | ? | não |
 | abarth | 600e | P | 2025- | 331-334 | ? | ? | ? | 4187 | 5 | ? | não |
-| aiways | U5 | P | 2020-2025 | 400 | 63 | 6,6 | ? | 4680 | 5 | 1500 | não |
+| aiways | U5 | P | 2020-2025 | 400 | 63 | 6,6 | ? | 4680 | 5 | ? | não |
 | alfa-romeo | Junior Elettrica | P | 2024- | 330-407 | ? | ? | ? | 4173 | 5 | ? | não |
 | alpine | A290 | P | 2025- | 360-377 | ? | ? | ? | 3997 | 5 | 500 | não |
 | alpine | A390 | P | 2026- | 498-554 | ? | ? | ? | 4615 | 5 | 1350 | não |
@@ -35,13 +35,13 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | bmw | iX3 | P | 2021-2025 | 450 | 80 | ? | ? | 4734 | 5 | 750 | não |
 | bmw | iX3 (2026) | P | 2026- | 586-717 | ? | ? | ? | 4782 | 5 | 2000 | não |
 | byd | Atto 2 | P | 2024- | 312-430 | ? | ? | ? | 4310 | 5 | 750 | não |
-| byd | Atto 3 | P | 2022-2026 | 420 | 60,5 | ? | ? | 4455 | 5 | 750 | não |
+| byd | Atto 3 | P | 2022-2026 | 420 | 60,5 | ? | ? | 4455 | 5 | ? | não |
 | byd | Atto 3 Evo | P | 2026- | 470-510 | ? | ? | ? | 4455 | 5 | 1500 | não |
 | byd | Dolphin | P | 2023- | 427 | 60,5 | ? | ? | 4290 | 5 | ? | não |
 | byd | Dolphin Surf | P | 2025- | 220-322 | ? | ? | ? | 3990 | 4 | ? | não |
 | byd | ETP3 | C | 2022-2025 | 238 | ? | ? | ? | 4460 | 2 | ? | não |
 | byd | Han | P | 2022- | 521 | 85,4 | ? | ? | 4995 | 5 | ? | não |
-| byd | Seal | P | 2024- | 460-570 | 82,6 | ? | ? | 4800 | 5 | 750-1500 | não |
+| byd | Seal | P | 2024- | 460-570 | 82,6 | ? | ? | 4800 | 5 | 750-1000 | não |
 | byd | Seal U | P | 2024- | 420-500 | 71,8 | ? | ? | 4785 | 5 | 1300 | não |
 | byd | Sealion 7 | P | 2024- | 456-502 | ? | ? | ? | 4830 | 5 | 750-1500 | não |
 | byd | Tang | P | 2022-2026 | 400-530 | 108,8 | ? | ? | 4870-4970 | 7 | 1500 | não |
@@ -49,7 +49,7 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | citroen | C-Zero | P | 2011-2020 | 100 | 14,5 | 3,6 | 50 | 3480 | 4 | ? | não |
 | citroen | E-Mehari | P | 2016-2019 | ? | ? | ? | ? | 3809 | 4 | ? | não |
 | citroen | ë-Berlingo | P | 2017-2026 | 268-338 | 50 | ? | ? | 4380-4753 | 5 | 750 | não |
-| citroen | ë-Berlingo Van | C | 2015- | 106-336 | 22,5 | 3,2 | ? | 4380-4753 | 2-3 | 750 | não |
+| citroen | ë-Berlingo Van | C | 2015- | 106-336 | 22,5 | 3,2 | ? | 4380-4753 | 2-3 | ? | não |
 | citroen | ë-C3 | P | 2024- | 204-320 | 30-44 | 7 | 30-100 | 4015 | 5 | 550 | sim |
 | citroen | ë-C3 Aircross | P | 2025- | 303-393 | ? | ? | ? | 4395 | 5 | 350 | não |
 | citroen | ë-C3 Van | C | 2026- | 317 | ? | ? | ? | 4020 | 2 | ? | não |
@@ -57,7 +57,7 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | citroen | ë-C4 X | P | 2023- | 353-412 | 50 | ? | ? | 4580-4600 | 5 | ? | não |
 | citroen | ë-C5 Aircross | P | 2025- | 509-573 | ? | ? | ? | 4650 | 5 | 1250 | não |
 | citroen | ë-Jumper | C | 2023- | 235 | ? | ? | ? | 5998 | 3 | ? | não |
-| citroen | ë-Jumpy | C | 2020- | 215-350 | 50 | ? | ? | 4609-5331 | 2-6 | 1000 | não |
+| citroen | ë-Jumpy | C | 2020- | 215-350 | 50 | ? | ? | 4609-5331 | 2-6 | ? | não |
 | citroen | ë-SpaceTourer | P | 2020- | 217-348 | 50 | ? | ? | 4959-5309 | 8-9 | 1000 | não |
 | cupra | Born | P | 2021- | 382-551 | 62-82 | ? | ? | 4322-4336 | 4-5 | ? | não |
 | cupra | Raval | P | 2026- | 325-439 | ? | ? | ? | 4046-4050 | 5 | 500-1200 | não |
@@ -70,13 +70,13 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | ds | N°4 | P | 2025- | 446 | ? | ? | ? | 4400 | 5 | ? | não |
 | ds | N°7 | P | 2026- | 501-698 | ? | ? | ? | 4660 | 5 | 1200-1270 | não |
 | ds | N°8 | P | 2025- | 523-710 | ? | ? | ? | 4835 | 5 | 1200-1400 | não |
-| farizon | SV | C | 2025- | 319-398 | ? | ? | ? | 4990-5995 | 3 | 2000 | não |
+| farizon | SV | C | 2025- | 319-398 | ? | ? | ? | 4990-5995 | 3 | ? | não |
 | farizon | V7E | C | 2026- | 328 | ? | ? | ? | 4995 | 2 | ? | não |
 | fiat | 500e | P | 2020- | 190-299 | 42 | ? | ? | 3631 | 4 | ? | não |
 | fiat | 600e | P | 2023- | 398 | 54 | ? | ? | 4178 | 5 | ? | não |
-| fiat | E-Doblò | C | 2022- | 259-324 | ? | ? | ? | 4403-4753 | 2 | 750 | não |
-| fiat | E-Ducato | C | 2021- | 164-272 | ? | ? | ? | 5413-6363 | 3 | 2400 | não |
-| fiat | E-Scudo | C | 2022- | 223-357 | ? | ? | ? | 4609-5330 | 3 | 1000 | não |
+| fiat | E-Doblò | C | 2022- | 259-324 | ? | ? | ? | 4403-4753 | 2 | ? | não |
+| fiat | E-Ducato | C | 2021- | 164-272 | ? | ? | ? | 5413-6363 | 3 | ? | não |
+| fiat | E-Scudo | C | 2022- | 223-357 | ? | ? | ? | 4609-5330 | 3 | ? | não |
 | fiat | E-Ulysse | P | 2024- | 343 | ? | ? | ? | 4981 | 9 | 1000 | não |
 | fiat | Grande Panda | P | 2025- | 314 | ? | ? | ? | 3999 | 5 | 550 | não |
 | fisker | Ocean | P | 2023-2026 | 701 | ? | ? | ? | 4774 | 5 | 1820 | não |
@@ -84,7 +84,7 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | ford | E-Tourneo Courier | P | 2025- | 315 | 55 | ? | ? | 4343 | 5 | 750 | não |
 | ford | E-Tourneo Custom | P | 2025- | 293-362 | ? | ? | ? | 5050-5450 | 8-9 | 2000 | não |
 | ford | E-Transit | C | 2022- | 229-254 | ? | ? | ? | 5531-6704 | 2-3 | 750 | não |
-| ford | E-Transit Courier | C | 2025- | 287 | ? | ? | ? | 4343 | 2 | 750 | não |
+| ford | E-Transit Courier | C | 2025- | 287 | ? | ? | ? | 4343 | 2 | ? | não |
 | ford | E-Transit Custom | C | 2024- | 259-350 | ? | ? | ? | 5050-5530 | 2-5 | 2300 | não |
 | ford | Explorer | P | 2024- | 353-555 | 80 | ? | ? | 4468 | 5 | 1000-1800 | não |
 | ford | Focus Electric | P | 2013-2015 | ? | ? | 6,6 | ? | 4391 | 5 | ? | não |
@@ -114,7 +114,7 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | jac | iEV7S | P | 2021-2022 | ? | ? | ? | ? | 4135 | 5 | ? | não |
 | jaecoo | 5 EV | P | 2025- | 402 | ? | ? | ? | 4380 | 5 | 1250 | não |
 | jaguar | I-Pace | P | 2018-2021 | 415-466 | 84 | ? | 105 | 4694 | 5 | 750 | não |
-| jeep | Avenger | P | 2023- | 389 | ? | ? | ? | 4084 | 5 | 1100 | não |
+| jeep | Avenger | P | 2023- | 389 | ? | ? | ? | 4084 | 5 | ? | não |
 | jeep | Compass | P | 2026- | 467-579 | ? | ? | ? | 4548-4587 | 5 | 1000-1300 | não |
 | kg-mobility | Korando e-Motion | P | 2021-2024 | 339 | ? | ? | ? | 4465 | 5 | 1500 | não |
 | kg-mobility | Musso EV | C | 2025- | 379-420 | ? | ? | ? | 5160 | 5 | ? | não |
@@ -126,8 +126,8 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | kia | EV5 | P | 2025- | 476-505 | ? | ? | ? | 4610 | 5 | 1200-1800 | não |
 | kia | EV6 | P | 2021- | 394-504 | ? | ? | ? | 4680 | 5 | 750-1800 | não |
 | kia | EV9 | P | 2023- | 443-556 | ? | ? | ? | 5015 | 6-7 | 900-2500 | não |
-| kia | Niro EV | P | 2019- | 289-460 | 39-64 | ? | 50-77 | 4375-4420 | 5 | 300-750 | não |
-| kia | PV5 Cargo | C | 2025- | 297-416 | ? | ? | ? | 4500-4695 | 2 | 750 | não |
+| kia | Niro EV | P | 2019- | 289-460 | 39-64 | ? | 50-77 | 4375-4420 | 5 | 750 | não |
+| kia | PV5 Cargo | C | 2025- | 297-416 | ? | ? | ? | 4500-4695 | 2 | ? | não |
 | kia | PV5 Passenger | P | 2025- | 295-412 | ? | ? | ? | 4695 | 5 | 750-1500 | não |
 | lancia | Ypsilon | P | 2024- | 373-396 | ? | ? | ? | 4075 | 5 | ? | não |
 | leapmotor | B03X | P | 2026- | 382 | ? | ? | ? | 4270 | 5 | ? | não |
@@ -145,22 +145,22 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | lynk-co | 02 | P | 2025- | 435 | ? | ? | ? | 4460 | 5 | 1600 | não |
 | man | eTGE | C | 2019-2024 | 113 | ? | ? | ? | 5986 | 3 | ? | não |
 | maserati | Grecale Folgore | P | 2024- | 433-520 | 105 | ? | ? | 4865 | 5 | 1800 | não |
-| maxus | eDeliver 3 | C | 2020-2025 | 150-259 | ? | ? | ? | 4555-5145 | 2 | 120-1030 | não |
+| maxus | eDeliver 3 | C | 2020-2025 | 150-259 | ? | ? | ? | 4555-5145 | 2 | ? | não |
 | maxus | eDeliver 5 | C | 2024-2026 | 339 | ? | ? | ? | 4800 | 3 | ? | não |
-| maxus | eDeliver 7 | C | 2024-2026 | 311-381 | ? | ? | ? | 4998-5445 | 3 | 1500 | não |
+| maxus | eDeliver 7 | C | 2024-2026 | 311-381 | ? | ? | ? | 4998-5445 | 3 | ? | não |
 | maxus | eDeliver 9 | C | 2021-2025 | 186-359 | ? | ? | ? | 5546-5940 | 3 | 1500 | não |
 | maxus | eTerron 9 | C | 2024-2026 | 432 | ? | ? | ? | 5500 | 5 | ? | não |
 | maxus | EV80 | C | 2019-2022 | 152 | ? | ? | ? | 5700 | 3 | ? | não |
-| maxus | T90 EV | C | 2024-2026 | 336 | ? | ? | ? | 5365 | 5 | 1000 | não |
+| maxus | T90 EV | C | 2024-2026 | 336 | ? | ? | ? | 5365 | 5 | ? | não |
 | mazda | 6e | P | 2025- | 479-560 | ? | ? | ? | 4921 | 5 | 1500 | não |
 | mazda | CX-6e | P | 2026- | 468 | ? | ? | ? | 4850 | 5 | 1500 | não |
 | mazda | MX-30 | P | 2020-2024 | 200 | ? | 6,6 | 50 | 4395 | 5 | ? | não |
 | mercedes-benz | CLA elétrico | P | 2025- | 497-779 | 58-85 | 11 | 200-320 | 4723-4843 | 5 | 1500-1800 | sim |
 | mercedes-benz | Classe B Electric Drive | P | 2016-2018 | ? | 28 | 11 | ? | 4358 | 5 | ? | não |
 | mercedes-benz | Classe C elétrico | P | 2026- | 639 | ? | ? | ? | 4940 | 5 | 1800 | não |
-| mercedes-benz | eCitan | C | 2023- | 266-274 | ? | ? | ? | 4488-4910 | 2 | 1250-1400 | não |
+| mercedes-benz | eCitan | C | 2023- | 266-274 | ? | ? | ? | 4488-4910 | 2 | ? | não |
 | mercedes-benz | EQA | P | 2021- | 412-417 | 66,5 | ? | ? | 4465 | 5 | 1500-1800 | não |
-| mercedes-benz | EQB | P | 2022- | 395-450 | 66,5 | ? | ? | 4688 | 5 | 1400-1700 | não |
+| mercedes-benz | EQB | P | 2022- | 395-450 | 66,5 | ? | ? | 4688 | 5 | 1400 | não |
 | mercedes-benz | EQC | P | 2019-2024 | 390 | 80 | ? | 125 | 4774 | 5 | 1800 | não |
 | mercedes-benz | EQE | P | 2022- | 444-599 | 90,6 | ? | ? | 4964 | 5 | 750 | não |
 | mercedes-benz | EQE SUV | P | 2022- | 416-626 | 90,6 | ? | ? | 4881-4964 | 5 | 750-1800 | não |
@@ -196,12 +196,12 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | nio | ET7 | P | 2022-2025 | 445-580 | ? | ? | ? | 5101 | 5 | 2000 | não |
 | nio | Firefly | P | 2025- | 320 | ? | ? | ? | 4003 | 5 | ? | não |
 | nissan | Ariya | P | 2022- | 394-516 | 63-87 | ? | ? | 4595-4655 | 5 | 750-1500 | não |
-| nissan | e-NV200 | C | 2014-2022 | 200 | 38 | 6,6 | 46 | 4560 | 2 | 450 | não |
-| nissan | e-NV200 Evalia | P | 2018-2022 | 200 | 38 | 6,6 | 46 | 4560 | 7 | 150 | não |
+| nissan | e-NV200 | C | 2014-2022 | 200 | 38 | 6,6 | 46 | 4560 | 2 | ? | não |
+| nissan | e-NV200 Evalia | P | 2018-2022 | 200 | 38 | 6,6 | 46 | 4560 | 7 | ? | não |
 | nissan | Interstar-e | C | 2025- | 407 | ? | ? | ? | 5685 | 3 | ? | não |
 | nissan | Leaf | P | 2011- | 270-585 | 24-62 | 6,6 | 45-100 | 4350-4490 | 5 | 975 | não |
 | nissan | Micra | P | 2025- | 314-413 | ? | ? | ? | 3974 | 5 | 500 | não |
-| nissan | Townstar EV | C | 2022- | 254-285 | ? | ? | ? | 4488-4950 | 2 | 1500 | não |
+| nissan | Townstar EV | C | 2022- | 254-285 | ? | ? | ? | 4488-4950 | 2 | ? | não |
 | nissan | Townstar EV Combi | P | 2024- | 260 | ? | ? | ? | 4910 | 7 | 1500 | não |
 | omoda | 5 EV | P | 2025- | 402-430 | ? | ? | ? | 4424 | 5 | 750 | não |
 | opel | Ampera-e | P | 2017-2020 | 423 | 60 | 7,2 | 45 | 4164 | 5 | ? | não |
@@ -213,8 +213,8 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | opel | Frontera Electric | P | 2025- | 303-400 | ? | ? | ? | 4385 | 5 | 350 | não |
 | opel | Grandland Electric | P | 2024- | 482-661 | ? | ? | ? | 4650 | 5 | 1150-1350 | não |
 | opel | Mokka Electric | P | 2021- | 318-398 | ? | ? | ? | 4150 | 5 | ? | não |
-| opel | Movano-e | C | 2024- | ? | ? | ? | ? | 5998-6363 | 3 | 2400 | não |
-| opel | Vivaro-e | C | 2020- | 212-343 | ? | ? | ? | 4609-5331 | 2-3 | 1000 | não |
+| opel | Movano-e | C | 2024- | ? | ? | ? | ? | 5998-6363 | 3 | ? | não |
+| opel | Vivaro-e | C | 2020- | 212-343 | ? | ? | ? | 4609-5331 | 2-3 | ? | não |
 | opel | Zafira-e Life | P | 2020- | 206-346 | ? | ? | ? | 4959-5331 | 9 | 1000 | não |
 | peugeot | E-2008 | P | 2020- | 318-400 | 47,5-54 | 7,4 | 100 | 4300-4304 | 5 | ? | sim |
 | peugeot | e-208 | P | 2020- | 336-398 | 47,5-54 | ? | 97 | 4055 | 5 | ? | não |
@@ -223,8 +223,8 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | peugeot | e-408 | P | 2025- | 448 | ? | ? | ? | 4690 | 5 | ? | não |
 | peugeot | e-5008 | P | 2024- | 465-637 | ? | ? | ? | 4790 | 7 | 1000 | não |
 | peugeot | e-Boxer | C | 2021- | ? | ? | ? | ? | 5998 | 3 | ? | não |
-| peugeot | e-Expert | C | 2020- | 212-336 | ? | ? | ? | 4609-5330 | 2-6 | 1000 | não |
-| peugeot | e-Partner | C | 2014- | 106-335 | 22,5 | 3,2 | ? | 4380-4753 | 2-3 | 750 | não |
+| peugeot | e-Expert | C | 2020- | 212-336 | ? | ? | ? | 4609-5330 | 2-6 | ? | não |
+| peugeot | e-Partner | C | 2014- | 106-335 | 22,5 | 3,2 | ? | 4380-4753 | 2-3 | ? | não |
 | peugeot | e-Rifter | P | 2017- | 106-334 | ? | ? | ? | 4380-4753 | 5-7 | 750 | não |
 | peugeot | e-Traveller | P | 2020- | 213-345 | ? | ? | ? | 4959-5331 | 9 | 1000 | não |
 | peugeot | iOn | P | 2011-2020 | ? | 14,5 | 3,6 | 50 | 3480 | 4 | ? | não |
@@ -238,18 +238,18 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | renault | 4 E-Tech elétrico | P | 2025- | 305-392 | ? | ? | ? | 4144 | 5 | 750 | não |
 | renault | 5 E-Tech elétrico | P | 2024- | 304-408 | 40-52 | 11 | 80-100 | 3920-3922 | 5 | 500 | sim |
 | renault | Fluence Z.E. | P | 2011-2013 | ? | ? | ? | ? | 4748 | 5 | ? | não |
-| renault | Kangoo E-Tech | C | 2022- | 239-276 | ? | ? | ? | 4488-4950 | 2 | 1500 | não |
-| renault | Kangoo Z.E. | C | 2012-2022 | 128-222 | 33 | 7,2 | ? | 4213-4666 | 2 | 322-375 | não |
-| renault | Master E-Tech | C | 2023- | 162-385 | ? | ? | ? | 5548-6198 | 2-3 | ? | não |
+| renault | Kangoo E-Tech | C | 2022- | 239-276 | ? | ? | ? | 4488-4950 | 2 | ? | não |
+| renault | Kangoo Z.E. | C | 2012-2022 | 128-222 | 33 | 7,2 | ? | 4213-4666 | 2 | ? | não |
+| renault | Master E-Tech | C | 2023- | 162-385 | ? | ? | ? | 5548-6315 | 2-3 | ? | não |
 | renault | Master Z.E. | C | 2018-2021 | 108 | ? | ? | ? | 5548-6198 | 2-3 | ? | não |
 | renault | Mégane E-Tech elétrico | P | 2022- | 293-435 | 40-60 | ? | ? | 4200 | 5 | 500-900 | não |
 | renault | Scénic E-Tech elétrico | P | 2024- | 419-592 | 60 | ? | ? | 4470 | 5 | 1100 | não |
-| renault | Trafic E-Tech | C | 2024-2026 | 240-314 | ? | ? | ? | 5080-5480 | 2-3 | ? | não |
+| renault | Trafic E-Tech | C | 2024- | 240-314 | ? | ? | ? | 5080-5480 | 2-3 | ? | não |
 | renault | Twingo E-Tech elétrico | P | 2026- | 253 | ? | ? | ? | 3788 | 4 | ? | não |
 | renault | Twingo Electric | P | 2020-2024 | 182 | ? | ? | ? | 3595 | 4 | ? | não |
-| renault | Zoe | P | 2013-2024 | 316-350 | 22-52 | 22 | 46 | 4085 | 5 | 750 | não |
+| renault | Zoe | P | 2013-2024 | 316-350 | 22-52 | 22 | 46 | 4085 | 5 | ? | não |
 | rolls-royce | Spectre | P | 2023-2025 | ? | ? | ? | ? | 5490 | 4 | ? | não |
-| seat | Mii electric | P | 2020-2021 | 251 | 32,3 | 7,2 | ? | 3600 | 4 | ? | não |
+| seat | Mii electric | P | 2020-2021 | 251 | 32,3 | 7,2 | ? | 3556-3600 | 4 | ? | não |
 | seres | 3 | P | 2021-2025 | 301 | ? | ? | ? | 4385 | 5 | ? | não |
 | smart | #1 | P | 2023- | 310-420 | 66 | ? | ? | 4270-4300 | 5 | 1600 | não |
 | smart | #3 | P | 2024- | 325-435 | 66 | ? | ? | 4400 | 5 | 1600 | não |
@@ -262,30 +262,30 @@ Tipo: P é ligeiro de passageiros, C é comercial ligeiro. `?` é um valor que n
 | subaru | Uncharted | P | 2026- | 451-592 | ? | ? | ? | 4535 | 5 | 750-1500 | não |
 | suzuki | e VITARA | P | 2025- | 344-426 | ? | ? | ? | 4275 | 5 | 750 | não |
 | tesla | Model 3 | P | 2019- | 409-691 | 50-82 | 11 | 175-250 | 4694-4724 | 5 | 500-1000 | sim |
-| tesla | Model S | P | 2013-2026 | 593-634 | 100 | ? | ? | 4970-5021 | 5 | 1600-1850 | não |
+| tesla | Model S | P | 2013- | 593-634 | 100 | ? | ? | 4970-5021 | 5 | 1600 | não |
 | tesla | Model X | P | 2016-2026 | 507-543 | 100 | ? | ? | 5052-5057 | 5-6 | 2250 | não |
 | tesla | Model Y | P | 2021- | 430-622 | 82 | ? | 175-250 | 4750-4796 | 5 | 1600 | sim |
 | tesla | Roadster | P | 2010-2014 | 340 | ? | ? | ? | 3945 | 2 | ? | não |
 | toyota | bZ4X | P | 2022- | 414-515 | 72,8 | ? | ? | 4690 | 5 | 750-1500 | não |
 | toyota | bZ4X Touring | P | 2026- | 478-590 | ? | ? | ? | 4830 | 5 | 750-1500 | não |
 | toyota | C-HR+ | P | 2026- | 458-560 | ? | ? | ? | 4530 | 5 | 750-1500 | não |
-| toyota | Hilux BEV | C | 2026- | 254 | ? | ? | ? | 5320 | 5 | 1600 | não |
-| toyota | Proace City Electric | C | 2022- | 272-333 | ? | ? | ? | 4403-4753 | 2 | 750 | não |
+| toyota | Hilux BEV | C | 2026- | 254 | ? | ? | ? | 5320 | 5 | ? | não |
+| toyota | Proace City Electric | C | 2022- | 272-333 | ? | ? | ? | 4403-4753 | 2 | ? | não |
 | toyota | Proace City Verso Electric | P | 2022-2024 | 281-284 | ? | ? | ? | 4403-4753 | 5 | 750 | não |
-| toyota | Proace Electric | C | 2020- | 214-341 | ? | ? | ? | 4609-5331 | 3 | 1000 | não |
-| toyota | Proace Max Electric | C | 2025- | ? | ? | ? | ? | 5998 | 3 | 2400 | não |
+| toyota | Proace Electric | C | 2020- | 214-341 | ? | ? | ? | 4609-5331 | 3 | ? | não |
+| toyota | Proace Max Electric | C | 2025- | ? | ? | ? | ? | 5998 | 3 | ? | não |
 | toyota | Proace Verso Electric | P | 2021-2025 | 217-314 | ? | ? | ? | 4959-5309 | 8-9 | 1000 | não |
 | toyota | Urban Cruiser | P | 2026- | 344-426 | ? | ? | ? | 4285 | 5 | 750 | não |
 | vinfast | VF 6 | P | 2024- | 379-410 | ? | ? | ? | 4241 | 5 | ? | não |
 | vinfast | VF 8 | P | 2024-2024 | 457 | ? | ? | ? | 4750 | 5 | 1800 | não |
 | volkswagen | ABT e-Caddy | C | 2020-2020 | ? | ? | ? | ? | 4878 | 2 | 750 | não |
 | volkswagen | ABT e-Transporter | C | 2020-2022 | ? | ? | ? | ? | 5304-5406 | 3 | 1500 | não |
-| volkswagen | e-Crafter | C | 2019-2024 | 114 | ? | ? | ? | 5986 | 3 | 1500 | não |
+| volkswagen | e-Crafter | C | 2019-2024 | 114 | ? | ? | ? | 5986 | 3 | ? | não |
 | volkswagen | e-Golf | P | 2014-2020 | 223 | 21,2-31,5 | 3,6-7,2 | ? | 4270 | 5 | ? | não |
 | volkswagen | e-Transporter | C | 2025- | 282-320 | ? | ? | ? | 5050-5613 | 2-6 | ? | não |
-| volkswagen | e-up! | P | 2013-2023 | 251 | 16,5-32,3 | 3,6-7,2 | ? | 3540-3600 | 4 | 1200 | não |
+| volkswagen | e-up! | P | 2013-2023 | 251 | 16,5-32,3 | 3,6-7,2 | ? | 3540-3600 | 4 | ? | não |
 | volkswagen | ID. Buzz | P | 2022- | 329-433 | 82 | ? | ? | 4712-4962 | 5-7 | 1000-1800 | não |
-| volkswagen | ID. Buzz Cargo | C | 2022- | 314-430 | ? | ? | ? | 4712-4714 | 2-3 | 1000 | não |
+| volkswagen | ID. Buzz Cargo | C | 2022- | 314-430 | ? | ? | ? | 4712-4714 | 2-3 | ? | não |
 | volkswagen | ID. Cross | P | 2026- | 416 | ? | ? | ? | 4150 | 5 | 1200 | não |
 | volkswagen | ID. Polo | P | 2026- | 321-441 | ? | ? | ? | 4050-4053 | 5 | 500-1200 | não |
 | volkswagen | ID.3 | P | 2020- | 333-582 | 45-77 | 11 | ? | 4261-4265 | 5 | ? | não |

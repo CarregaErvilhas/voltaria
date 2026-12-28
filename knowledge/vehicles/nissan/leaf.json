@@ -167,7 +167,7 @@
       "range": {"source": "rdw", "wltpKm": 270, "wltpWhKm": 206},
       "body": {"source": "rdw", "lengthMm": 4490, "widthMm": 1788, "heightMm": 1540, "wheelbaseMm": 2700, "doors": 4, "seats": 5},
       "mass": {"source": "rdw", "kerbKg": 1580, "grossKg": 1995},
-      "charging": {"source": "occ", "connectors": ["T2", "CHADEMO"], "acKw": 6.6, "acPhases": 1, "dcKw": 45, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 62, "kw": 45}, {"soc": 65, "kw": 36}, {"soc": 100, "kw": 15}]}
+      "charging": {"source": "occ", "connectors": ["T2", "CHADEMO"], "dcKw": 45, "dcCurve": [{"soc": 0, "kw": 41}, {"soc": 62, "kw": 45}, {"soc": 65, "kw": 36}, {"soc": 100, "kw": 15}]}
     },
     {
       "id": "nl-160kw-dianteira-385km-2019",

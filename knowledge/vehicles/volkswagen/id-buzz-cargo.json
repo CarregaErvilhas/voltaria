@@ -22,7 +22,7 @@
       "drive": {"source": "rdw", "powerKw": 150, "layout": "traseira", "topSpeedKmh": 145},
       "range": {"source": "rdw", "wltpKm": 397, "wltpWhKm": 220.25},
       "body": {"source": "rdw", "lengthMm": 4712, "widthMm": 1985, "heightMm": 1910, "wheelbaseMm": 2989, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2352, "grossKg": 3000, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2352, "grossKg": 3000, "towUnbrakedKg": 750}
     },
     {
       "id": "nl-210kw-traseira-430km-2024",
@@ -102,7 +102,7 @@
       "drive": {"source": "rdw", "powerKw": 140, "layout": "traseira", "topSpeedKmh": 145},
       "range": {"source": "rdw", "wltpKm": 334, "wltpWhKm": 205.2},
       "body": {"source": "rdw", "lengthMm": 4714, "widthMm": 1985, "heightMm": 1910, "wheelbaseMm": 2989, "doors": 2, "seats": 3},
-      "mass": {"source": "rdw", "kerbKg": 2309, "grossKg": 3000, "towBrakedKg": 1000, "towUnbrakedKg": 750}
+      "mass": {"source": "rdw", "kerbKg": 2309, "grossKg": 3000, "towUnbrakedKg": 750}
     }
   ]
 }

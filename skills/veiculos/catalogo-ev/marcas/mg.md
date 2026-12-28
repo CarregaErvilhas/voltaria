@@ -1,6 +1,6 @@
 # MG
 
-Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda se vende nesse mercado.
+Tabela gerada das fichas em `knowledge/vehicles/`: não se edita à mão. `?` quer dizer que o valor não foi encontrado em nenhuma fonte, não que o carro não o tenha. Anos com o fim em aberto: ainda havia carros novos nesse mercado quando a fonte foi lida, o que não garante que hoje se possa encomendar. Numa versão do mercado NL, o que tem uma fonte entre parênteses vem dela e o resto vem do registo (RDW).
 
 ## Cyberster
 
@@ -28,10 +28,10 @@ Ligeiro de passageiros.
 | Versão | Mercado | Anos | Bateria (kWh) | WLTP (km) | Wh/km | kW | Tração | km/h | Comp. / larg. / alt. (mm) | Entre eixos (mm) | Lugares / portas | Em ordem de marcha / máx. (kg) | Reboque com / sem travão (kg) | Fontes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | MG4 EV, 140 kW, tração traseira, 452 km | NL | 2026- | ? | 452 | 176 | 140 | traseira | 180 | 4287 / 1836 / 1516 | 2705 | 5 / 5 | 1840 / 2213 | 500 / 500 | F1 |
-| MG4 ELECTRIC, 150 kW, tração traseira, 435 km | NL | 2023-2026 | 64 | 435 | 166 | 150 | traseira | 160 | 4287 / 1836 / 1516 | 2705 | 5 / 5 | 1750 / 2113 | 500 / 500 | F1, F2 |
+| MG4 ELECTRIC, 150 kW, tração traseira, 435 km | NL | 2023-2026 | 64 (F2) | 435 | 166 | 150 | traseira | 160 | 4287 / 1836 / 1516 | 2705 | 5 / 5 | 1750 / 2113 | 500 / 500 | F1, F2 |
 | 180 kW, tração traseira, 520 km | NL | 2023- | ? | 520 | 165 | 180 | traseira | 180 | 4287 / 1836 / 1516 | 2705 | 5 / 5 | 1826 / 2209 | 500 / 500 | F1 |
-| MG4 ELECTRIC, tração integral, 385 km | NL | 2023-2025 | 64 | 385 | 190 | ? | integral | 200 | 4287 / 1836 / 1516 | 2705 | 5 / 5 | 1878 / 2261 | 500 / 500 | F1, F2 |
-| 125 kW, tração traseira, 350 km | NL | 2022-2025 | 51 | 350 | 170 | 125 | traseira | 160 | 4287 / 1836 / 1504 | 2705 | 5 / 5 | 1710 / 2083 | 500 / 500 | F1, F2 |
+| MG4 ELECTRIC, tração integral, 385 km | NL | 2023-2025 | 64 (F2) | 385 | 190 | ? | integral | 200 | 4287 / 1836 / 1516 | 2705 | 5 / 5 | 1878 / 2261 | 500 / 500 | F1, F2 |
+| 125 kW, tração traseira, 350 km | NL | 2022-2025 | 51 (F2) | 350 | 170 | 125 | traseira | 160 | 4287 / 1836 / 1504 | 2705 | 5 / 5 | 1710 / 2083 | 500 / 500 | F1, F2 |
 
 ## MG4 Urban
 
@@ -77,9 +77,9 @@ Ligeiro de passageiros.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 130 kW, tração dianteira, 320 km | NL | 2022-2025 | ? | ? | 320 | 173 | 130 | dianteira | 175 | 4323 / 1809 / 1649 | 2581 | 5 / 5 | ? / 2060 | 500 / 500 | F1 |
 | 115 kW, tração dianteira, 440 km | NL | 2021-2025 | ? | ? | 440 | 178 | 115 | dianteira | 175 | 4323 / 1809 / 1649 | 2581 | 5 / 5 | 1695 / 2070 | 500 / 500 | F1 |
-| 105 kW, tração dianteira, 263 km | NL | 2019-2021 | 44,5 | 6,6 | 263 | 186 | 105 | dianteira | 140 | 4314 / 1809 / 1644 | 2579 | 5 / 5 | 1607 / 1966 | ? | F1, F3 |
+| 105 kW, tração dianteira, 263 km | NL | 2019-2021 | 44,5 (F3) | 6,6 (F3) | 263 | 186 | 105 | dianteira | 140 | 4314 / 1809 / 1644 | 2579 | 5 / 5 | 1607 / 1966 | ? | F1, F3 |
 
-- **105 kW, tração dianteira, 263 km** (NL, 2019-2021): Fases em AC: 1.
+- **105 kW, tração dianteira, 263 km** (NL, 2019-2021): Fases em AC: 1 (F3).
 
 ## Fontes
 
