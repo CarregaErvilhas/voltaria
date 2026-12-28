@@ -41,6 +41,8 @@ jobs:
       - run: scripts/check-vehicles.py
       - run: scripts/check-sources.sh
       - run: scripts/build-site.py --check
+      # Before anything is published: a plugin that can't be built must not leave a release without it.
+      - run: scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/plugin"
       - name: Zip each skill
         shell: bash
         run: |
@@ -75,7 +77,10 @@ jobs:
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP"/dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+        # A second run of this job, after a failed push below, finds the release already there.
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
+            gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP"/dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
       - name: Update the plugin branch
         run: |
           scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/build"

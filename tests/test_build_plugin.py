@@ -18,10 +18,11 @@ def refused(text):
 class Scrub(unittest.TestCase):
     """Text that the directory refused in 2.1.5 and 2.2.1."""
 
-    def check(self, before, after):
+    def check(self, before, after, clean=True):
+        """`clean`: nothing is left for the build to refuse. Otherwise it stops, and nothing was lost."""
         self.assertTrue(refused(before), before)
         self.assertEqual(plugin.scrub(before), after)
-        self.assertEqual(refused(after), [])
+        self.assertEqual(refused(after) == [], clean)
 
     def test_section_numbers_do_not_read_as_ip_addresses(self):
         self.check("- Nota [DGEG, guia técnico, 5.1.2.1.1, nota 1].",
@@ -38,6 +39,15 @@ class Scrub(unittest.TestCase):
 
     def test_a_longer_fence_is_still_a_fence(self):
         self.check("````text\na = b\n````", "- a = b")
+
+    def test_only_the_same_marks_close_a_block(self):
+        self.check("````\na = b\n``` x\nc = d\n````\nFim.", "- a = b\n- ``` x\n- c = d\nFim.", clean=False)
+        self.check("~~~\na = b\n```\n~~~~\nFim.", "- a = b\n- ```\nFim.", clean=False)
+
+    def test_a_fence_inside_a_quote_or_a_list_is_refused(self):
+        for text in ("> ```\n> a = b\n> ```", "- ```\n  a = b\n  ```", "1. ~~~\n   a = b\n   ~~~"):
+            with self.subTest(text=text):
+                self.assertIn("code block", refused(plugin.scrub(text)))
 
     def test_code_on_one_line_is_not_a_fence(self):
         self.assertEqual(plugin.scrub("```a × b```\nFim."), "```a × b```\nFim.")
