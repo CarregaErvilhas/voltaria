@@ -87,17 +87,19 @@ class LeftOut(unittest.TestCase):
 
     OPENING = "# Título\n\nEscrito para ti, o assistente. Responde na língua do utilizador.\n\n## Regras\n"
 
-    def test_a_skill_says_where_the_missing_ones_are(self):
+    def test_a_skill_says_which_ones_are_missing_and_not_where_to_get_them(self):
         text = plugin.say_what_is_missing(self.OPENING + "Ver `geotermia` e `catalogo-ev`.")
         note = text.split("\n\n")[2]
-        self.assertIn("`topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): `catalogo-ev`.", note)
-        self.assertIn("com o nome em `topic`): `geotermia`.", note)
+        self.assertIn("não traz:** `catalogo-ev`, `geotermia`.", note)
+        # The directory refused 3.0.0, whose note sent Claude to a server for the skills.
+        for place in ("ohmigo", "GitHub", "energy_ev_rules_portugal"):
+            self.assertNotIn(place, note)
         self.assertEqual(refused(note), [])
         self.assertEqual(plugin.scrub(note), note)
 
     def test_a_name_inside_another_is_not_a_missing_skill(self):
         note = plugin.say_what_is_missing(self.OPENING + "Ver `afir-nap`.").split("\n\n")[2]
-        self.assertIn("com o nome em `topic`): `afir-nap`.", note)
+        self.assertIn("`afir-nap`", note)
         self.assertNotIn("`afir`", note)
 
     def test_a_skill_that_points_to_none_stays_the_same(self):

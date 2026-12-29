@@ -26,8 +26,12 @@ IP address, becomes "5.1.2, ponto 1.1", and MOBI.DATA becomes "MOBI DATA".
 
 The directory can't review more than 500 KiB of text as a whole: from 2.3.0 on, every version over
 that ended in "Review didn't finish". So the marketplace edition has what a driver, a household or a
-company with electric cars needs. A skill that points to one left out says how to ask ohmigo for it, and the
-facts go in Portuguese only, one per line.
+company with electric cars needs. A skill that points to one left out says so, and the facts go in
+Portuguese only, one per line.
+
+It also refuses a plugin that has Claude fetch its instructions from a server or that sends people to
+install another plugin (3.0.0, which told Claude to get the missing skills from ohmigo and people to
+add this repo as a marketplace). So the note names no place to get them.
 
 Fails if the result holds anything the directory would hold for review: a file type other than
 text, PNG, JSON or Markdown, a non-image file over 256 KiB, or text the policy refuses (FORBIDDEN).
@@ -45,8 +49,7 @@ import sys
 
 MAX_TEXT = 256 * 1024
 MAX_TOTAL = 500 * 1024  # every file but the icon, together
-# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL. ohmigo, which the plugin
-# connects, serves them all.
+# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL.
 LEFT_OUT = (
     "afir-nap", "bateria-em-postos", "bateria-na-empresa", "bateria-na-rede", "bombagem-hidroeletrica",
     "catalogo-ev", "centrais-solares", "eolica-em-casa", "garantias-de-origem", "geotermia",
@@ -54,7 +57,6 @@ LEFT_OUT = (
     "parques-eolicos", "piso-radiante", "tarifas-de-acesso", "tarifas-de-eletricidade", "tarifas-de-gas",
     "tecnologia-de-carregamento",
 )
-CARS = "catalogo-ev"  # ohmigo's topic of that name has the text of the skill; the cars are in "vehicles"
 TEXT = (".md", ".json")
 # Files the directory lets keep web addresses.
 EXEMPT = {"README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json")}
@@ -241,19 +243,14 @@ def facts_json(data):
 
 def say_what_is_missing(text):
     """A skill that points to one the marketplace edition doesn't ship says so, after its opening paragraph."""
-    named = [name for name in LEFT_OUT if f"`{name}`" in text]
-    notes = []
-    if skills := ", ".join(f"`{name}`" for name in named if name != CARS):
-        notes.append(f"Pelo ohmigo (`energy_ev_rules_portugal`, com o nome em `topic`): {skills}.")
-    if CARS in named:
-        notes.append("Pelo ohmigo (`energy_ev_rules_portugal`, com `topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): "
-                     f"`{CARS}`.")
-    if not notes:
+    named = ", ".join(f"`{name}`" for name in LEFT_OUT if f"`{name}`" in text)
+    if not named:
         return text
     opening = re.search(r"^Escrito para ti, o assistente\..*$", text, re.M)
     if not opening:
         raise ValueError("no opening paragraph to put the note after")
-    note = "**Skills referidas aqui que não vêm neste plugin.** " + " ".join(notes)
+    note = (f"**Temas citados aqui que este plugin não traz:** {named}. Se a resposta depender de um deles "
+            "e não o conseguires consultar, diz isso ao utilizador.")
     return text[:opening.end()] + "\n\n" + note + text[opening.end():]
 
 
