@@ -1,6 +1,7 @@
 """Plugin build unit tests: python3 -B -m unittest discover -s tests."""
 
 import importlib.util
+import json
 import unittest
 from pathlib import Path
 
@@ -57,6 +58,35 @@ class Scrub(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertEqual(plugin.scrub(text), text)
                 self.assertEqual(refused(text), [])
+
+
+class LeftOut(unittest.TestCase):
+    """The skills that don't fit in the plugin, and the facts made smaller."""
+
+    OPENING = "# Título\n\nEscrito para ti, o assistente. Responde na língua do utilizador.\n\n## Regras\n"
+
+    def test_a_skill_says_where_the_missing_ones_are(self):
+        text = plugin.say_what_is_missing(self.OPENING + "Ver `geotermia` e `catalogo-ev`.")
+        note = text.split("\n\n")[2]
+        self.assertIn("(`ev_rules_portugal`, com o nome em `topic`): `catalogo-ev`.", note)
+        self.assertIn("(CarregaErvilhas/voltaria): `geotermia`.", note)
+        self.assertEqual(refused(note), [])
+        self.assertEqual(plugin.scrub(note), note)
+
+    def test_a_skill_that_points_to_none_stays_the_same(self):
+        text = self.OPENING + "Ver `baterias`."
+        self.assertEqual(plugin.say_what_is_missing(text), text)
+
+    def test_a_skill_without_the_opening_paragraph_stops_the_build(self):
+        with self.assertRaises(ValueError):
+            plugin.say_what_is_missing("Ver `geotermia`.")
+
+    def test_facts_keep_everything_but_the_english(self):
+        facts = {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá", "en": "Hi"}}, {"id": "b"}], "none": []}
+        text = plugin.facts_json(plugin.portuguese_only(facts))
+        self.assertEqual(json.loads(text), {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá"}}, {"id": "b"}],
+                                            "none": []})
+        self.assertIn('\n{"id":"b"}\n', text)
 
 
 if __name__ == "__main__":

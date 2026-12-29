@@ -630,7 +630,7 @@ def llms_txt(catalog, facts, areas):
         "no auth), tool `ev_rules_portugal`: no arguments lists the topics it serves, `topic` returns that",
         "skill, and `topic` + `query` returns dated facts with their source. ohmigo doesn't serve the energy",
         "skills (solar, storage, heating, renewables, home tariffs): read those from the links below. In",
-        "Claude, the Voltaria plugin from Anthropic's plugin directory has every skill and includes ohmigo.",
+        "Claude, the Voltaria plugin from Anthropic's plugin directory has the skills on electric mobility and energy at home, and includes ohmigo.",
         "Other agents without MCP:",
         f"`npx skills add CarregaErvilhas/voltaria`, or one zip per skill in {REPO_URL}/releases",
         "",
