@@ -49,7 +49,6 @@ CARS, OHMIGO, REPO = "cars", "ohmigo", "repo"
 # Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL, and where Claude finds each one:
 # ohmigo, which the plugin connects, serves some (SERVED in its src/voltaria.js), and has the cars by model.
 LEFT_OUT = {
-    "afir": OHMIGO,
     "afir-nap": OHMIGO,
     "bateria-em-postos": REPO,
     "bateria-na-empresa": REPO,
