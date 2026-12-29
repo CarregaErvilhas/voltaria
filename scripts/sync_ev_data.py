@@ -29,6 +29,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -53,6 +54,7 @@ MIN_MODEL = 10
 MIN_SHARE = 0.0025  # of the model's cars: below this, a version is mostly typing errors
 RANGE_GAP = 1.10  # two WLTP ranges further apart than this are two batteries, not two sets of wheels
 STILL_SOLD_DAYS = 180
+MAX_RESPONSE_BYTES = 50 * 1024 * 1024  # 50 MiB cap per RDW response
 
 
 # --- RDW -----------------------------------------------------------------------------------------
@@ -63,16 +65,27 @@ def query(dataset, **params):
         try:
             request = urllib.request.Request(url, headers={"User-Agent": "voltaria-sync"})
             with urllib.request.urlopen(request, timeout=60) as r:
-                rows = json.load(r)
+                raw = r.read(MAX_RESPONSE_BYTES + 1)
+                if len(raw) > MAX_RESPONSE_BYTES:
+                    raise RuntimeError(f"{dataset}: response exceeded {MAX_RESPONSE_BYTES} bytes")
+                remaining = getattr(r, "length", None)
+                if remaining:
+                    raise http.client.IncompleteRead(raw, remaining)
+            rows = json.loads(raw)
             break
+        except urllib.error.HTTPError as ex:
+            error = ex
+            if ex.code != 429 and ex.code < 500:
+                raise RuntimeError(f"{dataset}: HTTP {ex.code}: {ex.reason}") from ex
+            time.sleep(1 + 2 * attempt)
         except (OSError, ValueError, http.client.HTTPException) as ex:
             error = ex
             time.sleep(1 + 2 * attempt)
     else:
-        raise SystemExit(f"{dataset}: {error}")
+        raise RuntimeError(f"{dataset}: {error}")
     # A partial read would look like models that stopped existing.
     if len(rows) >= params["limit"]:
-        raise SystemExit(f"{dataset}: a query filled its limit of {params['limit']} rows, cut it into smaller ones")
+        raise RuntimeError(f"{dataset}: a query filled its limit of {params['limit']} rows, cut it into smaller ones")
     return rows
 
 

@@ -151,8 +151,68 @@ class Query(unittest.TestCase):
         self.assertEqual(self.answer(http.client.IncompleteRead(b"["), [{"a": 1}]), [{"a": 1}])
 
     def test_a_full_page_may_have_left_rows_out(self):
-        with self.assertRaises(SystemExit):
+        with self.assertRaises(RuntimeError):
             self.answer([{"a": 1}, {"a": 2}])
+
+    def test_4xx_fails_fast_without_retrying(self):
+        err = sync.urllib.error.HTTPError("https://example.invalid", 400, "Bad Request", None, None)
+        calls = 0
+
+        def urlopen(*_, **__):
+            nonlocal calls
+            calls += 1
+            raise err
+
+        with patch.object(sync.urllib.request, "urlopen", urlopen), patch.object(sync.time, "sleep"):
+            with self.assertRaises(RuntimeError):
+                sync.query("x", limit=2)
+        self.assertEqual(calls, 1)
+
+    def test_429_and_5xx_are_retried(self):
+        for code in (429, 503):
+            err = sync.urllib.error.HTTPError("https://example.invalid", code, "Retry", None, None)
+            self.assertEqual(self.answer(err, [{"a": 1}]), [{"a": 1}])
+
+    def test_response_over_size_cap_is_rejected(self):
+        with patch.object(sync, "MAX_RESPONSE_BYTES", 8):
+            with self.assertRaises(RuntimeError):
+                self.answer([{"a": 123456}])
+
+    def http_response(self, content_length, body):
+        payload = f"HTTP/1.1 200 OK\r\nContent-Length: {content_length}\r\n\r\n".encode() + body
+
+        class FakeSocket:
+            def makefile(self, _mode):
+                return io.BytesIO(payload)
+
+        resp = http.client.HTTPResponse(FakeSocket())
+        resp.begin()
+        return resp
+
+    def test_truncated_http_response_retries_and_fails(self):
+        calls = 0
+
+        def urlopen(*_, **__):
+            nonlocal calls
+            calls += 1
+            return self.http_response(100, b'[{"a":1}]')
+
+        with patch.object(sync.urllib.request, "urlopen", urlopen), patch.object(sync.time, "sleep"):
+            with self.assertRaises(RuntimeError):
+                sync.query("x", limit=2)
+        self.assertEqual(calls, 4)
+
+    def test_complete_http_response_succeeds_in_one_attempt(self):
+        calls = 0
+
+        def urlopen(*_, **__):
+            nonlocal calls
+            calls += 1
+            return self.http_response(9, b'[{"a":1}]')
+
+        with patch.object(sync.urllib.request, "urlopen", urlopen), patch.object(sync.time, "sleep"):
+            self.assertEqual(sync.query("x", limit=2), [{"a": 1}])
+        self.assertEqual(calls, 1)
 
 
 class Fetch(unittest.TestCase):

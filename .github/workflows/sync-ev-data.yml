@@ -112,11 +112,13 @@ jobs:
           GH_TOKEN: ${{ steps.app.outputs.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          # In a header, not in the URL, so the token never shows in a process list. Forced because the
-          # branch may have the last sync, merged or not: each one starts again from main.
+          # In a header via env, not in argv or the URL, so the token never shows in a process list.
+          # Forced because the branch may have the last sync, merged or not: each one starts again from main.
           AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
-          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $AUTH" push --force \
-            "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$BRANCH"
+          GIT_CONFIG_COUNT=1 \
+          GIT_CONFIG_KEY_0="http.https://github.com/.extraheader" \
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic ${AUTH}" \
+            git push --force "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$BRANCH"
           {
             echo "Monthly read of the Dutch vehicle register."
             echo

@@ -16,6 +16,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read
     steps:
@@ -69,10 +70,13 @@ jobs:
   publish:
     needs: check
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: skill-zips
@@ -85,9 +89,13 @@ jobs:
           gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
             gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP"/dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
       - name: Update the plugin and marketplace branches
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # The checkout keeps no credentials: the token goes only to the push.
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           # update BRANCH [build-plugin.py option]
           update() {
             local branch="$1" build="$RUNNER_TEMP/build-$1" dir="$RUNNER_TEMP/branch-$1"
@@ -105,7 +113,10 @@ jobs:
             git -C "$dir" add -A
             if git -C "$dir" diff --cached --quiet; then echo "$branch unchanged"; return; fi
             git -C "$dir" commit -q -s -m "Voltaria $GITHUB_REF_NAME" -m "Built by release.yml from $GITHUB_SHA."
-            git -C "$dir" push origin "HEAD:refs/heads/$branch"
+            GIT_CONFIG_COUNT=1 \
+            GIT_CONFIG_KEY_0="http.https://github.com/.extraheader" \
+            GIT_CONFIG_VALUE_0="AUTHORIZATION: basic ${auth}" \
+              git -C "$dir" push "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$branch"
           }
           # If the second push fails, the branches hold different releases until this job runs again:
           # the one already updated has nothing to commit, and the other is pushed.
