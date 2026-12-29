@@ -26,7 +26,7 @@ IP address, becomes "5.1.2, ponto 1.1", and MOBI.DATA becomes "MOBI DATA".
 
 The directory can't review more than 500 KiB of text as a whole: from 2.3.0 on, every version over
 that ended in "Review didn't finish". So the marketplace edition has what a driver, a household or a
-company with electric cars needs. A skill that points to one left out says where it is, and the
+company with electric cars needs. A skill that points to one left out says how to ask ohmigo for it, and the
 facts go in Portuguese only, one per line.
 
 Fails if the result holds anything the directory would hold for review: a file type other than
@@ -45,31 +45,16 @@ import sys
 
 MAX_TEXT = 256 * 1024
 MAX_TOTAL = 500 * 1024  # every file but the icon, together
-CARS, OHMIGO, REPO = "cars", "ohmigo", "repo"
-# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL, and where Claude finds each one:
-# ohmigo, which the plugin connects, serves some (SERVED in its src/voltaria.js), and has the cars by model.
-LEFT_OUT = {
-    "afir-nap": OHMIGO,
-    "bateria-em-postos": REPO,
-    "bateria-na-empresa": REPO,
-    "bateria-na-rede": REPO,
-    "bombagem-hidroeletrica": REPO,
-    "catalogo-ev": CARS,
-    "centrais-solares": REPO,
-    "eolica-em-casa": REPO,
-    "garantias-de-origem": OHMIGO,
-    "geotermia": REPO,
-    "licenciamento-de-baterias": REPO,
-    "licenciamento-de-renovaveis": REPO,
-    "metas-de-renovaveis": REPO,
-    "mini-hidrica": REPO,
-    "parques-eolicos": REPO,
-    "piso-radiante": REPO,
-    "tarifas-de-acesso": OHMIGO,
-    "tarifas-de-eletricidade": REPO,
-    "tarifas-de-gas": REPO,
-    "tecnologia-de-carregamento": OHMIGO,
-}
+# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL. ohmigo, which the plugin
+# connects, serves them all.
+LEFT_OUT = (
+    "afir-nap", "bateria-em-postos", "bateria-na-empresa", "bateria-na-rede", "bombagem-hidroeletrica",
+    "catalogo-ev", "centrais-solares", "eolica-em-casa", "garantias-de-origem", "geotermia",
+    "licenciamento-de-baterias", "licenciamento-de-renovaveis", "metas-de-renovaveis", "mini-hidrica",
+    "parques-eolicos", "piso-radiante", "tarifas-de-acesso", "tarifas-de-eletricidade", "tarifas-de-gas",
+    "tecnologia-de-carregamento",
+)
+CARS = "catalogo-ev"  # ohmigo's topic of that name has the text of the skill; the cars are in "vehicles"
 TEXT = (".md", ".json")
 # Files the directory lets keep web addresses.
 EXEMPT = {"README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json")}
@@ -157,9 +142,9 @@ def for_the_plugin(text):
     """What a skill says of the repo or of ohmigo, as it is in the plugin (a skill's folder is skills/<name>/)."""
     text = SEE_SOURCES.sub("", text)
     text = text.replace("das fichas em `knowledge/vehicles/`", "das fichas do Voltaria")
-    return text.replace("(no ohmigo: `ev_rules_portugal` com `topic: \"incentives\"`",
+    return text.replace("(no ohmigo: `energy_ev_rules_portugal` com `topic: \"incentives\"`",
                         "(neste plugin: o ficheiro `../../knowledge/incentives.json`, a partir da pasta desta skill; "
-                        "no ohmigo: `ev_rules_portugal` com `topic: \"incentives\"`")
+                        "no ohmigo: `energy_ev_rules_portugal` com `topic: \"incentives\"`")
 
 
 def _tidy(line):
@@ -256,18 +241,13 @@ def facts_json(data):
 
 def say_what_is_missing(text):
     """A skill that points to one the marketplace edition doesn't ship says so, after its opening paragraph."""
-    def named(where):
-        return ", ".join(f"`{name}`" for name, place in LEFT_OUT.items() if place == where and f"`{name}`" in text)
+    named = [name for name in LEFT_OUT if f"`{name}`" in text]
     notes = []
-    if skills := named(OHMIGO):
-        notes.append(f"Pelo ohmigo (`ev_rules_portugal`, com o nome em `topic`): {skills}.")
-    if skills := named(CARS):
-        # ohmigo's topic of that name has the text of the skill, not the cars.
-        notes.append(f"Pelo ohmigo (`ev_rules_portugal`, com `topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): "
-                     f"{skills}.")
-    if skills := named(REPO):
-        notes.append(f"Só na versão completa do Voltaria, no GitHub (CarregaErvilhas/voltaria): {skills}. "
-                     "Se a resposta depender de uma delas e não a conseguires ler, diz isso ao utilizador.")
+    if skills := ", ".join(f"`{name}`" for name in named if name != CARS):
+        notes.append(f"Pelo ohmigo (`energy_ev_rules_portugal`, com o nome em `topic`): {skills}.")
+    if CARS in named:
+        notes.append("Pelo ohmigo (`energy_ev_rules_portugal`, com `topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): "
+                     f"`{CARS}`.")
     if not notes:
         return text
     opening = re.search(r"^Escrito para ti, o assistente\..*$", text, re.M)

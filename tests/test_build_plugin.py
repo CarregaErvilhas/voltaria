@@ -91,15 +91,14 @@ class LeftOut(unittest.TestCase):
         text = plugin.say_what_is_missing(self.OPENING + "Ver `geotermia` e `catalogo-ev`.")
         note = text.split("\n\n")[2]
         self.assertIn("`topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): `catalogo-ev`.", note)
-        self.assertIn("(CarregaErvilhas/voltaria): `geotermia`.", note)
+        self.assertIn("com o nome em `topic`): `geotermia`.", note)
         self.assertEqual(refused(note), [])
         self.assertEqual(plugin.scrub(note), note)
 
-    def test_what_ohmigo_serves_goes_by_name(self):
+    def test_a_name_inside_another_is_not_a_missing_skill(self):
         note = plugin.say_what_is_missing(self.OPENING + "Ver `afir-nap`.").split("\n\n")[2]
         self.assertIn("com o nome em `topic`): `afir-nap`.", note)
         self.assertNotIn("`afir`", note)
-        self.assertNotIn("GitHub", note)
 
     def test_a_skill_that_points_to_none_stays_the_same(self):
         text = self.OPENING + "Ver `baterias`."

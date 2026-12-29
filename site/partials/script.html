@@ -446,7 +446,7 @@
         // The template has every source, for the search to explain a match; the dialog shows ten.
         if (tpl) Array.prototype.slice.call(tpl.content.children, 0, 10).forEach(function (el) { srcsEl.appendChild(el.cloneNode(true)); });
         var dlgCopy = document.getElementById('dlgCopy');
-        if (dlgCopy) { dlgCopy.setAttribute('data-copy', 'ev_rules_portugal {"topic":"' + item.name + '"}'); dlgCopy.hidden = !item.mcp; }
+        if (dlgCopy) { dlgCopy.setAttribute('data-copy', 'energy_ev_rules_portugal {"topic":"' + item.name + '"}'); dlgCopy.hidden = false; }
         var dlgGh = document.getElementById('dlgGithub');
         // The path includes the area, so take the link from the card instead of building it from the name.
         var link = grid.querySelector('.skill-card[data-skill="' + item.name + '"] .skill-actions a');
