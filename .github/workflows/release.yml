@@ -15,6 +15,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read
     steps:
@@ -67,10 +68,13 @@ jobs:
   publish:
     needs: check
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: skill-zips
@@ -83,6 +87,8 @@ jobs:
           gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
             gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP"/dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
       - name: Update the plugin branch
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/build"
           git config user.name 'github-actions[bot]'
@@ -101,4 +107,8 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "plugin unchanged"; exit 0; fi
           git commit -q -s -m "Voltaria $GITHUB_REF_NAME" -m "Built by release.yml from $GITHUB_SHA."
-          git push origin HEAD:refs/heads/plugin
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          GIT_CONFIG_COUNT=1 \
+          GIT_CONFIG_KEY_0="http.https://github.com/.extraheader" \
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic ${AUTH}" \
+            git push "https://github.com/$GITHUB_REPOSITORY.git" HEAD:refs/heads/plugin
