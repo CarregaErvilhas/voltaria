@@ -66,8 +66,11 @@ def query(dataset, **params):
             request = urllib.request.Request(url, headers={"User-Agent": "voltaria-sync"})
             with urllib.request.urlopen(request, timeout=60) as r:
                 raw = r.read(MAX_RESPONSE_BYTES + 1)
-            if len(raw) > MAX_RESPONSE_BYTES:
-                raise RuntimeError(f"{dataset}: response exceeded {MAX_RESPONSE_BYTES} bytes")
+                if len(raw) > MAX_RESPONSE_BYTES:
+                    raise RuntimeError(f"{dataset}: response exceeded {MAX_RESPONSE_BYTES} bytes")
+                remaining = getattr(r, "length", None)
+                if remaining:
+                    raise http.client.IncompleteRead(raw, remaining)
             rows = json.loads(raw)
             break
         except urllib.error.HTTPError as ex:
