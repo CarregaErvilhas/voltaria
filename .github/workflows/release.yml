@@ -107,5 +107,7 @@ jobs:
             git -C "$dir" commit -q -s -m "Voltaria $GITHUB_REF_NAME" -m "Built by release.yml from $GITHUB_SHA."
             git -C "$dir" push origin "HEAD:refs/heads/$branch"
           }
+          # If the second push fails, the branches hold different releases until this job runs again:
+          # the one already updated has nothing to commit, and the other is pushed.
           update plugin
           update marketplace --marketplace

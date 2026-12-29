@@ -68,7 +68,9 @@ class ForThePlugin(unittest.TestCase):
                          "a 3.ª edição. As listas: vê.")
 
     def test_the_catalogue_does_not_name_a_folder_left_out(self):
-        for path in sorted((ROOT / "skills/veiculos/catalogo-ev").rglob("*.md")):
+        files = sorted((ROOT / "skills/veiculos/catalogo-ev").rglob("*.md"))
+        self.assertTrue(files, "no Markdown in catalogo-ev: this test would check nothing")
+        for path in files:
             with self.subTest(file=path.name):
                 self.assertNotIn("knowledge/vehicles", plugin.for_the_plugin(path.read_text(encoding="utf-8")))
 
@@ -108,11 +110,13 @@ class LeftOut(unittest.TestCase):
             plugin.say_what_is_missing("Ver `geotermia`.")
 
     def test_facts_keep_everything_but_the_english(self):
-        facts = {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá", "en": "Hi"}}, {"id": "b"}], "none": []}
+        facts = {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá", "en": "Hi"}}, {"id": "b"},
+                                          {"id": "c", "text": {"en": "Only English"}}], "none": []}
         text = plugin.facts_json(plugin.portuguese_only(facts))
-        self.assertEqual(json.loads(text), {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá"}}, {"id": "b"}],
+        self.assertEqual(json.loads(text), {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá"}}, {"id": "b"},
+                                                                    {"id": "c", "text": {"en": "Only English"}}],
                                             "none": []})
-        self.assertIn('\n{"id":"b"}\n', text)
+        self.assertIn('\n{"id":"b"},\n', text)
 
 
 if __name__ == "__main__":
