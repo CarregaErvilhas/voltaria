@@ -88,7 +88,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 
 ### Escolher o tamanho: o ganho de cada kWh a mais
 
-A poupança não cresce ao ritmo da capacidade. Os primeiros kWh enchem e esvaziam quase todos os dias; os últimos só trabalham em parte do ano, porque no inverno falta excedente e no verão a noite gasta pouco. O preço, esse, sobe com cada kWh.
+Com excedente solar, a poupança raramente cresce ao ritmo da capacidade. Os primeiros kWh enchem e esvaziam quase todos os dias; os últimos só trabalham em parte do ano, porque no inverno falta excedente e no verão a noite gasta pouco. O preço, esse, sobe com cada kWh. A exceção é a capacidade a mais que também enche e esvazia todos os dias, por exemplo carregada da rede no vazio e gasta na ponta: aí a poupança pode acompanhar o tamanho.
 
 1. Calcula a poupança anual para vários tamanhos (por exemplo sem bateria, pequena, média e grande), com a mesma casa, a mesma tarifa e a curva de 15 minutos.
 2. Entre cada tamanho e o anterior, divide a poupança **a mais** pelo custo **a mais**. É esse valor que decide, não a média da bateria inteira.
@@ -106,7 +106,7 @@ Não dês um só número de anos: dá três cenários e uma palavra. Um resultad
 | Cenário | Vida útil | Poupança por ano |
 |---|---|---|
 | **Prudente** | O prazo da garantia escrita, ou menos se o limite de ciclos ou MWh se esgotar antes | Abaixo da calculada |
-| **Esperado** | A que o utilizador aceitar como razoável, declarada | A calculada |
+| **Esperado** | A que o utilizador aceitar como razoável, declarada, e nunca menor do que a do prudente | A calculada |
 | **Favorável** | A mesma do esperado | Acima da calculada |
 
 - **Sim:** paga-se até no cenário prudente.
@@ -175,7 +175,7 @@ Um simulador que nunca responde «não compensa» não serve para decidir.
 - **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
 - **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.
 - **«A bateria paga-se só com arbitragem tarifária.»** Muitas vezes a conta só fecha juntando backup e resiliência; outras não fecha de todo.
-- **«Se 5 kWh poupam X, 10 kWh poupam o dobro.»** Não: os kWh a mais fazem menos ciclos por ano.
+- **«Se 5 kWh poupam X, 10 kWh poupam o dobro.»** Não necessariamente, e com excedente solar raramente: os kWh a mais costumam fazer menos ciclos por ano. Só acompanha o tamanho se a bateria maior também encher e esvaziar todos os dias.
 - **«O simulador diz que se paga em 7 anos.»** Um número sem pressupostos não chega: vê a lista em «Desconfiar de um simulador ou orçamento».
 - **«O excedente vale o mesmo que o kWh que compro.»** Não; o preço de venda é muito menor.
 - **«Uma garantia de 10 anos cobre tudo.»** Cobre o que o documento disser: anos, ciclos ou MWh, capacidade final e condições.

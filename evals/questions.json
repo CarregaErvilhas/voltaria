@@ -5550,12 +5550,12 @@
       "persona": "consumidor",
       "question": "Uma bateria de 5 kWh poupa-me uma certa quantia por ano. Se puser 10 kWh, poupo o dobro?",
       "must": [
-        "Diz que a poupança não duplica: os kWh a mais fazem menos ciclos por ano",
+        "Diz que a poupança não duplica necessariamente, porque os kWh a mais costumam fazer menos ciclos por ano",
         "Diz para comparar a poupança a mais com o custo a mais, e não a média da bateria inteira",
         "Diz que capacidade acima desse ponto só se justifica pelo backup ou por consumo novo já decidido"
       ],
       "must_not": [
-        "Diz que a poupança cresce na proporção da capacidade"
+        "Diz, sem condições, que a poupança cresce na proporção da capacidade"
       ],
       "source": ["bateria-em-casa#Escolher o tamanho: o ganho de cada kWh a mais"]
     },
