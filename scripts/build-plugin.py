@@ -10,7 +10,8 @@ and evals/ (images the scripts render, an API key read from the environment) hol
 a reviewer. So the plugin is only what Claude reads:
 
 - .claude-plugin/plugin.json: plugin/plugin.json with `version` set;
-- .claude-plugin/icon.png: the Voltaria icon (the directory takes it only on the first submission);
+- .claude-plugin/icon.png: the Voltaria icon, in the full edition only: the directory's review can't check
+  images, and refuses an update that changes text in a plugin that has one (3.0.1);
 - skills/<name>/, without the area folders of the repo: Claude finds a plugin's skills one level down;
 - knowledge/*.json, glossario.md (the skills point to it), LICENSE;
 - README.md: plugin/README.md, which says what the plugin sends where (the security scan reads it).
@@ -298,7 +299,8 @@ def main():
     manifest_problems = [f"plugin/plugin.json: {where}: {what} outside a link field, the directory refuses it"
                          for where, text in manifest_text(manifest)
                          for pattern, what in FORBIDDEN if pattern.search(text)]
-    shutil.copyfile("site/static/icon-512.png", os.path.join(out, ".claude-plugin", "icon.png"))
+    if not marketplace:
+        shutil.copyfile("site/static/icon-512.png", os.path.join(out, ".claude-plugin", "icon.png"))
 
     problems = manifest_problems
     skills = skill_files()
@@ -330,7 +332,7 @@ def main():
         for name in files:
             path = os.path.join(root, name)
             rel = os.path.relpath(path, out)
-            if rel == os.path.join(".claude-plugin", "icon.png"):
+            if not marketplace and rel == os.path.join(".claude-plugin", "icon.png"):
                 continue
             if name != "LICENSE" and not name.endswith(TEXT):
                 problems.append(f"{rel}: not text, the directory holds it for review")
