@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compares the plugin that Claude's directory serves with the head of the `plugin` branch.
+"""Compares the plugin that Claude's directory serves with the head of the `marketplace` branch.
 
 The directory has no status API or webhook for its review: a version that it refuses only shows in
 the developer portal, behind a login. What anyone can read, without an account, is the commit it
@@ -24,7 +24,7 @@ Exits 1, with no state, when the list can't be read or has no directory in it: t
 about the plugin.
 
 Usage: scripts/check-directory.py LISTING.json [--ref FETCH_HEAD] [--grace-hours 2]
-       (run from the repo, with the plugin branch fetched; stdlib only)
+       (run from the repo, with the marketplace branch fetched; stdlib only)
 """
 import argparse
 import json
@@ -80,7 +80,7 @@ def git(*args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("listing")
-    parser.add_argument("--ref", default="FETCH_HEAD", help="the head of the plugin branch")
+    parser.add_argument("--ref", default="FETCH_HEAD", help="the head of the marketplace branch")
     parser.add_argument("--grace-hours", type=float, default=2)
     args = parser.parse_args()
 

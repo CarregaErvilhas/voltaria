@@ -33,3 +33,4 @@ jobs:
           python3 brand/check.py --against "$RUNNER_TEMP/site" grupo fonts vizinho
       - run: python3 -B -m unittest discover -s tests
       - run: scripts/build-plugin.py 0.0.0 "$RUNNER_TEMP/plugin"
+      - run: scripts/build-plugin.py 0.0.0 "$RUNNER_TEMP/marketplace" --marketplace

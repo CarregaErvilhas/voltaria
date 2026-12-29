@@ -1,6 +1,7 @@
 """Plugin build unit tests: python3 -B -m unittest discover -s tests."""
 
 import importlib.util
+import json
 import unittest
 from pathlib import Path
 
@@ -57,6 +58,64 @@ class Scrub(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertEqual(plugin.scrub(text), text)
                 self.assertEqual(refused(text), [])
+
+
+class ForThePlugin(unittest.TestCase):
+    """Text that is right in the repo and wrong in the plugin."""
+
+    def test_no_promise_of_links(self):
+        self.assertEqual(plugin.for_the_plugin("a 3.ª edição (ligação nas fontes). As listas (ligações nas fontes): vê."),
+                         "a 3.ª edição. As listas: vê.")
+
+    def test_the_catalogue_does_not_name_a_folder_left_out(self):
+        files = sorted((ROOT / "skills/veiculos/catalogo-ev").rglob("*.md"))
+        self.assertTrue(files, "no Markdown in catalogo-ev: this test would check nothing")
+        for path in files:
+            with self.subTest(file=path.name):
+                self.assertNotIn("knowledge/vehicles", plugin.for_the_plugin(path.read_text(encoding="utf-8")))
+
+    def test_the_skills_say_where_the_facts_are(self):
+        skills = plugin.skill_files()
+        for name in ("incentivos", "empresas-e-frotas"):
+            with self.subTest(skill=name):
+                text = (ROOT / skills[name]).read_text(encoding="utf-8")
+                self.assertIn("`../../knowledge/incentives.json`", plugin.for_the_plugin(text))
+
+
+class LeftOut(unittest.TestCase):
+    """The marketplace edition: the skills that don't fit, and the facts made smaller."""
+
+    OPENING = "# Título\n\nEscrito para ti, o assistente. Responde na língua do utilizador.\n\n## Regras\n"
+
+    def test_a_skill_says_where_the_missing_ones_are(self):
+        text = plugin.say_what_is_missing(self.OPENING + "Ver `geotermia` e `catalogo-ev`.")
+        note = text.split("\n\n")[2]
+        self.assertIn("`topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): `catalogo-ev`.", note)
+        self.assertIn("com o nome em `topic`): `geotermia`.", note)
+        self.assertEqual(refused(note), [])
+        self.assertEqual(plugin.scrub(note), note)
+
+    def test_a_name_inside_another_is_not_a_missing_skill(self):
+        note = plugin.say_what_is_missing(self.OPENING + "Ver `afir-nap`.").split("\n\n")[2]
+        self.assertIn("com o nome em `topic`): `afir-nap`.", note)
+        self.assertNotIn("`afir`", note)
+
+    def test_a_skill_that_points_to_none_stays_the_same(self):
+        text = self.OPENING + "Ver `baterias`."
+        self.assertEqual(plugin.say_what_is_missing(text), text)
+
+    def test_a_skill_without_the_opening_paragraph_stops_the_build(self):
+        with self.assertRaises(ValueError):
+            plugin.say_what_is_missing("Ver `geotermia`.")
+
+    def test_facts_keep_everything_but_the_english(self):
+        facts = {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá", "en": "Hi"}}, {"id": "b"},
+                                          {"id": "c", "text": {"en": "Only English"}}], "none": []}
+        text = plugin.facts_json(plugin.portuguese_only(facts))
+        self.assertEqual(json.loads(text), {"schema": 2, "entries": [{"id": "a", "text": {"pt": "Olá"}}, {"id": "b"},
+                                                                    {"id": "c", "text": {"en": "Only English"}}],
+                                            "none": []})
+        self.assertIn('\n{"id":"b"},\n', text)
 
 
 if __name__ == "__main__":

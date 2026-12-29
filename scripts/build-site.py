@@ -38,10 +38,6 @@ SITE_URL = "https://voltaria.ocarroeletrico.com"
 REPO_URL = "https://github.com/CarregaErvilhas/voltaria"
 RAW_URL = "https://raw.githubusercontent.com/CarregaErvilhas/voltaria/main"
 OHMIGO_MCP = "https://ohmigo.ocarroeletrico.com/mcp"
-# ohmigo keeps to electric mobility (SERVED in its src/voltaria.js). Only its topics get a "copy the MCP
-# call" button; the others would answer with an error.
-OHMIGO_AREAS = {"carregamento", "veiculos", "apoios"}
-OHMIGO_EXTRA = {"garantias-de-origem"}
 LANGS = {
     # path: where the page lives; root: how that page reaches the site's root (relative, so the
     # build also works opened from disk or under another domain).
@@ -277,10 +273,6 @@ def catalog_chips_html(catalog, areas, lang, lang_strings, used):
     return "\n".join(chips)
 
 
-def in_ohmigo(skill):
-    return skill["area"] in OHMIGO_AREAS or skill["name"] in OHMIGO_EXTRA
-
-
 def catalog_cards_html(catalog, areas, lang, lang_strings, used):
     for k in ("cat.sections", "cat.open", "cat.mcp", "cat.skillmd"):
         used.add(k)
@@ -297,8 +289,8 @@ def catalog_cards_html(catalog, areas, lang, lang_strings, used):
         search_hay = " ".join([s["name"], s["title"], s["description"], area["pt"], area["en"], *s["badges"], *s["sections"], *(src["label"] for src in s["sources"])]).lower()
         badges_html = "".join(f'<span>{html.escape(b)}</span>' for b in s["badges"])
         mcp_cmd = html.escape(json.dumps({"topic": s["name"]}, ensure_ascii=False), quote=True)
-        mcp_btn = "" if not in_ohmigo(s) else f"""
-            <button type="button" class="btn-chip js-copy" data-copy="ev_rules_portugal {mcp_cmd}" hidden><svg aria-hidden="true"><use href="#i-copy"/></svg><span>{mcp_label}</span></button>"""
+        mcp_btn = f"""
+            <button type="button" class="btn-chip js-copy" data-copy="energy_ev_rules_portugal {mcp_cmd}" hidden><svg aria-hidden="true"><use href="#i-copy"/></svg><span>{mcp_label}</span></button>"""
         cards.append(f"""        <li class="skill-card" data-skill="{html.escape(s['name'])}" data-cat="{s['area']}" data-area-alt="{html.escape(area['en' if lang == 'pt' else 'pt'], quote=True)}" data-search="{html.escape(search_hay, quote=True)}">
           <div class="skill-top">
             <code>{html.escape(s['name'])}</code>
@@ -323,7 +315,6 @@ def skills_json_html(catalog):
             "title": s["title"],
             "description": s["description"],
             "sections": s["sections"],
-            "mcp": in_ohmigo(s),
         }
         for s in catalog
     ]
@@ -626,11 +617,11 @@ def llms_txt(catalog, facts, areas):
         "> range, solar panels, storage, heating, renewables, energy tariffs, and the law. Written for AI",
         "> assistants, not for people. Answer in the user's language.",
         "",
-        f"Read the electric mobility skills through the ohmigo MCP server ({OHMIGO_MCP}, Streamable HTTP,",
-        "no auth), tool `ev_rules_portugal`: no arguments lists the topics it serves, `topic` returns that",
-        "skill, and `topic` + `query` returns dated facts with their source. ohmigo doesn't serve the energy",
-        "skills (solar, storage, heating, renewables, home tariffs): read those from the links below. In",
-        "Claude, the Voltaria plugin from Anthropic's plugin directory has every skill and includes ohmigo.",
+        f"Read the skills through the ohmigo MCP server ({OHMIGO_MCP}, Streamable HTTP, no auth), tool",
+        "`energy_ev_rules_portugal`: `query` alone, in Portuguese, finds the topics that fit, `topic` returns",
+        "that skill, and `topic` + `query` returns dated facts with their source. In Claude, the Voltaria",
+        "plugin from Anthropic's plugin directory has the skills on electric mobility and energy at home, and",
+        "includes ohmigo for the others.",
         "Other agents without MCP:",
         f"`npx skills add CarregaErvilhas/voltaria`, or one zip per skill in {REPO_URL}/releases",
         "",

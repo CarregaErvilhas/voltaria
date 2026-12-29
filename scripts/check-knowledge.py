@@ -92,7 +92,7 @@ def main():
                 if rx.search(clean):
                     err(f"'{avoid}' in text.pt (glossary: use '{use}')")
         # The facts reach the same assistants as the skills (ohmigo's
-        # ev_rules_portugal, the plugin): every string in the entry passes the
+        # energy_ev_rules_portugal, the plugin): every string in the entry passes the
         # same text-safety rules as SKILL.md.
         for problem in sorted(set(cs.text_problems(json.dumps(e, ensure_ascii=False)))):
             err(problem)

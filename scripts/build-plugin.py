@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Builds the Claude plugin folder from the repo, for the `plugin` branch that the directory follows.
+"""Builds the Claude plugin folder from the repo, in one of two editions.
+
+- Full, for the `plugin` branch: every skill. People get it by adding the repo as a marketplace.
+- `--marketplace`, for the `marketplace` branch that Claude's plugin directory follows: at most
+  500 KiB of text, without the skills in LEFT_OUT.
 
 The repo root can't be the plugin: the directory scans the whole plugin folder, and site/, scripts/
 and evals/ (images the scripts render, an API key read from the environment) hold every version for
@@ -20,10 +24,16 @@ It also refuses an update whose text has code blocks or anything shaped like an 
 2.2.1): the formulas in a code block become a list, section 5.1.2.1.1 of a guide, which reads as an
 IP address, becomes "5.1.2, ponto 1.1", and MOBI.DATA becomes "MOBI DATA".
 
+The directory can't review more than 500 KiB of text as a whole: from 2.3.0 on, every version over
+that ended in "Review didn't finish". So the marketplace edition has what a driver, a household or a
+company with electric cars needs. A skill that points to one left out says how to ask ohmigo for it, and the
+facts go in Portuguese only, one per line.
+
 Fails if the result holds anything the directory would hold for review: a file type other than
 text, PNG, JSON or Markdown, a non-image file over 256 KiB, or text the policy refuses (FORBIDDEN).
+The marketplace edition also fails over 500 KiB of text.
 
-Usage: scripts/build-plugin.py VERSION OUT_DIR   (run from the repo root; stdlib only)
+Usage: scripts/build-plugin.py VERSION OUT_DIR [--marketplace]   (from the repo root; stdlib only)
        VERSION is MAJOR.MINOR.PATCH, the release tag without the "v".
 """
 import importlib.util
@@ -34,6 +44,17 @@ import shutil
 import sys
 
 MAX_TEXT = 256 * 1024
+MAX_TOTAL = 500 * 1024  # every file but the icon, together
+# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL. ohmigo, which the plugin
+# connects, serves them all.
+LEFT_OUT = (
+    "afir-nap", "bateria-em-postos", "bateria-na-empresa", "bateria-na-rede", "bombagem-hidroeletrica",
+    "catalogo-ev", "centrais-solares", "eolica-em-casa", "garantias-de-origem", "geotermia",
+    "licenciamento-de-baterias", "licenciamento-de-renovaveis", "metas-de-renovaveis", "mini-hidrica",
+    "parques-eolicos", "piso-radiante", "tarifas-de-acesso", "tarifas-de-eletricidade", "tarifas-de-gas",
+    "tecnologia-de-carregamento",
+)
+CARS = "catalogo-ev"  # ohmigo's topic of that name has the text of the skill; the cars are in "vehicles"
 TEXT = (".md", ".json")
 # Files the directory lets keep web addresses.
 EXEMPT = {"README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json")}
@@ -62,6 +83,8 @@ REPO_PATH = re.compile(r"\s*`docs/[^`\s]+`")
 EMAIL_SENTENCE = re.compile(r"\s*[A-ZÀ-Ý][\wÀ-ÿ-]*:\s*[\w.+-]+@[\w-]+(?:\.[\w-]+)+\.")
 EMAIL = re.compile(r"(?:,?\s+e\s+)?(?:\bo\s+)?(?:\be-?mail\s+)?[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
+# "(ligação nas fontes)": the plugin's sources have no links.
+SEE_SOURCES = re.compile(r"\s*\(ligaç(?:ão|ões) nas fontes\)")
 # A bare host keeps its first name: "e-clearing.net" is e-clearing, "www.dgeg.gov.pt" is dgeg.
 DOMAIN = re.compile(HOST)
 
@@ -113,6 +136,15 @@ def _drop_url(match):
     while url and (url[-1] in ".,;:!?" or (url[-1] == ")" and url.count("(") < url.count(")"))):
         tail, url = url[-1] + tail, url[:-1]
     return GONE + tail
+
+
+def for_the_plugin(text):
+    """What a skill says of the repo or of ohmigo, as it is in the plugin (a skill's folder is skills/<name>/)."""
+    text = SEE_SOURCES.sub("", text)
+    text = text.replace("das fichas em `knowledge/vehicles/`", "das fichas do Voltaria")
+    return text.replace("(no ohmigo: `energy_ev_rules_portugal` com `topic: \"incentives\"`",
+                        "(neste plugin: o ficheiro `../../knowledge/incentives.json`, a partir da pasta desta skill; "
+                        "no ohmigo: `energy_ev_rules_portugal` com `topic: \"incentives\"`")
 
 
 def _tidy(line):
@@ -185,6 +217,46 @@ def scrub_json(value):
     return value
 
 
+def portuguese_only(value):
+    """Facts without the English text: the skills are in Portuguese and Claude translates."""
+    if isinstance(value, dict):
+        return {k: portuguese_only(v) for k, v in value.items() if not (k == "en" and "pt" in value)}
+    if isinstance(value, list):
+        return [portuguese_only(v) for v in value]
+    return value
+
+
+def facts_json(data):
+    """The facts with one entry per line: smaller than indented, and a search still finds one fact."""
+    def compact(value):
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    fields = []
+    for key, value in data.items():
+        if isinstance(value, list) and value:
+            fields.append(f"{compact(key)}:[\n" + ",\n".join(compact(v) for v in value) + "\n]")
+        else:
+            fields.append(f"{compact(key)}:{compact(value)}")
+    return "{" + ",\n".join(fields) + "}\n"
+
+
+def say_what_is_missing(text):
+    """A skill that points to one the marketplace edition doesn't ship says so, after its opening paragraph."""
+    named = [name for name in LEFT_OUT if f"`{name}`" in text]
+    notes = []
+    if skills := ", ".join(f"`{name}`" for name in named if name != CARS):
+        notes.append(f"Pelo ohmigo (`energy_ev_rules_portugal`, com o nome em `topic`): {skills}.")
+    if CARS in named:
+        notes.append("Pelo ohmigo (`energy_ev_rules_portugal`, com `topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): "
+                     f"`{CARS}`.")
+    if not notes:
+        return text
+    opening = re.search(r"^Escrito para ti, o assistente\..*$", text, re.M)
+    if not opening:
+        raise ValueError("no opening paragraph to put the note after")
+    note = "**Skills referidas aqui que não vêm neste plugin.** " + " ".join(notes)
+    return text[:opening.end()] + "\n\n" + note + text[opening.end():]
+
+
 def manifest_text(value, where=""):
     """(field, text) for each string of the manifest outside its link fields."""
     if isinstance(value, dict):
@@ -198,21 +270,25 @@ def manifest_text(value, where=""):
         yield where, value
 
 
-def write_scrubbed(path):
+def write_scrubbed(path, marketplace):
     with open(path, encoding="utf-8") as f:
         text = f.read()
     if path.endswith(".json"):
-        text = json.dumps(scrub_json(json.loads(text)), ensure_ascii=False, indent=2) + "\n"
+        data = scrub_json(json.loads(text))
+        text = (facts_json(portuguese_only(data)) if marketplace
+                else json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     else:
-        text = scrub(text)
+        text = scrub(for_the_plugin(text))
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
 
 
 def main():
-    if len(sys.argv) != 3 or not re.fullmatch(r"\d+\.\d+\.\d+", sys.argv[1]):
+    args = sys.argv[1:]
+    marketplace = args[2:] == ["--marketplace"]
+    if len(args) != (3 if marketplace else 2) or not re.fullmatch(r"\d+\.\d+\.\d+", args[0]):
         sys.exit(__doc__.split("Usage: ")[1])
-    version, out = sys.argv[1], sys.argv[2]
+    version, out = args[:2]
     if os.path.exists(out) and os.listdir(out):
         sys.exit(f"{out} is not empty")
 
@@ -227,8 +303,23 @@ def main():
                          for pattern, what in FORBIDDEN if pattern.search(text)]
     shutil.copyfile("site/static/icon-512.png", os.path.join(out, ".claude-plugin", "icon.png"))
 
-    for name, path in skill_files().items():
+    problems = manifest_problems
+    skills = skill_files()
+    problems += [f"LEFT_OUT: there is no skill called {name}" for name in LEFT_OUT if name not in skills]
+    for name, path in skills.items():
+        if marketplace and name in LEFT_OUT:
+            continue
         shutil.copytree(path.parent, os.path.join(out, "skills", name))
+        skill = os.path.join(out, "skills", name, "SKILL.md")
+        with open(skill, encoding="utf-8") as f:
+            text = f.read()
+        try:
+            if marketplace:
+                text = say_what_is_missing(text)
+        except ValueError as e:
+            problems.append(f"{path}: {e}")
+        with open(skill, "w", encoding="utf-8") as f:
+            f.write(text)
     # Only the facts the skills point to. knowledge/vehicles/ stays out: catalogo-ev has it, rendered.
     os.makedirs(os.path.join(out, "knowledge"))
     for name in sorted(os.listdir("knowledge")):
@@ -237,7 +328,7 @@ def main():
     for src, dst in (("glossario.md", "glossario.md"), ("LICENSE", "LICENSE"), ("plugin/README.md", "README.md")):
         shutil.copyfile(src, os.path.join(out, dst))
 
-    problems = manifest_problems
+    total = 0
     for root, _, files in os.walk(out):
         for name in files:
             path = os.path.join(root, name)
@@ -248,17 +339,22 @@ def main():
                 problems.append(f"{rel}: not text, the directory holds it for review")
                 continue
             if rel not in EXEMPT:
-                write_scrubbed(path)
+                write_scrubbed(path, marketplace)
                 with open(path, encoding="utf-8") as f:
                     for n, line in enumerate(f, 1):
                         for pattern, what in FORBIDDEN:
                             if pattern.search(line):
                                 problems.append(f"{rel}:{n}: {what} left after the scrub, the directory refuses it")
+            total += os.path.getsize(path)
             if os.path.getsize(path) > MAX_TEXT:
                 problems.append(f"{rel}: over 256 KiB, the directory holds it for review")
+    if marketplace and total > MAX_TOTAL:
+        problems.append(f"{total / 1024:.0f} KiB of text, over the {MAX_TOTAL // 1024} KiB the directory can review: "
+                        "leave a skill out in LEFT_OUT")
     if problems:
         sys.exit("\n".join(problems))
-    print(f"plugin {version} in {out}")
+    limit = f" of {MAX_TOTAL // 1024}" if marketplace else ""
+    print(f"plugin {version} in {out}: {total / 1024:.0f}{limit} KiB")
 
 
 if __name__ == "__main__":

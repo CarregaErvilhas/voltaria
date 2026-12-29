@@ -1,9 +1,9 @@
 # Opens an issue when Claude's plugin directory doesn't serve the last release.
 #
-# release.yml ends when it pushes the `plugin` branch. The directory then checks that commit on its
+# release.yml ends when it pushes the `marketplace` branch. The directory then checks that commit on its
 # side, and a refusal only shows in the developer portal, behind a login: it has no status API or
 # webhook. So this looks at what the directory serves (scripts/check-directory.py) and says when,
-# 2 hours after the push, it still isn't the head of `plugin`. The reason is in the portal.
+# 2 hours after the push, it still isn't the head of `marketplace`. The reason is in the portal.
 #
 # One issue per problem, closed by the first run where the directory is up to date. It gets a
 # comment only when the expected commit or the state changes, not on every run.
@@ -12,7 +12,7 @@
 # Two jobs, so Claude Code (third-party code) never shares a runner with a token that can write:
 #   check   read-only token. Hands over a few values as outputs.
 #   report  runs nothing from npm or from the repo, validates those values before using them, and reads
-#           the head of `plugin` itself: a release may have moved it since.
+#           the head of `marketplace` itself: a release may have moved it since.
 name: Plugin directory
 on:
   schedule:
@@ -45,11 +45,11 @@ jobs:
         env:
           CLAUDE_CONFIG_DIR: ${{ runner.temp }}/claude
         run: npx -y @anthropic-ai/claude-code@2.1.358 plugin list --json --available > listing.json
-      - name: Compare with the plugin branch
+      - name: Compare with the marketplace branch
         id: compare
         run: |
           set -euo pipefail
-          git fetch -q --depth 1 origin plugin
+          git fetch -q --depth 1 origin marketplace
           scripts/check-directory.py "$RUNNER_TEMP/listing.json" --ref FETCH_HEAD | tee "$RUNNER_TEMP/result"
           cat "$RUNNER_TEMP/result" >> "$GITHUB_OUTPUT"
 
@@ -81,9 +81,9 @@ jobs:
           valid served_version "$SERVED_VERSION" '[0-9]+\.[0-9]+\.[0-9]+|unknown|none'
           valid served_sha "$SERVED_SHA" '[0-9a-f]{40}|none'
 
-          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/plugin" --jq .object.sha)
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/marketplace" --jq .object.sha)
           if [ "$EXPECTED_SHA" != "$head" ]; then
-            echo "the plugin branch is now at ${head:0:7}, not ${EXPECTED_SHA:0:7}: the next run compares that one"
+            echo "the marketplace branch is now at ${head:0:7}, not ${EXPECTED_SHA:0:7}: the next run compares that one"
             exit 0
           fi
           if [ "$STATE" = live ] && [ "$SERVED_SHA" != "$head" ]; then
@@ -110,7 +110,7 @@ jobs:
           if [ "$STATE" = missing ]; then
             what="The directory no longer lists the Voltaria plugin."
           else
-            what="v$EXPECTED_VERSION went to the \`plugin\` branch $HOURS hours ago and the directory still serves v$SERVED_VERSION."
+            what="v$EXPECTED_VERSION went to the \`marketplace\` branch $HOURS hours ago and the directory still serves v$SERVED_VERSION."
           fi
           mark="<!-- directory-check $STATE $EXPECTED_SHA -->"
           body="$RUNNER_TEMP/body.md"
@@ -120,7 +120,7 @@ jobs:
 
           | | Version | Commit |
           | :- | :- | :- |
-          | \`plugin\` branch | $EXPECTED_VERSION | ${EXPECTED_SHA:0:7} |
+          | \`marketplace\` branch | $EXPECTED_VERSION | ${EXPECTED_SHA:0:7} |
           | Directory | $SERVED_VERSION | ${SERVED_SHA:0:7} |
 
           The directory may have refused it, held it for a reviewer, or be waiting for someone to publish it. The reason is in the [developer portal](https://claude.ai/directory/manage), on the plugin's Review tab.
