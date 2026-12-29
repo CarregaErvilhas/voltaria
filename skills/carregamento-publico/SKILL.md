@@ -171,7 +171,7 @@ Mais regras que protegem o condutor:
 
 - O OPC tem de deixar carregar qualquer condutor, com ou sem contrato. Só pode recusar por incompatibilidade técnica com o carro (DL 93/2025, art. 13.º, n.º 1, a), e n.º 2).
 - Os postos públicos são inspecionados antes de abrir e de 5 em 5 anos por uma entidade inspetora (EIIEL). Sem o certificado, a ENSE pode mandar fechar o posto (art. 16.º).
-- Para saber se uma empresa é OPC licenciado, a DGEG publica a lista dos OPC e a dos CEME do regime antigo (ligações nas fontes). Não copies as listas: mudam.
+- Para saber se uma empresa é OPC licenciado, a DGEG publica a lista dos OPC e a dos CEME do regime antigo. Não copies as listas: mudam.
 
 ## Quando o posto não funciona
 
@@ -212,7 +212,7 @@ Para escrever a denúncia ou a reclamação, ajuda o utilizador a juntar: o iden
 
 ## Custo face à combustão
 
-Não dês valores de memória. A UVE publica todos os meses um comparativo do custo de percorrer 100 km com carros elétricos e a combustão, e o Observatório da Mobilidade Elétrica mostra o custo médio de carregamento em Portugal (ligações nas fontes). Encaminha para lá e diz a data do comparativo.
+Não dês valores de memória. A UVE publica todos os meses um comparativo do custo de percorrer 100 km com carros elétricos e a combustão, e o Observatório da Mobilidade Elétrica mostra o custo médio de carregamento em Portugal. Encaminha para lá e diz a data do comparativo.
 
 ## Fontes
 

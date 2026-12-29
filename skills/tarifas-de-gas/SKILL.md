@@ -9,7 +9,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Regras
 
-- **Os preços vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series` `"tarifa-regulada-gas"`, `"tar-gas"` ou `"tarifa-social-gas"`). Usa a entrada cujas datas (`validFrom` e `validTo`) apanham o consumo. Se não a tiveres, di-lo. Não dês preços de memória.
+- **Os preços vêm dos factos** (neste plugin: o ficheiro `../../knowledge/incentives.json`, a partir da pasta desta skill; no ohmigo: `energy_ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series` `"tarifa-regulada-gas"`, `"tar-gas"` ou `"tarifa-social-gas"`). Usa a entrada cujas datas (`validFrom` e `validTo`) apanham o consumo. Se não a tiveres, di-lo. Não dês preços de memória.
 - **O ano do gás não é o ano civil**: vai de 1 de outubro a 30 de setembro. Dentro dele, a ERSE pode atualizar a energia de três em três meses.
 - **Os preços publicados não têm IVA nem outros impostos e taxas.**
 - **Não somes a TAR ao preço da tarifa regulada ou de um comercializador**: já está lá dentro.

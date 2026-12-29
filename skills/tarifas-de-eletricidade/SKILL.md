@@ -9,7 +9,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Regras
 
-- **Os preços vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series` `"tarifa-regulada"`, `"tar"` ou `"tarifa-social"`). Usa a entrada do ano do consumo (`validFrom` e `validTo`). Se não a tiveres, di-lo. Não dês preços de memória.
+- **Os preços vêm dos factos** (neste plugin: o ficheiro `../../knowledge/incentives.json`, a partir da pasta desta skill; no ohmigo: `energy_ev_rules_portugal` com `topic: "incentives"` e uma `query`, entradas `kind: "mercado"` com `series` `"tarifa-regulada"`, `"tar"` ou `"tarifa-social"`). Usa a entrada do ano do consumo (`validFrom` e `validTo`). Se não a tiveres, di-lo. Não dês preços de memória.
 - **Diz sempre o que o preço inclui.** Os preços publicados pela ERSE não têm IVA nem outros impostos e taxas: não são o total da fatura.
 - **Não somes a TAR ao preço da tarifa regulada ou de um comercializador**: já está lá dentro.
 - **Uma descida da TAR não é uma descida da fatura.** A fatura tem também a energia e a comercialização. Em 2027, as TAR descem e a tarifa regulada sobe.

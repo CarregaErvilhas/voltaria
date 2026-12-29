@@ -100,7 +100,7 @@ Explica os fatores que contam para o caso do utilizador [UVE, manual]:
 
 ## Para quem acabou de comprar
 
-A UVE tem um manual para novos condutores com estas bases: unidades, autonomia, condução, carregamento e bateria (ligação nas fontes). Podes recomendá-lo, avisando que é de julho de 2024: a parte sobre como pagar é anterior ao DL 93/2025 e já não descreve o regime atual.
+A UVE tem um manual para novos condutores com estas bases: unidades, autonomia, condução, carregamento e bateria. Podes recomendá-lo, avisando que é de julho de 2024: a parte sobre como pagar é anterior ao DL 93/2025 e já não descreve o regime atual.
 
 ## Fontes
 

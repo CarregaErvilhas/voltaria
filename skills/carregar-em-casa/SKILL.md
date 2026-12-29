@@ -48,7 +48,7 @@ Pergunta só o que não souberes, uma coisa de cada vez:
 
 ### Quem instala e que papéis pedir
 
-- A instalação elétrica fica sujeita ao regime das instalações elétricas (DL 96/2017), através do DL 93/2025, art. 25.º, n.º 2. O técnico deve seguir o Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos da DGEG, 3.ª edição, de 2023 (ligação nas fontes). A Portaria n.º 128/2026/1 (art. 3.º, n.º 4) prevê um guia novo da DGEG; a 2026-11-04 a DGEG ainda remete para a 3.ª edição. Se houver uma edição mais recente na página da DGEG, usa essa. As regras técnicas do guia em detalhe (modos de carga, circuito, diferencial, tomadas, de que quadro se alimenta cada lugar, potência nos prédios, IP e IK) estão na skill `instalacao-eletrica`.
+- A instalação elétrica fica sujeita ao regime das instalações elétricas (DL 96/2017), através do DL 93/2025, art. 25.º, n.º 2. O técnico deve seguir o Guia Técnico das Instalações Elétricas para a Alimentação de Veículos Elétricos da DGEG, 3.ª edição, de 2023. A Portaria n.º 128/2026/1 (art. 3.º, n.º 4) prevê um guia novo da DGEG; a 2026-11-04 a DGEG ainda remete para a 3.ª edição. Se houver uma edição mais recente na página da DGEG, usa essa. As regras técnicas do guia em detalhe (modos de carga, circuito, diferencial, tomadas, de que quadro se alimenta cada lugar, potência nos prédios, IP e IK) estão na skill `instalacao-eletrica`.
 - **Quem pode fazer a instalação**: uma entidade instaladora (EI) ou um técnico responsável pela execução, registados na DGEG. Um técnico sozinho pode assumir instalações até 41,4 kVA; acima disso é preciso uma EI (Lei n.º 14/2015, art. 4.º, n.º 3; Portaria n.º 128/2026/1, art. 4.º, n.º 1) [DGEG, acesso privado]. Sugere ao utilizador pedir o número de registo na DGEG.
 - **Se é preciso projeto** depende do tipo de instalação elétrica (DL 96/2017, art. 5.º). Entre outros casos, é obrigatório nas instalações do tipo B e nas do tipo C cuja potência total alimentada pela rede passe de 10,35 kVA [DGEG, acesso privado]. Quem diz se o caso precisa é o técnico; não o afirmes tu.
 - **Depois da instalação**, o técnico ou a EI entrega uma declaração de conformidade da execução ou um termo de responsabilidade pela execução [DGEG, acesso privado]. Diz ao utilizador para o pedir e guardar: serve para o seguro, para o condomínio e para uma venda da casa.
@@ -162,7 +162,7 @@ Se o utilizador falar em 60 dias, dois terços ou "linha arquitetónica", são r
 
 **Quem paga.** A instalação é paga pelo condómino (art. 23.º, n.º 1). A energia pode vir da instalação da fração ou de um ponto de entrega próprio, o sub-CPE, nos termos que a ERSE regulamenta (art. 24.º, n.º 3). A skill `sub-cpe` explica quando faz sentido e como se pede.
 
-**O que levar à administração.** Ajuda o utilizador a escrever a comunicação: identificação do condómino e do lugar, o equipamento e a potência, o percurso da cablagem pelas partes comuns, quem instala (técnico certificado) e a data prevista, a pelo menos 30 dias. A UVE publica uma minuta para esta comunicação (ligação nas fontes): sugere-a a quem prefira partir de um modelo.
+**O que levar à administração.** Ajuda o utilizador a escrever a comunicação: identificação do condómino e do lugar, o equipamento e a potência, o percurso da cablagem pelas partes comuns, quem instala (técnico certificado) e a data prevista, a pelo menos 30 dias. A UVE publica uma minuta para esta comunicação: sugere-a a quem prefira partir de um modelo.
 
 **Antes de enviar** [UVE, casa ou condomínio]:
 

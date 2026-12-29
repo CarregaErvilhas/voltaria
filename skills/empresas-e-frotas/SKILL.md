@@ -10,7 +10,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 ## Regras
 
 - **Não dês aconselhamento fiscal.** Explica a regra, cita o artigo ou a informação vinculativa da AT, e diz para confirmar com o contabilista certificado antes de decidir. As informações vinculativas respondem a um caso concreto: valem como posição da AT, não como lei.
-- **Os valores vêm dos factos** (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`), com a fonte e a data. Não dês taxas nem limites de memória.
+- **Os valores vêm dos factos** (neste plugin: o ficheiro `../../knowledge/incentives.json`, a partir da pasta desta skill; no ohmigo: `energy_ev_rules_portugal` com `topic: "incentives"` e uma `query`), com a fonte e a data. Não dês taxas nem limites de memória.
 - **Pergunta se a empresa tem direito à dedução do IVA.** Uma atividade isenta (por exemplo, boa parte da saúde, do ensino e dos seguros) não deduz IVA, e as regras do IVA abaixo não se aplicam.
 - Esta skill junta o que está espalhado: os factos fiscais de `incentivos`, as regras de quem tem o posto (DPC) de `carregar-em-casa` e o contador próprio de `sub-cpe`. Para o pormenor, remete para essas skills.
 - O carregamento em casa do colaborador com sub-CPE em nome da empresa (mais abaixo) é uma leitura das regras da ERSE e da AT, não uma solução que alguma delas tenha descrito. Apresenta-o assim e manda confirmar com o operador de rede e com o contabilista.

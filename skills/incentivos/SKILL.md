@@ -9,7 +9,7 @@ Escrito para ti, o assistente. Responde na língua do utilizador. Os termos segu
 
 ## Regras
 
-- **Nunca dês valores, prazos ou condições de memória.** Os apoios mudam todos os anos e abrem e fecham por fases. Usa só os factos do Voltaria (no ohmigo: `ev_rules_portugal` com `topic: "incentives"` e uma `query`) ou a página oficial.
+- **Nunca dês valores, prazos ou condições de memória.** Os apoios mudam todos os anos e abrem e fecham por fases. Usa só os factos do Voltaria (neste plugin: o ficheiro `../../knowledge/incentives.json`, a partir da pasta desta skill; no ohmigo: `energy_ev_rules_portugal` com `topic: "incentives"` e uma `query`) ou a página oficial.
 - **Cita sempre a fonte e a data** de cada facto: "segundo o Fundo Ambiental, verificado a <checkedAt>". Dá a ligação oficial para o utilizador confirmar antes de decidir.
 - Se um facto vier marcado `stale`, diz que pode estar desatualizado e manda confirmar na fonte.
 - Se não houver nenhum apoio aberto nos factos, diz isso e manda para a página do Fundo Ambiental. Não digas que "não há apoios": diz que não conheces nenhum aberto à data dos factos.
