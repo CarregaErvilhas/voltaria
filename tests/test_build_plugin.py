@@ -68,7 +68,7 @@ class LeftOut(unittest.TestCase):
     def test_a_skill_says_where_the_missing_ones_are(self):
         text = plugin.say_what_is_missing(self.OPENING + "Ver `geotermia` e `catalogo-ev`.")
         note = text.split("\n\n")[2]
-        self.assertIn("(`ev_rules_portugal`, com o nome em `topic`): `catalogo-ev`.", note)
+        self.assertIn("`topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): `catalogo-ev`.", note)
         self.assertIn("(CarregaErvilhas/voltaria): `geotermia`.", note)
         self.assertEqual(refused(note), [])
         self.assertEqual(plugin.scrub(note), note)

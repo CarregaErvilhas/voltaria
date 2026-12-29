@@ -43,7 +43,7 @@ MAX_TOTAL = 500 * 1024  # every file but the icon, together
 OHMIGO, REPO = "ohmigo", "repo"
 # Skills the plugin doesn't ship, to stay under MAX_TOTAL, and where Claude finds each one.
 LEFT_OUT = {
-    "catalogo-ev": OHMIGO,  # 340 KiB of tables; the plugin connects ohmigo, which serves them
+    "catalogo-ev": OHMIGO,  # 340 KiB of tables; the plugin connects ohmigo, which has the same data by model
     "autoconsumo-coletivo": REPO,
     "bateria-em-postos": REPO,
     "bateria-na-empresa": REPO,
@@ -240,7 +240,9 @@ def say_what_is_missing(text):
     in_ohmigo = [f"`{n}`" for n in named if LEFT_OUT[n] == OHMIGO]
     in_repo = [f"`{n}`" for n in named if LEFT_OUT[n] == REPO]
     if in_ohmigo:
-        notes.append(f"Pelo ohmigo (`ev_rules_portugal`, com o nome em `topic`): {', '.join(in_ohmigo)}.")
+        # Only catalogo-ev. ohmigo's topic of that name has the text of the skill, not the cars.
+        notes.append(f"Pelo ohmigo (`ev_rules_portugal`, com `topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): "
+                     f"{', '.join(in_ohmigo)}.")
     if in_repo:
         notes.append(f"Só no repositório do Voltaria no GitHub (CarregaErvilhas/voltaria): {', '.join(in_repo)}. "
                      "Se a resposta depender de uma delas e não a conseguires ler, diz isso ao utilizador.")
