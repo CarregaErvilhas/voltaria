@@ -13,7 +13,7 @@ Each consumer decides how to present the content and in which language. Decision
 
 The one page for people is the website in `site/` (https://voltaria.ocarroeletrico.com), which explains what Voltaria is and sends people to ohmigo. It never repeats what the skills say; `site/README.md` has how it's built.
 
-**Semver:** updating facts or vehicle specifications is a patch, a new skill or area is a minor, and renaming a skill, changing the fact format or the folder layout is a major, because skill names are the `topic` values of `ev_rules_portugal` in ohmigo. Moving a skill to another area is a minor: consumers find it by name. A `vX.Y.Z` tag triggers `release.yml`, which publishes one zip per skill with the LICENSE and updates the `plugin` branch (Claude's plugin directory follows it; `scripts/build-plugin.py` builds it, from `plugin/`, without the skills in its `LEFT_OUT`: the directory can't review more than 500 KiB).
+**Semver:** updating facts or vehicle specifications is a patch, a new skill or area is a minor, and renaming a skill, changing the fact format or the folder layout is a major, because skill names are the `topic` values of `ev_rules_portugal` in ohmigo. Moving a skill to another area is a minor: consumers find it by name. A `vX.Y.Z` tag triggers `release.yml`, which publishes one zip per skill with the LICENSE and updates two branches that `scripts/build-plugin.py` builds from `plugin/`: `plugin`, with every skill, which `.claude-plugin/marketplace.json` points to, and `marketplace`, which Claude's plugin directory follows, without the skills in the script's `LEFT_OUT` (the directory can't review more than 500 KiB).
 
 ## Commands
 
@@ -30,8 +30,8 @@ scripts/check-sources.sh --check-links   # also requests every URL (slow, networ
 scripts/check-dco.sh origin/main..HEAD   # every commit signed off by its author (DCO), local check before a push
 scripts/build-site.py --check            # the website: same keys in pt and en, none unused, glossary
 scripts/build-site.py                    # build it into _site/ (pages.yml publishes it from main)
-scripts/build-plugin.py 1.2.3 /tmp/p     # the Claude plugin folder, as the plugin branch gets it (no web addresses: docs/decisoes.md)
-scripts/check-directory.py listing.json  # does Claude's directory serve the head of the plugin branch? (directory-check.yml, hourly; opens an issue)
+scripts/build-plugin.py 1.2.3 /tmp/p     # the Claude plugin folder, as the plugin branch gets it; --marketplace for the directory's (no web addresses: docs/decisoes.md)
+scripts/check-directory.py listing.json  # does Claude's directory serve the head of the marketplace branch? (directory-check.yml, hourly; opens an issue)
 python3 -B -m unittest discover -s tests # unit tests of the scripts
 ```
 
@@ -85,7 +85,7 @@ The default backend `cli` runs a nested `claude -p` (no tools, no MCP, no CLAUDE
 - `status: "anunciado"` marks a support the government announced that has no notice yet. It doesn't count as in force, and any `validFrom` it has must be in the future.
 - Bump `checkedAt` only when the source was actually re-read.
 - **`knowledge/vehicles/<brand>/<model>.json`** (`schema: 1`) has the specifications of each vehicle, and `fields.json` next to it lists every field allowed, with type, unit, limits and labels. Every value has a source with a market and a date, and a missing value stays missing: never fill one from memory. ev-database and evkx are blocked in `check-vehicles.py` until there is written permission (`docs/fontes/bases-de-veiculos.md`). `scripts/sync_ev_data.py` owns the versions whose sources include `rdw`: don't edit them by hand, the next sync overwrites them. Battery and charging for those go in `scripts/ev_data/supplement.json`, a new model or alias in `scripts/ev_data/models.json`, and a version for the Portuguese market is written by hand in the model's file, where the sync leaves it alone.
-- **`skills/veiculos/catalogo-ev/index.md` and `marcas/`** are generated from that folder, so the zip and ohmigo carry the data (it doesn't fit in the plugin). After any change in `knowledge/vehicles/`, run `scripts/sync_ev_data.py render`.
+- **`skills/veiculos/catalogo-ev/index.md` and `marcas/`** are generated from that folder, so the zip and the full plugin carry the data (it doesn't fit in the marketplace edition). After any change in `knowledge/vehicles/`, run `scripts/sync_ev_data.py render`.
 
 ## Workflow
 

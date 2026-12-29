@@ -1,8 +1,9 @@
 # On a semver tag (vMAJOR.MINOR.PATCH), runs the checks and publishes a GitHub release with one zip
 # per skill, for manual upload to Claude.ai or ChatGPT. Each zip holds <skill>/SKILL.md plus the
 # licence, so the CC-BY-4.0 terms travel with the content.
-# It also updates the `plugin` branch, which Claude's plugin directory follows: one commit per
-# release, built by scripts/build-plugin.py with the tag as the plugin's version.
+# It also updates two branches, one commit per release each, built by scripts/build-plugin.py with
+# the tag as the plugin's version: `plugin`, with every skill, for who adds this repo as a
+# marketplace, and `marketplace`, the smaller edition that Claude's plugin directory follows.
 name: Release
 on:
   push:
@@ -44,6 +45,7 @@ jobs:
       - run: scripts/build-site.py --check
       # Before anything is published: a plugin that can't be built must not leave a release without it.
       - run: scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/plugin"
+      - run: scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/marketplace" --marketplace
       - name: Zip each skill
         shell: bash
         run: |
@@ -82,23 +84,28 @@ jobs:
         run: |
           gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
             gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP"/dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
-      - name: Update the plugin branch
+      - name: Update the plugin and marketplace branches
         run: |
-          scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/build"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          dir="$RUNNER_TEMP/plugin"
-          if git ls-remote --exit-code --heads origin plugin >/dev/null; then
-            git fetch -q origin plugin
-            git worktree add -q --detach "$dir" FETCH_HEAD
-          else
-            git worktree add -q --orphan -b plugin "$dir"
-          fi
-          # Replace everything but .git with the new build, so removed files go too.
-          find "$dir" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-          cp -R "$RUNNER_TEMP/build/." "$dir/"
-          cd "$dir"
-          git add -A
-          if git diff --cached --quiet; then echo "plugin unchanged"; exit 0; fi
-          git commit -q -s -m "Voltaria $GITHUB_REF_NAME" -m "Built by release.yml from $GITHUB_SHA."
-          git push origin HEAD:refs/heads/plugin
+          # update BRANCH [build-plugin.py option]
+          update() {
+            local branch="$1" build="$RUNNER_TEMP/build-$1" dir="$RUNNER_TEMP/branch-$1"
+            shift
+            scripts/build-plugin.py "${GITHUB_REF_NAME#v}" "$build" "$@"
+            if git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null; then
+              git fetch -q origin "refs/heads/$branch"
+              git worktree add -q --detach "$dir" FETCH_HEAD
+            else
+              git worktree add -q --orphan -b "$branch" "$dir"
+            fi
+            # Replace everything but .git with the new build, so removed files go too.
+            find "$dir" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+            cp -R "$build/." "$dir/"
+            git -C "$dir" add -A
+            if git -C "$dir" diff --cached --quiet; then echo "$branch unchanged"; return; fi
+            git -C "$dir" commit -q -s -m "Voltaria $GITHUB_REF_NAME" -m "Built by release.yml from $GITHUB_SHA."
+            git -C "$dir" push origin "HEAD:refs/heads/$branch"
+          }
+          update plugin
+          update marketplace --marketplace

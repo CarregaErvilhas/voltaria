@@ -61,7 +61,7 @@ class Scrub(unittest.TestCase):
 
 
 class LeftOut(unittest.TestCase):
-    """The skills that don't fit in the plugin, and the facts made smaller."""
+    """The marketplace edition: the skills that don't fit, and the facts made smaller."""
 
     OPENING = "# Título\n\nEscrito para ti, o assistente. Responde na língua do utilizador.\n\n## Regras\n"
 

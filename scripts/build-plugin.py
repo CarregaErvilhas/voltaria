@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Builds the Claude plugin folder from the repo, for the `plugin` branch that the directory follows.
+"""Builds the Claude plugin folder from the repo, in one of two editions.
+
+- Full, for the `plugin` branch: every skill. People get it by adding the repo as a marketplace.
+- `--marketplace`, for the `marketplace` branch that Claude's plugin directory follows: at most
+  500 KiB of text, without the skills in LEFT_OUT.
 
 The repo root can't be the plugin: the directory scans the whole plugin folder, and site/, scripts/
 and evals/ (images the scripts render, an API key read from the environment) hold every version for
@@ -7,9 +11,8 @@ a reviewer. So the plugin is only what Claude reads:
 
 - .claude-plugin/plugin.json: plugin/plugin.json with `version` set;
 - .claude-plugin/icon.png: the Voltaria icon (the directory takes it only on the first submission);
-- skills/<name>/, without the area folders of the repo: Claude finds a plugin's skills one level down.
-  The ones in LEFT_OUT stay out, and a skill that points to one of them says where it is;
-- knowledge/*.json, in Portuguese only and with one fact per line, glossario.md (the skills point to it), LICENSE;
+- skills/<name>/, without the area folders of the repo: Claude finds a plugin's skills one level down;
+- knowledge/*.json, glossario.md (the skills point to it), LICENSE;
 - README.md: plugin/README.md, which says what the plugin sends where (the security scan reads it).
 
 The directory's policy refuses web addresses, emails and bare domains in a plugin's text, outside
@@ -22,13 +25,15 @@ It also refuses an update whose text has code blocks or anything shaped like an 
 IP address, becomes "5.1.2, ponto 1.1", and MOBI.DATA becomes "MOBI DATA".
 
 The directory can't review more than 500 KiB of text as a whole: from 2.3.0 on, every version over
-that ended in "Review didn't finish". So the plugin has what a driver, a household or a company with
-electric cars needs. The rest is in the repo and in the release zips.
+that ended in "Review didn't finish". So the marketplace edition has what a driver, a household or a
+company with electric cars needs. A skill that points to one left out says where it is, and the
+facts go in Portuguese only, one per line.
 
-Fails if the plugin has more than 500 KiB of text, or if the result holds anything the directory would hold for review: a file type other than
+Fails if the result holds anything the directory would hold for review: a file type other than
 text, PNG, JSON or Markdown, a non-image file over 256 KiB, or text the policy refuses (FORBIDDEN).
+The marketplace edition also fails over 500 KiB of text.
 
-Usage: scripts/build-plugin.py VERSION OUT_DIR   (run from the repo root; stdlib only)
+Usage: scripts/build-plugin.py VERSION OUT_DIR [--marketplace]   (from the repo root; stdlib only)
        VERSION is MAJOR.MINOR.PATCH, the release tag without the "v".
 """
 import importlib.util
@@ -41,7 +46,7 @@ import sys
 MAX_TEXT = 256 * 1024
 MAX_TOTAL = 500 * 1024  # every file but the icon, together
 OHMIGO, REPO = "ohmigo", "repo"
-# Skills the plugin doesn't ship, to stay under MAX_TOTAL, and where Claude finds each one.
+# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL, and where Claude finds each one.
 LEFT_OUT = {
     "catalogo-ev": OHMIGO,  # 340 KiB of tables; the plugin connects ohmigo, which has the same data by model
     "autoconsumo-coletivo": REPO,
@@ -234,7 +239,7 @@ def facts_json(data):
 
 
 def say_what_is_missing(text):
-    """A skill that points to one the plugin doesn't ship says so, after its opening paragraph."""
+    """A skill that points to one the marketplace edition doesn't ship says so, after its opening paragraph."""
     named = [name for name in LEFT_OUT if f"`{name}`" in text]
     notes = []
     in_ohmigo = [f"`{n}`" for n in named if LEFT_OUT[n] == OHMIGO]
@@ -244,7 +249,7 @@ def say_what_is_missing(text):
         notes.append(f"Pelo ohmigo (`ev_rules_portugal`, com `topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): "
                      f"{', '.join(in_ohmigo)}.")
     if in_repo:
-        notes.append(f"Só no repositório do Voltaria no GitHub (CarregaErvilhas/voltaria): {', '.join(in_repo)}. "
+        notes.append(f"Só na versão completa do Voltaria, no GitHub (CarregaErvilhas/voltaria): {', '.join(in_repo)}. "
                      "Se a resposta depender de uma delas e não a conseguires ler, diz isso ao utilizador.")
     if not notes:
         return text
@@ -268,11 +273,13 @@ def manifest_text(value, where=""):
         yield where, value
 
 
-def write_scrubbed(path):
+def write_scrubbed(path, marketplace):
     with open(path, encoding="utf-8") as f:
         text = f.read()
     if path.endswith(".json"):
-        text = facts_json(scrub_json(portuguese_only(json.loads(text))))
+        data = scrub_json(json.loads(text))
+        text = (facts_json(portuguese_only(data)) if marketplace
+                else json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     else:
         text = scrub(text)
     with open(path, "w", encoding="utf-8") as f:
@@ -280,9 +287,11 @@ def write_scrubbed(path):
 
 
 def main():
-    if len(sys.argv) != 3 or not re.fullmatch(r"\d+\.\d+\.\d+", sys.argv[1]):
+    args = sys.argv[1:]
+    marketplace = args[2:] == ["--marketplace"]
+    if len(args) != (3 if marketplace else 2) or not re.fullmatch(r"\d+\.\d+\.\d+", args[0]):
         sys.exit(__doc__.split("Usage: ")[1])
-    version, out = sys.argv[1], sys.argv[2]
+    version, out = args[:2]
     if os.path.exists(out) and os.listdir(out):
         sys.exit(f"{out} is not empty")
 
@@ -301,9 +310,11 @@ def main():
     skills = skill_files()
     problems += [f"LEFT_OUT: there is no skill called {name}" for name in LEFT_OUT if name not in skills]
     for name, path in skills.items():
-        if name in LEFT_OUT:
+        if marketplace and name in LEFT_OUT:
             continue
         shutil.copytree(path.parent, os.path.join(out, "skills", name))
+        if not marketplace:
+            continue
         skill = os.path.join(out, "skills", name, "SKILL.md")
         with open(skill, encoding="utf-8") as f:
             text = f.read()
@@ -313,7 +324,7 @@ def main():
             problems.append(f"{path}: {e}")
         with open(skill, "w", encoding="utf-8") as f:
             f.write(text)
-    # Only the facts the skills point to. knowledge/vehicles/ stays out, like catalogo-ev.
+    # Only the facts the skills point to. knowledge/vehicles/ stays out: catalogo-ev has it, rendered.
     os.makedirs(os.path.join(out, "knowledge"))
     for name in sorted(os.listdir("knowledge")):
         if name.endswith(".json"):
@@ -332,7 +343,7 @@ def main():
                 problems.append(f"{rel}: not text, the directory holds it for review")
                 continue
             if rel not in EXEMPT:
-                write_scrubbed(path)
+                write_scrubbed(path, marketplace)
                 with open(path, encoding="utf-8") as f:
                     for n, line in enumerate(f, 1):
                         for pattern, what in FORBIDDEN:
@@ -341,12 +352,13 @@ def main():
             total += os.path.getsize(path)
             if os.path.getsize(path) > MAX_TEXT:
                 problems.append(f"{rel}: over 256 KiB, the directory holds it for review")
-    if total > MAX_TOTAL:
+    if marketplace and total > MAX_TOTAL:
         problems.append(f"{total / 1024:.0f} KiB of text, over the {MAX_TOTAL // 1024} KiB the directory can review: "
                         "leave a skill out in LEFT_OUT")
     if problems:
         sys.exit("\n".join(problems))
-    print(f"plugin {version} in {out}: {total / 1024:.0f} of {MAX_TOTAL // 1024} KiB")
+    limit = f" of {MAX_TOTAL // 1024}" if marketplace else ""
+    print(f"plugin {version} in {out}: {total / 1024:.0f}{limit} KiB")
 
 
 if __name__ == "__main__":
