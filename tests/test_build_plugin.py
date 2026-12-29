@@ -2,6 +2,9 @@
 
 import importlib.util
 import json
+import subprocess
+import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -118,6 +121,17 @@ class LeftOut(unittest.TestCase):
                                                                     {"id": "c", "text": {"en": "Only English"}}],
                                             "none": []})
         self.assertIn('\n{"id":"b"},\n', text)
+
+
+class Editions(unittest.TestCase):
+    def test_the_directory_edition_has_no_images(self):
+        """The directory refuses an update that changes text in a plugin with images (3.0.1)."""
+        for option, icons in ((["--marketplace"], []), ([], ["icon.png"])):
+            with self.subTest(option=option), tempfile.TemporaryDirectory() as tmp:
+                subprocess.run([sys.executable, "scripts/build-plugin.py", "1.2.3", tmp, *option], cwd=ROOT, check=True,
+                               capture_output=True)
+                others = [p.name for p in Path(tmp).rglob("*") if p.is_file() and p.suffix not in (".md", ".json") and p.name != "LICENSE"]
+                self.assertEqual(others, icons)
 
 
 if __name__ == "__main__":
