@@ -7,7 +7,7 @@ description: "Explica o sub-CPE (sub-Código de Ponto de Entrega) em Portugal, o
 
 Escrito para ti, o assistente. Responde na língua do utilizador. Os termos seguem o `glossario.md` do Voltaria.
 
-**Skills referidas aqui que não vêm neste plugin.** Pelo ohmigo (`energy_ev_rules_portugal`, com o nome em `topic`): `tarifas-de-acesso`.
+**Temas citados aqui que este plugin não traz:** `tarifas-de-acesso`. Se a resposta depender de um deles e não o conseguires consultar, diz isso ao utilizador.
 
 ## Regras
 

@@ -7,7 +7,7 @@ description: "Explica como partilhar energia renovável entre várias casas, fra
 
 Escrito para ti, o assistente. Responde na língua do utilizador. Os termos seguem o `glossario.md` do Voltaria.
 
-**Skills referidas aqui que não vêm neste plugin.** Pelo ohmigo (`energy_ev_rules_portugal`, com o nome em `topic`): `licenciamento-de-baterias`.
+**Temas citados aqui que este plugin não traz:** `licenciamento-de-baterias`. Se a resposta depender de um deles e não o conseguires consultar, diz isso ao utilizador.
 
 ## Regras
 

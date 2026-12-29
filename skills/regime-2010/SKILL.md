@@ -7,7 +7,7 @@ description: "Explica o regime anterior da mobilidade elétrica em Portugal (Dec
 
 Escrito para ti, o assistente. Responde na língua do utilizador. Os termos seguem o `glossario.md` do Voltaria.
 
-**Skills referidas aqui que não vêm neste plugin.** Pelo ohmigo (`energy_ev_rules_portugal`, com o nome em `topic`): `afir-nap`, `tecnologia-de-carregamento`.
+**Temas citados aqui que este plugin não traz:** `afir-nap`, `tecnologia-de-carregamento`. Se a resposta depender de um deles e não o conseguires consultar, diz isso ao utilizador.
 
 ## Regras
 
