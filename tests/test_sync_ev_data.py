@@ -178,6 +178,42 @@ class Query(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 self.answer([{"a": 123456}])
 
+    def http_response(self, content_length, body):
+        payload = f"HTTP/1.1 200 OK\r\nContent-Length: {content_length}\r\n\r\n".encode() + body
+
+        class FakeSocket:
+            def makefile(self, _mode):
+                return io.BytesIO(payload)
+
+        resp = http.client.HTTPResponse(FakeSocket())
+        resp.begin()
+        return resp
+
+    def test_truncated_http_response_retries_and_fails(self):
+        calls = 0
+
+        def urlopen(*_, **__):
+            nonlocal calls
+            calls += 1
+            return self.http_response(100, b'[{"a":1}]')
+
+        with patch.object(sync.urllib.request, "urlopen", urlopen), patch.object(sync.time, "sleep"):
+            with self.assertRaises(RuntimeError):
+                sync.query("x", limit=2)
+        self.assertEqual(calls, 4)
+
+    def test_complete_http_response_succeeds_in_one_attempt(self):
+        calls = 0
+
+        def urlopen(*_, **__):
+            nonlocal calls
+            calls += 1
+            return self.http_response(9, b'[{"a":1}]')
+
+        with patch.object(sync.urllib.request, "urlopen", urlopen), patch.object(sync.time, "sleep"):
+            self.assertEqual(sync.query("x", limit=2), [{"a": 1}])
+        self.assertEqual(calls, 1)
+
 
 class Fetch(unittest.TestCase):
     """fetch() over a small repo: what it may and may not rewrite."""
