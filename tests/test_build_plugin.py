@@ -60,6 +60,26 @@ class Scrub(unittest.TestCase):
                 self.assertEqual(refused(text), [])
 
 
+class ForThePlugin(unittest.TestCase):
+    """Text that is right in the repo and wrong in the plugin."""
+
+    def test_no_promise_of_links(self):
+        self.assertEqual(plugin.for_the_plugin("a 3.ª edição (ligação nas fontes). As listas (ligações nas fontes): vê."),
+                         "a 3.ª edição. As listas: vê.")
+
+    def test_the_catalogue_does_not_name_a_folder_left_out(self):
+        for path in sorted((ROOT / "skills/veiculos/catalogo-ev").rglob("*.md")):
+            with self.subTest(file=path.name):
+                self.assertNotIn("knowledge/vehicles", plugin.for_the_plugin(path.read_text(encoding="utf-8")))
+
+    def test_the_skills_say_where_the_facts_are(self):
+        skills = plugin.skill_files()
+        for name in ("incentivos", "empresas-e-frotas"):
+            with self.subTest(skill=name):
+                text = (ROOT / skills[name]).read_text(encoding="utf-8")
+                self.assertIn("`../../knowledge/incentives.json`", plugin.for_the_plugin(text))
+
+
 class LeftOut(unittest.TestCase):
     """The marketplace edition: the skills that don't fit, and the facts made smaller."""
 
@@ -72,6 +92,12 @@ class LeftOut(unittest.TestCase):
         self.assertIn("(CarregaErvilhas/voltaria): `geotermia`.", note)
         self.assertEqual(refused(note), [])
         self.assertEqual(plugin.scrub(note), note)
+
+    def test_what_ohmigo_serves_goes_by_name(self):
+        note = plugin.say_what_is_missing(self.OPENING + "Ver `afir-nap`.").split("\n\n")[2]
+        self.assertIn("com o nome em `topic`): `afir-nap`.", note)
+        self.assertNotIn("`afir`", note)
+        self.assertNotIn("GitHub", note)
 
     def test_a_skill_that_points_to_none_stays_the_same(self):
         text = self.OPENING + "Ver `baterias`."

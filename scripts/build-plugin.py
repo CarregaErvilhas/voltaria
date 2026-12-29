@@ -45,17 +45,20 @@ import sys
 
 MAX_TEXT = 256 * 1024
 MAX_TOTAL = 500 * 1024  # every file but the icon, together
-OHMIGO, REPO = "ohmigo", "repo"
-# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL, and where Claude finds each one.
+CARS, OHMIGO, REPO = "cars", "ohmigo", "repo"
+# Skills the marketplace edition doesn't ship, to stay under MAX_TOTAL, and where Claude finds each one:
+# ohmigo, which the plugin connects, serves some (SERVED in its src/voltaria.js), and has the cars by model.
 LEFT_OUT = {
-    "catalogo-ev": OHMIGO,  # 340 KiB of tables; the plugin connects ohmigo, which has the same data by model
-    "autoconsumo-coletivo": REPO,
+    "afir": OHMIGO,
+    "afir-nap": OHMIGO,
     "bateria-em-postos": REPO,
     "bateria-na-empresa": REPO,
     "bateria-na-rede": REPO,
     "bombagem-hidroeletrica": REPO,
+    "catalogo-ev": CARS,
     "centrais-solares": REPO,
     "eolica-em-casa": REPO,
+    "garantias-de-origem": OHMIGO,
     "geotermia": REPO,
     "licenciamento-de-baterias": REPO,
     "licenciamento-de-renovaveis": REPO,
@@ -63,7 +66,10 @@ LEFT_OUT = {
     "mini-hidrica": REPO,
     "parques-eolicos": REPO,
     "piso-radiante": REPO,
-    "seguranca-de-baterias": REPO,
+    "tarifas-de-acesso": OHMIGO,
+    "tarifas-de-eletricidade": REPO,
+    "tarifas-de-gas": REPO,
+    "tecnologia-de-carregamento": OHMIGO,
 }
 TEXT = (".md", ".json")
 # Files the directory lets keep web addresses.
@@ -93,6 +99,8 @@ REPO_PATH = re.compile(r"\s*`docs/[^`\s]+`")
 EMAIL_SENTENCE = re.compile(r"\s*[A-ZÀ-Ý][\wÀ-ÿ-]*:\s*[\w.+-]+@[\w-]+(?:\.[\w-]+)+\.")
 EMAIL = re.compile(r"(?:,?\s+e\s+)?(?:\bo\s+)?(?:\be-?mail\s+)?[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 DOMAIN_IN_PARENS = re.compile(r"\s*\(" + HOST + r"\)")
+# "(ligação nas fontes)": the plugin's sources have no links.
+SEE_SOURCES = re.compile(r"\s*\(ligaç(?:ão|ões) nas fontes\)")
 # A bare host keeps its first name: "e-clearing.net" is e-clearing, "www.dgeg.gov.pt" is dgeg.
 DOMAIN = re.compile(HOST)
 
@@ -144,6 +152,15 @@ def _drop_url(match):
     while url and (url[-1] in ".,;:!?" or (url[-1] == ")" and url.count("(") < url.count(")"))):
         tail, url = url[-1] + tail, url[:-1]
     return GONE + tail
+
+
+def for_the_plugin(text):
+    """What a skill says of the repo or of ohmigo, as it is in the plugin (a skill's folder is skills/<name>/)."""
+    text = SEE_SOURCES.sub("", text)
+    text = text.replace("das fichas em `knowledge/vehicles/`", "das fichas do Voltaria")
+    return text.replace("(no ohmigo: `ev_rules_portugal` com `topic: \"incentives\"`",
+                        "(neste plugin: o ficheiro `../../knowledge/incentives.json`, a partir da pasta desta skill; "
+                        "no ohmigo: `ev_rules_portugal` com `topic: \"incentives\"`")
 
 
 def _tidy(line):
@@ -240,16 +257,17 @@ def facts_json(data):
 
 def say_what_is_missing(text):
     """A skill that points to one the marketplace edition doesn't ship says so, after its opening paragraph."""
-    named = [name for name in LEFT_OUT if f"`{name}`" in text]
+    def named(where):
+        return ", ".join(f"`{name}`" for name, place in LEFT_OUT.items() if place == where and f"`{name}`" in text)
     notes = []
-    in_ohmigo = [f"`{n}`" for n in named if LEFT_OUT[n] == OHMIGO]
-    in_repo = [f"`{n}`" for n in named if LEFT_OUT[n] == REPO]
-    if in_ohmigo:
-        # Only catalogo-ev. ohmigo's topic of that name has the text of the skill, not the cars.
+    if skills := named(OHMIGO):
+        notes.append(f"Pelo ohmigo (`ev_rules_portugal`, com o nome em `topic`): {skills}.")
+    if skills := named(CARS):
+        # ohmigo's topic of that name has the text of the skill, not the cars.
         notes.append(f"Pelo ohmigo (`ev_rules_portugal`, com `topic: \"vehicles\"` e a marca, o modelo e o ano em `query`): "
-                     f"{', '.join(in_ohmigo)}.")
-    if in_repo:
-        notes.append(f"Só na versão completa do Voltaria, no GitHub (CarregaErvilhas/voltaria): {', '.join(in_repo)}. "
+                     f"{skills}.")
+    if skills := named(REPO):
+        notes.append(f"Só na versão completa do Voltaria, no GitHub (CarregaErvilhas/voltaria): {skills}. "
                      "Se a resposta depender de uma delas e não a conseguires ler, diz isso ao utilizador.")
     if not notes:
         return text
@@ -281,7 +299,7 @@ def write_scrubbed(path, marketplace):
         text = (facts_json(portuguese_only(data)) if marketplace
                 else json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     else:
-        text = scrub(text)
+        text = scrub(for_the_plugin(text))
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
 
@@ -313,13 +331,12 @@ def main():
         if marketplace and name in LEFT_OUT:
             continue
         shutil.copytree(path.parent, os.path.join(out, "skills", name))
-        if not marketplace:
-            continue
         skill = os.path.join(out, "skills", name, "SKILL.md")
         with open(skill, encoding="utf-8") as f:
             text = f.read()
         try:
-            text = say_what_is_missing(text)
+            if marketplace:
+                text = say_what_is_missing(text)
         except ValueError as e:
             problems.append(f"{path}: {e}")
         with open(skill, "w", encoding="utf-8") as f:
