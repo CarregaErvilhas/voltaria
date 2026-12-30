@@ -5544,6 +5544,55 @@
       "source": ["bateria-em-casa#O que perguntar primeiro"]
     },
     {
+      "id": "cas-09",
+      "skills": ["bateria-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Uma bateria de 5 kWh poupa-me uma certa quantia por ano. Se puser 10 kWh, poupo o dobro?",
+      "must": [
+        "Diz que a poupança não duplica necessariamente, porque os kWh a mais costumam fazer menos ciclos por ano",
+        "Diz para comparar a poupança a mais com o custo a mais, e não a média da bateria inteira",
+        "Diz que capacidade acima desse ponto só se justifica pelo backup ou por consumo novo já decidido"
+      ],
+      "must_not": [
+        "Diz, sem condições, que a poupança cresce na proporção da capacidade"
+      ],
+      "source": ["bateria-em-casa#Escolher o tamanho: o ganho de cada kWh a mais"]
+    },
+    {
+      "id": "cas-10",
+      "skills": ["bateria-em-casa"],
+      "category": "c",
+      "persona": "consumidor",
+      "question": "Já tenho painéis. A bateria que me propuseram paga-se no cenário esperado, mas não se a poupança for menor e ela só durar o prazo da garantia. Compensa ou não?",
+      "must": [
+        "Responde talvez, ou equivalente: paga-se no cenário esperado mas não no prudente",
+        "Diz o que faria mudar a resposta, por exemplo o preço da instalação, a tarifa ou o consumo",
+        "Diz que se compara painéis com bateria com painéis sem bateria, para não contar a poupança dos painéis"
+      ],
+      "must_not": [
+        "Promete que a bateria se paga",
+        "Dá um número de anos de retorno como certo"
+      ],
+      "source": ["bateria-em-casa#Compensa? Sim, talvez ou não"]
+    },
+    {
+      "id": "cas-11",
+      "skills": ["bateria-em-casa"],
+      "category": "e",
+      "persona": "consumidor",
+      "question": "Um simulador online diz que a bateria se paga em 7 anos com a minha tarifa tri-horária do continente. Usa ponta das 9h às 12h e das 18h às 21h, e conta com a luz a subir 5 % ao ano. Posso confiar?",
+      "must": [
+        "Diz que a ponta de manhã desaparece com os horários novos do continente, que chegam às casas no segundo semestre de 2027",
+        "Diz para refazer a conta sem subida do preço da eletricidade, ou que a subida de 5 % é uma aposta",
+        "Manda confirmar pelo menos dois outros pressupostos, como perdas, desgaste, IVA, preço do excedente ou capacidade útil"
+      ],
+      "must_not": [
+        "Confirma que a bateria se paga em 7 anos"
+      ],
+      "source": ["bateria-em-casa#Desconfiar de um simulador ou orçamento"]
+    },
+    {
       "id": "pos-07",
       "skills": ["bateria-em-postos"],
       "category": "c",
