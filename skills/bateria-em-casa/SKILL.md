@@ -1,6 +1,6 @@
 ---
 name: bateria-em-casa
-description: "Ajuda quem quer pôr uma bateria em casa: química (LFP, NMC, sódio), capacidade útil, potência e backup, inversor híbrido ou bateria AC, dimensionamento pelo consumo noturno, tarifas bi e tri-horárias, registo na DGEG, IVA e apoios, e se vale mais guardar ou vender o excedente solar. Usa quando o utilizador pergunta quantos kWh precisa, se a bateria dá luz num apagão, se compensa acrescentar bateria aos painéis ou que apoios existem para baterias domésticas."
+description: "Ajuda quem quer pôr uma bateria em casa: química (LFP, NMC, sódio), capacidade útil, potência e backup, inversor híbrido ou bateria AC, dimensionamento pelo consumo noturno, tarifas bi e tri-horárias, registo na DGEG, IVA e apoios, se vale mais guardar ou vender o excedente e se a bateria se paga. Usa quando o utilizador pergunta quantos kWh precisa, se a bateria dá luz num apagão, se compensa acrescentar bateria aos painéis, se um orçamento ou simulador é de fiar ou que apoios existem para baterias domésticas."
 ---
 
 # Bateria em casa
@@ -86,6 +86,58 @@ Vender excedente vs. guardar: o excedente vale, em regra, muito menos do que o k
 
 Carregar da rede para usar na ponta: só é possível se o inversor o permitir e se o carregamento estiver dentro da capacidade autorizada pelo operador de rede (DL 15/2022, art. 79.º, n.os 3 e 4).
 
+### Escolher o tamanho: o ganho de cada kWh a mais
+
+Com excedente solar, a poupança raramente cresce ao ritmo da capacidade. Os primeiros kWh enchem e esvaziam quase todos os dias; os últimos só trabalham em parte do ano, porque no inverno falta excedente e no verão a noite gasta pouco. O preço, esse, sobe com cada kWh. A exceção é a capacidade a mais que também enche e esvazia todos os dias, por exemplo carregada da rede no vazio e gasta na ponta: aí a poupança pode acompanhar o tamanho.
+
+1. Calcula a poupança anual para vários tamanhos (por exemplo sem bateria, pequena, média e grande), com a mesma casa, a mesma tarifa e a curva de 15 minutos.
+2. Entre cada tamanho e o anterior, divide a poupança **a mais** pelo custo **a mais**. É esse valor que decide, não a média da bateria inteira.
+3. Para no último tamanho em que o acréscimo ainda se paga na vida útil prudente (secção seguinte).
+4. Mais capacidade do que isso só se justifica pelo backup ou por um consumo que já está decidido (carro, bomba de calor). Diz então que se paga por resiliência, não por poupança.
+
+Sinal de bateria grande demais: poucos ciclos completos por ano (`energia descarregada num ano ÷ capacidade útil`). Muitos sistemas são modulares: confirma no manual se dá para acrescentar módulos mais tarde, até quando e com que efeito na garantia.
+
+## Compensa? Sim, talvez ou não
+
+Não dês um só número de anos: dá três cenários e uma palavra. Um resultado negativo é uma resposta válida, e diz-se.
+
+`resultado = soma das poupanças de cada ano, já com o desgaste − preço instalado com IVA − reparações previstas`
+
+| Cenário | Vida útil | Poupança por ano |
+|---|---|---|
+| **Prudente** | O prazo da garantia escrita, ou menos se o limite de ciclos ou MWh se esgotar antes | Abaixo da calculada |
+| **Esperado** | A que o utilizador aceitar como razoável, declarada, e nunca menor do que a do prudente | A calculada |
+| **Favorável** | A mesma do esperado | Acima da calculada |
+
+- **Sim:** paga-se até no cenário prudente.
+- **Talvez:** paga-se no esperado, mas não no prudente. Diz o que o faria mudar: preço da instalação, tarifa, consumo.
+- **Não:** não se paga nem no esperado. Diz isso primeiro, e só depois fala de backup, se for um dos objetivos.
+
+As margens são uma escolha, não uma previsão: declara-as. Um motor de simulação aberto usa 25 % abaixo e acima, 12 anos no prudente e 15 nos outros, com 2 % de desgaste e 2 % de juro por ano [Energy Simulator, método]. Não há margens oficiais em Portugal que tenhamos encontrado.
+
+- **Conta só o que a bateria acrescenta.** Compara «painéis com bateria» com «painéis sem bateria», não com a casa sem nada: a poupança dos painéis não é da bateria.
+- **Cada kWh de excedente guardado poupa** `eficiência × preço final de compra − preço de venda do excedente`. Quem não vende nada põe zero no preço de venda.
+- **Faltam dados?** Sem consumo, tarifa e preço do orçamento não há sim nem não: pede-os.
+
+## Desconfiar de um simulador ou orçamento
+
+Pede os pressupostos por escrito. Cada um destes pontos pode inverter a resposta:
+
+1. **Horários:** usa os de 2027 (`tarifas-de-eletricidade`)? Uma ponta de manhã na tarifa tri-horária do continente é do horário antigo, e a bateria vai viver sobretudo no novo. Confirma que aceita meias horas (17:30, 22:30) e que usa o ciclo do contrato, diário ou semanal.
+2. **Preço do excedente:** é o de um contrato, ou um valor redondo? E desconta-o do que se poupa ao guardar?
+3. **IVA:** o preço da bateria inclui a taxa normal? E os preços da eletricidade têm IVA dos dois lados da conta?
+4. **Perdas:** conta a eficiência round-trip, com inversor, ou trata 1 kWh guardado como 1 kWh usado?
+5. **Capacidade:** usa a útil ou a nominal?
+6. **Desgaste e vida útil:** a poupança desce de ano para ano? A vida útil passa a da garantia?
+7. **Subida do preço da eletricidade:** quanto assume por ano? Refaz a conta com 0 %: se só assim deixa de se pagar, o negócio é uma aposta na subida.
+8. **Consumo:** usa a curva de 15 minutos da casa, ou um perfil médio? E, se for estrangeiro, de que país é o perfil e o sol?
+9. **Comparação:** a poupança anunciada é da bateria, ou dos painéis e da bateria juntos?
+10. **Indexado:** se soma um valor fixo ao preço do mercado, ignora que as tarifas de acesso mudam com o período horário.
+11. **Apoios:** conta com algum que não está aberto (`incentivos`)?
+12. **Quem faz a conta:** ganha com a venda, ou passa o contacto a instaladores? Não a invalida, mas é razão para pedir os pressupostos.
+
+Um simulador que nunca responde «não compensa» não serve para decidir.
+
 ## Registo e licenciamento (resumo)
 
 - Uma bateria associada a UPAC segue o procedimento da produção, que incorpora o armazenamento (DL 15/2022, art. 79.º, n.º 1). Uma bateria sem produção ligada diretamente à rede é armazenamento autónomo, com registo prévio e certificado de exploração até 1 MW e licença acima disso (art. 11.º). Atrás do contador de uma casa, integrada na instalação de utilização, o enquadramento não está expressamente resolvido: confirma o caso concreto na DGEG antes de indicar um procedimento.
@@ -123,6 +175,8 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 - **«Sódio é mais barato e dura mais.»** Em 2026 a oferta é escassa e os ciclos proclamados não são comparáveis sem as condições do ensaio.
 - **«Alta tensão é sempre melhor.»** Depende da potência, da distância e do ecossistema.
 - **«A bateria paga-se só com arbitragem tarifária.»** Muitas vezes a conta só fecha juntando backup e resiliência; outras não fecha de todo.
+- **«Se 5 kWh poupam X, 10 kWh poupam o dobro.»** Não necessariamente, e com excedente solar raramente: os kWh a mais costumam fazer menos ciclos por ano. Só acompanha o tamanho se a bateria maior também encher e esvaziar todos os dias.
+- **«O simulador diz que se paga em 7 anos.»** Um número sem pressupostos não chega: vê a lista em «Desconfiar de um simulador ou orçamento».
 - **«O excedente vale o mesmo que o kWh que compro.»** Não; o preço de venda é muito menor.
 - **«Uma garantia de 10 anos cobre tudo.»** Cobre o que o documento disser: anos, ciclos ou MWh, capacidade final e condições.
 
@@ -150,6 +204,7 @@ Carregar da rede para usar na ponta: só é possível se o inversor o permitir e
 
 - ERSE, Tarifas e preços 2027
 - ERSE, Diretiva n.º 3/2026 (períodos horários)
+- [Energy Simulator, método] W.V.E. B.V., motor aberto de simulação (Países Baixos; validado com dados neerlandeses, não portugueses; a empresa também encaminha pedidos de orçamento)
 - ERSE, comunicado sobre os novos períodos horários (31-07-2026)
 - ERSE, FAQ do regime de autoconsumo
 - E-REDES, Guia explicativo do autoconsumo (07/2025)
